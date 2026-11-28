@@ -377,7 +377,7 @@
     {
       "id": "t3-quantitative-027",
       "subtype": "geometric_comparison",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Two corners of the square have been cut off by lines joining midpoints of its sides, as shown. What fraction of the square is shaded?",
       "options": [
         "3/4",
@@ -602,7 +602,7 @@
     {
       "id": "t3-quantitative-043",
       "subtype": "manipulation",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What number divided by 5 is 4 more than 9?",
       "options": [
         "13",

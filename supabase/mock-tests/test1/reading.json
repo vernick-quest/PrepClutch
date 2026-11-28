@@ -75,7 +75,7 @@
     {
       "id": "t1-reading-006",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na DRAB gray coat",
       "options": [
         "colorful",
@@ -103,7 +103,7 @@
     {
       "id": "t1-reading-008",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na TEDIOUS chore",
       "options": [
         "difficult",
@@ -159,7 +159,7 @@
     {
       "id": "t1-reading-012",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na GRUELING workout",
       "options": [
         "lengthy",
@@ -201,7 +201,7 @@
     {
       "id": "t1-reading-015",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan INQUISITIVE child",
       "options": [
         "intelligent",
@@ -313,7 +313,7 @@
     {
       "id": "t1-reading-023",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement best expresses the main idea of the passage about tardigrades?",
       "options": [
         "Tardigrades survive extremes by drying out and shutting down.",
@@ -341,7 +341,7 @@
     {
       "id": "t1-reading-025",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the third paragraph, the word 'state' most nearly means",
       "options": [
         "location",
@@ -369,7 +369,7 @@
     {
       "id": "t1-reading-027",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the main purpose of the last paragraph of the passage about tardigrades?",
       "options": [
         "to argue that tardigrades should be sent to live on other planets",
@@ -383,7 +383,7 @@
     {
       "id": "t1-reading-028",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, a tardigrade living in the moss on a rooftop would most likely curl into a tun when",
       "options": [
         "the temperature drops below freezing",
@@ -397,7 +397,7 @@
     {
       "id": "t1-reading-029",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which statement would the author of the passage about tardigrades most likely agree with?",
       "options": [
         "Tardigrades can survive any condition, on Earth or in space.",
@@ -411,7 +411,7 @@
     {
       "id": "t1-reading-030",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best states the main idea of the passage about the Pony Express?",
       "options": [
         "Pony Express riders did exhausting and lonely work.",
@@ -425,7 +425,7 @@
     {
       "id": "t1-reading-031",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "According to the passage, how often did a Pony Express rider switch to a fresh horse?",
       "options": [
         "about every 75 miles",
@@ -453,7 +453,7 @@
     {
       "id": "t1-reading-033",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "It can be inferred that the Pony Express needed more than 150 stations mainly because",
       "options": [
         "fresh horses had to be waiting every ten to fifteen miles",
@@ -495,7 +495,7 @@
     {
       "id": "t1-reading-036",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The main purpose of the last paragraph of the passage about the Pony Express is to",
       "options": [
         "argue that the telegraph was a better invention",
@@ -509,7 +509,7 @@
     {
       "id": "t1-reading-037",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which phrase best describes what the passage about Mary Anning is mainly about?",
       "options": [
         "the strange sea reptiles that were buried in the cliffs of Lyme Regis",
@@ -565,7 +565,7 @@
     {
       "id": "t1-reading-041",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, which statement about Mary Anning's fossils is most likely true?",
       "options": [
         "Scientists valued them but often left out her name.",
@@ -607,7 +607,7 @@
     {
       "id": "t1-reading-044",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best expresses the main idea of the story about Nora and Theo?",
       "options": [
         "Nora finds that time with Theo matters more than a perfect flight.",
@@ -635,7 +635,7 @@
     {
       "id": "t1-reading-046",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "As used in the story, the word 'trailing' most nearly means",
       "options": [
         "losing a race",
@@ -691,7 +691,7 @@
     {
       "id": "t1-reading-050",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word best describes how Nora feels at the end of the story?",
       "options": [
         "disappointed",
@@ -705,7 +705,7 @@
     {
       "id": "t1-reading-051",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, why do workers most likely remove garden hoses before the material reaches the machines?",
       "options": [
         "Hoses are too valuable to recycle with everything else.",
@@ -733,7 +733,7 @@
     {
       "id": "t1-reading-053",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "According to the passage, what happens right after the material passes over the rotating screens and the glass falls through?",
       "options": [
         "Workers remove hoses and old clothing.",
@@ -747,7 +747,7 @@
     {
       "id": "t1-reading-054",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "As used in the third paragraph, the word 'trick' most nearly means",
       "options": [
         "joke played on someone",
@@ -761,7 +761,7 @@
     {
       "id": "t1-reading-055",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which conclusion is best supported by the passage about the recycling plant?",
       "options": [
         "Plastic bags are the biggest problem that recycling plants face.",
@@ -803,7 +803,7 @@
     {
       "id": "t1-reading-058",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "It can be inferred that origami became a pastime anyone could enjoy mainly because",
       "options": [
         "paper became cheap enough for ordinary people",
@@ -817,7 +817,7 @@
     {
       "id": "t1-reading-059",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best states the main idea of the passage about origami?",
       "options": [
         "Origami grew from a costly craft into a worldwide art and tool.",
@@ -831,7 +831,7 @@
     {
       "id": "t1-reading-060",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "According to the passage, why was Yoshizawa's system of symbols important?",
       "options": [
         "It showed the folds more clearly than any book before it.",
@@ -859,7 +859,7 @@
     {
       "id": "t1-reading-062",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author most likely ends the passage with the sentence beginning \"Not bad for a hobby\" in order to",
       "options": [
         "stress how much has grown from a simple beginning",

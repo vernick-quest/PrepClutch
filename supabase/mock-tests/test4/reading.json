@@ -145,7 +145,7 @@
     {
       "id": "t4-reading-011",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nto AMEND the rules",
       "options": [
         "obey",
@@ -299,7 +299,7 @@
     {
       "id": "t4-reading-022",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the word that means the same as the capitalized word.\na CURSORY glance",
       "options": [
         "quick",
@@ -341,7 +341,7 @@
     {
       "id": "t4-reading-025",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"like coarse sandpaper,\" the word 'coarse' most nearly means",
       "options": [
         "rude",
@@ -355,7 +355,7 @@
     {
       "id": "t4-reading-026",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the author mention that rivers carve narrow, V-shaped valleys?",
       "options": [
         "to show that rivers are stronger than glaciers",
@@ -383,7 +383,7 @@
     {
       "id": "t4-reading-028",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, a long ridge of rock and gravel found far from any glacier most likely shows that",
       "options": [
         "a river once carved a V-shaped valley there",
@@ -397,7 +397,7 @@
     {
       "id": "t4-reading-029",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The main purpose of the last paragraph of the passage about glaciers is to",
       "options": [
         "warn that every glacier will soon disappear",
@@ -425,7 +425,7 @@
     {
       "id": "t4-reading-031",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The second paragraph of the passage about the Atlantic cable mainly serves to",
       "options": [
         "describe how the cable was finally laid",
@@ -439,7 +439,7 @@
     {
       "id": "t4-reading-032",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"in its enormous hold,\" the word 'hold' most nearly means",
       "options": [
         "a firm grip with the hands",
@@ -453,7 +453,7 @@
     {
       "id": "t4-reading-033",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, why did the queen's short message take about sixteen hours to send?",
       "options": [
         "The message itself was very long.",
@@ -481,7 +481,7 @@
     {
       "id": "t4-reading-035",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author's attitude toward Cyrus Field is best described as",
       "options": [
         "respectful of his determination",
@@ -551,7 +551,7 @@
     {
       "id": "t4-reading-040",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"the worn-out land,\" the word 'worn-out' most nearly means",
       "options": [
         "old-fashioned",
@@ -579,7 +579,7 @@
     {
       "id": "t4-reading-042",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author includes the sentence about peanut butter mainly in order to",
       "options": [
         "correct a common mistake about Carver's work",
@@ -593,7 +593,7 @@
     {
       "id": "t4-reading-043",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement would the author of the passage about Carver most likely agree with?",
       "options": [
         "Carver's greatest achievement was inventing peanut butter.",
@@ -621,7 +621,7 @@
     {
       "id": "t4-reading-045",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"falls off the spoon in a ribbon,\" a ribbon is",
       "options": [
         "a strip of cloth tied in a bow",
@@ -649,7 +649,7 @@
     {
       "id": "t4-reading-047",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does Daniel say \"Well, I don't know\" to the empty kitchen?",
       "options": [
         "He is asking his mother for help.",
@@ -663,7 +663,7 @@
     {
       "id": "t4-reading-048",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What does it suggest when Daniel's mother takes one bite and closes her eyes?",
       "options": [
         "She is too tired to finish the cake.",
@@ -733,7 +733,7 @@
     {
       "id": "t4-reading-053",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best states the main idea of the passage about drinking water?",
       "options": [
         "Tap water is cleaned in several steps.",
@@ -747,7 +747,7 @@
     {
       "id": "t4-reading-054",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"large, calm tanks,\" the word 'calm' most nearly means",
       "options": [
         "relaxed",
@@ -761,7 +761,7 @@
     {
       "id": "t4-reading-055",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, what would most likely happen if the chemicals that form floc were left out?",
       "options": [
         "Germs would survive the trip through the pipes.",
@@ -817,7 +817,7 @@
     {
       "id": "t4-reading-059",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Naismith wanted a game that rewarded skill rather than strength. Which choice from the passage best supports that goal?",
       "options": [
         "using a soccer ball instead of a new kind of ball",
@@ -845,7 +845,7 @@
     {
       "id": "t4-reading-061",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The last paragraph of the passage about basketball mainly shows that",
       "options": [
         "Naismith disliked the changes made to his game",

@@ -61,7 +61,7 @@
     {
       "id": "t4-math-005",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "If a = −1 and b = −2, what is the value of a²b − ab²?",
       "options": [
         "−6",
@@ -117,7 +117,7 @@
     {
       "id": "t4-math-009",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A floor is 12 feet by 18 feet. It will be covered exactly by square tiles that are all the same size, with no tiles cut. What is the smallest number of tiles that can be used?",
       "options": [
         "6",
@@ -412,7 +412,7 @@
     {
       "id": "t4-math-030",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Floor tiles are sold in boxes of 12. Each tile covers 1 square foot. How many boxes must be bought to tile a floor that is 9 feet by 14 feet?",
       "options": [
         "11",
@@ -454,7 +454,7 @@
     {
       "id": "t4-math-033",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The 10 boys in a class have a mean height of 62 inches, and the 15 girls have a mean height of 60 inches. What is the mean height of all 25 students?",
       "options": [
         "61 inches",
@@ -552,7 +552,7 @@
     {
       "id": "t4-math-040",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Maria has 25 coins, all nickels and quarters. They are worth $3.65 in all. How many quarters does she have?",
       "options": [
         "13",
@@ -622,7 +622,7 @@
     {
       "id": "t4-math-045",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Jo deposits $2,400 in an account that earns 3% simple interest per year. How much interest does she earn in 8 months?",
       "options": [
         "$72",

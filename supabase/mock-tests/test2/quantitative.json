@@ -103,7 +103,7 @@
     {
       "id": "t2-quantitative-008",
       "subtype": "series",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Look at this series: 6, 13, 22, 33, 46, ... What number should come next?",
       "options": [
         "59",
@@ -187,7 +187,7 @@
     {
       "id": "t2-quantitative-014",
       "subtype": "series",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Look at this series: 1, 2, 5, 11, 21, ... What number should come next?",
       "options": [
         "31",
@@ -462,7 +462,7 @@
     {
       "id": "t2-quantitative-033",
       "subtype": "nongeometric_comparison",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 2/5\n(b) 0.38\n(c) 39%",
       "options": [
         "(b) is greater than (c)",
@@ -588,7 +588,7 @@
     {
       "id": "t2-quantitative-042",
       "subtype": "manipulation",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What number is 2/3 of 3/5 of 75?",
       "options": [
         "30",

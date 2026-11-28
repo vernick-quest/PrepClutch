@@ -61,7 +61,7 @@
     {
       "id": "t5-math-005",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is the value of (−3)² − 3² − (−3)³?",
       "options": [
         "−27",
@@ -215,7 +215,7 @@
     {
       "id": "t5-math-016",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A hose fills a pool at 2 gallons per minute. How many hours will it take to fill the pool with 1,200 quarts of water? (4 quarts = 1 gallon)",
       "options": [
         "10 hours",
@@ -370,7 +370,7 @@
     {
       "id": "t5-math-027",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Tara has 16 coins, all dimes and nickels. They are worth $1.25 in all. How many dimes does she have?",
       "options": [
         "7",
@@ -412,7 +412,7 @@
     {
       "id": "t5-math-030",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Juice boxes come in packs of 8. A teacher buys the fewest packs she can so that each of her 27 students and 3 adult helpers gets one juice box. How many juice boxes will be left over?",
       "options": [
         "2",
@@ -426,7 +426,7 @@
     {
       "id": "t5-math-031",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A box is 4 inches wide, 4 inches long, and 7 inches tall. What is the length of the longest straight rod that fits inside the box, from one corner to the opposite corner?",
       "options": [
         "9 inches",
@@ -440,7 +440,7 @@
     {
       "id": "t5-math-032",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A store sold 20 shirts at an average price of $15 and 30 shirts at an average price of $20. What was the average price of all 50 shirts?",
       "options": [
         "$17.50",
@@ -496,7 +496,7 @@
     {
       "id": "t5-math-036",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a chess tournament with 10 players, each player plays every other player exactly once. How many games are played?",
       "options": [
         "90",
@@ -510,7 +510,7 @@
     {
       "id": "t5-math-037",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Omar borrows $1,500 at 4% simple interest per year. How much interest does he owe after 18 months?",
       "options": [
         "$60",

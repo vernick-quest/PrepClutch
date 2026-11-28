@@ -201,7 +201,7 @@
     {
       "id": "t2-reading-015",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nROBUST health",
       "options": [
         "improving",
@@ -299,7 +299,7 @@
     {
       "id": "t2-reading-022",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nto treat a rival with DISDAIN",
       "options": [
         "suspicion",
@@ -341,7 +341,7 @@
     {
       "id": "t2-reading-025",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the sentence \"Reds and purples have a different story,\" the word 'story' most nearly means",
       "options": [
         "tale that someone made up",
@@ -369,7 +369,7 @@
     {
       "id": "t2-reading-027",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the author explain that dropping its leaves protects a tree from losing water?",
       "options": [
         "to warn readers that many trees die during the coldest months",
@@ -383,7 +383,7 @@
     {
       "id": "t2-reading-028",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, why would a warm, cloudy autumn most likely produce duller reds?",
       "options": [
         "Clouds wash the red pigment out of the leaves.",
@@ -453,7 +453,7 @@
     {
       "id": "t2-reading-033",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, Washington Roebling's illness was most likely caused by",
       "options": [
         "coming up too quickly from a caisson",
@@ -481,7 +481,7 @@
     {
       "id": "t2-reading-035",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author's attitude toward Emily Roebling can best be described as",
       "options": [
         "doubtful",
@@ -495,7 +495,7 @@
     {
       "id": "t2-reading-036",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author uses the word 'Fittingly' in the last sentence to suggest that",
       "options": [
         "Emily had secretly been the true designer of the bridge",
@@ -537,7 +537,7 @@
     {
       "id": "t2-reading-039",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the sentence \"The clock struck every hour,\" the word 'struck' most nearly means",
       "options": [
         "hit something hard",
@@ -579,7 +579,7 @@
     {
       "id": "t2-reading-042",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The passage suggests that making an almanac required",
       "options": [
         "patience and skill in mathematics and astronomy",
@@ -621,7 +621,7 @@
     {
       "id": "t2-reading-045",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the story mention that Marcus had spelled the word \"a dozen times at the kitchen table\"?",
       "options": [
         "to show that his aunt was a strict teacher",
@@ -649,7 +649,7 @@
     {
       "id": "t2-reading-047",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The phrase \"polite clapping\" suggests that the audience",
       "options": [
         "clapped to be kind",
@@ -663,7 +663,7 @@
     {
       "id": "t2-reading-048",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What can the reader infer from the detail that Marcus \"let out a breath he hadn't known he was holding\"?",
       "options": [
         "He expected to win the whole spelling bee.",
@@ -677,7 +677,7 @@
     {
       "id": "t2-reading-049",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What does the aunt's final comment suggest about her?",
       "options": [
         "She is relieved that the long contest is finally over.",
@@ -691,7 +691,7 @@
     {
       "id": "t2-reading-050",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The comparison of the letters to \"stepping stones across a creek\" suggests that",
       "options": [
         "the rest of the letters came one by one",
@@ -719,7 +719,7 @@
     {
       "id": "t2-reading-052",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The passage about weather forecasting is mainly about",
       "options": [
         "how weather balloons radio back their readings",
@@ -733,7 +733,7 @@
     {
       "id": "t2-reading-053",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "As used in the third paragraph, the word 'models' most nearly means",
       "options": [
         "small copies of real objects",
@@ -747,7 +747,7 @@
     {
       "id": "t2-reading-054",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the author compare today's five-day forecast with a one-day forecast from 1980?",
       "options": [
         "to prove that forecasts are now perfect",
@@ -775,7 +775,7 @@
     {
       "id": "t2-reading-056",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement would the author of the passage about forecasting most likely agree with?",
       "options": [
         "Computers will soon make perfect forecasts possible.",
@@ -817,7 +817,7 @@
     {
       "id": "t2-reading-059",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the sentence \"A parking lot serves cars; a garden serves people,\" the word 'serves' most nearly means",
       "options": [
         "is useful to",
@@ -859,7 +859,7 @@
     {
       "id": "t2-reading-062",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the last paragraph, the author would most likely agree that",
       "options": [
         "gardens should replace every parking lot",

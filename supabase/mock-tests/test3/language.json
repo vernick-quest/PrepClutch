@@ -159,7 +159,7 @@
     {
       "id": "t3-language-012",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The principal gave us students an extra recess.",
@@ -243,7 +243,7 @@
     {
       "id": "t3-language-018",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Here is the list of names you asked for.",
@@ -411,7 +411,7 @@
     {
       "id": "t3-language-030",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "All of the players who tried out have been given jerseys.",
@@ -635,7 +635,7 @@
     {
       "id": "t3-language-046",
       "subtype": "spelling",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "writing",
@@ -733,7 +733,7 @@
     {
       "id": "t3-language-053",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word or phrase that best fills the blank.\nSome animals are nocturnal. ______, they sleep during the day and are active at night.",
       "options": [
         "For example",
@@ -747,7 +747,7 @@
     {
       "id": "t3-language-054",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nOnly the heat of a fire can melt the resin and open the cones.\n(1) Wildfires are a natural part of life in many forests. (2) Some pine trees even depend on fire to spread their seeds. (3) Their cones are sealed shut with a sticky resin. (4) Once the seeds are free, they sprout in the fresh, ash-rich soil.",
       "options": [
         "After sentence 1",
@@ -803,7 +803,7 @@
     {
       "id": "t3-language-058",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Which of these best combines the two sentences into one?\nThe museum was closed for repairs. We visited the aquarium instead.",
       "options": [
         "Because we visited the aquarium instead, the museum was closed for repairs.",
@@ -831,7 +831,7 @@
     {
       "id": "t3-language-060",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Which sentence does not belong in the paragraph below?\n(1) A camel's body is built for life in the desert. (2) For centuries, traders used camels to carry goods across the Sahara. (3) Its hump stores fat, which the camel can use for energy when food is scarce. (4) Thick eyelashes and nostrils that close keep blowing sand out. (5) Wide, padded feet keep the camel from sinking into soft sand.",
       "options": [
         "Sentence 2",

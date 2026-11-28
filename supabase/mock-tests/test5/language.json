@@ -103,7 +103,7 @@
     {
       "id": "t5-language-008",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Flying over the city at night, the buildings looked like tiny toys.",
@@ -145,7 +145,7 @@
     {
       "id": "t5-language-011",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My uncle, a firefighter, visited our class.",
@@ -201,7 +201,7 @@
     {
       "id": "t5-language-015",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My grandparents moved to the pacific northwest after they retired, and they love the cool, rainy weather.",
@@ -229,7 +229,7 @@
     {
       "id": "t5-language-017",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The library opens at nine.",
@@ -369,7 +369,7 @@
     {
       "id": "t5-language-027",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Set the plates on the table before dinner.",
@@ -523,7 +523,7 @@
     {
       "id": "t5-language-038",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "\"Let's go,\" said Jordan, \"before it gets dark.\"",
@@ -649,7 +649,7 @@
     {
       "id": "t5-language-047",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "twelfth",
@@ -733,7 +733,7 @@
     {
       "id": "t5-language-053",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word or phrase that best fills the blank.\nDad spent the morning fixing the leaky kitchen faucet. ______, Mom and I raked the leaves in the front yard.",
       "options": [
         "Meanwhile",
@@ -747,7 +747,7 @@
     {
       "id": "t5-language-054",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nTo raise the oxygen level, we piled rocks into small rapids that stir air into the water.\n(1) Last fall, our class adopted a stretch of the creek behind our school. (2) On our first visit, we filled twelve bags with trash. (3) We also tested the water and found very little oxygen in it. (4) By spring, the water tests showed that the creek was getting healthier.",
       "options": [
         "After sentence 1",
@@ -803,7 +803,7 @@
     {
       "id": "t5-language-058",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nIn 1935, the town raised money to build a separate library on Main Street.\n(1) In 1910, our town's library was just one small room above the post office. (2) As the town grew, the room became too crowded to hold all the books. (3) The new building had space for twice as many books and a reading room for children. (4) Today, the library also offers computers and free classes.",
       "options": [
         "After sentence 1",
@@ -817,7 +817,7 @@
     {
       "id": "t5-language-059",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Which sentence does not belong in the paragraph below?\n(1) Owls are built to hunt silently at night. (2) Soft, fringed edges on their feathers muffle the sound of their wings. (3) Their huge eyes gather what little light there is. (4) Some owls live in deserts, while others live in snowy forests. (5) In many owls, one ear is set higher than the other, which helps them pinpoint the squeak of a mouse.",
       "options": [
         "Sentence 2",
@@ -831,7 +831,7 @@
     {
       "id": "t5-language-060",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which of these best combines the two sentences into one?\nThe puppy chewed my sneaker. I had left the sneaker by the door.",
       "options": [
         "Left by the door, the puppy chewed my sneaker.",

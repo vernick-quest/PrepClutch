@@ -242,7 +242,7 @@
     {
       "id": "t2-verbal-018",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "cello",
@@ -338,7 +338,7 @@
     {
       "id": "t2-verbal-025",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "thermometer",
@@ -477,7 +477,7 @@
     {
       "id": "t2-verbal-035",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Only students with a library card borrowed books.\nSome of the students in Room 5 have no library card.\nEvery student in Room 5 borrowed a book.\nIf the first two statements are true, the third is:",
       "options": [
         "True",

@@ -103,7 +103,7 @@
     {
       "id": "t4-quantitative-008",
       "subtype": "series",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Look at this series: 7, 8, 10, 14, 22, ... What number should come next?",
       "options": [
         "30",
@@ -117,7 +117,7 @@
     {
       "id": "t4-quantitative-009",
       "subtype": "series",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Look at this series: B3, D6, F9, H12, ... What term should come next?",
       "options": [
         "I15",
@@ -462,7 +462,7 @@
     {
       "id": "t4-quantitative-033",
       "subtype": "nongeometric_comparison",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 3 × 2⁴\n(b) 6² + 12\n(c) 2 × 5²",
       "options": [
         "(a) and (b) are equal, and both are less than (c)",
@@ -602,7 +602,7 @@
     {
       "id": "t4-quantitative-043",
       "subtype": "manipulation",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What number is 1/2 of the sum of 4³ and 6²?",
       "options": [
         "50",

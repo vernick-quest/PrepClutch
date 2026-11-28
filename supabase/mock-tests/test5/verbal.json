@@ -32,7 +32,7 @@
     {
       "id": "t5-verbal-003",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "cumulus",
@@ -182,7 +182,7 @@
     {
       "id": "t5-verbal-014",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "IMPETUOUS most nearly means:",
       "options": [
         "impressive",
@@ -210,7 +210,7 @@
     {
       "id": "t5-verbal-016",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "trapezoid",
@@ -418,7 +418,7 @@
     {
       "id": "t5-verbal-031",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "emperor",
@@ -807,7 +807,7 @@
     {
       "id": "t5-verbal-059",
       "subtype": "antonym",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "PERILOUS means the opposite of:",
       "options": [
         "periodic",
@@ -821,7 +821,7 @@
     {
       "id": "t5-verbal-060",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Ravenous is to food as parched is to:",
       "options": [
         "heat",

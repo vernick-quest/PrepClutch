@@ -201,7 +201,7 @@
     {
       "id": "t2-language-015",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The bus's engine made a strange noise.",
@@ -229,7 +229,7 @@
     {
       "id": "t2-language-017",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Neither Ana nor her brothers were at the game.",
@@ -299,7 +299,7 @@
     {
       "id": "t2-language-022",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "I can't find my left shoe.",
@@ -355,7 +355,7 @@
     {
       "id": "t2-language-026",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "While waiting for the bus, the rain started to pour down on us.",
@@ -369,7 +369,7 @@
     {
       "id": "t2-language-027",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My uncle owns a restaurant in Boston, Massachusetts.",
@@ -397,7 +397,7 @@
     {
       "id": "t2-language-029",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "\"Are we there yet?\" my little brother asked for the tenth time.",
@@ -523,7 +523,7 @@
     {
       "id": "t2-language-038",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "We hadn't barely started the game when it began to pour.",
@@ -649,7 +649,7 @@
     {
       "id": "t2-language-047",
       "subtype": "spelling",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "acquire",
@@ -677,7 +677,7 @@
     {
       "id": "t2-language-049",
       "subtype": "spelling",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Which word is spelled correctly?",
       "options": [
         "disapear",
@@ -719,7 +719,7 @@
     {
       "id": "t2-language-052",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nBy then, the tiny sprouts have grown tall enough to move into their own pots.\n(1) Every spring, our school holds a plant sale to raise money for the library. (2) For weeks before the sale, students grow tomato and pepper seedlings in the science room. (3) On sale day, parents line up early to get the healthiest plants. (4) Last year, the money paid for forty new books.",
       "options": [
         "After sentence 1",
@@ -789,7 +789,7 @@
     {
       "id": "t2-language-057",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word or phrase that best fills the blank.\nThe museum's new dinosaur exhibit is free for students. ______, it stays open until nine o'clock on Fridays so that families can visit after work.",
       "options": [
         "In addition",

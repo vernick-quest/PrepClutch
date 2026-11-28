@@ -173,7 +173,7 @@
     {
       "id": "t3-math-013",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "At 6 a.m. the temperature was −7°F. By noon it was 15 degrees warmer, and by midnight it was 30 degrees colder than at noon. What was the temperature at midnight?",
       "options": [
         "−8°F",
@@ -215,7 +215,7 @@
     {
       "id": "t3-math-016",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The least common multiple of 8 and a number n is 40, and their greatest common factor is 2. What is n?",
       "options": [
         "5",
@@ -412,7 +412,7 @@
     {
       "id": "t3-math-030",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A box is 2 inches wide, 3 inches long, and 6 inches tall. What is the length of the longest straight stick that fits inside the box, from one corner to the opposite corner?",
       "options": [
         "11 inches",
@@ -440,7 +440,7 @@
     {
       "id": "t3-math-032",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A basketball team's 4 starters averaged 15 points each in a game, and the 6 bench players averaged 5 points each. What was the average number of points scored per player for all 10 players?",
       "options": [
         "10",
@@ -510,7 +510,7 @@
     {
       "id": "t3-math-037",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A school's enrollment grew by 25% this year to 450 students. How many students were enrolled last year?",
       "options": [
         "337.5",
@@ -636,7 +636,7 @@
     {
       "id": "t3-math-046",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The list shows how many pens a school store sold each day.\nMonday: 14\nTuesday: 9\nWednesday: 16\nThursday: 11\nFriday: 15\nPens cost $1.50 each. How much money did the store collect for pens on the days it sold more than 12 pens?",
       "options": [
         "$67.50",

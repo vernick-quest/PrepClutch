@@ -60,7 +60,7 @@
     {
       "id": "t4-verbal-005",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Apiary is to bees as aviary is to:",
       "options": [
         "fish",
@@ -116,7 +116,7 @@
     {
       "id": "t4-verbal-009",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Ornithologist is to birds as herpetologist is to:",
       "options": [
         "fish",
@@ -252,7 +252,7 @@
     {
       "id": "t4-verbal-019",
       "subtype": "antonym",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "ERRATIC means the opposite of:",
       "options": [
         "consistent",
@@ -418,7 +418,7 @@
     {
       "id": "t4-verbal-031",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "molar",
@@ -514,7 +514,7 @@
     {
       "id": "t4-verbal-038",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "mosaic",
@@ -570,7 +570,7 @@
     {
       "id": "t4-verbal-042",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "crimson",
@@ -654,7 +654,7 @@
     {
       "id": "t4-verbal-048",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "capillary",

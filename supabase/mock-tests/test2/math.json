@@ -103,7 +103,7 @@
     {
       "id": "t2-math-008",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "If n = −2, what is the value of n³ − n²?",
       "options": [
         "−4",
@@ -215,7 +215,7 @@
     {
       "id": "t2-math-016",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A leaky faucet drips 1 drop every 3 seconds, and 20 drops make 1 milliliter. How many milliliters does the faucet drip in one day?",
       "options": [
         "28,800",
@@ -356,7 +356,7 @@
     {
       "id": "t2-math-026",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A jar holds 30 coins, all dimes and quarters, worth $4.80 in all. How many quarters are in the jar?",
       "options": [
         "18",
@@ -398,7 +398,7 @@
     {
       "id": "t2-math-029",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A jacket is on sale for $63 after a 30% discount. What was the original price?",
       "options": [
         "$81.90",
@@ -426,7 +426,7 @@
     {
       "id": "t2-math-031",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A bowl holds red and green apples in the ratio 5 : 3. After 8 red apples are eaten, the ratio of red to green is 1 : 1. How many green apples are in the bowl?",
       "options": [
         "20",
@@ -552,7 +552,7 @@
     {
       "id": "t2-math-040",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Each of the 8 students in a club gives a photo to every other student in the club. How many photos are given in all?",
       "options": [
         "28",
@@ -678,7 +678,7 @@
     {
       "id": "t2-math-049",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "On a quiz, the 15 students in Room A had a mean score of 88 and the 25 students in Room B had a mean score of 80. What was the mean score of all 40 students?",
       "options": [
         "84",
@@ -734,7 +734,7 @@
     {
       "id": "t2-math-053",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Ann, Ben, Cal, and Dee each write their name on a card. One card is drawn to choose the president, and then a second card is drawn from the remaining cards to choose the vice president. What is the probability that Ann is president and Ben is vice president?",
       "options": [
         "1/16",

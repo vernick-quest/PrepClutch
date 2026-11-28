@@ -103,7 +103,7 @@
     {
       "id": "t1-math-008",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "If x = −4, what is the value of −x² + 2x?",
       "options": [
         "8",
@@ -173,7 +173,7 @@
     {
       "id": "t1-math-013",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is −|−8 + 3| − |−2|?",
       "options": [
         "3",
@@ -257,7 +257,7 @@
     {
       "id": "t1-math-019",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The circumference of a circle is 10π centimeters. What is the area of the circle?",
       "options": [
         "100π square centimeters",
@@ -299,7 +299,7 @@
     {
       "id": "t1-math-022",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Two numbers have a greatest common factor of 4 and a least common multiple of 48. One of the numbers is 12. What is the other number?",
       "options": [
         "16",
@@ -426,7 +426,7 @@
     {
       "id": "t1-math-031",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The ratio of boys to girls in a club is 3 : 4. After 6 more boys join, the ratio of boys to girls becomes 1 : 1. How many girls are in the club?",
       "options": [
         "18",
@@ -636,7 +636,7 @@
     {
       "id": "t1-math-046",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Kim has 22 coins, all nickels and dimes. They are worth $1.70 in all. How many dimes does she have?",
       "options": [
         "10",
@@ -678,7 +678,7 @@
     {
       "id": "t1-math-049",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a class, the 12 boys had a mean test score of 80 and the 18 girls had a mean test score of 85. What was the mean score of the whole class?",
       "options": [
         "82.5",
@@ -804,7 +804,7 @@
     {
       "id": "t1-math-058",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A school must take 152 students on a field trip. Each bus holds 44 students and costs $175 to rent. What is the total cost of the buses?",
       "options": [
         "$525",
@@ -832,7 +832,7 @@
     {
       "id": "t1-math-060",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Lena puts $1,200 in an account that earns 5% simple interest per year. How much interest does she earn in 9 months?",
       "options": [
         "$60",
@@ -875,7 +875,7 @@
     {
       "id": "t1-math-063",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a league of 7 teams, each team plays every other team exactly twice. How many games are played in all?",
       "options": [
         "21",

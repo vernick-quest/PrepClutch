@@ -33,7 +33,7 @@
     {
       "id": "t1-language-003",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Mr. Patel teaches science on the second floor.",
@@ -103,7 +103,7 @@
     {
       "id": "t1-language-008",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Because the game was canceled, we went home early.",
@@ -229,7 +229,7 @@
     {
       "id": "t1-language-017",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "There is less milk in the fridge than I thought.",
@@ -257,7 +257,7 @@
     {
       "id": "t1-language-019",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Our school play is on Thursday night.",
@@ -327,7 +327,7 @@
     {
       "id": "t1-language-024",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The rain affected our plans for the picnic.",
@@ -593,7 +593,7 @@
     {
       "id": "t1-language-043",
       "subtype": "spelling",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "definitely",
@@ -635,7 +635,7 @@
     {
       "id": "t1-language-046",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "harass",
@@ -719,7 +719,7 @@
     {
       "id": "t1-language-052",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Choose the word or phrase that best fills the blank.\nOctopuses have no bones in their bodies. ______, they can squeeze through openings much smaller than their own bodies.",
       "options": [
         "However",
@@ -747,7 +747,7 @@
     {
       "id": "t1-language-054",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nMost of them were students heading to Easton High School.\n(1) Before 1920, people in Millbrook had to drive forty miles around the lake to reach the town of Easton. (2) That year, Millbrook started a small ferry that crossed the lake in twenty minutes. (3) Within a year, more than two hundred people rode it every morning. (4) Because of this, Easton High School moved its first bell ten minutes later. (5) Today, a bridge has replaced the ferry.",
       "options": [
         "After sentence 2",
@@ -775,7 +775,7 @@
     {
       "id": "t1-language-056",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which of these best combines the two sentences into one?\nThe coach praised the team. The team had practiced every day all summer.",
       "options": [
         "The coach, who had practiced every day all summer, praised the team.",
@@ -789,7 +789,7 @@
     {
       "id": "t1-language-057",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence would best conclude this paragraph?\nOctopuses are surprisingly clever. They can twist open jars to reach food inside. Some have escaped from aquarium tanks by squeezing through tiny gaps. Scientists have even watched them carry coconut shells to use as shelters.",
       "options": [
         "Octopuses are fascinating creatures found in oceans around the world.",
@@ -817,7 +817,7 @@
     {
       "id": "t1-language-059",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence is written most clearly and correctly?",
       "options": [
         "While I was walking to school, a dog followed me.",
@@ -831,7 +831,7 @@
     {
       "id": "t1-language-060",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word or phrase that best fills the blank.\nThe new library has twice as many books as the old one. ______, it has far fewer places to sit and read.",
       "options": [
         "In addition",

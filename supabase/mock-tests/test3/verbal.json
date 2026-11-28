@@ -5,7 +5,7 @@
     {
       "id": "t3-verbal-001",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Quarry is to stone as mine is to:",
       "options": [
         "ore",

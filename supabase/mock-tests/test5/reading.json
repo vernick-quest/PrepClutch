@@ -131,7 +131,7 @@
     {
       "id": "t5-reading-010",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nERRATIC driving",
       "options": [
         "fast",
@@ -201,7 +201,7 @@
     {
       "id": "t5-reading-015",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na VERSATILE tool",
       "options": [
         "adaptable",
@@ -257,7 +257,7 @@
     {
       "id": "t5-reading-019",
       "subtype": "vocabulary",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nOBLIVIOUS to the danger",
       "options": [
         "accustomed",
@@ -327,7 +327,7 @@
     {
       "id": "t5-reading-024",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best states the main idea of the passage about hummingbirds?",
       "options": [
         "Hummingbirds are the only birds that can fly backward.",
@@ -341,7 +341,7 @@
     {
       "id": "t5-reading-025",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"slows to a fraction of its daytime rate,\" the word 'fraction' most nearly means",
       "options": [
         "number written with a numerator",
@@ -369,7 +369,7 @@
     {
       "id": "t5-reading-027",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "It can be inferred that hummingbirds visit hundreds of flowers a day mainly because",
       "options": [
         "their fast-moving bodies use up energy very quickly",
@@ -383,7 +383,7 @@
     {
       "id": "t5-reading-028",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement about torpor is best supported by the passage?",
       "options": [
         "It lasts through the whole winter.",
@@ -397,7 +397,7 @@
     {
       "id": "t5-reading-029",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Based on the passage, why do ruby-throated hummingbirds nearly double their weight before they migrate?",
       "options": [
         "Heavier birds are able to fly faster.",
@@ -411,7 +411,7 @@
     {
       "id": "t5-reading-030",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the main purpose of the second paragraph of the passage about Roman roads?",
       "options": [
         "to describe the people who used the roads",
@@ -467,7 +467,7 @@
     {
       "id": "t5-reading-034",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "It can be inferred that Roman roads ran in straight lines mainly because",
       "options": [
         "the Romans could not build curved roads",
@@ -481,7 +481,7 @@
     {
       "id": "t5-reading-035",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author's attitude toward the Roman road builders is best described as",
       "options": [
         "critical",
@@ -495,7 +495,7 @@
     {
       "id": "t5-reading-036",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence from the passage best supports the idea that the roads helped spread culture?",
       "options": [
         "Stone markers called milestones stood beside the road at regular intervals.",
@@ -551,7 +551,7 @@
     {
       "id": "t5-reading-040",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "It can be inferred that Ada's notes are remembered more than the article she translated because",
       "options": [
         "they contained her own original ideas",
@@ -565,7 +565,7 @@
     {
       "id": "t5-reading-041",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best expresses the main idea of the passage about Ada Lovelace?",
       "options": [
         "Lovelace foresaw what computers could do.",
@@ -579,7 +579,7 @@
     {
       "id": "t5-reading-042",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "When the author says Ada \"saw even further than Babbage,\" the author means that she",
       "options": [
         "had better eyesight than he did",
@@ -593,7 +593,7 @@
     {
       "id": "t5-reading-043",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The passage suggests that Ada's notes were rediscovered because",
       "options": [
         "the Analytical Engine was finally built",
@@ -621,7 +621,7 @@
     {
       "id": "t5-reading-045",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The comparison of the lunchroom conversations to \"a river around a rock\" suggests that Priya",
       "options": [
         "was too stubborn to join in",
@@ -649,7 +649,7 @@
     {
       "id": "t5-reading-047",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "When Jonah calls Priya \"Our resident astronomer,\" the word 'resident' suggests that she is",
       "options": [
         "the group's own expert",
@@ -663,7 +663,7 @@
     {
       "id": "t5-reading-048",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What can be inferred from the fact that only four students came to star-watching night?",
       "options": [
         "Most students disliked Mr. Delgado.",
@@ -677,7 +677,7 @@
     {
       "id": "t5-reading-049",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement best expresses a theme of the story about Priya?",
       "options": [
         "New students should always join clubs right away.",
@@ -691,7 +691,7 @@
     {
       "id": "t5-reading-050",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "How do the other students' attitudes toward Priya change during the story?",
       "options": [
         "They go from admiring her to being jealous of her.",
@@ -733,7 +733,7 @@
     {
       "id": "t5-reading-053",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, two letters whose ZIP codes share the same first three digits are most likely",
       "options": [
         "going to the exact same city block",
@@ -747,7 +747,7 @@
     {
       "id": "t5-reading-054",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The final sentence of the passage about ZIP codes mainly",
       "options": [
         "describes how machines read addresses",
@@ -817,7 +817,7 @@
     {
       "id": "t5-reading-059",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The author says someone who can cook \"will never be helpless in a kitchen.\" This means the person will",
       "options": [
         "never need help from family again",
@@ -831,7 +831,7 @@
     {
       "id": "t5-reading-060",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The paragraph that begins \"Some people say they simply do not have time\" mainly serves to",
       "options": [
         "answer a likely objection",
@@ -845,7 +845,7 @@
     {
       "id": "t5-reading-061",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement would the author of the passage about cooking most likely agree with?",
       "options": [
         "Even a few cooking skills are worth having.",
@@ -859,7 +859,7 @@
     {
       "id": "t5-reading-062",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The tone of the passage about cooking is best described as",
       "options": [
         "scolding",

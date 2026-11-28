@@ -327,7 +327,7 @@
     {
       "id": "t4-language-024",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The birds flew back to its nest at sunset.",
@@ -355,7 +355,7 @@
     {
       "id": "t4-language-026",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The band has played that march for years.",
@@ -579,7 +579,7 @@
     {
       "id": "t4-language-042",
       "subtype": "spelling",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "nickel",
@@ -621,7 +621,7 @@
     {
       "id": "t4-language-045",
       "subtype": "spelling",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "suceed",
@@ -663,7 +663,7 @@
     {
       "id": "t4-language-048",
       "subtype": "spelling",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "eligible",
@@ -733,7 +733,7 @@
     {
       "id": "t4-language-053",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that best fills the blank.\n______ the hike was only three miles long, it took us all afternoon because the trail was so steep.",
       "options": [
         "Because",
@@ -747,7 +747,7 @@
     {
       "id": "t4-language-054",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nThis slowed the game down, so players began looking for a better design.\n(1) Basketball was invented in 1891 by a teacher who needed an indoor game for the winter. (2) The first players used a soccer ball and two peach baskets nailed to a balcony. (3) Because the baskets still had bottoms, someone had to climb up and get the ball after every score. (4) Years later, the baskets were replaced with metal hoops and open nets.",
       "options": [
         "After sentence 1",
@@ -789,7 +789,7 @@
     {
       "id": "t4-language-057",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence makes it clear that the aunt, not the dog, was wearing the yellow raincoat?",
       "options": [
         "My aunt walked her dog in the rain wearing a yellow raincoat.",
@@ -803,7 +803,7 @@
     {
       "id": "t4-language-058",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nOn a spinning wheel, she shapes the clay and then leaves the pot to dry for several days.\n(1) Making a clay pot takes patience. (2) First, the potter kneads the clay to remove any air bubbles. (3) Once the pot has dried, it is fired in a very hot oven called a kiln. (4) Finally, the potter paints the pot and fires it again to set the glaze.",
       "options": [
         "After sentence 1",
@@ -817,7 +817,7 @@
     {
       "id": "t4-language-059",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Which sentence does not belong in the paragraph below?\n(1) The Statue of Liberty's green color comes from a chemical change. (2) When the statue was finished in 1886, its copper skin was a shiny brownish orange. (3) Over about thirty years, rain and air slowly turned the copper green. (4) This green coating, called a patina, actually protects the copper underneath. (5) The statue was a gift to the United States from the people of France.",
       "options": [
         "Sentence 2",
@@ -831,7 +831,7 @@
     {
       "id": "t4-language-060",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which of these best combines the two sentences into one?\nMy cousin painted the mural. The mural covers the whole wall of the gym.",
       "options": [
         "My cousin painted the mural that covers the whole wall of the gym.",

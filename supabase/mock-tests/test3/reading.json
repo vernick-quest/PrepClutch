@@ -103,7 +103,7 @@
     {
       "id": "t3-reading-008",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nto DETER thieves",
       "options": [
         "discourage",
@@ -229,7 +229,7 @@
     {
       "id": "t3-reading-017",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the word that means the same as the capitalized word.\nto wait with TREPIDATION",
       "options": [
         "excitement",
@@ -341,7 +341,7 @@
     {
       "id": "t3-reading-025",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The phrase \"make up for lost time\" suggests that a camel that finds water",
       "options": [
         "drinks enough to replace lost water",
@@ -369,7 +369,7 @@
     {
       "id": "t3-reading-027",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the main purpose of the second paragraph of the passage about camels?",
       "options": [
         "to explain how a camel avoids losing water",
@@ -397,7 +397,7 @@
     {
       "id": "t3-reading-029",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the author mention that a camel's droppings are dry enough to burn?",
       "options": [
         "to explain how desert travelers cook their food",
@@ -453,7 +453,7 @@
     {
       "id": "t3-reading-033",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement about Silk Road trade is best supported by the passage?",
       "options": [
         "Most merchants traveled the entire distance.",
@@ -481,7 +481,7 @@
     {
       "id": "t3-reading-035",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "As used in the last paragraph, the word 'significant' most nearly means",
       "options": [
         "large in size",
@@ -523,7 +523,7 @@
     {
       "id": "t3-reading-038",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"lighter topics,\" the word 'lighter' most nearly means",
       "options": [
         "weighing less",
@@ -593,7 +593,7 @@
     {
       "id": "t3-reading-043",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Why does the author include the detail that readers \"entered contests to guess her finishing time\"?",
       "options": [
         "to show how much public excitement the trip created",
@@ -663,7 +663,7 @@
     {
       "id": "t3-reading-048",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which detail most directly led Lena to the place where Biscuit was?",
       "options": [
         "what Mrs. Okafor said about the ice cream truck",
@@ -677,7 +677,7 @@
     {
       "id": "t3-reading-049",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Lena holds Biscuit \"so tightly that he squirmed\" most likely because she",
       "options": [
         "is angry with him for running away",
@@ -691,7 +691,7 @@
     {
       "id": "t3-reading-050",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which sentence best states a lesson of the story about Lena and Biscuit?",
       "options": [
         "Clear thinking beats panic.",
@@ -719,7 +719,7 @@
     {
       "id": "t3-reading-052",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the purpose of the example of a book about weather shelved at 551.5?",
       "options": [
         "to prove that weather books are the most popular",
@@ -733,7 +733,7 @@
     {
       "id": "t3-reading-053",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the sentence \"That decimal point is the key to the system,\" the word 'key' most nearly means",
       "options": [
         "most important part",
@@ -775,7 +775,7 @@
     {
       "id": "t3-reading-056",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement would the author of the passage about the Dewey system most likely agree with?",
       "options": [
         "Keeping books on one subject together makes research easier.",
@@ -831,7 +831,7 @@
     {
       "id": "t3-reading-060",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the phrase \"music that depended on sudden changes,\" the word 'depended' most nearly means",
       "options": [
         "required",
@@ -845,7 +845,7 @@
     {
       "id": "t3-reading-061",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "According to the passage, which developments helped make the piano popular?",
       "options": [
         "a ban on harpsichords and cheaper pianos",
@@ -859,7 +859,7 @@
     {
       "id": "t3-reading-062",
       "subtype": "comprehension",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which statement would the author of the passage about the piano most likely agree with?",
       "options": [
         "Some inventions take years to catch on.",
