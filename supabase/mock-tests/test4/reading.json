@@ -1,0 +1,958 @@
+{
+  "test": 4,
+  "section": "reading",
+  "questions": [
+    {
+      "id": "t4-reading-001",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na SOGGY sandwich",
+      "options": [
+        "stale",
+        "tasty",
+        "thin",
+        "wet"
+      ],
+      "correct_index": 3,
+      "explanation": "Soggy means soaked and soft with water or liquid, so wet is the match. Stale is the near miss: stale bread is old and dry, not wet."
+    },
+    {
+      "id": "t4-reading-002",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na SHABBY jacket",
+      "options": [
+        "stylish",
+        "worn-out",
+        "warm",
+        "borrowed"
+      ],
+      "correct_index": 1,
+      "explanation": "Shabby means old and worn from use. Stylish is close to the opposite."
+    },
+    {
+      "id": "t4-reading-003",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na COURTEOUS clerk",
+      "options": [
+        "rude",
+        "busy",
+        "new",
+        "polite"
+      ],
+      "correct_index": 3,
+      "explanation": "Courteous means polite and respectful toward others. Rude is the opposite."
+    },
+    {
+      "id": "t4-reading-004",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto DISCARD old papers",
+      "options": [
+        "toss",
+        "keep",
+        "sort",
+        "read"
+      ],
+      "correct_index": 0,
+      "explanation": "To discard something is to throw it away, so toss is the match. Keep is the opposite."
+    },
+    {
+      "id": "t4-reading-005",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na HAZY sky",
+      "options": [
+        "clear",
+        "starry",
+        "misty",
+        "bright"
+      ],
+      "correct_index": 2,
+      "explanation": "A hazy sky is blurred by mist, smoke, or dust, so misty is the match. Clear is the opposite."
+    },
+    {
+      "id": "t4-reading-006",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan ABSURD idea",
+      "options": [
+        "ridiculous",
+        "sensible",
+        "new",
+        "clever"
+      ],
+      "correct_index": 0,
+      "explanation": "Absurd means wildly unreasonable or silly, so ridiculous is the match. Sensible is the opposite."
+    },
+    {
+      "id": "t4-reading-007",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FEROCIOUS storm",
+      "options": [
+        "fierce",
+        "mild",
+        "sudden",
+        "distant"
+      ],
+      "correct_index": 0,
+      "explanation": "Ferocious means extremely fierce or violent. Mild is the opposite; sudden describes timing, not strength."
+    },
+    {
+      "id": "t4-reading-008",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FURTIVE look",
+      "options": [
+        "quick",
+        "sneaky",
+        "angry",
+        "friendly"
+      ],
+      "correct_index": 1,
+      "explanation": "Furtive means done secretly so as not to be noticed, so sneaky is the match. Quick is the near miss: a furtive look is often brief, but the word is about secrecy, not speed."
+    },
+    {
+      "id": "t4-reading-009",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na DILAPIDATED barn",
+      "options": [
+        "run-down",
+        "abandoned",
+        "enormous",
+        "red"
+      ],
+      "correct_index": 0,
+      "explanation": "Dilapidated means falling apart from age or neglect. Abandoned is the near miss: a barn can be abandoned and in perfect shape, or in use and falling apart."
+    },
+    {
+      "id": "t4-reading-010",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan INTERMITTENT signal",
+      "options": [
+        "irregular",
+        "weak",
+        "loud",
+        "distant"
+      ],
+      "correct_index": 0,
+      "explanation": "Intermittent means stopping and starting again at intervals, so irregular is the match. Weak is the near miss: a weak signal may be steady, while an intermittent one keeps cutting in and out."
+    },
+    {
+      "id": "t4-reading-011",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto AMEND the rules",
+      "options": [
+        "obey",
+        "enforce",
+        "change",
+        "explain"
+      ],
+      "correct_index": 2,
+      "explanation": "To amend is to make changes to something, usually to improve it. Enforce is a trap: enforcing rules means making people follow them as they are."
+    },
+    {
+      "id": "t4-reading-012",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FEASIBLE plan",
+      "options": [
+        "clever",
+        "possible",
+        "secret",
+        "expensive"
+      ],
+      "correct_index": 1,
+      "explanation": "Feasible means able to be done, so possible is the match. Clever is the near miss: a clever plan can still be impossible to carry out."
+    },
+    {
+      "id": "t4-reading-013",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na TACTFUL reply",
+      "options": [
+        "diplomatic",
+        "honest",
+        "quick",
+        "funny"
+      ],
+      "correct_index": 0,
+      "explanation": "Tactful means careful not to offend or upset others, so diplomatic is the match. Honest is the near miss: a reply can be honest without being tactful."
+    },
+    {
+      "id": "t4-reading-014",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na DOCILE horse",
+      "options": [
+        "tired",
+        "old",
+        "gentle",
+        "fast"
+      ],
+      "correct_index": 2,
+      "explanation": "Docile means calm and easy to control or teach, so gentle is the match. Tired is the near miss: a tired horse may be quiet for a while, but docile describes its nature."
+    },
+    {
+      "id": "t4-reading-015",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto JEOPARDIZE the mission",
+      "options": [
+        "delay",
+        "plan",
+        "finish",
+        "endanger"
+      ],
+      "correct_index": 3,
+      "explanation": "To jeopardize something is to put it in danger of failing, so endanger is the match. Delay is the near miss: something can be delayed without being put at risk."
+    },
+    {
+      "id": "t4-reading-016",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan AUDACIOUS plan",
+      "options": [
+        "secret",
+        "complicated",
+        "foolish",
+        "bold"
+      ],
+      "correct_index": 3,
+      "explanation": "Audacious means daring and willing to take big risks, so bold is the match. Foolish is the near miss: an audacious plan may look risky, but audacious praises its daring rather than calling it stupid."
+    },
+    {
+      "id": "t4-reading-017",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan OSTENTATIOUS mansion",
+      "options": [
+        "enormous",
+        "showy",
+        "ancient",
+        "private"
+      ],
+      "correct_index": 1,
+      "explanation": "Ostentatious means designed to impress others and attract notice, so showy is the match. Enormous is the near miss: a huge house can be plain, and a small one can be ostentatious."
+    },
+    {
+      "id": "t4-reading-018",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na RECALCITRANT mule",
+      "options": [
+        "lazy",
+        "stubborn",
+        "elderly",
+        "frightened"
+      ],
+      "correct_index": 1,
+      "explanation": "Recalcitrant means stubbornly refusing to obey or cooperate, so stubborn is the match. Lazy is the near miss: a lazy animal does not want to work, while a recalcitrant one refuses to be controlled."
+    },
+    {
+      "id": "t4-reading-019",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na SANGUINE outlook",
+      "options": [
+        "realistic",
+        "gloomy",
+        "unclear",
+        "optimistic"
+      ],
+      "correct_index": 3,
+      "explanation": "Sanguine means cheerfully hopeful about the future, so optimistic is the match. Gloomy is the opposite, and realistic is the near miss: a sanguine person expects the best, which may not be realistic."
+    },
+    {
+      "id": "t4-reading-020",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan INNATE talent",
+      "options": [
+        "hidden",
+        "rare",
+        "inborn",
+        "learned"
+      ],
+      "correct_index": 2,
+      "explanation": "Innate means present from birth rather than learned, so inborn is the match. Learned is the opposite, and hidden is the near miss: an innate talent may or may not be hidden."
+    },
+    {
+      "id": "t4-reading-021",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na DIFFIDENT student",
+      "options": [
+        "shy",
+        "lazy",
+        "careless",
+        "rude"
+      ],
+      "correct_index": 0,
+      "explanation": "Diffident means lacking confidence and hesitant to speak up, so shy is the match. A quiet student can seem lazy or careless, but diffident is about self-confidence."
+    },
+    {
+      "id": "t4-reading-022",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na CURSORY glance",
+      "options": [
+        "quick",
+        "curious",
+        "angry",
+        "careful"
+      ],
+      "correct_index": 0,
+      "explanation": "Cursory means done quickly without attention to detail, so a cursory glance is a quick one. Curious is a trap because it looks a little like cursory; careful is the opposite."
+    },
+    {
+      "id": "t4-reading-023",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, a glacier forms in places where",
+      "options": [
+        "the temperature never rises above freezing",
+        "snow piles up faster than it melts",
+        "rivers have carved deep valleys",
+        "meltwater collects beneath the rock"
+      ],
+      "correct_index": 1,
+      "explanation": "The second sentence says glaciers form \"In places where more snow falls each winter than melts each summer.\" Cold matters, but the passage defines the condition as leftover snow building up."
+    },
+    {
+      "id": "t4-reading-024",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about glaciers?",
+      "options": [
+        "Glaciers hold roughly two-thirds of Earth's fresh water.",
+        "Rivers carve V-shaped valleys, but glaciers carve U-shapes.",
+        "Glaciers form, flow, and reshape the land.",
+        "Glaciers move too slowly for anyone to notice."
+      ],
+      "correct_index": 2,
+      "explanation": "The paragraphs explain how glaciers form, how they move, how they change the land, and why they matter today. The fresh water and valley facts are true details, each from a single paragraph."
+    },
+    {
+      "id": "t4-reading-025",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the third paragraph, the word 'advances' most nearly means",
+      "options": [
+        "improves",
+        "melts away",
+        "grows heavier",
+        "moves forward"
+      ],
+      "correct_index": 3,
+      "explanation": "As a glacier \"advances,\" it scrapes and reshapes the land, so the word means moving forward. Improves is the trap: it is a common meaning of advance, as in advancing in school, but it does not fit ice."
+    },
+    {
+      "id": "t4-reading-026",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author compares glacial ice to \"extremely thick syrup\" to explain that",
+      "options": [
+        "the ice melts into liquid as it moves",
+        "the surface of a glacier is soft and sticky",
+        "solid-looking ice can slowly flow",
+        "glaciers move faster on warm days"
+      ],
+      "correct_index": 2,
+      "explanation": "The comparison is introduced with \"Though it seems solid\" and followed by the ice that \"flows downhill.\" Syrup pours slowly without being water, just as the ice flows without melting."
+    },
+    {
+      "id": "t4-reading-027",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what happens to the snow after it is crushed into grainy pellets?",
+      "options": [
+        "It melts and runs downhill as a river.",
+        "It eventually becomes dense, solid ice.",
+        "It turns back into delicate flakes.",
+        "It is pushed into ridges called moraines."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says the flakes are crushed \"into grainy pellets and eventually, over decades or even centuries, into dense, solid ice.\""
+    },
+    {
+      "id": "t4-reading-028",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, a long ridge of rock and gravel found far from any glacier most likely shows that",
+      "options": [
+        "a river once carved a V-shaped valley there",
+        "a new glacier is about to form there",
+        "glacier ice once reached that spot",
+        "rocks were ground into fine powder there"
+      ],
+      "correct_index": 2,
+      "explanation": "Moraines are ridges of rock and gravel left when a glacier \"melts back,\" and they \"mark how far the ice once reached.\" The ground-powder choice is tempting because glaciers do grind rock, but powder is not a ridge of rock and gravel."
+    },
+    {
+      "id": "t4-reading-029",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The main purpose of the last paragraph of the passage about glaciers is to",
+      "options": [
+        "warn that every glacier will soon disappear",
+        "describe how Antarctica and Greenland formed",
+        "explain why glaciers matter to scientists today",
+        "explain how glaciers carve U-shaped valleys"
+      ],
+      "correct_index": 2,
+      "explanation": "The paragraph gives the amount of land and fresh water glaciers hold and says scientists watch them because they are \"one of the clearest records\" of climate change. It says many glaciers are shrinking, not that all will soon disappear."
+    },
+    {
+      "id": "t4-reading-030",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, how did news travel between Europe and North America before the cable?",
+      "options": [
+        "by telegraph wires on land",
+        "by ship",
+        "by carrier pigeon",
+        "by radio"
+      ],
+      "correct_index": 1,
+      "explanation": "The first sentence says news traveled \"no faster than a ship could sail.\" Telegraph wires worked only on land."
+    },
+    {
+      "id": "t4-reading-031",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best expresses the main idea of the passage about the Atlantic cable?",
+      "options": [
+        "The 1858 cable was celebrated with fireworks on both sides of the ocean.",
+        "The Great Eastern was the largest ship in the world in the 1860s.",
+        "Most people believed the cable would work from the very start.",
+        "Through persistence, Cyrus Field linked two continents by cable."
+      ],
+      "correct_index": 3,
+      "explanation": "The passage follows Field from his idea, through failures, to success in 1866, stressing that he \"refused to give up.\" The fireworks and the ship are true details, not the main idea."
+    },
+    {
+      "id": "t4-reading-032",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'faint' most nearly means",
+      "options": [
+        "dizzy",
+        "delayed",
+        "secret",
+        "weak"
+      ],
+      "correct_index": 3,
+      "explanation": "A signal that was faint was weak and hard to detect, which is why the message took so long. Dizzy is the trap: it is the meaning in feeling faint, which applies to people, not signals."
+    },
+    {
+      "id": "t4-reading-033",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, what happened to the cable completed in 1858?",
+      "options": [
+        "It snapped and sank before it was finished.",
+        "It worked well for many years.",
+        "It stopped working within a few weeks.",
+        "It was replaced the next month."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says \"within a few weeks the cable stopped working altogether.\" Snapping and sinking is the trap: that happened to the earlier attempts, before 1858."
+    },
+    {
+      "id": "t4-reading-034",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What did Cyrus Field do after the 1858 cable stopped working?",
+      "options": [
+        "He asked Queen Victoria to send a message.",
+        "He organized fireworks to celebrate.",
+        "He raised money and improved the design.",
+        "He decided to stop trying."
+      ],
+      "correct_index": 2,
+      "explanation": "The next paragraph begins, \"Field refused to give up,\" and continues, \"After years of raising money and improving the design, he tried again.\" The message and fireworks came earlier."
+    },
+    {
+      "id": "t4-reading-035",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The author describes the 1858 celebration and then the cable's failure mainly to show that",
+      "options": [
+        "the early success was short-lived",
+        "the public did not care about the cable",
+        "the queen's message was far too long",
+        "fireworks damaged the new cable"
+      ],
+      "correct_index": 0,
+      "explanation": "Right after cities \"celebrated with fireworks,\" the passage turns with the word But to the faint signal and the cable that \"stopped working altogether.\" The contrast shows a triumph that quickly fell apart. The sixteen hours was caused by the weak signal, not a long message."
+    },
+    {
+      "id": "t4-reading-036",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Which statement is best supported by the passage about the Atlantic cable?",
+      "options": [
+        "The 1858 cable failed because the Great Eastern was not used.",
+        "Most people supported Field's idea from the beginning.",
+        "Ships carried news faster than the 1858 cable did.",
+        "A better design helped the 1866 cable succeed."
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says Field spent \"years of raising money and improving the design\" before the 1866 success. It never says the 1858 failure was caused by not using the Great Eastern, and \"Many people thought the idea was hopeless.\""
+    },
+    {
+      "id": "t4-reading-037",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did neighbors call the young Carver \"the plant doctor\"?",
+      "options": [
+        "He studied plant science in college.",
+        "He sold medicines made from plants.",
+        "He was often sick as a boy.",
+        "He could nurse sick plants back to health."
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says neighbors used the name \"because he could nurse sick plants back to health.\" He was sickly as a boy, which is the trap, but that is not why he got the nickname."
+    },
+    {
+      "id": "t4-reading-038",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The passage about George Washington Carver mainly shows how he",
+      "options": [
+        "used science to help struggling farmers",
+        "became the first Black student to graduate from Iowa State",
+        "invented peanut butter and many other foods",
+        "taught Booker T. Washington about plants"
+      ],
+      "correct_index": 0,
+      "explanation": "Most of the passage describes how Carver solved farmers' problems with crop rotation, new uses for peanuts, and a traveling wagon. His degree is a true detail but only one part of the story, and he did not invent peanut butter."
+    },
+    {
+      "id": "t4-reading-039",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did the cotton fields produce smaller harvests each year?",
+      "options": [
+        "Repeated cotton crops wore out the soil.",
+        "Farmers planted too many peanuts.",
+        "Insects destroyed more of the cotton each season.",
+        "There was too little rain in the South."
+      ],
+      "correct_index": 0,
+      "explanation": "The passage explains that \"Cotton drains the soil of nitrogen\" and \"the worn-out land produced smaller harvests every year.\""
+    },
+    {
+      "id": "t4-reading-040",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'rotate' most nearly means",
+      "options": [
+        "spin in a circle",
+        "harvest early",
+        "take turns planting",
+        "fertilize"
+      ],
+      "correct_index": 2,
+      "explanation": "The sentence explains the meaning: rotating crops means \"alternating cotton with peanuts, peas, and other plants.\" Spin in a circle is the everyday meaning of rotate, which does not fit fields."
+    },
+    {
+      "id": "t4-reading-041",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, what new problem did Carver's crop advice create?",
+      "options": [
+        "The soil lost even more of its nitrogen.",
+        "Farmers had more peanuts than they could sell.",
+        "Farmers stopped growing cotton entirely.",
+        "Peanuts drained the soil of nutrients."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says \"The advice worked, but it created a new problem: farmers now had more peanuts than they could sell.\" Peanuts return nitrogen to the soil, so the choice saying peanuts drain the soil reverses the passage."
+    },
+    {
+      "id": "t4-reading-042",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The author includes the sentence about peanut butter mainly in order to",
+      "options": [
+        "correct a common mistake about Carver's work",
+        "show that his work was less important than people think",
+        "prove that peanut butter was invented in the South",
+        "explain how cooking oil is made from peanuts"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase \"Contrary to popular belief\" signals that the author is correcting a myth. The same sentence goes on to say his work made the peanut one of the South's most valuable crops, so it does not shrink his importance."
+    },
+    {
+      "id": "t4-reading-043",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the last paragraph, Carver most likely helped design the wagon because he",
+      "options": [
+        "needed a way to sell extra peanuts to farmers",
+        "preferred traveling to teaching in a classroom",
+        "had no laboratory at Tuskegee",
+        "wanted to bring his lessons to farmers"
+      ],
+      "correct_index": 3,
+      "explanation": "The paragraph says he \"wanted his knowledge to reach farmers who could not come to him,\" and the wagon carried \"tools, seeds, and lessons straight to their farms.\" Selling peanuts is tempting because of the surplus, but the wagon carried lessons, not peanuts."
+    },
+    {
+      "id": "t4-reading-044",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the story, why was Daniel baking the lemon cake himself?",
+      "options": [
+        "His mother asked him to learn the recipe.",
+        "Grandma Rosa had forgotten how to make it.",
+        "Grandma Rosa was away visiting his aunt.",
+        "He wanted to enter a baking contest."
+      ],
+      "correct_index": 2,
+      "explanation": "The story says Grandma Rosa \"was visiting his aunt in Arizona, so Daniel had volunteered to bake it himself.\""
+    },
+    {
+      "id": "t4-reading-045",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "What does Grandma Rosa's comment \"I never measured anything\" suggest about her?",
+      "options": [
+        "She did not care how her cakes turned out.",
+        "She baked by watching, not measuring.",
+        "She had never actually made the cake herself.",
+        "She hoped Daniel would give up."
+      ],
+      "correct_index": 1,
+      "explanation": "She explains that she \"just watched the batter\" and knew by its look when it was ready. That is baking by experience. She clearly cared, since she made the cake for every family birthday."
+    },
+    {
+      "id": "t4-reading-046",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the story, what went wrong with Daniel's second cake?",
+      "options": [
+        "It sank in the middle.",
+        "It had too much lemon.",
+        "It burned on the bottom.",
+        "It was so dry that it cracked."
+      ],
+      "correct_index": 3,
+      "explanation": "The story says, \"His second was so dry that it cracked.\" Sinking in the middle happened to the first cake."
+    },
+    {
+      "id": "t4-reading-047",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "When Grandma Rosa says the batter should look like \"pale sunshine,\" she is describing its",
+      "options": [
+        "warm temperature",
+        "sweet smell",
+        "thin texture",
+        "light yellow color"
+      ],
+      "correct_index": 3,
+      "explanation": "The word looks tells you she is describing appearance, and pale sunshine is a soft yellow. Warm temperature is the trap: sunshine is warm, but she said looks like, not feels like."
+    },
+    {
+      "id": "t4-reading-048",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Why does Daniel most likely write notes as he bakes?",
+      "options": [
+        "to mail them to Grandma Rosa",
+        "to remember which cake his mother liked",
+        "to make a list of things to buy",
+        "to keep track of what to fix next time"
+      ],
+      "correct_index": 3,
+      "explanation": "His notes record mistakes and corrections: \"too much flour; oven too hot; zest two lemons, not one.\" Each note tells him what to change on the next try."
+    },
+    {
+      "id": "t4-reading-049",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "On the third try, Daniel knew \"without anyone telling him\" that the batter was right because",
+      "options": [
+        "it matched what Grandma Rosa had described",
+        "his mother had already tasted it",
+        "he had followed the old card exactly",
+        "his notes gave him the exact amounts"
+      ],
+      "correct_index": 0,
+      "explanation": "The batter \"fell from the spoon in a long, smooth ribbon,\" just as his grandmother said it would. His notes helped him get there, but what told him it was right was the look of the batter. His mother tasted the cake that evening, after it was baked."
+    },
+    {
+      "id": "t4-reading-050",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The final line Daniel adds to his new card suggests that he",
+      "options": [
+        "still does not understand how to make the cake",
+        "wants to keep the recipe a secret from others",
+        "thinks his grandmother's old card was useless",
+        "has learned to trust his own judgment"
+      ],
+      "correct_index": 3,
+      "explanation": "At the start, the line \"The rest you know\" frustrated him. By the end he writes nearly the same words himself, because he has learned to judge the batter by watching it. He keeps the old card \"beside\" the new one, so he does not think it was useless."
+    },
+    {
+      "id": "t4-reading-051",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what are the large clumps of dirt particles called?",
+      "options": [
+        "filters",
+        "floc",
+        "screens",
+        "disinfectant"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says chemicals make tiny particles stick together \"into larger clumps called floc.\""
+    },
+    {
+      "id": "t4-reading-052",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What is the first step in cleaning water at the treatment plant?",
+      "options": [
+        "Chemicals are added to form floc.",
+        "Screens catch sticks, leaves, and fish.",
+        "Water flows through sand and gravel.",
+        "Chlorine is added to kill germs."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says \"the water first passes through screens that catch sticks, leaves, and fish.\" The other steps follow in the order given: floc, settling, filters, then disinfectant."
+    },
+    {
+      "id": "t4-reading-053",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which of the following would be another good title for the passage about water treatment?",
+      "options": [
+        "The Journey of Clean Water",
+        "Why Towns Build Tall Water Towers",
+        "How Chlorine Was Discovered",
+        "Protecting Fish in Rivers and Lakes"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage follows water from its source, through each treatment step, to the faucet. Water towers appear only in the last paragraph, so that title is too narrow."
+    },
+    {
+      "id": "t4-reading-054",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'draw' most nearly means",
+      "options": [
+        "sketch",
+        "take",
+        "attract",
+        "pour"
+      ],
+      "correct_index": 1,
+      "explanation": "Towns \"draw their water from a river, a lake, or wells,\" meaning they take or pull it from those sources. Sketch is the most common meaning of draw, but it does not fit water."
+    },
+    {
+      "id": "t4-reading-055",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, why does the water rest in calm tanks before it is filtered?",
+      "options": [
+        "so the chlorine has time to kill germs",
+        "so the water can cool down before use",
+        "so the heavy floc can sink out first",
+        "so fish can be removed from it"
+      ],
+      "correct_index": 2,
+      "explanation": "In the tanks, \"the heavy floc slowly sinks to the bottom,\" and only then does the water go through filters that trap \"smaller particles that are still floating.\" Chlorine is the trap: it is added at the end, after filtering."
+    },
+    {
+      "id": "t4-reading-056",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Why does the author say that a water tower \"may look like a simple giant can\"?",
+      "options": [
+        "to contrast its plain look with its important job",
+        "to explain how water towers are built",
+        "to suggest that water towers are not really needed",
+        "to show that water is stored in metal cans"
+      ],
+      "correct_index": 0,
+      "explanation": "The sentence continues, \"but it does important work.\" The word but sets up a contrast between the tower's ordinary appearance and its job of using gravity to push water through town."
+    },
+    {
+      "id": "t4-reading-057",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did Naismith need to invent an indoor game?",
+      "options": [
+        "The school's gym was closed for repairs.",
+        "His students had been hurt playing football.",
+        "His students were bored and it was cold outside.",
+        "He wanted a sport for the 1936 Olympics."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says the students \"were bored with marching and gymnastics, and the New England weather was too cold for outdoor sports.\""
+    },
+    {
+      "id": "t4-reading-058",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, how many baskets were scored in the first game?",
+      "options": [
+        "one",
+        "two",
+        "ten",
+        "thirteen"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage says \"In the first game, only one basket was scored.\" Two is the number of baskets, ten is their height in feet, and thirteen is the number of rules."
+    },
+    {
+      "id": "t4-reading-059",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, why did Naismith place the target high above the players' heads?",
+      "options": [
+        "so that players could not see the score",
+        "so that accuracy would matter most",
+        "so that the ball would not bounce away",
+        "so that the balcony would be used"
+      ],
+      "correct_index": 1,
+      "explanation": "Naismith put the target high, \"where accuracy mattered more than muscle,\" because a goal on the ground \"could be defended by force.\""
+    },
+    {
+      "id": "t4-reading-060",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "In the third paragraph, the phrase \"get it out\" tells the reader that",
+      "options": [
+        "the ball often fell through the basket",
+        "the ball stayed inside the basket after each score",
+        "players were not allowed to touch the basket",
+        "the janitor kept the ball after each game"
+      ],
+      "correct_index": 1,
+      "explanation": "Someone had to climb up and get the ball out \"because the baskets still had their bottoms.\" A basket with a bottom holds the ball, which is why open nets later replaced them."
+    },
+    {
+      "id": "t4-reading-061",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Which sentence best states the main idea of the passage about basketball?",
+      "options": [
+        "Peach baskets were used because the janitor could not find boxes.",
+        "Basketball was designed as a safe game of skill and caught on fast.",
+        "Basketball became an Olympic sport only forty-five years after it began.",
+        "Early basketball games had very low scores."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage explains why Naismith invented the game, how he designed it to reward \"skill rather than strength,\" and how it \"spread quickly.\" The peach baskets and the Olympics are memorable details, but each covers only part of the story."
+    },
+    {
+      "id": "t4-reading-062",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, how did the rule against running with the ball make the game safer?",
+      "options": [
+        "Players would move more slowly and get less tired.",
+        "The ball would stay higher above the hard floor.",
+        "No one would need to tackle a ball carrier.",
+        "Fewer players would fit on the court at once."
+      ],
+      "correct_index": 2,
+      "explanation": "Naismith worried about tackling, which \"would be dangerous on a hard gym floor,\" and so he decided players \"could not run while holding the ball; they would have to pass it.\" In football, players tackle the ball carrier to stop a run; with no running, there is no one to tackle."
+    }
+  ],
+  "passages": [
+    {
+      "id": "t4-p1",
+      "title": "Rivers of Ice",
+      "text": "A glacier begins as snow, but not ordinary snow. In places where more snow falls each winter than melts each summer, the leftover snow piles up year after year. As new layers press down on the old, the delicate flakes are crushed into grainy pellets and eventually, over decades or even centuries, into dense, solid ice. When that mass of ice grows thick enough, it begins to do something remarkable: it moves.\n\nThough it seems solid, glacial ice behaves somewhat like extremely thick syrup. Under the immense pressure of its own weight, the ice near the bottom slowly changes shape and flows downhill, while meltwater beneath the glacier can help it slide over the rock. Most glaciers creep forward only inches or a few feet a day, far too slowly to notice by watching.\n\nAs it advances, a glacier reshapes the land. Rocks frozen into its base scrape the ground like coarse sandpaper, grinding stone into fine powder. Rivers typically carve narrow, V-shaped valleys; glaciers widen and deepen them into broad U-shapes. When a glacier finally melts back, it leaves behind ridges of rock and gravel called moraines, which mark how far the ice once reached.\n\nToday glaciers cover about a tenth of Earth's land, most of it in Antarctica and Greenland, and they hold roughly two-thirds of the planet's fresh water. Many glaciers are now shrinking. Scientists watch them closely, because a glacier's growth or retreat is one of the clearest records of how a region's climate is changing.",
+      "question_ids": [
+        "t4-reading-023",
+        "t4-reading-024",
+        "t4-reading-025",
+        "t4-reading-026",
+        "t4-reading-027",
+        "t4-reading-028",
+        "t4-reading-029"
+      ]
+    },
+    {
+      "id": "t4-p2",
+      "title": "A Cable Under the Sea",
+      "text": "In the 1850s, news traveled between Europe and North America no faster than a ship could sail, a voyage that took ten days or more. On land, telegraph wires already carried messages in minutes. An American businessman named Cyrus Field became convinced that a cable laid across the floor of the Atlantic Ocean could do the same between continents.\n\nMany people thought the idea was hopeless. The ocean was about two thousand miles wide and, in places, more than two miles deep. The cable would have to be strong enough to survive being lowered into the sea, yet able to carry a weak electrical signal all the way across.\n\nThe first attempts failed when the cable snapped and sank. In 1858, a cable was finally completed, and Britain's Queen Victoria sent a message of congratulations to the American president. Cities on both sides of the ocean celebrated with fireworks. But the signal was faint, the short message took about sixteen hours to send, and within a few weeks the cable stopped working altogether.\n\nField refused to give up. After years of raising money and improving the design, he tried again using the Great Eastern, the largest ship in the world, which could carry the entire cable in its enormous hold. In 1866 the ship succeeded. The new cable worked so well that messages could cross the ocean in minutes, and within a few years more cables followed. For the first time, people on two continents could learn of each other's news on the same day it happened.",
+      "question_ids": [
+        "t4-reading-030",
+        "t4-reading-031",
+        "t4-reading-032",
+        "t4-reading-033",
+        "t4-reading-034",
+        "t4-reading-035",
+        "t4-reading-036"
+      ]
+    },
+    {
+      "id": "t4-p3",
+      "title": "The Plant Doctor",
+      "text": "George Washington Carver was born into slavery in Missouri around 1864, near the end of the Civil War. As a boy he was too sickly for heavy farm work, so he spent his days exploring the woods and tending a small garden of his own. Neighbors began calling him \"the plant doctor\" because he could nurse sick plants back to health.\n\nDetermined to get an education, Carver moved from town to town, working odd jobs to pay for school. In 1894 he became the first Black student to earn a degree from Iowa State, where he studied plant science. Two years later, the educator Booker T. Washington invited him to teach at the Tuskegee Institute in Alabama.\n\nIn the South, Carver saw a serious problem. For years, farmers had planted cotton in the same fields, season after season. Cotton drains the soil of nitrogen, a nutrient plants need, and the worn-out land produced smaller harvests every year. Carver urged farmers to rotate their crops, alternating cotton with peanuts, peas, and other plants that return nitrogen to the soil.\n\nThe advice worked, but it created a new problem: farmers now had more peanuts than they could sell. So Carver went to his laboratory and developed hundreds of uses for peanuts and sweet potatoes, including dyes, flour, and cooking oils. Contrary to popular belief, he did not invent peanut butter, but his work helped turn the peanut into one of the South's most valuable crops.\n\nCarver also wanted his knowledge to reach farmers who could not come to him. He helped design a wagon that carried tools, seeds, and lessons straight to their farms.",
+      "question_ids": [
+        "t4-reading-037",
+        "t4-reading-038",
+        "t4-reading-039",
+        "t4-reading-040",
+        "t4-reading-041",
+        "t4-reading-042",
+        "t4-reading-043"
+      ]
+    },
+    {
+      "id": "t4-p4",
+      "title": "The Rest You Know",
+      "text": "The recipe card was stained with butter and written in Grandma Rosa's slanting handwriting, but half the instructions were missing. \"Flour, sugar, two eggs,\" Daniel read aloud. \"Then it just says, 'The rest you know.'\"\n\n\"Well, I don't know,\" he told the empty kitchen.\n\nGrandma Rosa had made her lemon cake for every family birthday Daniel could remember. This year, for his mother's fortieth, she was visiting his aunt in Arizona, so Daniel had volunteered to bake it himself. It had seemed simple a week ago.\n\nHe called Grandma Rosa. She laughed when she heard about the card. \"I never measured anything,\" she admitted. \"I just watched the batter. When it looks like pale sunshine and falls off the spoon in a ribbon, it's ready.\"\n\nDaniel's first cake sank in the middle. His second was so dry that it cracked. He wrote notes on a sheet of paper as he went: too much flour; oven too hot; zest two lemons, not one. On the third try, the batter fell from the spoon in a long, smooth ribbon, and he knew, without anyone telling him, that it was right.\n\nThat evening, his mother took one bite and closed her eyes. \"It tastes exactly like hers,\" she said.\n\nLater, Daniel copied his notes neatly onto a new card and tucked it into the recipe box beside the old one. At the bottom, after the measurements, he added one final line: \"Then watch the batter. The rest you'll know.\"",
+      "question_ids": [
+        "t4-reading-044",
+        "t4-reading-045",
+        "t4-reading-046",
+        "t4-reading-047",
+        "t4-reading-048",
+        "t4-reading-049",
+        "t4-reading-050"
+      ]
+    },
+    {
+      "id": "t4-p5",
+      "title": "From River to Faucet",
+      "text": "When you turn on a faucet, clean water pours out almost instantly. Before it reached your home, though, that water may have traveled for miles and passed through several stages of treatment designed to make it safe to drink.\n\nMost towns draw their water from a river, a lake, or wells drilled deep underground. At the treatment plant, the water first passes through screens that catch sticks, leaves, and fish. Next, workers add chemicals that cause tiny particles of dirt to stick together into larger clumps called floc. The water then rests in large, calm tanks, where the heavy floc slowly sinks to the bottom.\n\nAfter settling, the water flows down through filters made of layers of sand, gravel, and sometimes charcoal, which trap smaller particles that are still floating. Finally, a small amount of chlorine or another disinfectant is added to kill germs that are too small to see. Because some of the disinfectant stays in the water, it keeps protecting the water on its long trip through the pipes.\n\nThe clean water is then pumped into storage tanks or tall water towers. A water tower may look like a simple giant can, but it does important work. Because the water is stored high above the ground, gravity pushes it down through the pipes with enough pressure to reach faucets throughout town, even when many people are using water at once.",
+      "question_ids": [
+        "t4-reading-051",
+        "t4-reading-052",
+        "t4-reading-053",
+        "t4-reading-054",
+        "t4-reading-055",
+        "t4-reading-056"
+      ]
+    },
+    {
+      "id": "t4-p6",
+      "title": "Peach Baskets and a Soccer Ball",
+      "text": "In the winter of 1891, a physical education teacher named James Naismith faced a restless class. His students at a training school in Springfield, Massachusetts, were bored with marching and gymnastics, and the New England weather was too cold for outdoor sports. Naismith's supervisor gave him two weeks to invent an indoor game that would keep the young men active.\n\nNaismith wanted a game that rewarded skill rather than strength. Football and rugby involved tackling, which would be dangerous on a hard gym floor. So he decided that players could not run while holding the ball; they would have to pass it. And instead of a goal on the ground, which could be defended by force, he placed the target high above the players' heads, where accuracy mattered more than muscle.\n\nThe school janitor could not find the boxes Naismith asked for, so he brought two peach baskets instead. Naismith nailed them to the railing of a balcony about ten feet above the floor, gave the players a soccer ball, and posted a list of thirteen rules. In the first game, only one basket was scored. Each time the ball went in, someone had to climb up and get it out, because the baskets still had their bottoms.\n\nThe game spread quickly through schools and clubs. Players soon began bouncing the ball as they moved, and open-bottomed nets replaced the peach baskets. In 1936, basketball became an Olympic sport, and Naismith was there to watch.",
+      "question_ids": [
+        "t4-reading-057",
+        "t4-reading-058",
+        "t4-reading-059",
+        "t4-reading-060",
+        "t4-reading-061",
+        "t4-reading-062"
+      ]
+    }
+  ]
+}
