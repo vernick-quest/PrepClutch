@@ -5,16 +5,16 @@
     {
       "id": "t3-verbal-001",
       "subtype": "analogy",
-      "difficulty": 2,
-      "prompt": "Hour is to day as month is to:",
+      "difficulty": 3,
+      "prompt": "Stethoscope is to physician as gavel is to:",
       "options": [
-        "year",
-        "calendar",
-        "week",
-        "date"
+        "judge",
+        "courtroom",
+        "hammer",
+        "lawyer"
       ],
       "correct_index": 0,
-      "explanation": "A day is made of hours, and a year is made of months. Week goes the wrong way, since a week is shorter than a month."
+      "explanation": "A stethoscope is a tool a physician uses, and a gavel is the small hammer a judge uses. Hammer describes what a gavel is, not who uses it."
     },
     {
       "id": "t3-verbal-002",
@@ -47,7 +47,7 @@
     {
       "id": "t3-verbal-004",
       "subtype": "logic",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Tess reads more books than Uma.\nVic reads more books than Uma.\nTess reads more books than Vic.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -60,16 +60,16 @@
     {
       "id": "t3-verbal-005",
       "subtype": "synonym",
-      "difficulty": 2,
-      "prompt": "PERSEVERE most nearly means:",
+      "difficulty": 3,
+      "prompt": "TENUOUS most nearly means:",
       "options": [
-        "surrender",
-        "persist",
-        "perceive",
-        "preserve"
+        "tense",
+        "flimsy",
+        "lasting",
+        "tender"
       ],
       "correct_index": 1,
-      "explanation": "To persevere is to keep going even when it is hard, which is what persist means. Surrender is the opposite, and preserve and perceive only look similar."
+      "explanation": "Tenuous means thin and weak, as in a tenuous excuse that falls apart under one question. Lasting is close to the opposite; tense and tender only sound alike."
     },
     {
       "id": "t3-verbal-006",
@@ -102,7 +102,7 @@
     {
       "id": "t3-verbal-008",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "DEFT most nearly means:",
       "options": [
         "delicate",
@@ -130,7 +130,7 @@
     {
       "id": "t3-verbal-010",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Fluent is to speech as graceful is to:",
       "options": [
         "movement",
@@ -144,7 +144,7 @@
     {
       "id": "t3-verbal-011",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "transparent",
@@ -173,62 +173,62 @@
       "id": "t3-verbal-013",
       "subtype": "synonym",
       "difficulty": 3,
-      "prompt": "FERVENT most nearly means:",
+      "prompt": "SURREPTITIOUS most nearly means:",
       "options": [
-        "faithful",
-        "passionate",
-        "frequent",
-        "fearful"
+        "suspicious",
+        "secret",
+        "surprising",
+        "sudden"
       ],
       "correct_index": 1,
-      "explanation": "Fervent means showing strong, warm feeling, as in a fervent fan. Passionate matches; the other choices only start with f."
+      "explanation": "A surreptitious glance is done secretly so no one notices. Suspicious is the near-miss: a secret act might look suspicious if caught, but the word itself means hidden."
     },
     {
       "id": "t3-verbal-014",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "brook",
-        "canyon",
-        "stream",
-        "creek"
+        "inquisitive",
+        "nosy",
+        "curious",
+        "interested"
       ],
       "correct_index": 1,
-      "explanation": "A brook, stream and creek are all small bodies of flowing water. A canyon is a deep valley in the land."
+      "explanation": "Inquisitive, curious and interested describe wanting to learn in a neutral or positive way. Nosy means the same urge in a negative way, prying into other people's business."
     },
     {
       "id": "t3-verbal-015",
       "subtype": "antonym",
       "difficulty": 2,
-      "prompt": "OPTIMISM means the opposite of:",
+      "prompt": "DORMANT means the opposite of:",
       "options": [
-        "opinion",
-        "pessimism",
-        "honesty",
-        "hope"
+        "dirty",
+        "active",
+        "hidden",
+        "asleep"
       ],
       "correct_index": 1,
-      "explanation": "Optimism is expecting good things to happen; pessimism is expecting bad things. Hope is the synonym trap."
+      "explanation": "Dormant means inactive or asleep for a while, like a volcano that has not erupted in centuries. Active is the opposite; asleep is a synonym."
     },
     {
       "id": "t3-verbal-016",
       "subtype": "antonym",
-      "difficulty": 2,
-      "prompt": "TEMPORARY means the opposite of:",
+      "difficulty": 3,
+      "prompt": "LUCRATIVE means the opposite of:",
       "options": [
-        "brief",
-        "current",
-        "permanent",
-        "temperate"
+        "lucky",
+        "ridiculous",
+        "unprofitable",
+        "profitable"
       ],
       "correct_index": 2,
-      "explanation": "Temporary means lasting only a short time; permanent means lasting forever. Brief is a synonym."
+      "explanation": "A lucrative business makes a lot of money. Unprofitable is the opposite; profitable is the synonym trap, and ridiculous is a trap for anyone thinking of ludicrous."
     },
     {
       "id": "t3-verbal-017",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "ecstatic",
@@ -284,16 +284,16 @@
     {
       "id": "t3-verbal-021",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "cottage",
-        "garage",
-        "cabin",
-        "mansion"
+        "damp",
+        "drenched",
+        "moist",
+        "dewy"
       ],
       "correct_index": 1,
-      "explanation": "A mansion, cottage and cabin are all homes where people live. A garage is a building for storing cars."
+      "explanation": "Damp, moist and dewy all mean slightly wet. Drenched means completely soaked, a much stronger degree."
     },
     {
       "id": "t3-verbal-022",
@@ -311,7 +311,7 @@
     {
       "id": "t3-verbal-023",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Prohibit is to allow as conceal is to:",
       "options": [
         "steal",
@@ -328,41 +328,41 @@
       "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "calm",
-        "anxious",
-        "nervous",
-        "uneasy"
+        "rash",
+        "wary",
+        "cautious",
+        "careful"
       ],
       "correct_index": 0,
-      "explanation": "Nervous, anxious and uneasy all mean worried. Calm means relaxed and not worried."
+      "explanation": "Cautious, careful and wary all describe watching out for danger. Rash means acting too quickly without thinking."
     },
     {
       "id": "t3-verbal-025",
       "subtype": "synonym",
-      "difficulty": 2,
-      "prompt": "SOLITARY most nearly means:",
+      "difficulty": 3,
+      "prompt": "BREVITY most nearly means:",
       "options": [
-        "solid",
-        "isolated",
-        "sunny",
-        "crowded"
+        "bravery",
+        "shortness",
+        "humor",
+        "clarity"
       ],
       "correct_index": 1,
-      "explanation": "Solitary means alone or by itself, like a solitary tree in a field. Crowded is the opposite."
+      "explanation": "Brevity means being brief, using few words or little time. Bravery is the sound-alike trap, and humor is tempting only because of the saying that brevity is the soul of wit."
     },
     {
       "id": "t3-verbal-026",
       "subtype": "analogy",
-      "difficulty": 2,
-      "prompt": "Smile is to happiness as frown is to:",
+      "difficulty": 3,
+      "prompt": "Rust is to iron as tarnish is to:",
       "options": [
-        "laughter",
-        "surprise",
-        "sadness",
-        "face"
+        "stain",
+        "metal",
+        "silver",
+        "polish"
       ],
       "correct_index": 2,
-      "explanation": "A smile shows happiness, and a frown shows sadness or displeasure. Laughter goes with the smile side."
+      "explanation": "Rust is the damage that forms on iron, and tarnish is the dark coating that forms on silver. Metal is too general, since iron is a metal too."
     },
     {
       "id": "t3-verbal-027",
@@ -381,7 +381,7 @@
     {
       "id": "t3-verbal-028",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "shower",
@@ -395,7 +395,7 @@
     {
       "id": "t3-verbal-029",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "AMBIGUOUS most nearly means:",
       "options": [
         "unclear",
@@ -424,14 +424,14 @@
       "id": "t3-verbal-031",
       "subtype": "logic",
       "difficulty": 3,
-      "prompt": "The red box is heavier than the blue box.\nThe green box is lighter than the red box.\nThe green box is heavier than the blue box.\nIf the first two statements are true, the third is:",
+      "prompt": "Every player on the soccer team is a fast runner.\nSome students in the art club are fast runners.\nSome students in the art club are on the soccer team.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
         "False",
         "Uncertain"
       ],
       "correct_index": 2,
-      "explanation": "Red is heavier than both blue and green, but blue and green are never compared to each other. The green box could be heavier or lighter than the blue one."
+      "explanation": "Soccer players are inside the group of fast runners, and some art club students are fast runners too. But those art students might be fast without playing soccer, so nothing puts them on the team."
     },
     {
       "id": "t3-verbal-032",
@@ -477,7 +477,7 @@
     {
       "id": "t3-verbal-035",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "CONSPICUOUS most nearly means:",
       "options": [
         "noticeable",
@@ -504,7 +504,7 @@
     {
       "id": "t3-verbal-037",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "peaceful",
@@ -518,20 +518,20 @@
     {
       "id": "t3-verbal-038",
       "subtype": "logic",
-      "difficulty": 2,
-      "prompt": "The oak is taller than the elm.\nThe maple is shorter than the elm.\nThe oak is taller than the maple.\nIf the first two statements are true, the third is:",
+      "difficulty": 3,
+      "prompt": "No one who arrived late was allowed to play.\nEveryone on the Blue team was allowed to play.\nNo one on the Blue team arrived late.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
         "False",
         "Uncertain"
       ],
       "correct_index": 0,
-      "explanation": "Tallest to shortest: oak, elm, maple. The oak is at the top, so it is taller than the maple."
+      "explanation": "Every Blue team player was allowed to play, and no late arrival was allowed to play. So a Blue player cannot be a late arrival, and the third statement is true."
     },
     {
       "id": "t3-verbal-039",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Acrophobia is to heights as claustrophobia is to:",
       "options": [
         "crowds",
@@ -559,35 +559,35 @@
     {
       "id": "t3-verbal-041",
       "subtype": "classification",
-      "difficulty": 1,
+      "difficulty": 3,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "drill",
-        "hammer",
-        "spatula",
-        "saw"
+        "unyielding",
+        "steadfast",
+        "wavering",
+        "adamant"
       ],
       "correct_index": 2,
-      "explanation": "A hammer, saw and drill are tools for building. A spatula is a kitchen tool for flipping food."
+      "explanation": "Adamant, unyielding and steadfast all describe someone firm who will not change their position. Wavering means going back and forth, unable to decide."
     },
     {
       "id": "t3-verbal-042",
       "subtype": "synonym",
-      "difficulty": 2,
-      "prompt": "FAMISHED most nearly means:",
+      "difficulty": 3,
+      "prompt": "INDOLENT most nearly means:",
       "options": [
-        "tired",
-        "finished",
-        "famous",
-        "starving"
+        "honest",
+        "insolent",
+        "indulgent",
+        "lazy"
       ],
       "correct_index": 3,
-      "explanation": "Famished means extremely hungry, so starving fits. Famous and finished are sound-alike traps."
+      "explanation": "An indolent person avoids work and effort. Indulgent and insolent look and sound alike but mean spoiling someone and being rude."
     },
     {
       "id": "t3-verbal-043",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "PRAGMATIC most nearly means:",
       "options": [
         "theoretical",
@@ -601,7 +601,7 @@
     {
       "id": "t3-verbal-044",
       "subtype": "antonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "DOCILE means the opposite of:",
       "options": [
         "unruly",
@@ -615,7 +615,7 @@
     {
       "id": "t3-verbal-045",
       "subtype": "logic",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "No one in the chess club is a sixth grader.\nLena is in the chess club.\nLena is a sixth grader.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -658,41 +658,41 @@
       "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "surgeon",
-        "dentist",
-        "lawyer",
-        "nurse"
+        "soprano",
+        "bass",
+        "piano",
+        "tenor"
       ],
       "correct_index": 2,
-      "explanation": "A dentist, nurse and surgeon all work in health care, treating patients. A lawyer works with the law."
+      "explanation": "Bass, tenor and soprano are types of singing voices, from low to high. A piano is an instrument."
     },
     {
       "id": "t3-verbal-049",
       "subtype": "analogy",
-      "difficulty": 2,
-      "prompt": "Captain is to ship as mayor is to:",
+      "difficulty": 3,
+      "prompt": "Sip is to gulp as nibble is to:",
       "options": [
-        "governor",
-        "citizen",
-        "election",
-        "city"
+        "bite",
+        "chew",
+        "taste",
+        "devour"
       ],
       "correct_index": 3,
-      "explanation": "A captain is in charge of a ship, and a mayor is in charge of a city. An election is how a mayor gets the job, not what the mayor leads."
+      "explanation": "To gulp is to drink much more greedily than a sip, and to devour is to eat much more greedily than a nibble. Bite and chew fit loosely but show no jump in degree."
     },
     {
       "id": "t3-verbal-050",
       "subtype": "antonym",
       "difficulty": 2,
-      "prompt": "VOLUNTARY means the opposite of:",
+      "prompt": "TENTATIVE means the opposite of:",
       "options": [
-        "helpful",
-        "chosen",
-        "generous",
-        "required"
+        "uncertain",
+        "attentive",
+        "temporary",
+        "definite"
       ],
       "correct_index": 3,
-      "explanation": "A voluntary activity is one you choose to do. Required means you have no choice, so it is the opposite; chosen is a synonym."
+      "explanation": "A tentative plan is not settled yet and might change. Definite means fixed and certain, the opposite; uncertain is a synonym."
     },
     {
       "id": "t3-verbal-051",
@@ -710,21 +710,21 @@
     {
       "id": "t3-verbal-052",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "French",
-        "Spanish",
-        "German",
-        "Italy"
+        "enigmatic",
+        "cryptic",
+        "puzzling",
+        "obvious"
       ],
       "correct_index": 3,
-      "explanation": "Spanish, French and German are languages. Italy is a country; its language is Italian."
+      "explanation": "Cryptic, enigmatic and puzzling all describe something mysterious and hard to understand. Obvious means easy to see or understand."
     },
     {
       "id": "t3-verbal-053",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "tolerant",
@@ -755,13 +755,13 @@
       "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "sculptor",
-        "poet",
-        "novelist",
-        "author"
+        "glider",
+        "canoe",
+        "yacht",
+        "ferry"
       ],
       "correct_index": 0,
-      "explanation": "An author, poet and novelist all create with words. A sculptor creates with stone, clay or metal."
+      "explanation": "A yacht, ferry and canoe are all boats that travel on water. A glider is an aircraft that flies without an engine."
     },
     {
       "id": "t3-verbal-056",
@@ -780,16 +780,16 @@
     {
       "id": "t3-verbal-057",
       "subtype": "synonym",
-      "difficulty": 2,
-      "prompt": "RIGOROUS most nearly means:",
+      "difficulty": 3,
+      "prompt": "PRECOCIOUS most nearly means:",
       "options": [
-        "vigorous",
-        "relaxed",
-        "curious",
-        "demanding"
+        "fussy about details",
+        "careful about danger",
+        "valuable to collectors",
+        "advanced for one's age"
       ],
       "correct_index": 3,
-      "explanation": "A rigorous course is strict and demanding. Vigorous means full of energy, a look-alike with a different meaning."
+      "explanation": "A precocious child shows skills much earlier than usual, like a five-year-old who reads novels. Valuable to collectors is a trap for anyone thinking of precious, which only sounds similar."
     },
     {
       "id": "t3-verbal-058",
@@ -808,7 +808,7 @@
     {
       "id": "t3-verbal-059",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "No marbles in the bag are blue.\nAll of the glass marbles in the bag are blue.\nSome marbles in the bag are glass.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -822,15 +822,15 @@
       "id": "t3-verbal-060",
       "subtype": "antonym",
       "difficulty": 2,
-      "prompt": "MAGNIFY means the opposite of:",
+      "prompt": "DILUTE means the opposite of:",
       "options": [
-        "minimize",
-        "brighten",
-        "examine",
-        "enlarge"
+        "concentrate",
+        "delay",
+        "pollute",
+        "weaken"
       ],
       "correct_index": 0,
-      "explanation": "To magnify is to make something look bigger, as a magnifying glass does. To minimize is to make it smaller; enlarge is the synonym trap."
+      "explanation": "To dilute juice is to add water and make it weaker. To concentrate is to make it stronger by removing water. Weaken is the synonym trap."
     }
   ]
 }
