@@ -500,11 +500,11 @@
       "options": [
         "In English class, we read a poem called \"The Sound of Rain.\"",
         "Mom used to work for the Department of Parks and Recreation.",
-        "Have you seen the movie \"Return To Crystal Lake\"?",
+        "Have you heard the song \"Dancing In The Rain\"?",
         "No mistakes."
       ],
       "correct_index": 2,
-      "explanation": "In titles, short words like to, of, and the stay lowercase unless they come first or last, so it should be Return to Crystal Lake. The question mark is correctly outside because the whole sentence is the question, not the title."
+      "explanation": "In titles, short words like in, to, of, and the stay lowercase unless they come first or last, so it should be \"Dancing in the Rain.\" The question mark is correctly outside the quotation marks because the whole sentence is the question, not the title."
     },
     {
       "id": "t2-language-037",
@@ -555,7 +555,7 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "\"Wait for me!\" called Hugo.",
-        "The coach told us to \"keep our eyes on the ball.\"",
+        "The coach told us, \"Keep your eyes on the ball.\"",
         "\"I think,\" said Nora, \"That we should leave now.\"",
         "No mistakes."
       ],

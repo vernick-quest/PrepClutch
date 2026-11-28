@@ -764,13 +764,13 @@
       "difficulty": 2,
       "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nThe red-colored bird flew up into the sky above us and then it was gone.",
       "options": [
-        "The red bird flew into the sky and was gone.",
+        "The red bird flew up into the sky above us and was gone.",
         "The red-colored bird flew up into the sky and was gone.",
         "The red bird flew up into the sky above us, and then it was gone away.",
         "Up into the sky above us flew the red-colored bird, and then it was gone."
       ],
       "correct_index": 0,
-      "explanation": "Red is already a color, so red-colored repeats itself, and up and above us add nothing because the sky is always up. The concise version keeps the whole meaning in the fewest words."
+      "explanation": "Red is already a color, so red-colored repeats itself, and and then it was gone can simply be and was gone. The concise version keeps every fact, up into the sky above us included, in the fewest words."
     },
     {
       "id": "t4-language-056",

@@ -766,11 +766,11 @@
       "options": [
         "On Friday, the team's practice will start later.",
         "The team's practice will start at five o'clock.",
-        "On Friday, the team's practice will start an hour later than usual, at five o'clock.",
+        "On Friday, the team's practice will start an hour later than it usually does, at five o'clock instead of four.",
         "On Friday, the team's practice will start at five o'clock instead of four."
       ],
       "correct_index": 3,
-      "explanation": "The best choice keeps every fact (Friday, five o'clock, and the usual time of four) without repeating anything. The two shorter choices drop facts, and the longest one still says an hour later and at five, which mean the same thing."
+      "explanation": "The best choice keeps every fact (Friday, five o'clock, and the usual time of four) without repeating anything. The two shorter choices drop facts, and the longest one says an hour later, at five, and instead of four, which all repeat the same fact."
     },
     {
       "id": "t1-language-056",

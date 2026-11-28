@@ -204,13 +204,13 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "My grandparents moved to the south after they retired, and they love the warm weather.",
+        "My grandparents moved to the pacific northwest after they retired, and they love the cool, rainy weather.",
         "Drive south on the highway until you see the sign.",
         "Snow is common in the Upper Midwest.",
         "No mistakes."
       ],
       "correct_index": 0,
-      "explanation": "The South is the name of a region of the country, so it is capitalized when it means that area, just like the Upper Midwest. South stays lowercase when it is just a direction, as in drive south."
+      "explanation": "The Pacific Northwest is the name of a region of the country, so it is capitalized, just like the Upper Midwest. A direction stays lowercase, as in drive south."
     },
     {
       "id": "t5-language-016",
