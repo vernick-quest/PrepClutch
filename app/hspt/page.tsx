@@ -41,23 +41,24 @@ export default async function DashboardPage() {
   // leaderboard for them would rank strangers together. Show global only.
   const hasClass = (profile.class_code ?? '').trim() !== ''
 
-  const { data: leaderboard } = hasClass
-    ? await supabase
-        .from('leaderboard_view')
-        .select('*')
-        .eq('class_code', profile.class_code)
-        // Only students with Clutch Points: the view has a row for every
-        // profile, so Math Facts and Geography players showed here at 0.
-        .gt('aggregate_score', 0)
-        .order('aggregate_score', { ascending: false })
-    : { data: null }
+  // Everyone who has taken an HSPT quiz or practice test, even at 0 points
+  // and with no class (084: hspt_leaderboard_view). Math Facts and Geography
+  // players who never did HSPT stay off. Before 084 is applied the view is
+  // missing, so fall back to students with Clutch Points, as before.
+  const board = async (classCode: string | null, limit: number | null) => {
+    const run = (view: string) => {
+      let q = supabase.from(view).select('*')
+      if (classCode !== null) q = q.eq('class_code', classCode)
+      if (view === 'leaderboard_view') q = q.gt('aggregate_score', 0)
+      q = q.order('aggregate_score', { ascending: false }).order('display_name')
+      return limit ? q.limit(limit) : q
+    }
+    const res = await run('hspt_leaderboard_view')
+    return res.error ? (await run('leaderboard_view')).data : res.data
+  }
 
-  const { data: globalLeaderboard } = await supabase
-    .from('leaderboard_view')
-    .select('*')
-    .gt('aggregate_score', 0)
-    .order('aggregate_score', { ascending: false })
-    .limit(50)
+  const leaderboard = hasClass ? await board(profile.class_code, null) : null
+  const globalLeaderboard = await board(null, 50)
 
   const { data: classRow } = await supabase
     .from('classes')
