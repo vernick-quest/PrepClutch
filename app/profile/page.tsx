@@ -6,6 +6,7 @@ import Image from 'next/image'
 import Footer from '@/components/ui/Footer'
 import SignOutButton from '@/components/ui/SignOutButton'
 import ProfileActions from '@/components/profile/ProfileActions'
+import HistoryMore, { historyShown } from '@/components/profile/HistoryMore'
 import AttemptReview from '@/components/quiz/AttemptReview'
 import { isSectionComplete, compareBadges, MATH_FACTS_CATEGORY, MATH_FACTS_GROUPS, mathFactsGroup, GEOGRAPHY_CATEGORY, GEOGRAPHY_GROUPS, geographyGroup } from '@/lib/badges'
 import type { Section, QuizAnswer } from '@/types/database'
@@ -98,7 +99,7 @@ function Stat({ value, label, accent = false }: { value: number; label: string; 
 // The profile shows ONE track at a time: the one you came from (?t=math from
 // the Math Facts top bar), else your home track. The top bar's track switcher
 // flips between them here instead of leaving the page.
-export default async function ProfilePage({ searchParams }: { searchParams: Promise<{ t?: string }> }) {
+export default async function ProfilePage({ searchParams }: { searchParams: Promise<{ t?: string; h?: string }> }) {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect(loginUrl('/profile'))
@@ -111,7 +112,10 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
 
   if (!profile) redirect('/onboarding')
 
-  const asked = (await searchParams).t
+  const sp = await searchParams
+  const asked = sp.t
+  // How many quizzes the history lists (Show older adds more).
+  const shown = historyShown(sp.h)
   const track: Track = asked === 'hspt' || asked === 'math' || asked === 'geo'
     ? asked
     : (profile as Record<string, unknown>).home_track === 'math' ? 'math' : 'hspt'
@@ -123,6 +127,14 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
     .eq('user_id', user.id)
     .not('completed_at', 'is', null)
     .order('completed_at', { ascending: false })
+    .range(0, shown - 1)
+  // The real count (the list above is only the newest few, and a request
+  // returns at most 1,000 rows anyway).
+  const { count: attemptCount } = track !== 'hspt' ? { count: null } : await supabase
+    .from('quiz_attempts')
+    .select('id', { count: 'exact', head: true })
+    .eq('user_id', user.id)
+    .not('completed_at', 'is', null)
 
   const { data: userAchievements } = await supabase
     .from('user_achievements')
@@ -140,7 +152,7 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
     .eq('user_id', user.id)
     .single()
 
-  const totalAttempts = attempts?.length ?? 0
+  const totalAttempts = attemptCount ?? attempts?.length ?? 0
   const earnedKeys = new Set(userAchievements?.map(a => a.achievement_key) ?? [])
   const hsptBadges = ((allAchievements ?? []) as BadgeDef[])
     .filter(b => b.category !== MATH_FACTS_CATEGORY && b.category !== GEOGRAPHY_CATEGORY)
@@ -331,10 +343,10 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
 
         {/* Recent attempts */}
         {attempts && attempts.length > 0 && (
-          <div>
+          <div id="history" className="scroll-mt-20">
             <h3 className="text-xl font-bold text-white mb-4">📝 Recent Quiz Attempts</h3>
             <div className="space-y-2">
-              {attempts.slice(0, 10).map(attempt => {
+              {attempts.map(attempt => {
                 const pct = Math.round((attempt.score / attempt.total_questions) * 100)
                 const isSection = SECTIONS.includes(attempt.section as Section)
                 const cfg = isSection ? SECTION_CONFIG[attempt.section as Section] : null
@@ -359,6 +371,8 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
                 )
               })}
             </div>
+            <HistoryMore shown={shown} total={totalAttempts}
+              href={n => `/profile?${new URLSearchParams({ ...(asked ? { t: asked } : {}), h: String(n) })}#history`} />
           </div>
         )}
 

@@ -2,6 +2,7 @@ import { createClient } from '@/lib/supabase/server'
 import { redirect, notFound } from 'next/navigation'
 import { SECTION_CONFIG, SECTIONS, formatAttemptTime } from '@/lib/constants'
 import Link from 'next/link'
+import HistoryMore, { historyShown } from '@/components/profile/HistoryMore'
 import Image from 'next/image'
 import Footer from '@/components/ui/Footer'
 import AttemptReview from '@/components/quiz/AttemptReview'
@@ -57,10 +58,13 @@ const HSPT_CATEGORIES = ['First Completion', 'Perfect Score', 'Speed', 'Combo', 
 // The switcher under the name flips between them.
 export default async function PublicProfilePage({ params, searchParams }: {
   params: Promise<{ id: string }>
-  searchParams: Promise<{ t?: string }>
+  searchParams: Promise<{ t?: string; h?: string }>
 }) {
   const { id } = await params
-  const asked = (await searchParams).t
+  const sp = await searchParams
+  const asked = sp.t
+  // How many quizzes the history lists (Show older adds more).
+  const shown = historyShown(sp.h)
   const askedTrack: Track | null = asked === 'hspt' || asked === 'math' || asked === 'geo' ? asked : null
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
@@ -108,6 +112,14 @@ export default async function PublicProfilePage({ params, searchParams }: {
     .eq('user_id', id)
     .not('completed_at', 'is', null)
     .order('completed_at', { ascending: false })
+    .range(0, shown - 1)
+  // The real count (the list above is only the newest few, and a request
+  // returns at most 1,000 rows anyway).
+  const { count: attemptCount } = track !== 'hspt' ? { count: null } : await supabase
+    .from('quiz_attempts')
+    .select('id', { count: 'exact', head: true })
+    .eq('user_id', id)
+    .not('completed_at', 'is', null)
 
   const { data: userAchievements } = await supabase
     .from('user_achievements')
@@ -133,7 +145,7 @@ export default async function PublicProfilePage({ params, searchParams }: {
     (masteryRaw ?? []).map((r: MasteryRow) => [r.section, r])
   )
 
-  const totalAttempts = attempts?.length ?? 0
+  const totalAttempts = attemptCount ?? attempts?.length ?? 0
   const earnedKeys = new Set(userAchievements?.map(a => a.achievement_key) ?? [])
   const displayAvatarUrl = (profile as Record<string, unknown>).avatar_url as string | null
   const badgeCategories = track === 'math' ? [MATH_FACTS_CATEGORY] : track === 'geo' ? [GEOGRAPHY_CATEGORY] : HSPT_CATEGORIES
@@ -319,10 +331,10 @@ export default async function PublicProfilePage({ params, searchParams }: {
 
         {/* Recent attempts */}
         {attempts && attempts.length > 0 && (
-          <div>
+          <div id="history" className="scroll-mt-20">
             <h3 className="text-xl font-bold text-white mb-4">📝 Quiz History</h3>
             <div className="space-y-2">
-              {attempts.slice(0, 20).map(attempt => {
+              {attempts.map(attempt => {
                 const pct = Math.round((attempt.score / attempt.total_questions) * 100)
                 const isSection = SECTIONS.includes(attempt.section as Section)
                 const cfg = isSection ? SECTION_CONFIG[attempt.section as Section] : null
@@ -348,6 +360,8 @@ export default async function PublicProfilePage({ params, searchParams }: {
                 )
               })}
             </div>
+            <HistoryMore shown={shown} total={totalAttempts}
+              href={n => `/profile/${id}?${new URLSearchParams({ ...(asked ? { t: asked } : {}), h: String(n) })}#history`} />
           </div>
         )}
       </div>
