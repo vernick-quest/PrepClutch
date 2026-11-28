@@ -1,0 +1,743 @@
+{
+  "test": 3,
+  "section": "quantitative",
+  "questions": [
+    {
+      "id": "t3-quantitative-001",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 8, 17, 26, 35, 44, ... What number should come next?",
+      "options": [
+        "52",
+        "54",
+        "53",
+        "63"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number is 9 more than the one before: 44 + 9 = 53."
+    },
+    {
+      "id": "t3-quantitative-002",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 100, 88, 76, 64, ... What number should come next?",
+      "options": [
+        "52",
+        "50",
+        "54",
+        "48"
+      ],
+      "correct_index": 0,
+      "explanation": "Each number is 12 less than the one before: 64 − 12 = 52."
+    },
+    {
+      "id": "t3-quantitative-003",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 3, 12, 48, 192, ... What number should come next?",
+      "options": [
+        "384",
+        "768",
+        "576",
+        "240"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number is 4 times the one before: 192 × 4 = 768."
+    },
+    {
+      "id": "t3-quantitative-004",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 81, 72, ____, 54, 45. What number should fill the blank?",
+      "options": [
+        "62",
+        "64",
+        "63",
+        "60"
+      ],
+      "correct_index": 2,
+      "explanation": "The series counts down by 9 (81 − 72 = 9), so the blank is 72 − 9 = 63. Check: 63 − 9 = 54."
+    },
+    {
+      "id": "t3-quantitative-005",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 1.5, 3, 4.5, 6, ... What number should come next?",
+      "options": [
+        "7",
+        "8",
+        "7.5",
+        "9"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number is 1.5 more than the one before: 6 + 1.5 = 7.5."
+    },
+    {
+      "id": "t3-quantitative-006",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: 20, 16, 22, 18, 24, 20, ... What number should come next?",
+      "options": [
+        "16",
+        "26",
+        "22",
+        "28"
+      ],
+      "correct_index": 1,
+      "explanation": "The steps take turns: − 4, then + 6. The last step was − 4 (24 to 20), so now add 6: 20 + 6 = 26."
+    },
+    {
+      "id": "t3-quantitative-007",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: 4, 7, 12, 19, 28, ... What number should come next?",
+      "options": [
+        "37",
+        "38",
+        "39",
+        "41"
+      ],
+      "correct_index": 2,
+      "explanation": "The gaps are 3, 5, 7, 9, growing by 2 each time, so the next gap is 11: 28 + 11 = 39."
+    },
+    {
+      "id": "t3-quantitative-008",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: 16, 24, 36, 54, ... What number should come next?",
+      "options": [
+        "72",
+        "63",
+        "81",
+        "108"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number is 1 1/2 times the one before (16 + 8 = 24, 24 + 12 = 36, 36 + 18 = 54): add half of the number each time. Half of 54 is 27, so 54 + 27 = 81."
+    },
+    {
+      "id": "t3-quantitative-009",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 10, 1, 20, 2, 30, 3, ... What number should come next?",
+      "options": [
+        "4",
+        "33",
+        "50",
+        "40"
+      ],
+      "correct_index": 3,
+      "explanation": "Two series take turns: 10, 20, 30 (+ 10) and 1, 2, 3 (+ 1). The next number belongs to the first series: 30 + 10 = 40."
+    },
+    {
+      "id": "t3-quantitative-010",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: A, B, D, G, K, ... What letter should come next?",
+      "options": [
+        "O",
+        "Q",
+        "P",
+        "N"
+      ],
+      "correct_index": 2,
+      "explanation": "Count the jumps between letters: A to B is 1, B to D is 2, D to G is 3, G to K is 4. The next jump is 5 letters: K → L, M, N, O, P."
+    },
+    {
+      "id": "t3-quantitative-011",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 11, 22, ____, 88, 176. What number should fill the blank?",
+      "options": [
+        "33",
+        "66",
+        "44",
+        "55"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number doubles: 11, 22, 44, 88, 176. So the blank is 22 × 2 = 44. Check: 44 × 2 = 88."
+    },
+    {
+      "id": "t3-quantitative-012",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: 1/2, 3/4, 7/8, 15/16, ... What number should come next?",
+      "options": [
+        "31/32",
+        "16/17",
+        "31/33",
+        "17/18"
+      ],
+      "correct_index": 0,
+      "explanation": "Each denominator doubles (2, 4, 8, 16, so next is 32), and each numerator is 1 less than its denominator. The next fraction is 31/32."
+    },
+    {
+      "id": "t3-quantitative-013",
+      "subtype": "series",
+      "difficulty": 2,
+      "prompt": "Look at this series: I, IV, IX, XVI, ... What numeral should come next?",
+      "options": [
+        "XX",
+        "XXIV",
+        "XXV",
+        "XXI"
+      ],
+      "correct_index": 2,
+      "explanation": "These are Roman numerals for 1, 4, 9, 16, the square numbers 1², 2², 3², 4². The next is 5² = 25, which is XXV."
+    },
+    {
+      "id": "t3-quantitative-014",
+      "subtype": "series",
+      "difficulty": 3,
+      "prompt": "Look at this series: 2, 7, 17, ____, 77. What number should fill the blank?",
+      "options": [
+        "32",
+        "47",
+        "34",
+        "37"
+      ],
+      "correct_index": 3,
+      "explanation": "Each number is doubled and then 3 is added: 2 × 2 + 3 = 7, 7 × 2 + 3 = 17. So the blank is 17 × 2 + 3 = 37, and 37 × 2 + 3 = 77 checks out."
+    },
+    {
+      "id": "t3-quantitative-015",
+      "subtype": "series",
+      "difficulty": 3,
+      "prompt": "Look at this series: 4, 8, 5, 10, ____, 14, 11. What number should fill the blank?",
+      "options": [
+        "12",
+        "9",
+        "20",
+        "7"
+      ],
+      "correct_index": 3,
+      "explanation": "The steps take turns: × 2, then − 3 (4 to 8 is × 2, 8 to 5 is − 3, 5 to 10 is × 2). The blank comes after a − 3 step: 10 − 3 = 7. Then 7 × 2 = 14 and 14 − 3 = 11 check out."
+    },
+    {
+      "id": "t3-quantitative-016",
+      "subtype": "series",
+      "difficulty": 3,
+      "prompt": "Look at this series: 2, 3, 4, 9, 8, 27, 16, ... What number should come next?",
+      "options": [
+        "81",
+        "32",
+        "54",
+        "36"
+      ],
+      "correct_index": 0,
+      "explanation": "Two series take turns. The 1st, 3rd, 5th, and 7th numbers double: 2, 4, 8, 16. The others triple: 3, 9, 27. The next number belongs to the tripling series: 27 × 3 = 81."
+    },
+    {
+      "id": "t3-quantitative-017",
+      "subtype": "series",
+      "difficulty": 3,
+      "prompt": "Look at this series: 3, 4, 8, 17, 33, ... What number should come next?",
+      "options": [
+        "58",
+        "49",
+        "64",
+        "50"
+      ],
+      "correct_index": 0,
+      "explanation": "The gaps are square numbers: 1, 4, 9, 16. The next gap is 5² = 25, so 33 + 25 = 58."
+    },
+    {
+      "id": "t3-quantitative-018",
+      "subtype": "series",
+      "difficulty": 3,
+      "prompt": "Look at this series: 4, 9, ____, 49, 121. What number should fill the blank?",
+      "options": [
+        "16",
+        "25",
+        "36",
+        "29"
+      ],
+      "correct_index": 1,
+      "explanation": "Each number is a prime number squared: 2², 3², ____, 7², 11². The missing prime is 5, so the blank is 5² = 25."
+    },
+    {
+      "id": "t3-quantitative-019",
+      "subtype": "geometric_comparison",
+      "difficulty": 1,
+      "prompt": "The rectangle is divided into equal squares. What fraction of the rectangle is shaded?",
+      "options": [
+        "2/3",
+        "2/5",
+        "1/4",
+        "4/5"
+      ],
+      "correct_index": 1,
+      "explanation": "4 of the 10 equal squares are shaded. 4/10 simplifies to 2/5 (divide top and bottom by 2).",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 68\" role=\"img\" aria-label=\"A 2 by 5 grid with 4 squares shaded\"><g transform=\"translate(10,10)\"><polygon points=\"0,0 24,0 24,24 0,24\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"24,0 48,0 48,24 24,24\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"48,0 72,0 72,24 48,24\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"72,0 96,0 96,24 72,24\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"96,0 120,0 120,24 96,24\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,24 24,24 24,48 0,48\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"24,24 48,24 48,48 24,48\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"48,24 72,24 72,48 48,48\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"72,24 96,24 96,48 72,48\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"96,24 120,24 120,48 96,48\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"120\" height=\"48\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g></svg>"
+    },
+    {
+      "id": "t3-quantitative-020",
+      "subtype": "geometric_comparison",
+      "difficulty": 2,
+      "prompt": "Circles (a), (b), and (c) are each cut into equal parts. Which statement about the shaded fractions is true?",
+      "options": [
+        "(a) and (b) are equally shaded, and both are less shaded than (c)",
+        "(a) is more shaded than (c)",
+        "(b) is more shaded than (a)",
+        "(a), (b), and (c) are equally shaded"
+      ],
+      "correct_index": 0,
+      "explanation": "(a) 1 of 3 parts = 1/3. (b) 2 of 6 parts = 1/3. (c) 2 of 5 parts = 2/5, and 2/5 (0.4) is more than 1/3 (about 0.33). So (a) = (b), and both are less shaded than (c).",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 138\" role=\"img\" aria-label=\"Three circles cut into equal parts with some parts shaded\"><g transform=\"translate(10,10)\"><path d=\"M46,46 L46.00,0.00 A46,46 0 0 1 85.84,69.00 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L85.84,69.00 A46,46 0 0 1 6.16,69.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L6.16,69.00 A46,46 0 0 1 46.00,0.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"46\" r=\"46\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"56\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(138,10)\"><path d=\"M46,46 L46.00,0.00 A46,46 0 0 1 85.84,23.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L85.84,23.00 A46,46 0 0 1 85.84,69.00 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L85.84,69.00 A46,46 0 0 1 46.00,92.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L46.00,92.00 A46,46 0 0 1 6.16,69.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L6.16,69.00 A46,46 0 0 1 6.16,23.00 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L6.16,23.00 A46,46 0 0 1 46.00,0.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"46\" r=\"46\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"184\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(266,10)\"><path d=\"M46,46 L46.00,0.00 A46,46 0 0 1 89.75,31.79 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L89.75,31.79 A46,46 0 0 1 73.04,83.21 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L73.04,83.21 A46,46 0 0 1 18.96,83.21 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L18.96,83.21 A46,46 0 0 1 2.25,31.79 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L2.25,31.79 A46,46 0 0 1 46.00,0.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"46\" r=\"46\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"312\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-021",
+      "subtype": "geometric_comparison",
+      "difficulty": 1,
+      "prompt": "Which figure is exactly 1/2 shaded?",
+      "options": [
+        "(a)",
+        "(b)",
+        "(c)",
+        "(d)"
+      ],
+      "correct_index": 1,
+      "explanation": "In (b), the diagonal cuts the square into two equal triangles and one is shaded, so it is 1/2 shaded. The others are 1/3, 3/8, and 3/5 shaded.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 488 138\" role=\"img\" aria-label=\"Four figures with parts shaded\"><g transform=\"translate(10,46)\"><polygon points=\"0,0 28,0 28,28 0,28\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"28,0 56,0 56,28 28,28\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56,0 84,0 84,28 56,28\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,28 28,28 28,56 0,56\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"28,28 56,28 56,56 28,56\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56,28 84,28 84,56 56,56\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"84\" height=\"56\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"52\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(130,18)\"><polygon points=\"0,0 84,84 0,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"172\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(250,10)\"><path d=\"M46,46 L46.00,0.00 A46,46 0 0 1 78.53,13.47 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L78.53,13.47 A46,46 0 0 1 92.00,46.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L92.00,46.00 A46,46 0 0 1 78.53,78.53 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L78.53,78.53 A46,46 0 0 1 46.00,92.00 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L46.00,92.00 A46,46 0 0 1 13.47,78.53 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L13.47,78.53 A46,46 0 0 1 0.00,46.00 Z\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L0.00,46.00 A46,46 0 0 1 13.47,13.47 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M46,46 L13.47,13.47 A46,46 0 0 1 46.00,0.00 Z\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"46\" r=\"46\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"296\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text><g transform=\"translate(378,82)\"><polygon points=\"0,0 20,0 20,20 0,20\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"20,0 40,0 40,20 20,20\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"40,0 60,0 60,20 40,20\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"60,0 80,0 80,20 60,20\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"80,0 100,0 100,20 80,20\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"100\" height=\"20\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"428\" y=\"128\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(d)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-022",
+      "subtype": "geometric_comparison",
+      "difficulty": 2,
+      "prompt": "The three rectangles are labeled with their side lengths in meters. Let (a), (b), and (c) stand for the AREAS of the rectangles. Find the best answer.",
+      "options": [
+        "(a) is greater than (b)",
+        "(b) is greater than (c)",
+        "(a), (b), and (c) are equal",
+        "(c) is greater than both (a) and (b)"
+      ],
+      "correct_index": 3,
+      "explanation": "Area = length × width. (a) 6 × 4 = 24. (b) 8 × 3 = 24. (c) 5 × 5 = 25. So (c) is greater than both (a) and (b), though only by 1.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 125\" role=\"img\" aria-label=\"Three rectangles with labeled side lengths\"><g transform=\"translate(10,21)\"><polygon points=\"0,0 66,0 66,44 0,44\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"33\" y=\"63\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">6</text><text x=\"72\" y=\"28\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"start\" font-weight=\"normal\">4</text></g><text x=\"57\" y=\"115\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(140,32)\"><polygon points=\"0,0 88,0 88,33 0,33\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"44\" y=\"52\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">8</text><text x=\"94\" y=\"22.5\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"start\" font-weight=\"normal\">3</text></g><text x=\"198\" y=\"115\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(292,10)\"><polygon points=\"0,0 55,0 55,55 0,55\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"27.5\" y=\"74\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">5</text><text x=\"61\" y=\"33.5\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"start\" font-weight=\"normal\">5</text></g><text x=\"333.5\" y=\"115\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-023",
+      "subtype": "geometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine the equal-sized squares (a), (b), and (c) and find the best answer about how much of each is shaded.",
+      "options": [
+        "(b) and (c) are equally shaded, and both are less shaded than (a)",
+        "(a) and (b) are equally shaded",
+        "(c) is more shaded than (a)",
+        "(a), (b), and (c) are equally shaded"
+      ],
+      "correct_index": 0,
+      "explanation": "(a) 5 of 9 squares are shaded, which is more than half (half of 9 is 4 1/2). (b) is exactly 1/2, and (c) is 2 of 4 = 1/2. So (b) = (c), and both are less shaded than (a).",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 130\" role=\"img\" aria-label=\"Three equal squares partly shaded\"><g transform=\"translate(10,10)\"><polygon points=\"0,0 28,0 28,28 0,28\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"28,0 56,0 56,28 28,28\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56,0 84,0 84,28 56,28\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,28 28,28 28,56 0,56\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"28,28 56,28 56,56 28,56\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56,28 84,28 84,56 56,56\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,56 28,56 28,84 0,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"28,56 56,56 56,84 28,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"56,56 84,56 84,84 56,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"84\" height=\"84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"52\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(130,10)\"><polygon points=\"0,0 84,0 0,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"172\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(250,10)\"><polygon points=\"0,0 42,0 42,42 0,42\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"42,0 84,0 84,42 42,42\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,42 42,42 42,84 0,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"42,42 84,42 84,84 42,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"84\" height=\"84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\"/></g><text x=\"292\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-024",
+      "subtype": "geometric_comparison",
+      "difficulty": 2,
+      "prompt": "Each shape is made of five squares that are 1 foot on each side. Let (a), (b), and (c) stand for the PERIMETERS of the shapes. Find the best answer.",
+      "options": [
+        "(a) is greater than (b)",
+        "(a), (b), and (c) are equal",
+        "(c) is greater than (b)",
+        "(b) and (c) are equal, and both are greater than (a)"
+      ],
+      "correct_index": 3,
+      "explanation": "All three shapes have 5 squares, but not the same perimeter. Counting outside edges: (a) 10, (b) 12, (c) 12. The compact shape (a) hides more edges inside, so it has the smallest perimeter.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 334 112\" role=\"img\" aria-label=\"Three shapes made of five unit squares\"><g transform=\"translate(10,32)\"><polygon points=\"22,0 44,0 44,22 22,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"44,22 66,22 66,44 44,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"0,0 22,0 22,22 0,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"22,22 44,22 44,44 22,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"0,22 22,22 22,44 0,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></g><text x=\"43\" y=\"102\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(112,54)\"><polygon points=\"22,0 44,0 44,22 22,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"88,0 110,0 110,22 88,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"0,0 22,0 22,22 0,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"66,0 88,0 88,22 66,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"44,0 66,0 66,22 44,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></g><text x=\"167\" y=\"102\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(258,10)\"><polygon points=\"22,0 44,0 44,22 22,22\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"44,22 66,22 66,44 44,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"22,44 44,44 44,66 22,66\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"22,22 44,22 44,44 22,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"0,22 22,22 22,44 0,44\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></g><text x=\"291\" y=\"102\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-025",
+      "subtype": "geometric_comparison",
+      "difficulty": 3,
+      "prompt": "Squares (a), (b), and (c) are the same size. In (a) and (b), each triangle point that is not a corner is the midpoint of a side. Which statement is true?",
+      "options": [
+        "(a) and (c) are equally shaded, and both are more shaded than (b)",
+        "(a) is more shaded than (c)",
+        "(b) and (c) are equally shaded",
+        "(b) is more shaded than (a)"
+      ],
+      "correct_index": 0,
+      "explanation": "(a) The triangle's base and height equal the square's sides, so it is 1/2 of the square. (b) This triangle's base is only half the side, so it is 1/2 × 1/2 = 1/4. (c) The rectangle is half the square = 1/2. So (a) = (c), and both are more shaded than (b).",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 130\" role=\"img\" aria-label=\"Three equal squares with shaded triangles or rectangles\"><g transform=\"translate(10,10)\"><polygon points=\"0,84 84,84 42,0\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 42,0 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"42,0 84,0 84,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"52\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(a)</text><g transform=\"translate(130,10)\"><polygon points=\"0,0 0,84 42,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 42,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"172\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(b)</text><g transform=\"translate(250,10)\"><polygon points=\"0,0 42,0 42,84 0,84\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"42,0 84,0 84,84 42,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 84,0 84,84 0,84\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"292\" y=\"120\" fill=\"#e4e4e7\" font-size=\"16\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"600\">(c)</text></svg>"
+    },
+    {
+      "id": "t3-quantitative-026",
+      "subtype": "geometric_comparison",
+      "difficulty": 3,
+      "prompt": "The square is divided into 4 equal smaller squares, and one of those is cut into 4 equal triangles. What fraction of the whole square is shaded?",
+      "options": [
+        "2/7",
+        "5/16",
+        "1/3",
+        "3/8"
+      ],
+      "correct_index": 1,
+      "explanation": "One small square is 1/4 of the whole. The shaded triangle is 1/4 of a small square, which is 1/16 of the whole. Total: 1/4 + 1/16 = 4/16 + 1/16 = 5/16. Counting pieces (2 of 7) does not work because the pieces are not equal.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 140 140\" role=\"img\" aria-label=\"A square in four quarters, one quarter shaded and one quarter cut into triangles with one triangle shaded\"><g transform=\"translate(10,10)\"><polygon points=\"0,0 60,0 60,60 0,60\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"60,0 120,0 90,30\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"120,0 120,60 90,30\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"120,60 60,60 90,30\" fill=\"#38bdf8\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"60,60 60,0 90,30\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,60 60,60 60,120 0,120\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"60,60 120,60 120,120 60,120\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"0,0 120,0 120,120 0,120\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g></svg>"
+    },
+    {
+      "id": "t3-quantitative-027",
+      "subtype": "geometric_comparison",
+      "difficulty": 3,
+      "prompt": "All angles in the figure are right angles, and the side lengths are in centimeters. What is the perimeter of the figure?",
+      "options": [
+        "28",
+        "23",
+        "26",
+        "48"
+      ],
+      "correct_index": 0,
+      "explanation": "Two sides are not labeled. The missing horizontal side is 8 − 5 = 3, and the missing vertical side is 6 − 4 = 2. Perimeter = 5 + 2 + 3 + 4 + 8 + 6 = 28.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 212 176\" role=\"img\" aria-label=\"An L-shaped figure with sides labeled 5, 4, 8, and 6\"><g transform=\"translate(10,10)\"><polygon points=\"24,24 114,24 114,60 168,60 168,132 24,132\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"69\" y=\"16\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">5</text><text x=\"182\" y=\"102\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">4</text><text x=\"96\" y=\"152\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">8</text><text x=\"10\" y=\"84\" fill=\"#e4e4e7\" font-size=\"17\" font-family=\"system-ui, -apple-system, Segoe UI, Roboto, sans-serif\" text-anchor=\"middle\" font-weight=\"normal\">6</text></g></svg>"
+    },
+    {
+      "id": "t3-quantitative-028",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 1,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 9 × 5\n(b) 50 − 5\n(c) 40 + 4",
+      "options": [
+        "(a) is greater than (b)",
+        "(c) is greater than (a)",
+        "(a), (b), and (c) are equal",
+        "(a) and (b) are equal, and both are greater than (c)"
+      ],
+      "correct_index": 3,
+      "explanation": "(a) 9 × 5 = 45. (b) 50 − 5 = 45. (c) 40 + 4 = 44. So (a) and (b) are equal, and both are greater than (c)."
+    },
+    {
+      "id": "t3-quantitative-029",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 1,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 4/10\n(b) 1/2\n(c) 5/10",
+      "options": [
+        "(a) and (b) are equal",
+        "(a) is greater than (c)",
+        "(b) and (c) are equal, and both are greater than (a)",
+        "(a), (b), and (c) are equal"
+      ],
+      "correct_index": 2,
+      "explanation": "1/2 is the same as 5/10, so (b) = (c). (a) 4/10 has fewer tenths than 5/10, so it is less than both."
+    },
+    {
+      "id": "t3-quantitative-030",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 1,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 10% of 90\n(b) 90% of 10\n(c) 1/9 of 90",
+      "options": [
+        "(a) is greater than (b)",
+        "(c) is greater than both (a) and (b)",
+        "(a), (b), and (c) are equal",
+        "(b) is greater than (c)"
+      ],
+      "correct_index": 1,
+      "explanation": "(a) 10% of 90 = 9. (b) 90% of 10 = 9. (c) 90 ÷ 9 = 10. So (c) is greater than both (a) and (b)."
+    },
+    {
+      "id": "t3-quantitative-031",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 4² + 3²\n(b) (4 + 3)²\n(c) 5²",
+      "options": [
+        "(a) and (c) are equal, and both are less than (b)",
+        "(a) is greater than (c)",
+        "(a) and (b) are equal",
+        "(c) is greater than (b)"
+      ],
+      "correct_index": 0,
+      "explanation": "(a) 16 + 9 = 25. (b) 7² = 49. (c) 5² = 25. Squaring a sum is not the same as adding the squares, so (a) = (c), and both are less than (b)."
+    },
+    {
+      "id": "t3-quantitative-032",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 0.4 × 50\n(b) 50 ÷ 2.5\n(c) 2/5 of 50",
+      "options": [
+        "(b) is greater than (a)",
+        "(a), (b), and (c) are equal",
+        "(c) is less than (a)",
+        "(a) is greater than (b)"
+      ],
+      "correct_index": 1,
+      "explanation": "(a) 0.4 × 50 = 20. (b) 50 ÷ 2.5 = 500 ÷ 25 = 20. (c) 50 ÷ 5 = 10, and 2 × 10 = 20. All three are equal."
+    },
+    {
+      "id": "t3-quantitative-033",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) the number of cents in 3 quarters\n(b) the number of cents in 7 dimes and 1 nickel\n(c) the number of cents in 16 nickels",
+      "options": [
+        "(a) is greater than (c)",
+        "(b) is greater than (a)",
+        "(a), (b), and (c) are equal",
+        "(a) and (b) are equal, and both are less than (c)"
+      ],
+      "correct_index": 3,
+      "explanation": "(a) 3 × 25 = 75 cents. (b) 7 × 10 + 5 = 75 cents. (c) 16 × 5 = 80 cents. So (a) and (b) are equal, and both are less than (c)."
+    },
+    {
+      "id": "t3-quantitative-034",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 24 ÷ 4 × 2\n(b) 24 ÷ (4 × 2)\n(c) 24 ÷ 4 ÷ 2",
+      "options": [
+        "(a) and (b) are equal",
+        "(b) is greater than (c)",
+        "(a), (b), and (c) are equal",
+        "(a) is greater than both (b) and (c)"
+      ],
+      "correct_index": 3,
+      "explanation": "Multiply and divide from left to right. (a) 24 ÷ 4 = 6, then 6 × 2 = 12. (b) 24 ÷ 8 = 3. (c) 24 ÷ 4 = 6, then 6 ÷ 2 = 3. So (a) is greater than both."
+    },
+    {
+      "id": "t3-quantitative-035",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 3,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) (2/3)²\n(b) 0.45\n(c) 4/9",
+      "options": [
+        "(a) is greater than (b)",
+        "(a), (b), and (c) are equal",
+        "(a) and (c) are equal, and both are less than (b)",
+        "(c) is greater than (b)"
+      ],
+      "correct_index": 2,
+      "explanation": "(a) (2/3)² = 2/3 × 2/3 = 4/9, the same as (c). As a decimal, 4/9 = 0.444..., which is just under 0.45. So (a) = (c), and both are less than (b)."
+    },
+    {
+      "id": "t3-quantitative-036",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 3,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) (−2)³\n(b) −2³\n(c) (−2)²",
+      "options": [
+        "(a) is greater than (c)",
+        "(b) is greater than (a)",
+        "(a), (b), and (c) are equal",
+        "(a) and (b) are equal, and both are less than (c)"
+      ],
+      "correct_index": 3,
+      "explanation": "(a) (−2) × (−2) × (−2) = −8. (b) −2³ means −(2 × 2 × 2) = −8. (c) (−2) × (−2) = 4, because two negatives multiply to a positive. So (a) = (b), and both are less than (c)."
+    },
+    {
+      "id": "t3-quantitative-037",
+      "subtype": "manipulation",
+      "difficulty": 1,
+      "prompt": "What number is 7 more than 1/6 of 54?",
+      "options": [
+        "9",
+        "16",
+        "61",
+        "10"
+      ],
+      "correct_index": 1,
+      "explanation": "1/6 of 54 is 9, and 7 more than 9 is 16."
+    },
+    {
+      "id": "t3-quantitative-038",
+      "subtype": "manipulation",
+      "difficulty": 1,
+      "prompt": "What number is 12 less than 5 times 9?",
+      "options": [
+        "33",
+        "45",
+        "57",
+        "35"
+      ],
+      "correct_index": 0,
+      "explanation": "5 times 9 is 45, and 12 less than 45 is 33."
+    },
+    {
+      "id": "t3-quantitative-039",
+      "subtype": "manipulation",
+      "difficulty": 1,
+      "prompt": "What number divided by 8 equals 6?",
+      "options": [
+        "48",
+        "14",
+        "2",
+        "42"
+      ],
+      "correct_index": 0,
+      "explanation": "Undo the division by multiplying: 6 × 8 = 48. Check: 48 ÷ 8 = 6."
+    },
+    {
+      "id": "t3-quantitative-040",
+      "subtype": "manipulation",
+      "difficulty": 1,
+      "prompt": "What number is half of the sum of 38 and 26?",
+      "options": [
+        "64",
+        "51",
+        "32",
+        "45"
+      ],
+      "correct_index": 2,
+      "explanation": "The sum of 38 and 26 is 64, and half of 64 is 32."
+    },
+    {
+      "id": "t3-quantitative-041",
+      "subtype": "manipulation",
+      "difficulty": 1,
+      "prompt": "What is 10% of 10% of 600?",
+      "options": [
+        "60",
+        "6",
+        "20",
+        "0.6"
+      ],
+      "correct_index": 1,
+      "explanation": "10% of 600 is 60, and 10% of 60 is 6."
+    },
+    {
+      "id": "t3-quantitative-042",
+      "subtype": "manipulation",
+      "difficulty": 2,
+      "prompt": "What number is 3 more than 2/7 of the sum of 30 and 19?",
+      "options": [
+        "17",
+        "14",
+        "52",
+        "21"
+      ],
+      "correct_index": 0,
+      "explanation": "The sum of 30 and 19 is 49. 1/7 of 49 is 7, so 2/7 is 14. Then 3 more than 14 is 17."
+    },
+    {
+      "id": "t3-quantitative-043",
+      "subtype": "manipulation",
+      "difficulty": 2,
+      "prompt": "What number subtracted from 80 leaves 4 times 13?",
+      "options": [
+        "52",
+        "132",
+        "32",
+        "28"
+      ],
+      "correct_index": 3,
+      "explanation": "4 times 13 is 52, so 80 − ? = 52. The number is 80 − 52 = 28."
+    },
+    {
+      "id": "t3-quantitative-044",
+      "subtype": "manipulation",
+      "difficulty": 2,
+      "prompt": "What number is the product of the square of 3 and the cube of 2?",
+      "options": [
+        "17",
+        "36",
+        "72",
+        "54"
+      ],
+      "correct_index": 2,
+      "explanation": "3² = 9 and 2³ = 8. Their product is 9 × 8 = 72."
+    },
+    {
+      "id": "t3-quantitative-045",
+      "subtype": "manipulation",
+      "difficulty": 2,
+      "prompt": "The average of four numbers is 15. If three of them add up to 41, what is the fourth number?",
+      "options": [
+        "26",
+        "19",
+        "15",
+        "60"
+      ],
+      "correct_index": 1,
+      "explanation": "Four numbers that average 15 add up to 15 × 4 = 60. The fourth number is 60 − 41 = 19."
+    },
+    {
+      "id": "t3-quantitative-046",
+      "subtype": "manipulation",
+      "difficulty": 2,
+      "prompt": "What number is 75% of 2/3 of 36?",
+      "options": [
+        "18",
+        "24",
+        "27",
+        "12"
+      ],
+      "correct_index": 0,
+      "explanation": "2/3 of 36 is 24, and 75% (3/4) of 24 is 18."
+    },
+    {
+      "id": "t3-quantitative-047",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "When a number is divided by 3 and then 4 is subtracted, the result is 1/4 of 20. What is the number?",
+      "options": [
+        "3",
+        "15",
+        "27",
+        "7"
+      ],
+      "correct_index": 2,
+      "explanation": "1/4 of 20 is 5. Undo the steps in reverse order: 5 + 4 = 9, then 9 × 3 = 27. Check: 27 ÷ 3 − 4 = 5."
+    },
+    {
+      "id": "t3-quantitative-048",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "What number is 3/4 of the amount by which 7² is greater than 5²?",
+      "options": [
+        "24",
+        "18",
+        "6",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "7² = 49 and 5² = 25, so 7² is greater by 24. Then 3/4 of 24 is 18."
+    },
+    {
+      "id": "t3-quantitative-049",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "What number is 2 less than the product of the cube root of 64 and the square root of 64?",
+      "options": [
+        "32",
+        "62",
+        "10",
+        "30"
+      ],
+      "correct_index": 3,
+      "explanation": "The cube root of 64 is 4 (4 × 4 × 4 = 64), and √64 = 8. Their product is 32, and 2 less is 30."
+    },
+    {
+      "id": "t3-quantitative-050",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "If 3/4 of a number is 6 less than 33, what is 2/3 of the same number?",
+      "options": [
+        "18",
+        "24",
+        "36",
+        "20"
+      ],
+      "correct_index": 1,
+      "explanation": "6 less than 33 is 27. If 3/4 of the number is 27, then 1/4 is 9 and the number is 36. Then 1/3 of 36 is 12, so 2/3 is 24."
+    },
+    {
+      "id": "t3-quantitative-051",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "What number subtracted from 1/3 of the difference between 10² and 4² leaves 3²?",
+      "options": [
+        "28",
+        "37",
+        "21",
+        "19"
+      ],
+      "correct_index": 3,
+      "explanation": "10² − 4² = 100 − 16 = 84, and 1/3 of 84 is 28. Since 3² = 9, we need 28 − ? = 9, so the number is 19."
+    },
+    {
+      "id": "t3-quantitative-052",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "What number is 8 less than the average of 3², 6², and 9²?",
+      "options": [
+        "42",
+        "118",
+        "28",
+        "34"
+      ],
+      "correct_index": 3,
+      "explanation": "3² = 9, 6² = 36, 9² = 81. Their sum is 126, so the average is 126 ÷ 3 = 42. Then 8 less than 42 is 34."
+    }
+  ]
+}
