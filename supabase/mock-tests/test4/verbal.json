@@ -1,0 +1,836 @@
+{
+  "test": 4,
+  "section": "verbal",
+  "questions": [
+    {
+      "id": "t4-verbal-001",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "ADMONISH most nearly means:",
+      "options": [
+        "scold",
+        "astonish",
+        "abandon",
+        "admire"
+      ],
+      "correct_index": 0,
+      "explanation": "To admonish someone is to warn or scold them firmly, as a coach admonishes a player for being late. Admire and astonish only sound alike."
+    },
+    {
+      "id": "t4-verbal-002",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "COMPLETE most nearly means:",
+      "options": [
+        "finish",
+        "begin",
+        "compete",
+        "repeat"
+      ],
+      "correct_index": 0,
+      "explanation": "To complete a task is to finish it. Begin is the opposite, and compete only looks similar."
+    },
+    {
+      "id": "t4-verbal-003",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "ALLOW most nearly means:",
+      "options": [
+        "follow",
+        "refuse",
+        "pretend",
+        "permit"
+      ],
+      "correct_index": 3,
+      "explanation": "To allow something is to permit it, or let it happen. Refuse is the opposite."
+    },
+    {
+      "id": "t4-verbal-004",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "The pear costs less than the apple.\nThe apple costs less than the melon.\nThe melon costs less than the pear.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Cheapest to most expensive: pear, apple, melon. The melon costs the most, so it cannot cost less than the pear."
+    },
+    {
+      "id": "t4-verbal-005",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Spoke is to wheel as rung is to:",
+      "options": [
+        "step",
+        "climb",
+        "ladder",
+        "bell"
+      ],
+      "correct_index": 2,
+      "explanation": "A spoke is one of the bars in a wheel, and a rung is one of the bars in a ladder. Bell is a trap for anyone hearing rung as the past tense of ring."
+    },
+    {
+      "id": "t4-verbal-006",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "liberty",
+        "honesty",
+        "sturdy",
+        "safety"
+      ],
+      "correct_index": 2,
+      "explanation": "Honesty, liberty and safety are nouns that name ideas. Sturdy also ends in -y, but it is an adjective that describes something strong."
+    },
+    {
+      "id": "t4-verbal-007",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "MALICIOUS means the opposite of:",
+      "options": [
+        "careless",
+        "kindhearted",
+        "spiteful",
+        "delicious"
+      ],
+      "correct_index": 1,
+      "explanation": "A malicious act is meant to hurt someone. Kindhearted is the opposite; spiteful is the synonym trap, and delicious only rhymes."
+    },
+    {
+      "id": "t4-verbal-008",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "CONVEY most nearly means:",
+      "options": [
+        "conceal",
+        "communicate",
+        "convince",
+        "collect"
+      ],
+      "correct_index": 1,
+      "explanation": "To convey an idea is to communicate it to someone else. Convince is a trap: you can convey a message without persuading anyone."
+    },
+    {
+      "id": "t4-verbal-009",
+      "subtype": "analogy",
+      "difficulty": 3,
+      "prompt": "Glacier is to ice as dune is to:",
+      "options": [
+        "beach",
+        "sand",
+        "wind",
+        "desert"
+      ],
+      "correct_index": 1,
+      "explanation": "A glacier is a huge mass made of ice, and a dune is a hill made of sand. Desert and beach are places dunes are found, not what they are made of."
+    },
+    {
+      "id": "t4-verbal-010",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "ATTACK means the opposite of:",
+      "options": [
+        "ignore",
+        "fight",
+        "defend",
+        "invade"
+      ],
+      "correct_index": 2,
+      "explanation": "To attack is to start a fight against someone; to defend is to protect against an attack. Invade is a synonym."
+    },
+    {
+      "id": "t4-verbal-011",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "No one who skipped practice played in the game.\nEveryone on the team played in the game.\nSome players on the team skipped practice.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Every team member played, and no one who skipped practice played. So no team member can have skipped practice, which makes the third statement false."
+    },
+    {
+      "id": "t4-verbal-012",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "oak",
+        "sprout",
+        "seedling",
+        "sapling"
+      ],
+      "correct_index": 0,
+      "explanation": "A sapling, seedling and sprout are all young plants just starting to grow. An oak is a full-grown tree."
+    },
+    {
+      "id": "t4-verbal-013",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "VORACIOUS most nearly means:",
+      "options": [
+        "truthful",
+        "nervous",
+        "vicious",
+        "extremely hungry"
+      ],
+      "correct_index": 3,
+      "explanation": "Voracious means having a huge appetite, as in a voracious eater, or a voracious reader who devours books. Vicious only sounds similar."
+    },
+    {
+      "id": "t4-verbal-014",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "None of the songs on Ivy's playlist are slow.\nThe song Moonlight is on Ivy's playlist.\nMoonlight is slow.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "No song on the playlist is slow, and Moonlight is on the playlist, so Moonlight cannot be slow."
+    },
+    {
+      "id": "t4-verbal-015",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Pseudonym is to writer as stage name is to:",
+      "options": [
+        "audience",
+        "performer",
+        "script",
+        "theater"
+      ],
+      "correct_index": 1,
+      "explanation": "A pseudonym is a made-up name a writer uses, and a stage name is a made-up name a performer uses."
+    },
+    {
+      "id": "t4-verbal-016",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Every bike in the rack has a bell.\nSome bikes in the rack are blue.\nSome blue bikes have a bell.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the blue bikes in the rack. Every bike in the rack has a bell, so those blue bikes have bells. That makes the third statement true."
+    },
+    {
+      "id": "t4-verbal-017",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Chronological is to time as alphabetical is to:",
+      "options": [
+        "numbers",
+        "order",
+        "letters",
+        "words"
+      ],
+      "correct_index": 2,
+      "explanation": "Chronological order arranges things by time, and alphabetical order arranges things by letters. Order is the trap, since both words describe an order."
+    },
+    {
+      "id": "t4-verbal-018",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of the students on the bus live on Elm Street.\nSome people who live on Elm Street have dogs.\nSome of the students on the bus have dogs.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "The bus students are inside the Elm Street group, and some Elm Street people have dogs. Those dog owners might all be people who are not on the bus, so we cannot tell."
+    },
+    {
+      "id": "t4-verbal-019",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "OBEDIENT means the opposite of:",
+      "options": [
+        "defiant",
+        "obvious",
+        "dutiful",
+        "quiet"
+      ],
+      "correct_index": 0,
+      "explanation": "An obedient dog follows commands. A defiant one openly refuses. Dutiful is close to a synonym."
+    },
+    {
+      "id": "t4-verbal-020",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "rambling",
+        "succinct",
+        "terse",
+        "brief"
+      ],
+      "correct_index": 0,
+      "explanation": "Succinct, brief and terse all describe saying something in few words. Rambling means going on and on without getting to the point."
+    },
+    {
+      "id": "t4-verbal-021",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "AFFLUENT most nearly means:",
+      "options": [
+        "generous",
+        "fluent",
+        "influential",
+        "wealthy"
+      ],
+      "correct_index": 3,
+      "explanation": "An affluent family has plenty of money. Fluent is the sound-alike trap, and influential is a near-miss, since rich people are not always powerful."
+    },
+    {
+      "id": "t4-verbal-022",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Kim got home before Leo.\nLeo got home before Max.\nKim got home before Max.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Order of arrival: Kim, Leo, Max. Kim got home first, so she got home before Max."
+    },
+    {
+      "id": "t4-verbal-023",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "juice",
+        "bread",
+        "water",
+        "milk"
+      ],
+      "correct_index": 1,
+      "explanation": "Milk, juice and water are all drinks. Bread is a food you eat."
+    },
+    {
+      "id": "t4-verbal-024",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Sun is to day as moon is to:",
+      "options": [
+        "night",
+        "round",
+        "star",
+        "sky"
+      ],
+      "correct_index": 0,
+      "explanation": "The sun is seen in the day sky, and the moon is seen in the night sky. Stars are seen at night too, but they are not a time."
+    },
+    {
+      "id": "t4-verbal-025",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "DISTANT most nearly means:",
+      "options": [
+        "near",
+        "different",
+        "far",
+        "foggy"
+      ],
+      "correct_index": 2,
+      "explanation": "Distant means far away, like a distant mountain. Near is the opposite."
+    },
+    {
+      "id": "t4-verbal-026",
+      "subtype": "analogy",
+      "difficulty": 3,
+      "prompt": "Easel is to painter as podium is to:",
+      "options": [
+        "audience",
+        "stage",
+        "microphone",
+        "speaker"
+      ],
+      "correct_index": 3,
+      "explanation": "A painter works at an easel, and a speaker stands at a podium. Stage and microphone are related to speaking, but the pattern pairs a piece of equipment with the person who uses it."
+    },
+    {
+      "id": "t4-verbal-027",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "DEPOSIT means the opposite of:",
+      "options": [
+        "save",
+        "deliver",
+        "store",
+        "withdraw"
+      ],
+      "correct_index": 3,
+      "explanation": "To deposit money is to put it into a bank; to withdraw is to take it out. Save and store are close to synonyms."
+    },
+    {
+      "id": "t4-verbal-028",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "INDIFFERENT most nearly means:",
+      "options": [
+        "different",
+        "unusual",
+        "uncertain",
+        "uninterested"
+      ],
+      "correct_index": 3,
+      "explanation": "An indifferent person does not care one way or the other, so uninterested fits. It has nothing to do with being different."
+    },
+    {
+      "id": "t4-verbal-029",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Dan is shorter than Eli.\nFay is shorter than Eli.\nDan is shorter than Fay.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Eli is the tallest, but Dan and Fay are never compared to each other. Either could be taller."
+    },
+    {
+      "id": "t4-verbal-030",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "EXEMPLARY most nearly means:",
+      "options": [
+        "exempt",
+        "ordinary",
+        "admirable",
+        "sample"
+      ],
+      "correct_index": 2,
+      "explanation": "Exemplary means so good that it serves as an example for others to follow, so admirable fits. Sample is a trap for anyone thinking of example."
+    },
+    {
+      "id": "t4-verbal-031",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "shovel",
+        "hoe",
+        "rake",
+        "ladle"
+      ],
+      "correct_index": 3,
+      "explanation": "A shovel, rake and hoe are garden tools. A ladle is a kitchen spoon for serving soup."
+    },
+    {
+      "id": "t4-verbal-032",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "No one who missed the bus was on time.\nEveryone who was on time got a sticker.\nNo one who missed the bus got a sticker.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "The statements say who did get stickers, the on-time students, but never say they were the only ones. A student who missed the bus might still have gotten a sticker for another reason."
+    },
+    {
+      "id": "t4-verbal-033",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "ant",
+        "beetle",
+        "butterfly",
+        "spider"
+      ],
+      "correct_index": 3,
+      "explanation": "An ant, beetle and butterfly are insects with six legs. A spider has eight legs and is not an insect."
+    },
+    {
+      "id": "t4-verbal-034",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "PROFOUND most nearly means:",
+      "options": [
+        "famous",
+        "deep",
+        "shallow",
+        "proud"
+      ],
+      "correct_index": 1,
+      "explanation": "Profound means very deep, either in feeling or in thought, as in a profound idea. Shallow is the opposite."
+    },
+    {
+      "id": "t4-verbal-035",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "ODOR most nearly means:",
+      "options": [
+        "order",
+        "color",
+        "smell",
+        "noise"
+      ],
+      "correct_index": 2,
+      "explanation": "An odor is a smell, often a strong one. Order only looks similar."
+    },
+    {
+      "id": "t4-verbal-036",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "OSTENTATIOUS most nearly means:",
+      "options": [
+        "showy",
+        "outrageous",
+        "cautious",
+        "generous"
+      ],
+      "correct_index": 0,
+      "explanation": "Ostentatious means showing off to impress others, like a gold-plated car. Showy fits; the other choices only share the -ous ending."
+    },
+    {
+      "id": "t4-verbal-037",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "Some of the puppies at the shelter are spotted.\nNone of the spotted animals at the shelter have been adopted.\nSome of the puppies at the shelter have not been adopted.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the spotted puppies. They are spotted animals at the shelter, and none of those has been adopted. So at least some puppies have not been adopted."
+    },
+    {
+      "id": "t4-verbal-038",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "slender",
+        "slim",
+        "lean",
+        "scrawny"
+      ],
+      "correct_index": 3,
+      "explanation": "Slender, slim and lean all describe being thin in a positive or neutral way. Scrawny means the same thinness with a negative feeling: too thin and weak-looking."
+    },
+    {
+      "id": "t4-verbal-039",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Bat is to baseball as racket is to:",
+      "options": [
+        "noise",
+        "tennis",
+        "ball",
+        "net"
+      ],
+      "correct_index": 1,
+      "explanation": "A bat is the equipment you swing in baseball, and a racket is the equipment you swing in tennis. The answer must be the sport."
+    },
+    {
+      "id": "t4-verbal-040",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "carrot",
+        "spinach",
+        "kale",
+        "lettuce"
+      ],
+      "correct_index": 0,
+      "explanation": "Lettuce, kale and spinach are leafy vegetables, where we eat the leaves. A carrot is a root vegetable that grows underground."
+    },
+    {
+      "id": "t4-verbal-041",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "PLAUSIBLE most nearly means:",
+      "options": [
+        "praiseworthy",
+        "playful",
+        "pleasant",
+        "believable"
+      ],
+      "correct_index": 3,
+      "explanation": "A plausible excuse sounds reasonable enough to believe. Praiseworthy is a trap for anyone hearing applause in the word."
+    },
+    {
+      "id": "t4-verbal-042",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "beak",
+        "fin",
+        "wing",
+        "talon"
+      ],
+      "correct_index": 1,
+      "explanation": "A beak, wing and talon are all parts of a bird. A fin is part of a fish."
+    },
+    {
+      "id": "t4-verbal-043",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "SORROW most nearly means:",
+      "options": [
+        "fear",
+        "surprise",
+        "sadness",
+        "anger"
+      ],
+      "correct_index": 2,
+      "explanation": "Sorrow is a deep feeling of sadness, often after a loss. All four choices are feelings, so you have to match the exact one."
+    },
+    {
+      "id": "t4-verbal-044",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "ELUSIVE means the opposite of:",
+      "options": [
+        "hard to catch",
+        "exclusive",
+        "easily caught",
+        "imaginary"
+      ],
+      "correct_index": 2,
+      "explanation": "Elusive means hard to find or catch, like a fox that always escapes. Easily caught is the opposite. Imaginary is a trap for anyone mixing elusive up with illusion."
+    },
+    {
+      "id": "t4-verbal-045",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "FRIVOLOUS means the opposite of:",
+      "options": [
+        "serious",
+        "silly",
+        "generous",
+        "frequent"
+      ],
+      "correct_index": 0,
+      "explanation": "Frivolous means silly and not important, like a frivolous complaint. Serious is the opposite; silly is the synonym trap."
+    },
+    {
+      "id": "t4-verbal-046",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "ADVERSITY means the opposite of:",
+      "options": [
+        "variety",
+        "opposition",
+        "prosperity",
+        "hardship"
+      ],
+      "correct_index": 2,
+      "explanation": "Adversity means hard times and difficult luck. Prosperity, a time of success and plenty, is its opposite; hardship is a synonym."
+    },
+    {
+      "id": "t4-verbal-047",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "PENSIVE most nearly means:",
+      "options": [
+        "thoughtful",
+        "expensive",
+        "tense",
+        "pending"
+      ],
+      "correct_index": 0,
+      "explanation": "A pensive person is quietly lost in serious thought. Expensive only contains the same letters."
+    },
+    {
+      "id": "t4-verbal-048",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "snooze",
+        "hibernate",
+        "doze",
+        "nap"
+      ],
+      "correct_index": 1,
+      "explanation": "To nap, doze or snooze is to sleep lightly for a short time. To hibernate is to sleep deeply through a whole winter."
+    },
+    {
+      "id": "t4-verbal-049",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "IMPARTIAL means the opposite of:",
+      "options": [
+        "fair",
+        "neutral",
+        "incomplete",
+        "biased"
+      ],
+      "correct_index": 3,
+      "explanation": "An impartial judge treats both sides equally. A biased person favors one side. Fair and neutral are synonyms."
+    },
+    {
+      "id": "t4-verbal-050",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "SPORADIC means the opposite of:",
+      "options": [
+        "sporty",
+        "occasional",
+        "continuous",
+        "spreading"
+      ],
+      "correct_index": 2,
+      "explanation": "Sporadic means happening only now and then, at irregular times, like sporadic showers. Continuous means never stopping; occasional is the synonym trap."
+    },
+    {
+      "id": "t4-verbal-051",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "scarce",
+        "copious",
+        "plentiful",
+        "bountiful"
+      ],
+      "correct_index": 0,
+      "explanation": "Copious, plentiful and bountiful all mean existing in large amounts. Scarce means hard to find because there is so little."
+    },
+    {
+      "id": "t4-verbal-052",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of the members of the debate team are on the honor roll.\nSome honor roll students play soccer.\nNo debate team members play soccer.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "The debate team sits inside the honor roll group, and some honor roll students play soccer. Those soccer players might include debaters or might not, so we cannot say none do."
+    },
+    {
+      "id": "t4-verbal-053",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "ear",
+        "mouth",
+        "nose",
+        "elbow"
+      ],
+      "correct_index": 3,
+      "explanation": "The nose, ear and mouth are all parts of the face. The elbow is a joint in the arm."
+    },
+    {
+      "id": "t4-verbal-054",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Sluggish is to energy as ignorant is to:",
+      "options": [
+        "rudeness",
+        "knowledge",
+        "opinion",
+        "school"
+      ],
+      "correct_index": 1,
+      "explanation": "Sluggish means lacking energy, and ignorant means lacking knowledge. Each first word names a lack of the second."
+    },
+    {
+      "id": "t4-verbal-055",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "INTERIOR means the opposite of:",
+      "options": [
+        "inside",
+        "exterior",
+        "middle",
+        "superior"
+      ],
+      "correct_index": 1,
+      "explanation": "The interior is the inside of something; the exterior is the outside. Inside is the synonym trap."
+    },
+    {
+      "id": "t4-verbal-056",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "cymbal",
+        "clarinet",
+        "tambourine",
+        "drum"
+      ],
+      "correct_index": 1,
+      "explanation": "A drum, cymbal and tambourine are percussion instruments that you strike or shake. A clarinet is a wind instrument that you blow into."
+    },
+    {
+      "id": "t4-verbal-057",
+      "subtype": "analogy",
+      "difficulty": 3,
+      "prompt": "Insulation is to heat as dam is to:",
+      "options": [
+        "water",
+        "electricity",
+        "beaver",
+        "concrete"
+      ],
+      "correct_index": 0,
+      "explanation": "Insulation holds back heat so it cannot flow out, and a dam holds back water. Beaver is the trap: beavers build dams, but that is a builder, not what is held back."
+    },
+    {
+      "id": "t4-verbal-058",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "dated",
+        "antiquated",
+        "outmoded",
+        "novel"
+      ],
+      "correct_index": 3,
+      "explanation": "Antiquated, outmoded and dated all describe something old-fashioned. Novel, as an adjective, means new and original."
+    },
+    {
+      "id": "t4-verbal-059",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "genial",
+        "cordial",
+        "jovial",
+        "surly"
+      ],
+      "correct_index": 3,
+      "explanation": "Jovial, genial and cordial all describe someone friendly and pleasant. Surly means rude and bad-tempered."
+    },
+    {
+      "id": "t4-verbal-060",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Bee is to honey as cow is to:",
+      "options": [
+        "calf",
+        "grass",
+        "farm",
+        "milk"
+      ],
+      "correct_index": 3,
+      "explanation": "A bee produces honey, and a cow produces milk. Grass is what a cow eats, not what it makes."
+    }
+  ]
+}
