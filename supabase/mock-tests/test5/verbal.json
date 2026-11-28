@@ -1,0 +1,836 @@
+{
+  "test": 5,
+  "section": "verbal",
+  "questions": [
+    {
+      "id": "t5-verbal-001",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "All of the shirts in the box are size medium.\nJen picked a shirt from the box.\nJen's shirt is size large.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Every shirt in the box is a medium, and Jen's shirt came from the box, so it must be a medium, not a large."
+    },
+    {
+      "id": "t5-verbal-002",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "DEFERENCE most nearly means:",
+      "options": [
+        "delay",
+        "difference",
+        "respect",
+        "defense"
+      ],
+      "correct_index": 2,
+      "explanation": "Deference is polite respect shown by giving way to someone, like stepping aside for an elder. Difference and defense are sound-alike traps."
+    },
+    {
+      "id": "t5-verbal-003",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "cumulus",
+        "stratus",
+        "cirrus",
+        "basalt"
+      ],
+      "correct_index": 3,
+      "explanation": "Cumulus, cirrus and stratus are types of clouds. Basalt is a dark rock formed from cooled lava."
+    },
+    {
+      "id": "t5-verbal-004",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Kangaroo is to hop as snake is to:",
+      "options": [
+        "bite",
+        "scales",
+        "slither",
+        "hiss"
+      ],
+      "correct_index": 2,
+      "explanation": "A kangaroo moves by hopping, and a snake moves by slithering. Hiss is a sound a snake makes, not how it moves."
+    },
+    {
+      "id": "t5-verbal-005",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Only students in the band went on the field trip.\nRosa is not in the band.\nRosa went on the field trip.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "The word only means everyone on the trip was in the band. Rosa is not in the band, so she could not have gone."
+    },
+    {
+      "id": "t5-verbal-006",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "COMPETENT means the opposite of:",
+      "options": [
+        "capable",
+        "confident",
+        "unskilled",
+        "competitive"
+      ],
+      "correct_index": 2,
+      "explanation": "A competent worker does the job well. Unskilled is the opposite; capable is a synonym, and competitive only looks similar."
+    },
+    {
+      "id": "t5-verbal-007",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Pristine is to dirt as silent is to:",
+      "options": [
+        "library",
+        "whisper",
+        "clean",
+        "noise"
+      ],
+      "correct_index": 3,
+      "explanation": "Something pristine has no dirt at all, and something silent has no noise at all. Each first word means a complete lack of the second."
+    },
+    {
+      "id": "t5-verbal-008",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Train X is faster than Train Y.\nTrain Z is slower than Train Y.\nTrain X is slower than Train Z.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Fastest to slowest: X, Y, Z. Train X is the fastest, so it cannot be slower than Train Z."
+    },
+    {
+      "id": "t5-verbal-009",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "Every student who finished the project got an A.\nSome students who got an A also won a prize.\nSome students who finished the project won a prize.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Students who finished are inside the group who got an A, and some A students won prizes. But the prize winners might be A students who did not finish the project, so we cannot be sure."
+    },
+    {
+      "id": "t5-verbal-010",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "MERCURIAL most nearly means:",
+      "options": [
+        "cheerful",
+        "merciful",
+        "metallic",
+        "changeable"
+      ],
+      "correct_index": 3,
+      "explanation": "A mercurial person's mood changes quickly and often, like the fast-moving messenger god Mercury. Metallic is a trap for anyone thinking of the metal mercury."
+    },
+    {
+      "id": "t5-verbal-011",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "ABSTRACT means the opposite of:",
+      "options": [
+        "complicated",
+        "concrete",
+        "theoretical",
+        "artistic"
+      ],
+      "correct_index": 1,
+      "explanation": "An abstract idea, like fairness, cannot be touched or seen. Something concrete is real and physical. Theoretical is close to a synonym."
+    },
+    {
+      "id": "t5-verbal-012",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "LANGUID most nearly means:",
+      "options": [
+        "listless",
+        "liquid",
+        "anxious",
+        "lavish"
+      ],
+      "correct_index": 0,
+      "explanation": "Languid means slow and lacking energy, like a languid summer afternoon. Listless fits; liquid only sounds alike."
+    },
+    {
+      "id": "t5-verbal-013",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Gina is younger than Hal.\nHal is younger than Ian.\nGina is younger than Ian.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Youngest to oldest: Gina, Hal, Ian. Gina is the youngest, so she is younger than Ian."
+    },
+    {
+      "id": "t5-verbal-014",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "IMPETUOUS most nearly means:",
+      "options": [
+        "impressive",
+        "patient",
+        "impulsive",
+        "imperfect"
+      ],
+      "correct_index": 2,
+      "explanation": "An impetuous person acts suddenly, without stopping to think, like jumping into a lake before checking how cold it is. Patient is close to the opposite."
+    },
+    {
+      "id": "t5-verbal-015",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "tape",
+        "scissors",
+        "glue",
+        "stapler"
+      ],
+      "correct_index": 1,
+      "explanation": "A stapler, tape and glue all join things together. Scissors cut things apart."
+    },
+    {
+      "id": "t5-verbal-016",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "trapezoid",
+        "cylinder",
+        "rhombus",
+        "parallelogram"
+      ],
+      "correct_index": 1,
+      "explanation": "A rhombus, trapezoid and parallelogram are all flat four-sided shapes. A cylinder is a solid, three-dimensional shape like a can."
+    },
+    {
+      "id": "t5-verbal-017",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "PEEK most nearly means:",
+      "options": [
+        "shout",
+        "hide",
+        "glance",
+        "climb"
+      ],
+      "correct_index": 2,
+      "explanation": "To peek is to take a quick, secret look, which is close to a glance. Peak, the top of a mountain, only sounds the same."
+    },
+    {
+      "id": "t5-verbal-018",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "scorn",
+        "admire",
+        "esteem",
+        "respect"
+      ],
+      "correct_index": 0,
+      "explanation": "To admire, respect or esteem someone is to think highly of them. To scorn someone is to look down on them."
+    },
+    {
+      "id": "t5-verbal-019",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "IMPECCABLE most nearly means:",
+      "options": [
+        "invisible",
+        "flawless",
+        "impatient",
+        "sloppy"
+      ],
+      "correct_index": 1,
+      "explanation": "Impeccable means perfect, with no mistakes at all, like impeccable handwriting. Sloppy is the opposite."
+    },
+    {
+      "id": "t5-verbal-020",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "AMICABLE most nearly means:",
+      "options": [
+        "comical",
+        "friendly",
+        "careless",
+        "stubborn"
+      ],
+      "correct_index": 1,
+      "explanation": "Amicable means friendly and peaceful, as in an amicable agreement. The Latin amicus means friend."
+    },
+    {
+      "id": "t5-verbal-021",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "BRUSQUE means the opposite of:",
+      "options": [
+        "courteous",
+        "brisk",
+        "curt",
+        "bruised"
+      ],
+      "correct_index": 0,
+      "explanation": "Brusque means abrupt and a little rude in the way you speak, like a brusque 'What do you want?'. Courteous is the opposite; curt is a synonym."
+    },
+    {
+      "id": "t5-verbal-022",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Some of the guests at the party wore hats.\nNone of the guests who wore hats felt cold.\nSome of the guests at the party did not feel cold.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the guests who wore hats. None of them felt cold, so at least some guests did not feel cold. The third statement sounds new, but it follows directly."
+    },
+    {
+      "id": "t5-verbal-023",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Garage is to car as hangar is to:",
+      "options": [
+        "pilot",
+        "runway",
+        "coat",
+        "airplane"
+      ],
+      "correct_index": 3,
+      "explanation": "A garage is a building that stores a car, and a hangar is a building that stores an airplane. Coat is a trap for anyone thinking of a clothes hanger."
+    },
+    {
+      "id": "t5-verbal-024",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "Pacific",
+        "Atlantic",
+        "Nile",
+        "Arctic"
+      ],
+      "correct_index": 2,
+      "explanation": "The Atlantic, Pacific and Arctic are oceans. The Nile is a river."
+    },
+    {
+      "id": "t5-verbal-025",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "DREADFUL most nearly means:",
+      "options": [
+        "careful",
+        "tired",
+        "terrible",
+        "dreamy"
+      ],
+      "correct_index": 2,
+      "explanation": "Dreadful means very bad or terrible, like dreadful weather. Dreamy only starts the same way."
+    },
+    {
+      "id": "t5-verbal-026",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "AMELIORATE means the opposite of:",
+      "options": [
+        "amaze",
+        "improve",
+        "alter",
+        "worsen"
+      ],
+      "correct_index": 3,
+      "explanation": "To ameliorate a problem is to make it better, as a fan ameliorates a hot room. Worsen is the opposite; improve is the synonym trap."
+    },
+    {
+      "id": "t5-verbal-027",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of Zoe's cousins live in Ohio.\nSome people who live in Ohio are teachers.\nSome of Zoe's cousins are teachers.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Zoe's cousins are inside the group of people in Ohio, and some people in Ohio are teachers. Those teachers might all be strangers to Zoe, so we cannot tell."
+    },
+    {
+      "id": "t5-verbal-028",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "pliable",
+        "supple",
+        "brittle",
+        "flexible"
+      ],
+      "correct_index": 2,
+      "explanation": "Pliable, flexible and supple all mean able to bend easily. Brittle means hard and likely to snap."
+    },
+    {
+      "id": "t5-verbal-029",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "SHOVE most nearly means:",
+      "options": [
+        "lift",
+        "push",
+        "pull",
+        "shout"
+      ],
+      "correct_index": 1,
+      "explanation": "To shove is to push roughly. Pull is the opposite direction."
+    },
+    {
+      "id": "t5-verbal-030",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "REFUTE means the opposite of:",
+      "options": [
+        "confirm",
+        "deny",
+        "refuse",
+        "respond"
+      ],
+      "correct_index": 0,
+      "explanation": "To refute a claim is to prove it wrong. To confirm is to show it is true. Deny is close to a synonym, and refuse only sounds similar."
+    },
+    {
+      "id": "t5-verbal-031",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "emperor",
+        "pharaoh",
+        "czar",
+        "senator"
+      ],
+      "correct_index": 3,
+      "explanation": "A pharaoh, czar and emperor are all monarchs who ruled a whole country, usually for life. A senator is an elected lawmaker who serves a set term."
+    },
+    {
+      "id": "t5-verbal-032",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "liver",
+        "lung",
+        "femur",
+        "kidney"
+      ],
+      "correct_index": 2,
+      "explanation": "The kidney, liver and lung are organs. The femur is a bone, the long bone in your thigh."
+    },
+    {
+      "id": "t5-verbal-033",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "bus",
+        "car",
+        "sailboat",
+        "truck"
+      ],
+      "correct_index": 2,
+      "explanation": "A car, bus and truck travel on roads. A sailboat travels on water."
+    },
+    {
+      "id": "t5-verbal-034",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "INCREDULOUS most nearly means:",
+      "options": [
+        "amazing",
+        "disbelieving",
+        "believable",
+        "grateful"
+      ],
+      "correct_index": 1,
+      "explanation": "An incredulous person cannot believe what they are hearing. Amazing is the trap for anyone thinking of incredible, which describes the story, not the listener."
+    },
+    {
+      "id": "t5-verbal-035",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "object",
+        "agree",
+        "concur",
+        "assent"
+      ],
+      "correct_index": 0,
+      "explanation": "To concur, agree or assent is to say yes to an idea. To object is to disagree with it."
+    },
+    {
+      "id": "t5-verbal-036",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "The cat is lighter than the dog.\nThe dog is lighter than the goat.\nThe goat is lighter than the cat.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Lightest to heaviest: cat, dog, goat. The goat is the heaviest, so it cannot be lighter than the cat."
+    },
+    {
+      "id": "t5-verbal-037",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Paul lives closer to school than Quinn.\nRae lives closer to school than Quinn.\nPaul lives closer to school than Rae.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Quinn lives the farthest away, but Paul and Rae are never compared with each other. Either could live closer."
+    },
+    {
+      "id": "t5-verbal-038",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "NONCHALANT most nearly means:",
+      "options": [
+        "anxious",
+        "nonstop",
+        "enchanted",
+        "unconcerned"
+      ],
+      "correct_index": 3,
+      "explanation": "A nonchalant person seems calm and relaxed, as if nothing could worry them. Anxious is the opposite; nonstop and enchanted only share letters."
+    },
+    {
+      "id": "t5-verbal-039",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "kitten",
+        "puppy",
+        "calf",
+        "horse"
+      ],
+      "correct_index": 3,
+      "explanation": "A kitten, puppy and calf are baby animals. A horse is a grown animal; a baby horse is a foal."
+    },
+    {
+      "id": "t5-verbal-040",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "VIGOROUS most nearly means:",
+      "options": [
+        "energetic",
+        "nervous",
+        "rigorous",
+        "vicious"
+      ],
+      "correct_index": 0,
+      "explanation": "Vigorous means full of strength and energy, like vigorous exercise. Rigorous, meaning strict, is the look-alike trap."
+    },
+    {
+      "id": "t5-verbal-041",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Hypocrite is to sincerity as coward is to:",
+      "options": [
+        "courage",
+        "lion",
+        "hero",
+        "fear"
+      ],
+      "correct_index": 0,
+      "explanation": "A hypocrite lacks sincerity, and a coward lacks courage. Fear is the trap: it is what a coward has too much of, not what a coward lacks."
+    },
+    {
+      "id": "t5-verbal-042",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Teacher is to students as shepherd is to:",
+      "options": [
+        "flock",
+        "staff",
+        "farm",
+        "wool"
+      ],
+      "correct_index": 0,
+      "explanation": "A teacher looks after a group of students, and a shepherd looks after a flock of sheep. A staff is the shepherd's tool, not the group cared for."
+    },
+    {
+      "id": "t5-verbal-043",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "CURSORY most nearly means:",
+      "options": [
+        "cursed",
+        "curious",
+        "thorough",
+        "hasty"
+      ],
+      "correct_index": 3,
+      "explanation": "A cursory glance is quick and not careful. Thorough is the opposite, and cursed and curious only look similar."
+    },
+    {
+      "id": "t5-verbal-044",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Every student in Mr. Ruiz's class has a library card.\nSome students in Mr. Ruiz's class play chess.\nSome chess players have a library card.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the chess players in Mr. Ruiz's class. Every student in that class has a library card, so those chess players do too."
+    },
+    {
+      "id": "t5-verbal-045",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "OMINOUS most nearly means:",
+      "options": [
+        "obvious",
+        "threatening",
+        "cheerful",
+        "enormous"
+      ],
+      "correct_index": 1,
+      "explanation": "Ominous means giving a sign that something bad is coming, like ominous dark clouds. Enormous only sounds similar."
+    },
+    {
+      "id": "t5-verbal-046",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "VIGILANT means the opposite of:",
+      "options": [
+        "violent",
+        "watchful",
+        "careless",
+        "valiant"
+      ],
+      "correct_index": 2,
+      "explanation": "A vigilant guard stays watchful for danger. Careless is the opposite; watchful is the synonym trap."
+    },
+    {
+      "id": "t5-verbal-047",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "LOOSE means the opposite of:",
+      "options": [
+        "tight",
+        "free",
+        "lost",
+        "slack"
+      ],
+      "correct_index": 0,
+      "explanation": "Loose means not held firmly; tight means held firmly. Slack is a synonym trap."
+    },
+    {
+      "id": "t5-verbal-048",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "helpful",
+        "joyful",
+        "careful",
+        "handful"
+      ],
+      "correct_index": 3,
+      "explanation": "Joyful, careful and helpful are adjectives that describe someone. Handful also ends in -ful, but it is a noun naming an amount, as in a handful of nuts."
+    },
+    {
+      "id": "t5-verbal-049",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "BORING means the opposite of:",
+      "options": [
+        "dull",
+        "simple",
+        "tired",
+        "exciting"
+      ],
+      "correct_index": 3,
+      "explanation": "Boring means dull and uninteresting; exciting means thrilling. Dull is the synonym trap."
+    },
+    {
+      "id": "t5-verbal-050",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Prelude is to opera as appetizer is to:",
+      "options": [
+        "menu",
+        "restaurant",
+        "dessert",
+        "meal"
+      ],
+      "correct_index": 3,
+      "explanation": "A prelude is the opening part that comes before the main opera, and an appetizer is the small course that opens a meal. Dessert is also a course, but it comes at the end."
+    },
+    {
+      "id": "t5-verbal-051",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "orange",
+        "lime",
+        "onion",
+        "lemon"
+      ],
+      "correct_index": 2,
+      "explanation": "A lemon, lime and orange are citrus fruits. An onion is a vegetable."
+    },
+    {
+      "id": "t5-verbal-052",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Tadpole is to frog as caterpillar is to:",
+      "options": [
+        "cocoon",
+        "butterfly",
+        "leaf",
+        "insect"
+      ],
+      "correct_index": 1,
+      "explanation": "A tadpole grows into a frog, and a caterpillar grows into a butterfly. The cocoon is a stage along the way, not the adult."
+    },
+    {
+      "id": "t5-verbal-053",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Cygnet is to swan as kid is to:",
+      "options": [
+        "goat",
+        "lamb",
+        "duckling",
+        "child"
+      ],
+      "correct_index": 0,
+      "explanation": "A cygnet is a baby swan, and a kid is a baby goat. Child is the trap that uses the everyday meaning of kid."
+    },
+    {
+      "id": "t5-verbal-054",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "sunshine",
+        "rain",
+        "hail",
+        "snow"
+      ],
+      "correct_index": 0,
+      "explanation": "Rain, snow and hail are kinds of precipitation that fall from clouds. Sunshine is light from the sun."
+    },
+    {
+      "id": "t5-verbal-055",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Mason is to stone as tailor is to:",
+      "options": [
+        "suit",
+        "cloth",
+        "store",
+        "needle"
+      ],
+      "correct_index": 1,
+      "explanation": "A mason works with stone as the material, and a tailor works with cloth. Needle is the tailor's tool and suit is the product, so neither is the material."
+    },
+    {
+      "id": "t5-verbal-056",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "tiny",
+        "miniature",
+        "petite",
+        "towering"
+      ],
+      "correct_index": 3,
+      "explanation": "Tiny, miniature and petite all mean very small. Towering means very tall."
+    },
+    {
+      "id": "t5-verbal-057",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "TREPIDATION most nearly means:",
+      "options": [
+        "fear",
+        "excitement",
+        "travel",
+        "delay"
+      ],
+      "correct_index": 0,
+      "explanation": "Trepidation is a nervous fear of what might happen, like the feeling before a big test. Excitement is a different feeling, even though both can make your heart race."
+    },
+    {
+      "id": "t5-verbal-058",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "PROLIFIC means the opposite of:",
+      "options": [
+        "prolonged",
+        "polite",
+        "productive",
+        "unproductive"
+      ],
+      "correct_index": 3,
+      "explanation": "A prolific author writes book after book. Unproductive is the opposite; productive is the synonym trap."
+    },
+    {
+      "id": "t5-verbal-059",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "PERILOUS means the opposite of:",
+      "options": [
+        "periodic",
+        "precious",
+        "dangerous",
+        "safe"
+      ],
+      "correct_index": 3,
+      "explanation": "A perilous journey is full of danger, or peril. Safe is the opposite; dangerous is the synonym trap."
+    },
+    {
+      "id": "t5-verbal-060",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Ravenous is to food as parched is to:",
+      "options": [
+        "heat",
+        "dry",
+        "water",
+        "desert"
+      ],
+      "correct_index": 2,
+      "explanation": "A ravenous person badly needs food, and a parched person badly needs water. Dry describes being parched, not what is needed."
+    }
+  ]
+}

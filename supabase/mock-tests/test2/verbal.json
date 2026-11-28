@@ -1,0 +1,836 @@
+{
+  "test": 2,
+  "section": "verbal",
+  "questions": [
+    {
+      "id": "t2-verbal-001",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "ABRUPT means the opposite of:",
+      "options": [
+        "early",
+        "sudden",
+        "rude",
+        "gradual"
+      ],
+      "correct_index": 3,
+      "explanation": "Abrupt means sudden and unexpected, like an abrupt stop. Gradual, happening slowly, step by step, is the opposite; sudden is a synonym."
+    },
+    {
+      "id": "t2-verbal-002",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Ana's dog is bigger than Raj's dog.\nAna's dog is bigger than Lou's dog.\nRaj's dog is bigger than Lou's dog.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "We only know Ana's dog is the biggest. Raj's and Lou's dogs are never compared to each other, so either could be bigger."
+    },
+    {
+      "id": "t2-verbal-003",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Cold is to shiver as hot is to:",
+      "options": [
+        "freeze",
+        "sweat",
+        "summer",
+        "fan"
+      ],
+      "correct_index": 1,
+      "explanation": "When you are cold your body shivers, and when you are hot your body sweats. The answer must be what the body does in response."
+    },
+    {
+      "id": "t2-verbal-004",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "FREQUENT means the opposite of:",
+      "options": [
+        "rare",
+        "quick",
+        "early",
+        "often"
+      ],
+      "correct_index": 0,
+      "explanation": "Frequent means happening often; rare means hardly ever happening. Often is a synonym, so it is the trap."
+    },
+    {
+      "id": "t2-verbal-005",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "PURCHASE most nearly means:",
+      "options": [
+        "borrow",
+        "buy",
+        "wrap",
+        "sell"
+      ],
+      "correct_index": 1,
+      "explanation": "To purchase something is to buy it. Sell is the opposite side of the same deal."
+    },
+    {
+      "id": "t2-verbal-006",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "PLACATE most nearly means:",
+      "options": [
+        "soothe",
+        "replace",
+        "provoke",
+        "decorate"
+      ],
+      "correct_index": 0,
+      "explanation": "To placate an upset person is to calm them down, which is what soothe means. Provoke, to stir someone up, is the opposite."
+    },
+    {
+      "id": "t2-verbal-007",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "evasive",
+        "blunt",
+        "candid",
+        "frank"
+      ],
+      "correct_index": 0,
+      "explanation": "Candid, frank and blunt all describe speaking honestly and directly. An evasive person avoids giving a straight answer."
+    },
+    {
+      "id": "t2-verbal-008",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "CONDONE most nearly means:",
+      "options": [
+        "console",
+        "commend",
+        "tolerate",
+        "condemn"
+      ],
+      "correct_index": 2,
+      "explanation": "To condone bad behavior is to accept or allow it instead of objecting. Condemn, the near-opposite, is the sound-alike trap."
+    },
+    {
+      "id": "t2-verbal-009",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "DETRIMENTAL means the opposite of:",
+      "options": [
+        "beneficial",
+        "harmful",
+        "decisive",
+        "temporary"
+      ],
+      "correct_index": 0,
+      "explanation": "Detrimental means causing harm, as in too much sugar being detrimental to your teeth. Beneficial means helpful, its opposite."
+    },
+    {
+      "id": "t2-verbal-010",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "FEASIBLE most nearly means:",
+      "options": [
+        "sensible",
+        "easy",
+        "possible",
+        "likely"
+      ],
+      "correct_index": 2,
+      "explanation": "A feasible plan is one that can actually be done, so possible fits. Something can be feasible and still be hard or unlikely to happen."
+    },
+    {
+      "id": "t2-verbal-011",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "TRITE means the opposite of:",
+      "options": [
+        "tiny",
+        "trivial",
+        "original",
+        "overused"
+      ],
+      "correct_index": 2,
+      "explanation": "A trite phrase, like 'it was a dark and stormy night,' has been used so often it feels stale. Original is the opposite; overused is the synonym trap."
+    },
+    {
+      "id": "t2-verbal-012",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Loom is to weaver as kiln is to:",
+      "options": [
+        "oven",
+        "clay",
+        "baker",
+        "potter"
+      ],
+      "correct_index": 3,
+      "explanation": "A weaver uses a loom to make cloth, and a potter uses a kiln, a very hot furnace, to harden clay pots. Oven and baker are the trap, since a kiln looks like an oven."
+    },
+    {
+      "id": "t2-verbal-013",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "BENIGN most nearly means:",
+      "options": [
+        "harmless",
+        "cruel",
+        "foreign",
+        "tiny"
+      ],
+      "correct_index": 0,
+      "explanation": "Benign means gentle and not harmful, as in a benign bump that a doctor says is nothing to worry about. Cruel is the opposite."
+    },
+    {
+      "id": "t2-verbal-014",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "GREGARIOUS means the opposite of:",
+      "options": [
+        "talkative",
+        "greedy",
+        "generous",
+        "reclusive"
+      ],
+      "correct_index": 3,
+      "explanation": "A gregarious person loves being around other people. A reclusive person avoids company and keeps to themselves."
+    },
+    {
+      "id": "t2-verbal-015",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "MITIGATE most nearly means:",
+      "options": [
+        "intensify",
+        "migrate",
+        "imitate",
+        "lessen"
+      ],
+      "correct_index": 3,
+      "explanation": "To mitigate is to make something less severe, as sandbags mitigate flood damage. Intensify is the opposite; migrate and imitate only sound alike."
+    },
+    {
+      "id": "t2-verbal-016",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "CLUMSY most nearly means:",
+      "options": [
+        "dirty",
+        "lazy",
+        "awkward",
+        "graceful"
+      ],
+      "correct_index": 2,
+      "explanation": "A clumsy person moves awkwardly and often trips or drops things. Graceful is the opposite."
+    },
+    {
+      "id": "t2-verbal-017",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Extinguish is to fire as quench is to:",
+      "options": [
+        "drink",
+        "thirst",
+        "heat",
+        "water"
+      ],
+      "correct_index": 1,
+      "explanation": "To extinguish a fire is to put it out, and to quench thirst is to end it. Water and drink are what you use, not what gets ended."
+    },
+    {
+      "id": "t2-verbal-018",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "cello",
+        "bassoon",
+        "viola",
+        "violin"
+      ],
+      "correct_index": 1,
+      "explanation": "A cello, viola and violin are all members of the violin family, played with a bow on strings. A bassoon is a woodwind instrument that you blow into."
+    },
+    {
+      "id": "t2-verbal-019",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Archipelago is to island as constellation is to:",
+      "options": [
+        "planet",
+        "star",
+        "sky",
+        "galaxy"
+      ],
+      "correct_index": 1,
+      "explanation": "An archipelago is a group of islands, and a constellation is a group of stars. A galaxy is much bigger and is not the single piece the group is made of."
+    },
+    {
+      "id": "t2-verbal-020",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Ben has more stickers than Cara.\nCara has more stickers than Dee.\nBen has more stickers than Dee.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Most to fewest: Ben, Cara, Dee. Ben is at the top, so he has more stickers than Dee."
+    },
+    {
+      "id": "t2-verbal-021",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Pride is to lion as gaggle is to:",
+      "options": [
+        "goose",
+        "flock",
+        "duck",
+        "chatter"
+      ],
+      "correct_index": 0,
+      "explanation": "A group of lions is a pride, and a group of geese is a gaggle. Flock is another group word, so it does not fit the pattern of group to member."
+    },
+    {
+      "id": "t2-verbal-022",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "yielding",
+        "headstrong",
+        "stubborn",
+        "inflexible"
+      ],
+      "correct_index": 0,
+      "explanation": "Inflexible, stubborn and headstrong describe someone who will not change their mind. Yielding means giving way easily."
+    },
+    {
+      "id": "t2-verbal-023",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "INCESSANT most nearly means:",
+      "options": [
+        "occasional",
+        "constant",
+        "important",
+        "noisy"
+      ],
+      "correct_index": 1,
+      "explanation": "Incessant means never stopping, as in incessant rain. Noisy is tempting because people often complain of incessant noise, but the word itself is about not stopping."
+    },
+    {
+      "id": "t2-verbal-024",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Some of the hikers carried maps.\nAll of the hikers who carried maps reached the summit.\nAll of the hikers reached the summit.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "We know the map carriers reached the summit, but we are told nothing about the hikers without maps. They might or might not have made it."
+    },
+    {
+      "id": "t2-verbal-025",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "thermometer",
+        "anemometer",
+        "barometer",
+        "telescope"
+      ],
+      "correct_index": 3,
+      "explanation": "A barometer, thermometer and anemometer are instruments that measure the weather: air pressure, temperature and wind speed. A telescope is for viewing faraway objects, not measuring weather."
+    },
+    {
+      "id": "t2-verbal-026",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Chuckle is to guffaw as breeze is to:",
+      "options": [
+        "laugh",
+        "wind",
+        "gale",
+        "calm"
+      ],
+      "correct_index": 2,
+      "explanation": "A guffaw is a loud, strong version of a chuckle, and a gale is a strong version of a breeze. Wind fits loosely, but it does not show the jump in strength."
+    },
+    {
+      "id": "t2-verbal-027",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "DISPARAGE most nearly means:",
+      "options": [
+        "compare",
+        "separate",
+        "belittle",
+        "discourage"
+      ],
+      "correct_index": 2,
+      "explanation": "To disparage is to speak about something as if it has little worth. Discourage is the near-miss: it means to make someone lose confidence, which is a different action."
+    },
+    {
+      "id": "t2-verbal-028",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "notice",
+        "glimpse",
+        "observe",
+        "ignore"
+      ],
+      "correct_index": 3,
+      "explanation": "To observe, notice or glimpse something is to see it. To ignore something is to pay no attention to it."
+    },
+    {
+      "id": "t2-verbal-029",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "kilogram",
+        "milligram",
+        "gram",
+        "liter"
+      ],
+      "correct_index": 3,
+      "explanation": "Gram, kilogram and milligram all measure mass. A liter measures volume, how much space a liquid takes up."
+    },
+    {
+      "id": "t2-verbal-030",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Ivy lives north of Jay and south of Kai.\nLee lives north of Kai.\nJay lives south of Lee.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "From north to south the order is Lee, Kai, Ivy, Jay. Jay is the farthest south, so Jay lives south of Lee."
+    },
+    {
+      "id": "t2-verbal-031",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "launch",
+        "initiate",
+        "conclude",
+        "commence"
+      ],
+      "correct_index": 2,
+      "explanation": "To commence, initiate or launch something is to start it. To conclude is to end it."
+    },
+    {
+      "id": "t2-verbal-032",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Epilogue is to novel as encore is to:",
+      "options": [
+        "applause",
+        "audience",
+        "song",
+        "concert"
+      ],
+      "correct_index": 3,
+      "explanation": "An epilogue is an extra section at the end of a novel, and an encore is an extra performance at the end of a concert. The answer must be the whole thing the extra part ends."
+    },
+    {
+      "id": "t2-verbal-033",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "VANISH most nearly means:",
+      "options": [
+        "scatter",
+        "polish",
+        "appear",
+        "disappear"
+      ],
+      "correct_index": 3,
+      "explanation": "To vanish is to disappear suddenly, like a magician's coin. Appear is the opposite trap."
+    },
+    {
+      "id": "t2-verbal-034",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "flourish",
+        "decline",
+        "dwindle",
+        "shrink"
+      ],
+      "correct_index": 0,
+      "explanation": "To dwindle, shrink or decline is to become smaller or weaker. To flourish is to grow strong and do well."
+    },
+    {
+      "id": "t2-verbal-035",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "Only students with a library card borrowed books.\nSome of the students in Room 5 have no library card.\nEvery student in Room 5 borrowed a book.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "The word only means every student who borrowed a book has a card. Some Room 5 students have no card, so those students did not borrow, which means not every Room 5 student did."
+    },
+    {
+      "id": "t2-verbal-036",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "oak",
+        "pine",
+        "fir",
+        "spruce"
+      ],
+      "correct_index": 0,
+      "explanation": "Pine, spruce and fir are evergreen trees with needles and cones. An oak has broad leaves that it drops in the fall."
+    },
+    {
+      "id": "t2-verbal-037",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "FRIGHTEN most nearly means:",
+      "options": [
+        "chase",
+        "warn",
+        "freeze",
+        "scare"
+      ],
+      "correct_index": 3,
+      "explanation": "To frighten someone is to scare them; a fright is a scare. Warning someone tells them about danger but does not have to scare them."
+    },
+    {
+      "id": "t2-verbal-038",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "DEPART means the opposite of:",
+      "options": [
+        "leave",
+        "arrive",
+        "wait",
+        "travel"
+      ],
+      "correct_index": 1,
+      "explanation": "To depart is to leave, as at an airport's departures gate. Arrive is the opposite; leave is a synonym."
+    },
+    {
+      "id": "t2-verbal-039",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "All of the swimmers on the team are juniors.\nSome juniors play in the band.\nSome swimmers on the team play in the band.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "The swimmers are inside the junior group, and some juniors are in the band. But the band juniors might all be non-swimmers, so we cannot tell."
+    },
+    {
+      "id": "t2-verbal-040",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "banana",
+        "grape",
+        "cherry",
+        "celery"
+      ],
+      "correct_index": 3,
+      "explanation": "A banana, grape and cherry are all fruits. Celery is a vegetable."
+    },
+    {
+      "id": "t2-verbal-041",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "bewildered",
+        "puzzled",
+        "certain",
+        "confused"
+      ],
+      "correct_index": 2,
+      "explanation": "Puzzled, confused and bewildered all mean not understanding something. Certain means sure."
+    },
+    {
+      "id": "t2-verbal-042",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "intelligible",
+        "coherent",
+        "muddled",
+        "lucid"
+      ],
+      "correct_index": 2,
+      "explanation": "Lucid, coherent and intelligible all describe something clear and easy to understand. Muddled means confused and mixed up."
+    },
+    {
+      "id": "t2-verbal-043",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "FLIPPANT means the opposite of:",
+      "options": [
+        "respectful",
+        "flexible",
+        "fluent",
+        "rude"
+      ],
+      "correct_index": 0,
+      "explanation": "A flippant remark treats a serious matter as a joke. Respectful is the opposite; rude is close to a synonym."
+    },
+    {
+      "id": "t2-verbal-044",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "AUGMENT means the opposite of:",
+      "options": [
+        "argue",
+        "reduce",
+        "enlarge",
+        "examine"
+      ],
+      "correct_index": 1,
+      "explanation": "To augment is to make something bigger or add to it. Reduce is the opposite, and enlarge is the synonym trap."
+    },
+    {
+      "id": "t2-verbal-045",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Cow is to herd as wolf is to:",
+      "options": [
+        "forest",
+        "pack",
+        "den",
+        "howl"
+      ],
+      "correct_index": 1,
+      "explanation": "A group of cows is a herd, and a group of wolves is a pack. A den is a wolf's home, not its group."
+    },
+    {
+      "id": "t2-verbal-046",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "FASTIDIOUS most nearly means:",
+      "options": [
+        "dramatic",
+        "fussy",
+        "stubborn",
+        "fast"
+      ],
+      "correct_index": 1,
+      "explanation": "A fastidious person is very particular and hard to please about details or cleanliness, so fussy fits. Fast is only a look-alike."
+    },
+    {
+      "id": "t2-verbal-047",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Finger is to hand as toe is to:",
+      "options": [
+        "shoe",
+        "leg",
+        "nail",
+        "foot"
+      ],
+      "correct_index": 3,
+      "explanation": "A finger is one part of a hand, and a toe is one part of a foot. A nail is part of a toe, which is one step too small."
+    },
+    {
+      "id": "t2-verbal-048",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Mute is to sound as numb is to:",
+      "options": [
+        "cold",
+        "frozen",
+        "feeling",
+        "deaf"
+      ],
+      "correct_index": 2,
+      "explanation": "Something mute makes no sound, and a numb body part has no feeling. Cold and frozen can cause numbness, but they are not what is missing."
+    },
+    {
+      "id": "t2-verbal-049",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Every member of the robotics club is in eighth grade.\nKai is not in eighth grade.\nKai is a member of the robotics club.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Everyone in the club is an eighth grader. Kai is not an eighth grader, so Kai cannot be in the club."
+    },
+    {
+      "id": "t2-verbal-050",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "ZENITH means the opposite of:",
+      "options": [
+        "beginning",
+        "lowest point",
+        "center",
+        "highest point"
+      ],
+      "correct_index": 1,
+      "explanation": "The zenith is the highest point, like the sun directly overhead at noon. The lowest point is the opposite; highest point is the synonym trap."
+    },
+    {
+      "id": "t2-verbal-051",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "salmon",
+        "whale",
+        "trout",
+        "tuna"
+      ],
+      "correct_index": 1,
+      "explanation": "Salmon, trout and tuna are fish. A whale lives in water too, but it is a mammal that breathes air."
+    },
+    {
+      "id": "t2-verbal-052",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "toboggan",
+        "schooner",
+        "sloop",
+        "catamaran"
+      ],
+      "correct_index": 0,
+      "explanation": "A sloop, schooner and catamaran are all kinds of sailboats. A toboggan is a long sled for sliding down snowy hills."
+    },
+    {
+      "id": "t2-verbal-053",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "The library opens before the bakery.\nThe bakery opens before the bank.\nThe bank opens before the library.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "First to last: library, bakery, bank. The bank opens last, so it cannot open before the library."
+    },
+    {
+      "id": "t2-verbal-054",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "MUNDANE most nearly means:",
+      "options": [
+        "muddy",
+        "mysterious",
+        "cheerful",
+        "commonplace"
+      ],
+      "correct_index": 3,
+      "explanation": "Mundane means ordinary and everyday, like the chore of folding socks. Mysterious is close to the opposite."
+    },
+    {
+      "id": "t2-verbal-055",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of the books on the top shelf are mysteries.\nNone of the mysteries are hardcovers.\nNone of the books on the top shelf are hardcovers.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Top-shelf books sit inside the mystery group, and the mystery group shares nothing with hardcovers. So no top-shelf book can be a hardcover."
+    },
+    {
+      "id": "t2-verbal-056",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "COURTEOUS most nearly means:",
+      "options": [
+        "careful",
+        "curious",
+        "polite",
+        "brave"
+      ],
+      "correct_index": 2,
+      "explanation": "A courteous person has good manners, which is what polite means. Curious only looks a little alike."
+    },
+    {
+      "id": "t2-verbal-057",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "CAPRICIOUS most nearly means:",
+      "options": [
+        "unpredictable",
+        "capable",
+        "generous",
+        "spacious"
+      ],
+      "correct_index": 0,
+      "explanation": "A capricious person changes their mind suddenly and without reason, like weather that flips from sun to hail. Unpredictable fits; the others only share sounds."
+    },
+    {
+      "id": "t2-verbal-058",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "None of the vases in the shop are made of glass.\nSome of the items in the shop are made of glass.\nSome of the items in the shop are not vases.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the glass items in the shop. No vase in the shop is glass, so those items cannot be vases. That means at least some items in the shop are not vases."
+    },
+    {
+      "id": "t2-verbal-059",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "gully",
+        "ravine",
+        "plateau",
+        "gorge"
+      ],
+      "correct_index": 2,
+      "explanation": "A gully, ravine and gorge are all narrow valleys cut into the land. A plateau is a high, flat area of land."
+    },
+    {
+      "id": "t2-verbal-060",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "SHRINK means the opposite of:",
+      "options": [
+        "wash",
+        "tighten",
+        "fade",
+        "grow"
+      ],
+      "correct_index": 3,
+      "explanation": "To shrink is to get smaller, and to grow is to get bigger. A sweater might shrink when washed, but washing is not the opposite."
+    }
+  ]
+}

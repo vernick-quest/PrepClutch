@@ -1,0 +1,836 @@
+{
+  "test": 3,
+  "section": "verbal",
+  "questions": [
+    {
+      "id": "t3-verbal-001",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Quarry is to stone as mine is to:",
+      "options": [
+        "ore",
+        "miner",
+        "tunnel",
+        "shovel"
+      ],
+      "correct_index": 0,
+      "explanation": "Stone is dug out of a quarry, and ore, the rock that holds metal, is dug out of a mine. Tunnel and shovel are parts of the work, not what is taken out."
+    },
+    {
+      "id": "t3-verbal-002",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "tiger",
+        "leopard",
+        "wolf",
+        "lion"
+      ],
+      "correct_index": 2,
+      "explanation": "Lions, tigers and leopards are all members of the cat family. A wolf belongs to the dog family."
+    },
+    {
+      "id": "t3-verbal-003",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Open is to close as push is to:",
+      "options": [
+        "door",
+        "shove",
+        "pull",
+        "press"
+      ],
+      "correct_index": 2,
+      "explanation": "Open and close are opposites, and so are push and pull. Shove and press are synonyms of push, not opposites."
+    },
+    {
+      "id": "t3-verbal-004",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Tess reads more books than Uma.\nVic reads more books than Uma.\nTess reads more books than Vic.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Uma reads the fewest, but Tess and Vic are never compared with each other. Either one could read more."
+    },
+    {
+      "id": "t3-verbal-005",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "TENUOUS most nearly means:",
+      "options": [
+        "tense",
+        "flimsy",
+        "lasting",
+        "tender"
+      ],
+      "correct_index": 1,
+      "explanation": "Tenuous means thin and weak, as in a tenuous excuse that falls apart under one question. Lasting is close to the opposite; tense and tender only sound alike."
+    },
+    {
+      "id": "t3-verbal-006",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Calf is to cow as foal is to:",
+      "options": [
+        "saddle",
+        "barn",
+        "horse",
+        "sheep"
+      ],
+      "correct_index": 2,
+      "explanation": "A calf is a baby cow, and a foal is a baby horse. The answer must be the grown-up animal."
+    },
+    {
+      "id": "t3-verbal-007",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "round",
+        "blue",
+        "red",
+        "green"
+      ],
+      "correct_index": 0,
+      "explanation": "Red, blue and green are colors. Round describes a shape."
+    },
+    {
+      "id": "t3-verbal-008",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "DEFT most nearly means:",
+      "options": [
+        "delicate",
+        "defeated",
+        "nimble",
+        "deaf"
+      ],
+      "correct_index": 2,
+      "explanation": "Deft means quick and skillful with your hands or movements, so nimble fits. A deft juggler never drops a ball."
+    },
+    {
+      "id": "t3-verbal-009",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "STURDY most nearly means:",
+      "options": [
+        "strong",
+        "sticky",
+        "stubborn",
+        "soft"
+      ],
+      "correct_index": 0,
+      "explanation": "A sturdy table is strongly built and hard to break. The other choices only share a few letters."
+    },
+    {
+      "id": "t3-verbal-010",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Fluent is to speech as graceful is to:",
+      "options": [
+        "movement",
+        "beauty",
+        "dancer",
+        "music"
+      ],
+      "correct_index": 0,
+      "explanation": "Fluent describes smooth, easy speech, and graceful describes smooth, easy movement. A dancer is a person who may be graceful, not the thing graceful describes."
+    },
+    {
+      "id": "t3-verbal-011",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "transparent",
+        "opaque",
+        "see-through",
+        "clear"
+      ],
+      "correct_index": 1,
+      "explanation": "Clear, transparent and see-through all describe something light passes through. Opaque means you cannot see through it."
+    },
+    {
+      "id": "t3-verbal-012",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "INNOCENT means the opposite of:",
+      "options": [
+        "harmless",
+        "young",
+        "honest",
+        "guilty"
+      ],
+      "correct_index": 3,
+      "explanation": "Innocent means not having done anything wrong; guilty means having done it. Harmless is a synonym trap."
+    },
+    {
+      "id": "t3-verbal-013",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "SURREPTITIOUS most nearly means:",
+      "options": [
+        "suspicious",
+        "secret",
+        "surprising",
+        "sudden"
+      ],
+      "correct_index": 1,
+      "explanation": "A surreptitious glance is done secretly so no one notices. Suspicious is the near-miss: a secret act might look suspicious if caught, but the word itself means hidden."
+    },
+    {
+      "id": "t3-verbal-014",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "sonnet",
+        "novella",
+        "haiku",
+        "limerick"
+      ],
+      "correct_index": 1,
+      "explanation": "A sonnet, haiku and limerick are all kinds of poems. A novella is a short novel, written in prose."
+    },
+    {
+      "id": "t3-verbal-015",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "DORMANT means the opposite of:",
+      "options": [
+        "dirty",
+        "active",
+        "hidden",
+        "asleep"
+      ],
+      "correct_index": 1,
+      "explanation": "Dormant means inactive or asleep for a while, like a volcano that has not erupted in centuries. Active is the opposite; asleep is a synonym."
+    },
+    {
+      "id": "t3-verbal-016",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "LUCRATIVE means the opposite of:",
+      "options": [
+        "lucky",
+        "ridiculous",
+        "unprofitable",
+        "profitable"
+      ],
+      "correct_index": 2,
+      "explanation": "A lucrative business makes a lot of money. Unprofitable is the opposite; profitable is the synonym trap, and ridiculous is a trap for anyone thinking of ludicrous."
+    },
+    {
+      "id": "t3-verbal-017",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "ecstatic",
+        "jubilant",
+        "morose",
+        "elated"
+      ],
+      "correct_index": 2,
+      "explanation": "Elated, jubilant and ecstatic all mean extremely happy. Morose means gloomy and sad."
+    },
+    {
+      "id": "t3-verbal-018",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "HAUL most nearly means:",
+      "options": [
+        "hurl",
+        "pull",
+        "hide",
+        "toss"
+      ],
+      "correct_index": 1,
+      "explanation": "To haul something is to pull or drag it, usually because it is heavy. Hurl and toss both mean throw, which is a different action."
+    },
+    {
+      "id": "t3-verbal-019",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "GENTLE most nearly means:",
+      "options": [
+        "quick",
+        "genuine",
+        "rough",
+        "mild"
+      ],
+      "correct_index": 3,
+      "explanation": "Gentle means soft and mild, not harsh. Rough is the opposite, and genuine only starts with the same letters."
+    },
+    {
+      "id": "t3-verbal-020",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "baseball",
+        "chess",
+        "tennis",
+        "soccer"
+      ],
+      "correct_index": 1,
+      "explanation": "Soccer, tennis and baseball are sports played with a ball. Chess is a board game."
+    },
+    {
+      "id": "t3-verbal-021",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "ewe",
+        "stallion",
+        "mare",
+        "sow"
+      ],
+      "correct_index": 1,
+      "explanation": "A ewe, mare and sow are all female farm animals: a female sheep, horse and pig. A stallion is a male horse."
+    },
+    {
+      "id": "t3-verbal-022",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Some of the students in the play can sing.\nAll of the students in the play can dance.\nSome students who can dance can sing.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the students in the play who sing. Every student in the play dances, so those singers also dance. That means some dancers can sing."
+    },
+    {
+      "id": "t3-verbal-023",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Prohibit is to allow as conceal is to:",
+      "options": [
+        "steal",
+        "reveal",
+        "hide",
+        "cover"
+      ],
+      "correct_index": 1,
+      "explanation": "Prohibit and allow are opposites, so the answer must be the opposite of conceal. Reveal means to show; hide and cover are synonyms."
+    },
+    {
+      "id": "t3-verbal-024",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "rash",
+        "wary",
+        "cautious",
+        "careful"
+      ],
+      "correct_index": 0,
+      "explanation": "Cautious, careful and wary all describe watching out for danger. Rash means acting too quickly without thinking."
+    },
+    {
+      "id": "t3-verbal-025",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "BREVITY most nearly means:",
+      "options": [
+        "bravery",
+        "shortness",
+        "humor",
+        "clarity"
+      ],
+      "correct_index": 1,
+      "explanation": "Brevity means being brief, using few words or little time. Bravery is the sound-alike trap, and humor is tempting only because of the saying that brevity is the soul of wit."
+    },
+    {
+      "id": "t3-verbal-026",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Rust is to iron as tarnish is to:",
+      "options": [
+        "stain",
+        "metal",
+        "silver",
+        "polish"
+      ],
+      "correct_index": 2,
+      "explanation": "Rust is the damage that forms on iron, and tarnish is the dark coating that forms on silver. Metal is too general, since iron is a metal too."
+    },
+    {
+      "id": "t3-verbal-027",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "PERFUNCTORY most nearly means:",
+      "options": [
+        "punctual",
+        "halfhearted",
+        "thorough",
+        "perfect"
+      ],
+      "correct_index": 1,
+      "explanation": "A perfunctory wave is done quickly, with no real care or interest, just to get it over with. Thorough is the opposite; perfect and punctual only sound alike."
+    },
+    {
+      "id": "t3-verbal-028",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "shower",
+        "downpour",
+        "drought",
+        "drizzle"
+      ],
+      "correct_index": 2,
+      "explanation": "A drizzle, shower and downpour are all kinds of rain. A drought is a long time without rain."
+    },
+    {
+      "id": "t3-verbal-029",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "AMBIGUOUS most nearly means:",
+      "options": [
+        "unclear",
+        "ambitious",
+        "anxious",
+        "shared"
+      ],
+      "correct_index": 0,
+      "explanation": "An ambiguous statement can be understood in more than one way, so its meaning is unclear. Ambitious only looks similar."
+    },
+    {
+      "id": "t3-verbal-030",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "JOURNEY most nearly means:",
+      "options": [
+        "map",
+        "journal",
+        "trip",
+        "road"
+      ],
+      "correct_index": 2,
+      "explanation": "A journey is a trip from one place to another. A map and a road help you on a journey, but they are not the journey itself."
+    },
+    {
+      "id": "t3-verbal-031",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Every player on the soccer team is a fast runner.\nSome students in the art club are fast runners.\nSome students in the art club are on the soccer team.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Soccer players are inside the group of fast runners, and some art club students are fast runners too. But those art students might be fast without playing soccer, so nothing puts them on the team."
+    },
+    {
+      "id": "t3-verbal-032",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Mila finished the race before Noah.\nNoah finished the race before Owen.\nOwen finished the race before Mila.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Finish order: Mila, then Noah, then Owen. Owen was last, so he could not finish before Mila."
+    },
+    {
+      "id": "t3-verbal-033",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Eye is to see as nose is to:",
+      "options": [
+        "smell",
+        "taste",
+        "face",
+        "hear"
+      ],
+      "correct_index": 0,
+      "explanation": "You use your eyes to see and your nose to smell. Taste belongs to the tongue, not the nose."
+    },
+    {
+      "id": "t3-verbal-034",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "ENTRANCE means the opposite of:",
+      "options": [
+        "door",
+        "gate",
+        "hall",
+        "exit"
+      ],
+      "correct_index": 3,
+      "explanation": "An entrance is the way in, and an exit is the way out. A door or gate can be either one."
+    },
+    {
+      "id": "t3-verbal-035",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "CONSPICUOUS most nearly means:",
+      "options": [
+        "noticeable",
+        "hidden",
+        "suspicious",
+        "careful"
+      ],
+      "correct_index": 0,
+      "explanation": "Conspicuous means easy to notice, like a bright orange coat in a gray crowd. Hidden is the opposite, and suspicious is a sound-alike."
+    },
+    {
+      "id": "t3-verbal-036",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "All of the cookies in the jar are oatmeal.\nRay took a cookie from the jar.\nRay's cookie is oatmeal.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Every cookie in the jar is oatmeal, and Ray's cookie came from the jar, so it must be oatmeal."
+    },
+    {
+      "id": "t3-verbal-037",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "peaceful",
+        "serene",
+        "placid",
+        "turbulent"
+      ],
+      "correct_index": 3,
+      "explanation": "Serene, peaceful and placid all describe something calm and still, like a lake with no wind. Turbulent means wild and stormy."
+    },
+    {
+      "id": "t3-verbal-038",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "No one who arrived late was allowed to play.\nEveryone on the Blue team was allowed to play.\nNo one on the Blue team arrived late.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Every Blue team player was allowed to play, and no late arrival was allowed to play. So a Blue player cannot be a late arrival, and the third statement is true."
+    },
+    {
+      "id": "t3-verbal-039",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Acrophobia is to heights as claustrophobia is to:",
+      "options": [
+        "crowds",
+        "spiders",
+        "darkness",
+        "enclosed spaces"
+      ],
+      "correct_index": 3,
+      "explanation": "Acrophobia is a fear of heights, and claustrophobia is a fear of small, enclosed spaces. Think of the word closet hiding inside it."
+    },
+    {
+      "id": "t3-verbal-040",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "DISCOVER most nearly means:",
+      "options": [
+        "teach",
+        "lose",
+        "cover",
+        "find"
+      ],
+      "correct_index": 3,
+      "explanation": "To discover is to find something for the first time. Lose is the opposite."
+    },
+    {
+      "id": "t3-verbal-041",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "unyielding",
+        "steadfast",
+        "wavering",
+        "adamant"
+      ],
+      "correct_index": 2,
+      "explanation": "Adamant, unyielding and steadfast all describe someone firm who will not change their position. Wavering means going back and forth, unable to decide."
+    },
+    {
+      "id": "t3-verbal-042",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "INDOLENT most nearly means:",
+      "options": [
+        "honest",
+        "insolent",
+        "indulgent",
+        "lazy"
+      ],
+      "correct_index": 3,
+      "explanation": "An indolent person avoids work and effort. Indulgent and insolent look and sound alike but mean spoiling someone and being rude."
+    },
+    {
+      "id": "t3-verbal-043",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "PRAGMATIC most nearly means:",
+      "options": [
+        "theoretical",
+        "practical",
+        "stubborn",
+        "dramatic"
+      ],
+      "correct_index": 1,
+      "explanation": "A pragmatic person deals with problems in a sensible, practical way. Theoretical, focused on ideas rather than action, is close to the opposite."
+    },
+    {
+      "id": "t3-verbal-044",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "DOCILE means the opposite of:",
+      "options": [
+        "unruly",
+        "tiny",
+        "lazy",
+        "obedient"
+      ],
+      "correct_index": 0,
+      "explanation": "A docile animal is calm and easy to control. Unruly means wild and hard to control; obedient is the synonym trap."
+    },
+    {
+      "id": "t3-verbal-045",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "No one in the chess club is a sixth grader.\nLena is in the chess club.\nLena is a sixth grader.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Nobody in the chess club is a sixth grader, and Lena is in the chess club, so Lena cannot be a sixth grader."
+    },
+    {
+      "id": "t3-verbal-046",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "All of the flowers in Ms. Lee's garden are tulips.\nSome tulips are yellow.\nSome of the flowers in Ms. Lee's garden are yellow.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Ms. Lee's flowers are inside the tulip group, and some tulips are yellow. The yellow tulips might be in other gardens, so we cannot be sure any of hers are yellow."
+    },
+    {
+      "id": "t3-verbal-047",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "SCRUPULOUS means the opposite of:",
+      "options": [
+        "suspicious",
+        "nervous",
+        "careless",
+        "thorough"
+      ],
+      "correct_index": 2,
+      "explanation": "A scrupulous person is extremely careful to do things right and honestly. Careless is the opposite; thorough is a synonym."
+    },
+    {
+      "id": "t3-verbal-048",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "soprano",
+        "bass",
+        "piano",
+        "tenor"
+      ],
+      "correct_index": 2,
+      "explanation": "Bass, tenor and soprano are types of singing voices, from low to high. A piano is an instrument."
+    },
+    {
+      "id": "t3-verbal-049",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Sip is to gulp as nibble is to:",
+      "options": [
+        "bite",
+        "chew",
+        "taste",
+        "devour"
+      ],
+      "correct_index": 3,
+      "explanation": "To gulp is to drink much more greedily than a sip, and to devour is to eat much more greedily than a nibble. Bite and chew fit loosely but show no jump in degree."
+    },
+    {
+      "id": "t3-verbal-050",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "TENTATIVE means the opposite of:",
+      "options": [
+        "uncertain",
+        "attentive",
+        "temporary",
+        "definite"
+      ],
+      "correct_index": 3,
+      "explanation": "A tentative plan is not settled yet and might change. Definite means fixed and certain, the opposite; uncertain is a synonym."
+    },
+    {
+      "id": "t3-verbal-051",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of the players who practice daily make the team.\nJo made the team.\nJo practices daily.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Practicing daily is one way onto the team, but the statements never say it is the only way. Jo could have made the team without practicing daily."
+    },
+    {
+      "id": "t3-verbal-052",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "enigmatic",
+        "cryptic",
+        "puzzling",
+        "obvious"
+      ],
+      "correct_index": 3,
+      "explanation": "Cryptic, enigmatic and puzzling all describe something mysterious and hard to understand. Obvious means easy to see or understand."
+    },
+    {
+      "id": "t3-verbal-053",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "tolerant",
+        "permissive",
+        "lenient",
+        "strict"
+      ],
+      "correct_index": 3,
+      "explanation": "Lenient, permissive and tolerant all describe allowing others a lot of freedom. Strict means demanding that rules be followed exactly."
+    },
+    {
+      "id": "t3-verbal-054",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "FORGET means the opposite of:",
+      "options": [
+        "remember",
+        "ignore",
+        "forgive",
+        "lose"
+      ],
+      "correct_index": 0,
+      "explanation": "To forget is to fail to keep something in mind; to remember is to keep it. Forgive only looks similar."
+    },
+    {
+      "id": "t3-verbal-055",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "glider",
+        "canoe",
+        "yacht",
+        "ferry"
+      ],
+      "correct_index": 0,
+      "explanation": "A yacht, ferry and canoe are all boats that travel on water. A glider is an aircraft that flies without an engine."
+    },
+    {
+      "id": "t3-verbal-056",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "AUSTERE means the opposite of:",
+      "options": [
+        "ancient",
+        "stern",
+        "honest",
+        "lavish"
+      ],
+      "correct_index": 3,
+      "explanation": "Austere means very plain and simple, with no luxuries, like a bare room with one chair. Lavish means rich and extravagant, the opposite."
+    },
+    {
+      "id": "t3-verbal-057",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "PRECOCIOUS most nearly means:",
+      "options": [
+        "fussy about details",
+        "careful about danger",
+        "valuable to collectors",
+        "advanced for one's age"
+      ],
+      "correct_index": 3,
+      "explanation": "A precocious child shows skills much earlier than usual, like a five-year-old who reads novels. Valuable to collectors is a trap for anyone thinking of precious, which only sounds similar."
+    },
+    {
+      "id": "t3-verbal-058",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Chef is to recipe as builder is to:",
+      "options": [
+        "hammer",
+        "crane",
+        "house",
+        "blueprint"
+      ],
+      "correct_index": 3,
+      "explanation": "A chef follows a recipe to make food, and a builder follows a blueprint to make a building. A house is what gets built, not the plan."
+    },
+    {
+      "id": "t3-verbal-059",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "No marbles in the bag are blue.\nEvery glass marble is blue.\nSome marbles in the bag are glass.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Every glass marble is blue, but no marble in the bag is blue. So no marble in the bag can be glass, and the third statement is false."
+    },
+    {
+      "id": "t3-verbal-060",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "DILUTE means the opposite of:",
+      "options": [
+        "concentrate",
+        "delay",
+        "pollute",
+        "weaken"
+      ],
+      "correct_index": 0,
+      "explanation": "To dilute juice is to add water and make it weaker. To concentrate is to make it stronger by removing water. Weaken is the synonym trap."
+    }
+  ]
+}

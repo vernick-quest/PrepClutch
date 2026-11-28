@@ -1,0 +1,836 @@
+{
+  "test": 1,
+  "section": "verbal",
+  "questions": [
+    {
+      "id": "t1-verbal-001",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Some club members play chess.\nAll chess players own a chessboard.\nSome club members own a chessboard.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "The club members who play chess are chess players, and every chess player owns a board. So at least those club members own one."
+    },
+    {
+      "id": "t1-verbal-002",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "Sam runs faster than Leo.\nLeo runs faster than Ava.\nAva runs faster than Sam.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Fastest to slowest: Sam, Leo, Ava. Sam is faster than Ava, so the claim that Ava is faster than Sam is false."
+    },
+    {
+      "id": "t1-verbal-003",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "lovely",
+        "quickly",
+        "slowly",
+        "happily"
+      ],
+      "correct_index": 0,
+      "explanation": "Happily, quickly and slowly are adverbs: they describe how something is done. Lovely also ends in -ly, but it is an adjective that describes a thing, as in a lovely day."
+    },
+    {
+      "id": "t1-verbal-004",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Gauge is to pressure as odometer is to:",
+      "options": [
+        "fuel",
+        "speed",
+        "distance",
+        "car"
+      ],
+      "correct_index": 2,
+      "explanation": "A pressure gauge measures pressure, and an odometer measures the distance a vehicle has traveled. Speed is the near-miss: that is what a speedometer measures."
+    },
+    {
+      "id": "t1-verbal-005",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "CANTANKEROUS means the opposite of:",
+      "options": [
+        "talkative",
+        "grumpy",
+        "careless",
+        "good-natured"
+      ],
+      "correct_index": 3,
+      "explanation": "Cantankerous means bad-tempered and quick to argue, like a grouchy old neighbor. Good-natured is the opposite; grumpy is the synonym trap."
+    },
+    {
+      "id": "t1-verbal-006",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "MAXIMUM means the opposite of:",
+      "options": [
+        "average",
+        "largest",
+        "total",
+        "minimum"
+      ],
+      "correct_index": 3,
+      "explanation": "The maximum is the most possible and the minimum is the least. Largest means the same as maximum, so it is the trap."
+    },
+    {
+      "id": "t1-verbal-007",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "AMBIVALENT most nearly means:",
+      "options": [
+        "enthusiastic",
+        "conflicted",
+        "ambitious",
+        "indifferent"
+      ],
+      "correct_index": 1,
+      "explanation": "Ambivalent means having mixed feelings, pulled two ways at once (ambi- means both). Indifferent is the trap: an indifferent person has no strong feelings at all."
+    },
+    {
+      "id": "t1-verbal-008",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "ASSIST most nearly means:",
+      "options": [
+        "remind",
+        "help",
+        "delay",
+        "follow"
+      ],
+      "correct_index": 1,
+      "explanation": "To assist someone is to help them. An assistant is a helper, which is a good way to remember it."
+    },
+    {
+      "id": "t1-verbal-009",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "ROBUST means the opposite of:",
+      "options": [
+        "sturdy",
+        "rich",
+        "frail",
+        "rough"
+      ],
+      "correct_index": 2,
+      "explanation": "Robust means strong and healthy; frail means weak and easily hurt. Sturdy is the synonym trap."
+    },
+    {
+      "id": "t1-verbal-010",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "The blue bike costs more than the red bike.\nThe green bike costs more than the red bike.\nThe blue bike costs more than the green bike.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "We only know the red bike is the cheapest. Blue and green are both above red, but nothing compares them to each other, so it could go either way."
+    },
+    {
+      "id": "t1-verbal-011",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "wordy",
+        "pithy",
+        "verbose",
+        "long-winded"
+      ],
+      "correct_index": 1,
+      "explanation": "Verbose, wordy and long-winded all describe using too many words. Pithy means short and full of meaning, the opposite."
+    },
+    {
+      "id": "t1-verbal-012",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "gallon",
+        "acre",
+        "pint",
+        "quart"
+      ],
+      "correct_index": 1,
+      "explanation": "A pint, quart and gallon all measure liquid volume. An acre measures an area of land."
+    },
+    {
+      "id": "t1-verbal-013",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Every player on the team who scored got a medal.\nJada, a player on the team, did not get a medal.\nJada scored.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "If Jada had scored, the first statement says she would have a medal. She has no medal, so she cannot have scored."
+    },
+    {
+      "id": "t1-verbal-014",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "LETHARGIC most nearly means:",
+      "options": [
+        "forgetful",
+        "deadly",
+        "irritable",
+        "sluggish"
+      ],
+      "correct_index": 3,
+      "explanation": "Lethargic means tired and slow-moving, with no energy. Deadly is a trap for anyone thinking of lethal."
+    },
+    {
+      "id": "t1-verbal-015",
+      "subtype": "antonym",
+      "difficulty": 3,
+      "prompt": "EXACERBATE means the opposite of:",
+      "options": [
+        "relieve",
+        "exaggerate",
+        "worsen",
+        "accelerate"
+      ],
+      "correct_index": 0,
+      "explanation": "To exacerbate a problem is to make it worse, as scratching exacerbates an itch. Relieve is the opposite; exaggerate and accelerate only sound similar."
+    },
+    {
+      "id": "t1-verbal-016",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Admire is to worship as dislike is to:",
+      "options": [
+        "detest",
+        "approve",
+        "envy",
+        "ignore"
+      ],
+      "correct_index": 0,
+      "explanation": "To worship is to admire to the extreme, and to detest is to dislike to the extreme. The pair shows the same feeling turned up to its strongest degree."
+    },
+    {
+      "id": "t1-verbal-017",
+      "subtype": "logic",
+      "difficulty": 1,
+      "prompt": "All of the roses in the garden are red.\nThis flower is a rose from the garden.\nThis flower is red.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Roses in the garden are inside the group of red things, and this flower is one of those roses, so it must be red."
+    },
+    {
+      "id": "t1-verbal-018",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "paltry",
+        "scant",
+        "meager",
+        "ample"
+      ],
+      "correct_index": 3,
+      "explanation": "Meager, scant and paltry all mean too small in amount. Ample means more than enough."
+    },
+    {
+      "id": "t1-verbal-019",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "HAUGHTY means the opposite of:",
+      "options": [
+        "humble",
+        "naughty",
+        "hungry",
+        "arrogant"
+      ],
+      "correct_index": 0,
+      "explanation": "A haughty person acts proud and superior to others. Humble is the opposite; arrogant is the synonym trap, and naughty only rhymes."
+    },
+    {
+      "id": "t1-verbal-020",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "fork",
+        "plate",
+        "spoon",
+        "knife"
+      ],
+      "correct_index": 1,
+      "explanation": "A spoon, fork and knife are utensils you hold to eat with. A plate is a dish that holds the food."
+    },
+    {
+      "id": "t1-verbal-021",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "GLEAM most nearly means:",
+      "options": [
+        "crack",
+        "fade",
+        "blur",
+        "shine"
+      ],
+      "correct_index": 3,
+      "explanation": "A gleam is a flash of light, so to gleam is to shine brightly. Fade is close to the opposite."
+    },
+    {
+      "id": "t1-verbal-022",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "ENERVATE most nearly means:",
+      "options": [
+        "irritate",
+        "energize",
+        "encourage",
+        "weaken"
+      ],
+      "correct_index": 3,
+      "explanation": "To enervate is to drain someone's strength, as a heat wave enervates runners. It looks like energize, but it means nearly the opposite."
+    },
+    {
+      "id": "t1-verbal-023",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "archaic",
+        "contemporary",
+        "antique",
+        "ancient"
+      ],
+      "correct_index": 1,
+      "explanation": "Ancient, antique and archaic all describe something very old. Contemporary means modern, belonging to the present time."
+    },
+    {
+      "id": "t1-verbal-024",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "soar",
+        "canter",
+        "trot",
+        "gallop"
+      ],
+      "correct_index": 0,
+      "explanation": "Gallop, trot and canter are the ways a horse moves on its legs. Soar describes flying high in the air."
+    },
+    {
+      "id": "t1-verbal-025",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Torrent is to trickle as blizzard is to:",
+      "options": [
+        "storm",
+        "snowman",
+        "avalanche",
+        "flurry"
+      ],
+      "correct_index": 3,
+      "explanation": "A torrent is a huge rush of water and a trickle is a tiny flow. A blizzard is a huge snowstorm and a flurry is a light snowfall: same thing, opposite strength."
+    },
+    {
+      "id": "t1-verbal-026",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "stroll",
+        "saunter",
+        "scurry",
+        "amble"
+      ],
+      "correct_index": 2,
+      "explanation": "To amble, saunter or stroll is to walk slowly and in a relaxed way. To scurry is to move quickly with short, hurried steps."
+    },
+    {
+      "id": "t1-verbal-027",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "No one who forgot a permission slip went on the trip.\nSome sixth graders went on the trip.\nSome sixth graders did not forget a permission slip.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 0,
+      "explanation": "Take the sixth graders who went on the trip. Nobody who forgot a slip went, so those sixth graders must not have forgotten one. That makes the third statement true, even though it sounds like something we were never told."
+    },
+    {
+      "id": "t1-verbal-028",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "EXPENSIVE means the opposite of:",
+      "options": [
+        "rare",
+        "costly",
+        "cheap",
+        "useful"
+      ],
+      "correct_index": 2,
+      "explanation": "Expensive means it costs a lot; cheap means it costs little. Costly is a synonym, the usual trap on opposite questions."
+    },
+    {
+      "id": "t1-verbal-029",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Insomnia is to sleep as amnesia is to:",
+      "options": [
+        "illness",
+        "memory",
+        "dream",
+        "brain"
+      ],
+      "correct_index": 1,
+      "explanation": "Insomnia is the inability to sleep; amnesia is the loss of memory. Both name a lack of something."
+    },
+    {
+      "id": "t1-verbal-030",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "BELLIGERENT means the opposite of:",
+      "options": [
+        "hostile",
+        "peaceful",
+        "beautiful",
+        "loyal"
+      ],
+      "correct_index": 1,
+      "explanation": "Belligerent means eager to fight or argue. Peaceful is its opposite; hostile means nearly the same as belligerent."
+    },
+    {
+      "id": "t1-verbal-031",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "RAPID most nearly means:",
+      "options": [
+        "careful",
+        "quick",
+        "steady",
+        "loud"
+      ],
+      "correct_index": 1,
+      "explanation": "Rapid means happening or moving fast, as in rapid breathing. Quick is the only choice about speed."
+    },
+    {
+      "id": "t1-verbal-032",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "All of Mia's pets are cats.\nSome cats are black.\nSome of Mia's pets are black.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "Mia's pets are inside the cat circle, and black cats are somewhere in that circle too. The black cats might be Mia's or might all belong to other people, so we cannot tell."
+    },
+    {
+      "id": "t1-verbal-033",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Bird is to nest as spider is to:",
+      "options": [
+        "legs",
+        "insect",
+        "silk",
+        "web"
+      ],
+      "correct_index": 3,
+      "explanation": "A bird builds a nest as its home, and a spider builds a web. Silk is what the web is made of, not the home itself."
+    },
+    {
+      "id": "t1-verbal-034",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Each painting in the gallery is either an oil painting or a watercolor.\nNone of the gallery's paintings are oil paintings.\nSome of the gallery's paintings are not watercolors.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Every painting is one of two kinds, and none is the first kind, so every painting must be a watercolor. That leaves no painting that is not a watercolor."
+    },
+    {
+      "id": "t1-verbal-035",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "UBIQUITOUS most nearly means:",
+      "options": [
+        "very old",
+        "one of a kind",
+        "found everywhere",
+        "invisible"
+      ],
+      "correct_index": 2,
+      "explanation": "Something ubiquitous seems to be everywhere at once, like phones in a school hallway. One of a kind (unique) is the opposite idea."
+    },
+    {
+      "id": "t1-verbal-036",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "eraser",
+        "marker",
+        "crayon",
+        "pencil"
+      ],
+      "correct_index": 0,
+      "explanation": "A pencil, crayon and marker are all used to make marks on paper. An eraser removes marks instead."
+    },
+    {
+      "id": "t1-verbal-037",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "CONSTRUCT most nearly means:",
+      "options": [
+        "measure",
+        "design",
+        "destroy",
+        "build"
+      ],
+      "correct_index": 3,
+      "explanation": "To construct is to build, as on a construction site. Design is a trap: you can design something without ever building it."
+    },
+    {
+      "id": "t1-verbal-038",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "JUDICIOUS most nearly means:",
+      "options": [
+        "fair",
+        "harsh",
+        "legal",
+        "wise"
+      ],
+      "correct_index": 3,
+      "explanation": "Judicious means showing good judgment, so wise fits. It looks like judge and judicial, which is why legal and fair are tempting."
+    },
+    {
+      "id": "t1-verbal-039",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "irate",
+        "enraged",
+        "livid",
+        "serene"
+      ],
+      "correct_index": 3,
+      "explanation": "Irate, livid and enraged all mean extremely angry. Serene means calm and peaceful."
+    },
+    {
+      "id": "t1-verbal-040",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "dime",
+        "quarter",
+        "button",
+        "nickel"
+      ],
+      "correct_index": 2,
+      "explanation": "A nickel, dime and quarter are all coins used as money. A button is round and flat too, but it fastens clothing."
+    },
+    {
+      "id": "t1-verbal-041",
+      "subtype": "logic",
+      "difficulty": 2,
+      "prompt": "Lake A is deeper than Lake B.\nLake C is shallower than Lake B.\nLake C is deeper than Lake A.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 1,
+      "explanation": "Deepest to shallowest: A, B, C. Lake C is the shallowest of the three, so it cannot be deeper than Lake A."
+    },
+    {
+      "id": "t1-verbal-042",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "INNATE most nearly means:",
+      "options": [
+        "inborn",
+        "ancient",
+        "inner",
+        "learned"
+      ],
+      "correct_index": 0,
+      "explanation": "An innate ability is one you are born with, so inborn matches. Learned is the opposite: picked up after birth."
+    },
+    {
+      "id": "t1-verbal-043",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Drop is to rain as flake is to:",
+      "options": [
+        "cloud",
+        "cold",
+        "winter",
+        "snow"
+      ],
+      "correct_index": 3,
+      "explanation": "A drop is a single piece of rain, and a flake is a single piece of snow. Cold and winter are related, but they are not made of flakes."
+    },
+    {
+      "id": "t1-verbal-044",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "SPARSE means the opposite of:",
+      "options": [
+        "spare",
+        "thin",
+        "dense",
+        "empty"
+      ],
+      "correct_index": 2,
+      "explanation": "Sparse means thinly scattered, like sparse grass on a dry hill. Dense means packed closely together. Spare only sounds alike."
+    },
+    {
+      "id": "t1-verbal-045",
+      "subtype": "antonym",
+      "difficulty": 1,
+      "prompt": "VISIBLE means the opposite of:",
+      "options": [
+        "clear",
+        "hidden",
+        "bright",
+        "distant"
+      ],
+      "correct_index": 1,
+      "explanation": "Visible means able to be seen; hidden means kept out of sight. Clear is a synonym trap."
+    },
+    {
+      "id": "t1-verbal-046",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "tepid",
+        "glacial",
+        "frigid",
+        "icy"
+      ],
+      "correct_index": 0,
+      "explanation": "Frigid, icy and glacial all mean extremely cold. Tepid means lukewarm, only slightly warm."
+    },
+    {
+      "id": "t1-verbal-047",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "ADEPT most nearly means:",
+      "options": [
+        "eager",
+        "adopted",
+        "skilled",
+        "careful"
+      ],
+      "correct_index": 2,
+      "explanation": "An adept player is very skilled. Adopted only looks similar, and eager describes wanting to do something, not being good at it."
+    },
+    {
+      "id": "t1-verbal-048",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "TEDIOUS most nearly means:",
+      "options": [
+        "nervous",
+        "difficult",
+        "boring",
+        "careless"
+      ],
+      "correct_index": 2,
+      "explanation": "Tedious means long, slow and dull, like copying a phone book by hand. A tedious job can be easy, so difficult does not match."
+    },
+    {
+      "id": "t1-verbal-049",
+      "subtype": "classification",
+      "difficulty": 3,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "auspicious",
+        "menacing",
+        "sinister",
+        "foreboding"
+      ],
+      "correct_index": 0,
+      "explanation": "Foreboding, menacing and sinister all suggest that something bad is coming. Auspicious means the signs point to something good."
+    },
+    {
+      "id": "t1-verbal-050",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Pacifist is to violence as vegetarian is to:",
+      "options": [
+        "vegetables",
+        "diet",
+        "meat",
+        "health"
+      ],
+      "correct_index": 2,
+      "explanation": "A pacifist refuses violence, and a vegetarian refuses meat. Vegetables are what a vegetarian does eat, so that choice flips the relationship."
+    },
+    {
+      "id": "t1-verbal-051",
+      "subtype": "synonym",
+      "difficulty": 2,
+      "prompt": "AUDACIOUS most nearly means:",
+      "options": [
+        "noisy",
+        "clever",
+        "greedy",
+        "daring"
+      ],
+      "correct_index": 3,
+      "explanation": "An audacious act is bold and daring, sometimes shockingly so. Noisy is a trap for anyone who links aud- to audio and sound."
+    },
+    {
+      "id": "t1-verbal-052",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Malleable is to shape as soluble is to:",
+      "options": [
+        "water",
+        "solve",
+        "dissolve",
+        "melt"
+      ],
+      "correct_index": 2,
+      "explanation": "Something malleable can be shaped, and something soluble can be dissolved, like sugar in tea. Melt is the near-miss: melting needs heat, while dissolving needs a liquid."
+    },
+    {
+      "id": "t1-verbal-053",
+      "subtype": "synonym",
+      "difficulty": 1,
+      "prompt": "INQUIRE most nearly means:",
+      "options": [
+        "wonder",
+        "ask",
+        "insist",
+        "answer"
+      ],
+      "correct_index": 1,
+      "explanation": "To inquire is to ask a question, as in an inquiry. Answer is the reverse, and wondering happens in your head, not out loud."
+    },
+    {
+      "id": "t1-verbal-054",
+      "subtype": "antonym",
+      "difficulty": 2,
+      "prompt": "ARDUOUS means the opposite of:",
+      "options": [
+        "tiring",
+        "ancient",
+        "eager",
+        "effortless"
+      ],
+      "correct_index": 3,
+      "explanation": "An arduous task takes great effort, like climbing a steep trail. Effortless is the reverse; tiring is the synonym trap."
+    },
+    {
+      "id": "t1-verbal-055",
+      "subtype": "analogy",
+      "difficulty": 2,
+      "prompt": "Kitchen is to cooking as library is to:",
+      "options": [
+        "librarian",
+        "books",
+        "quiet",
+        "reading"
+      ],
+      "correct_index": 3,
+      "explanation": "A kitchen is the place where you cook; a library is the place where you read. The answer must be an activity, not a thing found there."
+    },
+    {
+      "id": "t1-verbal-056",
+      "subtype": "synonym",
+      "difficulty": 3,
+      "prompt": "RETICENT most nearly means:",
+      "options": [
+        "resentful",
+        "recent",
+        "reserved",
+        "outspoken"
+      ],
+      "correct_index": 2,
+      "explanation": "A reticent person keeps their thoughts and feelings to themselves, so reserved fits. Outspoken is the opposite, and resentful and recent only sound alike."
+    },
+    {
+      "id": "t1-verbal-057",
+      "subtype": "classification",
+      "difficulty": 1,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "frog",
+        "goose",
+        "swan",
+        "duck"
+      ],
+      "correct_index": 0,
+      "explanation": "A goose, duck and swan are all birds that swim. A frog lives near water too, but it is an amphibian, not a bird."
+    },
+    {
+      "id": "t1-verbal-058",
+      "subtype": "logic",
+      "difficulty": 3,
+      "prompt": "No drummers in the band are singers.\nAll singers in the band play guitar.\nNo guitarists in the band are drummers.\nIf the first two statements are true, the third is:",
+      "options": [
+        "True",
+        "False",
+        "Uncertain"
+      ],
+      "correct_index": 2,
+      "explanation": "The singers who play guitar are not drummers. But a band member could play guitar without singing and also play drums, and nothing rules that out, so the third statement may or may not be true."
+    },
+    {
+      "id": "t1-verbal-059",
+      "subtype": "analogy",
+      "difficulty": 1,
+      "prompt": "Cotton is to soft as sandpaper is to:",
+      "options": [
+        "rough",
+        "paper",
+        "smooth",
+        "wood"
+      ],
+      "correct_index": 0,
+      "explanation": "Soft describes how cotton feels; rough describes how sandpaper feels. Smooth is what sandpaper produces, not how it feels."
+    },
+    {
+      "id": "t1-verbal-060",
+      "subtype": "classification",
+      "difficulty": 2,
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "shriek",
+        "mutter",
+        "murmur",
+        "whisper"
+      ],
+      "correct_index": 0,
+      "explanation": "Whisper, murmur and mutter all mean speaking quietly. A shriek is a loud, high scream."
+    }
+  ]
+}
