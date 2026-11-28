@@ -13,7 +13,7 @@ export default function PrivacyPage() {
         </div>
 
         <h1 className="text-4xl font-black text-white mb-2">Privacy Policy</h1>
-        <p className="text-zinc-500 text-sm mb-10">Last updated: May 14, 2025</p>
+        <p className="text-zinc-500 text-sm mb-10">Last updated: November 28, 2026</p>
 
         <div className="space-y-10 text-zinc-300 leading-relaxed">
 
@@ -31,15 +31,15 @@ export default function PrivacyPage() {
             <ul className="space-y-3 list-none">
               <li className="flex gap-3">
                 <span className="text-amber-400 shrink-0">•</span>
-                <span><strong className="text-white">Account information:</strong> When you sign in with Google, we receive your name and email address from Google. We store only your display name and a class/group code you choose.</span>
+                <span><strong className="text-white">Account information:</strong> When you sign in with Google, we receive your name, email address and profile photo from Google. We keep your email address (to sign you in), plus the display name and the optional class/group code you choose. Your Google photo is shown only if you turn it on in your profile. Otherwise everyone sees your initial.</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-amber-400 shrink-0">•</span>
-                <span><strong className="text-white">Quiz activity:</strong> We store your quiz answers, scores, time taken per question, and XP earned to power the leaderboard and achievement system.</span>
+                <span><strong className="text-white">Quiz and practice test activity:</strong> We store your quiz and practice test answers, scores, timing, and points earned to power your progress, the leaderboards and the achievement system.</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-amber-400 shrink-0">•</span>
-                <span><strong className="text-white">Profile preferences:</strong> Your chosen avatar color and display name.</span>
+                <span><strong className="text-white">Profile preferences:</strong> Your chosen avatar color and display name, whether to show your Google photo, and an optional extended-time setting for practice tests. The extended-time setting is private: only you can see it.</span>
               </li>
             </ul>
           </section>
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
             <ul className="space-y-3 list-none">
               <li className="flex gap-3">
                 <span className="text-amber-400 shrink-0">•</span>
-                <span>To display your scores, progress, and rank on the class leaderboard</span>
+                <span>To display your display name, scores, progress, and rank on your class leaderboard and the global leaderboard. Leaderboards and student profiles are visible only to signed-in PrepClutch students, never to the public.</span>
               </li>
               <li className="flex gap-3">
                 <span className="text-amber-400 shrink-0">•</span>
@@ -67,11 +67,15 @@ export default function PrivacyPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-bold text-white mb-3">4. Data Storage</h2>
+            <h2 className="text-xl font-bold text-white mb-3">4. Data Storage &amp; Retention</h2>
             <p>
               Your data is stored securely using <a href="https://supabase.com" className="text-amber-400 hover:underline" target="_blank" rel="noopener noreferrer">Supabase</a>, which is hosted on AWS infrastructure.
               Authentication is handled by Supabase Auth using Google OAuth — we never see or store your Google password.
               All data is encrypted in transit via HTTPS.
+            </p>
+            <p className="mt-3">
+              <strong className="text-white">PrepClutch is in a testing period.</strong> We will remove all accounts and all data,
+              including quiz and practice test history, by <strong className="text-white">December 31, 2026</strong>.
             </p>
           </section>
 
