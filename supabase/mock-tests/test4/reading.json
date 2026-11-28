@@ -134,13 +134,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan INTERMITTENT signal",
       "options": [
-        "irregular",
+        "on-and-off",
         "weak",
         "loud",
         "distant"
       ],
       "correct_index": 0,
-      "explanation": "Intermittent means stopping and starting again at intervals, so irregular is the match. Weak is the near miss: a weak signal may be steady, while an intermittent one keeps cutting in and out."
+      "explanation": "Intermittent means stopping and starting again at intervals, so on-and-off is the match. Weak is the near miss: a weak signal may be steady, while an intermittent one keeps cutting in and out."
     },
     {
       "id": "t4-reading-011",

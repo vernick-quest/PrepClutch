@@ -445,10 +445,10 @@
         "hidden",
         "invited",
         "assigned",
-        "limited"
+        "restricted"
       ],
       "correct_index": 3,
-      "explanation": "Washington Roebling \"could barely walk,\" so he spent years confined, or limited, to one room. He could not leave it easily."
+      "explanation": "Washington Roebling \"could barely walk,\" so he spent years confined, or restricted, to one room. He could not leave it easily."
     },
     {
       "id": "t2-reading-033",
@@ -526,7 +526,7 @@
       "difficulty": 2,
       "prompt": "Which statement best expresses the main idea of the passage about Benjamin Banneker?",
       "options": [
-        "His achievements backed his call for equal rights.",
+        "His many self-taught achievements backed his call for equal rights.",
         "He built a wooden clock that kept good time for decades.",
         "He helped survey the boundaries of the new national capital.",
         "His almanacs were popular with farmers in the 1790s."
