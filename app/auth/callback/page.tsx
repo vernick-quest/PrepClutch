@@ -48,21 +48,19 @@ function CallbackHandler() {
         return
       }
 
-      // Save Google avatar on first login
       // '*' so home_track is read once migration 065 adds it, and nothing
       // errors before it does. A failed select here would look like "no
       // profile" and send an existing student back through onboarding.
+      //
+      // The Google photo is NOT copied onto the profile here. A student's
+      // photo shows on leaderboards only if they choose "Use Google Photo" on
+      // their profile, everyone else gets the initial. (It used to be copied
+      // on every sign-in, so "Remove" undid itself at the next sign-in.)
       const { data: profile } = await supabase
         .from('profiles')
         .select('*')
         .eq('id', user.id)
         .single()
-
-      const googleAvatar =
-        user.user_metadata?.avatar_url || user.user_metadata?.picture || null
-      if (profile && googleAvatar && !profile.avatar_url) {
-        await supabase.from('profiles').update({ avatar_url: googleAvatar }).eq('id', user.id)
-      }
 
       // New students: onboarding reads the remembered link itself, so leave it.
       if (!profile) { router.push('/onboarding'); return }
