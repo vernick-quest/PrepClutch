@@ -123,13 +123,14 @@ passage into two in the quiz UI. 035-038 are independent of the others.
 | 082 | HSPT mock tests: keep going after time is up (answers held at 0:00 frozen as the test-day `score`; `final_score` with extra time; an open sitting closed only after 30 min untouched past its deadline). Run BEFORE deploying the matching app | migration | ✅ 2026-11-28 |
 | 083 | HSPT mock tests: extended time (a testing accommodation). Private `mock_settings` (only the student reads it) set from the profile toggle via `set_mock_time_factor` (1, 1.5 or 2), copied onto each sitting as `time_factor` at start, so the deadline and time-up count from THEIR clock. Also fixes `time_used_s` capping at the standard time. The app works before it (no toggle, standard time) | migration | ✅ 2026-11-28 |
 | 084 | HSPT leaderboard: `hspt_leaderboard_view` = `leaderboard_view` limited to students with HSPT points OR a finished quiz OR a handed-in practice test section (class code plays no part). Signed-in only. The app falls back to points-only before it | migration | ✅ 2026-11-28 |
+| 085 | Student data signed-in only: anon (the public key in every page) loses all access to `profiles`, `classes`, `leaderboard_view`, `math_leaderboard_view`. Signed-in access unchanged. Learning content stays readable | migration | ⏳ pending |
 
 **Apply 076 first.** 077-081 are independent of each other: each test goes
 live in /hspt/tests the moment its own migration is applied ("Coming soon"
 until then). 077-081 are generated: run `node supabase/mock-tests/build.mts`
 after the content lands, never edit them by hand.
 
-Next free number: **085**
+Next free number: **086**
 
 **Why 039-043 failed:** they matched rows with `AND options = '[...]'::JSONB`, but
 migration 019 shuffled every question's options in production. The snapshot's
