@@ -18,6 +18,8 @@ import GeoMap from '@/components/geo/GeoMap'
 import GeoRounds from '@/components/geo/GeoRounds'
 import { loadGeoHistory, loadGeoRounds, availableGeoKinds } from '@/lib/geo-history'
 import { mapCountries, maxGeoPoints } from '@/lib/geo'
+import MockSummary from '@/components/mock/MockSummary'
+import { loadMockAttempts } from '@/lib/mock-tests'
 
 export const dynamic = 'force-dynamic'
 
@@ -95,6 +97,10 @@ export default async function PublicProfilePage({ params, searchParams }: {
   const geo = viewerIsAdmin && track === 'geo'
     ? await Promise.all([loadGeoHistory(supabase, id), loadGeoRounds(supabase, id), availableGeoKinds(supabase)])
     : null
+
+  // Practice tests, admins only (RLS lets only an admin read another
+  // student's sittings). null before 076, so the card stays hidden.
+  const mockAttempts = viewerIsAdmin && track === 'hspt' ? await loadMockAttempts(supabase, id) : null
 
   const { data: attempts } = track !== 'hspt' ? { data: null } : await supabase
     .from('quiz_attempts')
@@ -228,6 +234,8 @@ export default async function PublicProfilePage({ params, searchParams }: {
         </div>
 
         )}
+
+        {mockAttempts && <MockSummary attempts={mockAttempts} own={false} />}
 
         {/* Badges */}
         <div>

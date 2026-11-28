@@ -1,0 +1,63 @@
+{
+  "test": 1,
+  "section": "quantitative",
+  "questions": [
+    {
+      "id": "t1-quantitative-001",
+      "subtype": "series",
+      "difficulty": 1,
+      "prompt": "Look at this series: 4, 9, 14, 19, ... What number should come next?",
+      "options": [
+        "23",
+        "25",
+        "24",
+        "29"
+      ],
+      "correct_index": 2,
+      "explanation": "Each number is 5 more than the one before it, so the next number is 19 + 5 = 24."
+    },
+    {
+      "id": "t1-quantitative-002",
+      "subtype": "geometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine the square (a), the rectangle (b) and the equilateral triangle (c), and find the best answer about their perimeters.",
+      "options": [
+        "The perimeters of (a) and (b) are equal, and both are greater than the perimeter of (c)",
+        "(c) has the greatest perimeter",
+        "(b) has a greater perimeter than (a)",
+        "All three perimeters are equal"
+      ],
+      "correct_index": 0,
+      "explanation": "Square: 4 × 4 = 16 cm. Rectangle: 6 + 2 + 6 + 2 = 16 cm. Equilateral triangle: 3 × 5 = 15 cm. So (a) and (b) are equal and both beat (c).",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 200\" width=\"500\" height=\"200\" font-family=\"sans-serif\" font-size=\"17\" fill=\"#e4e4e7\"><rect x=\"20\" y=\"50\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2\"/><text x=\"52\" y=\"40\">4 cm</text><text x=\"58\" y=\"185\">(a)</text><rect x=\"160\" y=\"90\" width=\"150\" height=\"50\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2\"/><text x=\"215\" y=\"80\">6 cm</text><text x=\"316\" y=\"121\">2 cm</text><text x=\"222\" y=\"185\">(b)</text><polygon points=\"370,150 490,150 430,46\" fill=\"none\" stroke=\"#e4e4e7\" stroke-width=\"2\"/><text x=\"410\" y=\"170\">5 cm</text><text x=\"420\" y=\"195\">(c)</text></svg>"
+    },
+    {
+      "id": "t1-quantitative-003",
+      "subtype": "nongeometric_comparison",
+      "difficulty": 2,
+      "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 25% of 80\n(b) 1/5 of 100\n(c) 0.3 × 60",
+      "options": [
+        "(a) is less than (c)",
+        "(c) is greater than (b)",
+        "(a), (b) and (c) are equal",
+        "(a) and (b) are equal and both are greater than (c)"
+      ],
+      "correct_index": 3,
+      "explanation": "25% of 80 is 20 and 1/5 of 100 is 20, while 0.3 × 60 is 18. So (a) and (b) are equal and both are bigger than (c)."
+    },
+    {
+      "id": "t1-quantitative-004",
+      "subtype": "manipulation",
+      "difficulty": 3,
+      "prompt": "What number is 6 more than 1/3 of 27?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "21"
+      ],
+      "correct_index": 1,
+      "explanation": "One third of 27 is 9, and 6 more than 9 is 15."
+    }
+  ]
+}

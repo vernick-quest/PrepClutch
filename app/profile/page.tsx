@@ -18,6 +18,8 @@ import { allCards, MAX_FACT_POINTS } from '@/lib/math-facts'
 import { loadFactHistory, loadRounds } from '@/lib/math-history'
 import { geoCards, maxGeoPoints } from '@/lib/geo'
 import { loadGeoHistory, loadGeoRounds, availableGeoKinds } from '@/lib/geo-history'
+import MockSummary from '@/components/mock/MockSummary'
+import { loadMockAttempts } from '@/lib/mock-tests'
 
 export const dynamic = 'force-dynamic'
 
@@ -179,6 +181,10 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
   const { data: masteryRaw } = track !== 'hspt' ? { data: null } : await supabase
     .rpc('get_section_mastery', { p_user_id: user.id })
 
+  // Practice tests (076): null until that migration is applied, so the card
+  // stays hidden rather than pointing at a page that is not ready.
+  const mockAttempts = track === 'hspt' ? await loadMockAttempts(supabase, user.id) : null
+
   type MasteryRow = { section: string; score: number; max_score: number; correct: number; seen: number; total: number }
   const mastery = new Map<string, MasteryRow>(
     (masteryRaw ?? []).map((r: MasteryRow) => [r.section, r])
@@ -291,6 +297,8 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
             })}
           </div>
         </div>
+
+        {mockAttempts && <MockSummary attempts={mockAttempts} own />}
 
         {/* Badge Bestiary */}
         <div className="bg-white/3 border border-white/10 rounded-2xl p-5 flex items-center justify-between">

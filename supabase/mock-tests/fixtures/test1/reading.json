@@ -1,0 +1,74 @@
+{
+  "test": 1,
+  "section": "reading",
+  "questions": [
+    {
+      "id": "t1-reading-001",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What is this passage mainly about?",
+      "options": [
+        "The history of lighthouses in Maine",
+        "How one keeper's family grew food on a rocky island",
+        "Why supply boats were often late",
+        "How to grow tomatoes in salty soil"
+      ],
+      "correct_index": 1,
+      "explanation": "Every paragraph is about the family's island garden: the problem, their solution and what it led to. The other choices are details or ideas the passage never develops."
+    },
+    {
+      "id": "t1-reading-002",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, where did the family put the soil boxes?",
+      "options": [
+        "On the roof of the lighthouse",
+        "Along the edge of the water",
+        "On the deck of a supply boat",
+        "Against the lighthouse walls, out of the strongest wind"
+      ],
+      "correct_index": 3,
+      "explanation": "The second paragraph says the boxes were set against the lighthouse walls, where the wind was weakest."
+    },
+    {
+      "id": "t1-reading-003",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "What can you infer about the keepers at other lighthouses?",
+      "options": [
+        "They had the same trouble growing food",
+        "They did not like visitors",
+        "They sold seeds to the family",
+        "They lived on the mainland"
+      ],
+      "correct_index": 0,
+      "explanation": "They started building gardens after hearing the story, which suggests they also struggled to grow food at their lonely lighthouses."
+    },
+    {
+      "id": "t1-reading-004",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "a STUBBORN stain",
+      "options": [
+        "fresh",
+        "faint",
+        "hard to remove",
+        "colorful"
+      ],
+      "correct_index": 2,
+      "explanation": "Something stubborn refuses to change or give way, so a stubborn stain is one that is hard to remove."
+    }
+  ],
+  "passages": [
+    {
+      "id": "t1-p1",
+      "title": "The Lighthouse Garden",
+      "text": "On a rocky island off the coast of Maine, the keepers of an old lighthouse faced a problem: almost nothing would grow in the thin, salty soil. Fresh vegetables had to arrive by boat, and storms could delay deliveries for weeks.\n\nOne keeper's family found a clever solution. Each spring, they asked the supply boats to bring sacks of rich soil from the mainland. They piled the soil into wooden boxes set against the lighthouse walls, where the wind was weakest. Over several summers, the boxes produced beans, lettuce and even a few stubborn tomatoes.\n\nThe garden did more than feed the family. Visitors who rowed out to the island often left with a handful of seeds and a story to tell, and before long keepers at other lonely lighthouses along the coast were building gardens of their own.",
+      "question_ids": [
+        "t1-reading-001",
+        "t1-reading-002",
+        "t1-reading-003"
+      ]
+    }
+  ]
+}
