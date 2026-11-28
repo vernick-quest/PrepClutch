@@ -1,0 +1,958 @@
+{
+  "test": 1,
+  "section": "reading",
+  "questions": [
+    {
+      "id": "t1-reading-001",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na HASTY decision",
+      "options": [
+        "careful",
+        "hurried",
+        "final",
+        "difficult"
+      ],
+      "correct_index": 1,
+      "explanation": "Hasty means done too quickly, often without enough thought, so hurried is the match. Careful is the opposite trap."
+    },
+    {
+      "id": "t1-reading-002",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na RIGID metal bar",
+      "options": [
+        "bendable",
+        "stiff",
+        "shiny",
+        "heavy"
+      ],
+      "correct_index": 1,
+      "explanation": "Rigid means stiff and unable to bend. Bendable is the opposite; shiny and heavy describe a metal bar but do not mean rigid."
+    },
+    {
+      "id": "t1-reading-003",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nNIMBLE fingers",
+      "options": [
+        "clumsy",
+        "cold",
+        "tiny",
+        "agile"
+      ],
+      "correct_index": 3,
+      "explanation": "Nimble means quick and light in movement, which is what agile means. Clumsy is the opposite."
+    },
+    {
+      "id": "t1-reading-004",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nDURABLE hiking boots",
+      "options": [
+        "sturdy",
+        "flimsy",
+        "stylish",
+        "expensive"
+      ],
+      "correct_index": 0,
+      "explanation": "Durable things last a long time without wearing out, so sturdy is closest. Flimsy is the opposite."
+    },
+    {
+      "id": "t1-reading-005",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na PUNCTUAL guest",
+      "options": [
+        "tardy",
+        "prompt",
+        "polite",
+        "noisy"
+      ],
+      "correct_index": 1,
+      "explanation": "A punctual person arrives on time, which is what prompt means here. Tardy means late, the opposite."
+    },
+    {
+      "id": "t1-reading-006",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na DRAB gray coat",
+      "options": [
+        "colorful",
+        "warm",
+        "dull",
+        "worn"
+      ],
+      "correct_index": 2,
+      "explanation": "Drab means dull and lacking color or brightness. Colorful is the opposite. A drab coat may also be worn out, but worn is not what drab means."
+    },
+    {
+      "id": "t1-reading-007",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na REMOTE island",
+      "options": [
+        "nearby",
+        "tropical",
+        "distant",
+        "crowded"
+      ],
+      "correct_index": 2,
+      "explanation": "Remote means far away from other places, so distant is the match. Tropical fits an island but is not what remote means."
+    },
+    {
+      "id": "t1-reading-008",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na TEDIOUS chore",
+      "options": [
+        "difficult",
+        "messy",
+        "boring",
+        "urgent"
+      ],
+      "correct_index": 2,
+      "explanation": "Tedious means long, dull, and tiresome. Difficult is the near miss: a tedious chore can be very easy, just dull, so boring is the match."
+    },
+    {
+      "id": "t1-reading-009",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na JOVIAL host",
+      "options": [
+        "generous",
+        "talkative",
+        "formal",
+        "cheerful"
+      ],
+      "correct_index": 3,
+      "explanation": "Jovial means full of good humor and fun, so cheerful is the match. A host can be generous or talkative without being jovial; those words fit the noun, not the meaning."
+    },
+    {
+      "id": "t1-reading-010",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FUTILE attempt",
+      "options": [
+        "desperate",
+        "useless",
+        "careless",
+        "final"
+      ],
+      "correct_index": 1,
+      "explanation": "A futile attempt has no chance of succeeding, so it is useless. Desperate is the near miss: people make desperate attempts when things look hopeless, but desperate describes the person's feeling, not the attempt's result."
+    },
+    {
+      "id": "t1-reading-011",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nOMINOUS clouds",
+      "options": [
+        "enormous",
+        "dark",
+        "threatening",
+        "drifting"
+      ],
+      "correct_index": 2,
+      "explanation": "Ominous means seeming to warn that something bad is coming, so threatening is the match. Dark is the trap: ominous clouds are often dark, but dark describes color, not a warning."
+    },
+    {
+      "id": "t1-reading-012",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na GRUELING workout",
+      "options": [
+        "lengthy",
+        "strict",
+        "exhausting",
+        "outdoor"
+      ],
+      "correct_index": 2,
+      "explanation": "Grueling means extremely tiring and demanding, so exhausting is the match. Lengthy is the near miss: a grueling workout can be short if it is hard enough."
+    },
+    {
+      "id": "t1-reading-013",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto HOARD food",
+      "options": [
+        "steal",
+        "stockpile",
+        "devour",
+        "waste"
+      ],
+      "correct_index": 1,
+      "explanation": "To hoard is to collect and store away a large supply, often secretly, so stockpile is the match. Steal is the trap: hoarding is about keeping, not taking."
+    },
+    {
+      "id": "t1-reading-014",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan IMPARTIAL judge",
+      "options": [
+        "strict",
+        "experienced",
+        "calm",
+        "fair"
+      ],
+      "correct_index": 3,
+      "explanation": "Impartial means not favoring one side over another, which is what fair means. A judge can be strict or experienced and still play favorites."
+    },
+    {
+      "id": "t1-reading-015",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan INQUISITIVE child",
+      "options": [
+        "intelligent",
+        "talkative",
+        "curious",
+        "restless"
+      ],
+      "correct_index": 2,
+      "explanation": "An inquisitive person is eager to ask questions and learn, so curious is the match. Intelligent is the near miss: being eager to know is not the same as being smart."
+    },
+    {
+      "id": "t1-reading-016",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto CAJOLE a friend",
+      "options": [
+        "trick",
+        "bribe",
+        "warn",
+        "coax"
+      ],
+      "correct_index": 3,
+      "explanation": "To cajole is to persuade someone gently with flattery or sweet talk, which is what coax means. Trick and bribe are near misses: cajoling uses charm, not lies or payment."
+    },
+    {
+      "id": "t1-reading-017",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na DEARTH of rain",
+      "options": [
+        "excess",
+        "pattern",
+        "shortage",
+        "delay"
+      ],
+      "correct_index": 2,
+      "explanation": "A dearth is a lack or scarcity of something, so shortage is the match. Delay is the near miss: rain that is delayed may still come, while a dearth means there is too little of it."
+    },
+    {
+      "id": "t1-reading-018",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto PLACATE an upset customer",
+      "options": [
+        "soothe",
+        "persuade",
+        "serve",
+        "refund"
+      ],
+      "correct_index": 0,
+      "explanation": "To placate is to calm someone down by making them less angry, so soothe is closest. A store might refund a customer in order to placate them, but refund is the action, not the meaning."
+    },
+    {
+      "id": "t1-reading-019",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na BRUSQUE reply",
+      "options": [
+        "witty",
+        "curt",
+        "honest",
+        "vague"
+      ],
+      "correct_index": 1,
+      "explanation": "Brusque means short and blunt in a way that seems rude, which is what curt means. Honest is the near miss: a blunt reply may be honest, but brusque describes the abrupt manner, not the truthfulness."
+    },
+    {
+      "id": "t1-reading-020",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na CALLOUS remark",
+      "options": [
+        "unfeeling",
+        "sarcastic",
+        "clumsy",
+        "boastful"
+      ],
+      "correct_index": 0,
+      "explanation": "Callous means showing no concern for other people's feelings, so unfeeling is the match. A sarcastic remark mocks, and a clumsy one is awkward, but neither word means lacking sympathy."
+    },
+    {
+      "id": "t1-reading-021",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na RETICENT witness",
+      "options": [
+        "reserved",
+        "nervous",
+        "dishonest",
+        "forgetful"
+      ],
+      "correct_index": 0,
+      "explanation": "Reticent means unwilling to say much or to share one's thoughts, so reserved is the match. A reticent witness might be nervous, but nervous names a feeling, not a reluctance to speak."
+    },
+    {
+      "id": "t1-reading-022",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na CAPRICIOUS ruler",
+      "options": [
+        "cruel",
+        "greedy",
+        "powerful",
+        "unpredictable"
+      ],
+      "correct_index": 3,
+      "explanation": "Capricious means changing one's mind suddenly and without reason, so unpredictable is the match. Cruel, greedy, and powerful can all describe rulers, but none means changeable."
+    },
+    {
+      "id": "t1-reading-023",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which statement best expresses the main idea of the passage about tardigrades?",
+      "options": [
+        "Tardigrades survive extremes by drying out and shutting down.",
+        "Tardigrades were first seen through a microscope in 1773.",
+        "Tardigrades live almost everywhere, from ocean mud to mountaintops.",
+        "Tardigrade proteins are already used to keep medicines from spoiling."
+      ],
+      "correct_index": 0,
+      "explanation": "Most of the passage explains how tardigrades survive drying out, extreme heat and cold, and even space. The 1773 discovery and the list of homes are true details, but each covers only a small part. The medicine choice overstates the passage: researchers are only \"hoping to learn\" how to do it."
+    },
+    {
+      "id": "t1-reading-024",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, the name \"tardigrade\" means",
+      "options": [
+        "little water bears",
+        "tiny survivors",
+        "slow steppers",
+        "eight-legged walkers"
+      ],
+      "correct_index": 2,
+      "explanation": "The first paragraph says scientists call these animals tardigrades, \"which means slow steppers.\" Little water bear is a trap: that was the pastor's nickname, not the meaning of the scientific name."
+    },
+    {
+      "id": "t1-reading-025",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "In the third paragraph, the word 'state' most nearly means",
+      "options": [
+        "location",
+        "condition",
+        "nation",
+        "statement"
+      ],
+      "correct_index": 1,
+      "explanation": "The sentence \"In this state, a tardigrade can survive freezing cold\" comes right after the description of the dried-up tun, so state means the condition the animal is in. Location is the trap: it fits the sentence grammatically, but the paragraph is about what happens to the animal's body, not where it is."
+    },
+    {
+      "id": "t1-reading-026",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what does a tardigrade do right after it curls into a tun?",
+      "options": [
+        "It pulls in its legs and head.",
+        "It swells back to its normal shape.",
+        "It loses nearly all the water in its body.",
+        "It walks away within hours."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage lists the steps with time words: it \"first pulls in its legs and head. Next, it curls into a dry little ball called a tun. Then it loses nearly all the water in its body.\" Pulling in its legs comes before curling up, not after."
+    },
+    {
+      "id": "t1-reading-027",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "What is the main purpose of the last paragraph of the passage about tardigrades?",
+      "options": [
+        "to argue that tardigrades should be sent to live on other planets",
+        "to show their toughness and why scientists study them",
+        "to explain how tardigrades first arrived on Earth",
+        "to describe how medicines are kept cold today"
+      ],
+      "correct_index": 1,
+      "explanation": "The paragraph does two things: it describes tardigrades surviving \"the vacuum of outer space,\" and it says researchers study their proteins \"hoping to learn how to preserve medicines.\" Medicines are mentioned, but the paragraph is about tardigrades, not about how medicines are stored."
+    },
+    {
+      "id": "t1-reading-028",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Based on the passage, a tardigrade living in the moss on a rooftop would most likely curl into a tun when",
+      "options": [
+        "the temperature drops below freezing",
+        "the moss is soaked by a heavy storm",
+        "strong sunlight shines on the roof",
+        "the moss dries out after weeks without rain"
+      ],
+      "correct_index": 3,
+      "explanation": "Tardigrades \"need a thin film of water\" to move and eat, and they form a tun when \"that water dries up.\" Freezing is the trap: the passage says a tun can survive freezing cold, but drying out is what causes a tardigrade to form one."
+    },
+    {
+      "id": "t1-reading-029",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Which statement would the author of the passage about tardigrades most likely agree with?",
+      "options": [
+        "Tardigrades can survive any condition, on Earth or in space.",
+        "A dried-out tardigrade will always recover when water returns.",
+        "A tardigrade in a tun is alive but nearly shut down.",
+        "Tardigrades are the toughest animals that will ever be discovered."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says that \"Instead of dying\" a tardigrade forms a tun, that its metabolism slows \"almost to a stop,\" and that it can later \"walk away.\" So it is alive but nearly shut down. The other choices overstate: only \"Many survived\" space, and the passage says a tardigrade \"can\" recover, not that it always will."
+    },
+    {
+      "id": "t1-reading-030",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about the Pony Express?",
+      "options": [
+        "Pony Express riders did exhausting and lonely work.",
+        "Stagecoaches were the most reliable way to send mail in 1860.",
+        "The Pony Express was fast, but it did not last long.",
+        "Most Pony Express riders were teenagers from Missouri."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage describes how the Pony Express sped up the mail and then explains that it \"lasted only about eighteen months.\" The riders' hard work is a true detail from one paragraph, but it is too narrow to be the main idea."
+    },
+    {
+      "id": "t1-reading-031",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, how often did a Pony Express rider switch to a fresh horse?",
+      "options": [
+        "about every 75 miles",
+        "once each day",
+        "only at the start and the end",
+        "about every ten to fifteen miles"
+      ],
+      "correct_index": 3,
+      "explanation": "A rider galloped from one station to the next, \"a distance of roughly ten to fifteen miles, where a fresh horse stood waiting.\" The 75-mile figure is a trap: that is when the rider himself was replaced."
+    },
+    {
+      "id": "t1-reading-032",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the first paragraph, the word 'relay' most nearly means",
+      "options": [
+        "a race run on a track",
+        "a handoff of mail from rider to rider",
+        "a group of riders traveling side by side",
+        "a message sent by telegraph"
+      ],
+      "correct_index": 1,
+      "explanation": "The second paragraph shows how the relay worked: each rider went about 75 miles and \"handed the mail to a new rider.\" A race on a track is the trap: it is the most common meaning of relay, but no one here is racing on a track."
+    },
+    {
+      "id": "t1-reading-033",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred that the Pony Express needed more than 150 stations mainly because",
+      "options": [
+        "fresh horses had to be waiting every ten to fifteen miles",
+        "riders needed a place to sleep every night",
+        "the mail had to be sorted at each stop",
+        "the company sold supplies to travelers"
+      ],
+      "correct_index": 0,
+      "explanation": "The route was nearly 2,000 miles long, and a rider rode only \"ten to fifteen miles, where a fresh horse stood waiting.\" Putting those facts together explains why so many stations were needed. The passage never mentions sleeping, sorting, or selling supplies at the stations."
+    },
+    {
+      "id": "t1-reading-034",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what led the Pony Express to stop carrying mail?",
+      "options": [
+        "Too many riders quit because of the dangerous weather.",
+        "A telegraph line was completed across the country.",
+        "The government ordered the company to close.",
+        "Stagecoaches became faster than horses."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says that in October 1861 \"workers completed a telegraph line that stretched across the country,\" and two days later the Pony Express announced it would stop carrying mail."
+    },
+    {
+      "id": "t1-reading-035",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Based on the passage, a letter carried by the Pony Express from St. Joseph to Sacramento was most likely handled by",
+      "options": [
+        "a single rider on a single horse",
+        "one rider who changed horses many times",
+        "riders for part of the trip and stagecoach drivers for the rest",
+        "many different riders and many different horses along the way"
+      ],
+      "correct_index": 3,
+      "explanation": "The trip was nearly 2,000 miles, and each rider went only \"about 75 miles\" before handing the mail to a new rider, while horses changed every ten to fifteen miles. So many riders and many horses were needed. One rider who changed horses is a trap: the horses changed, but so did the riders."
+    },
+    {
+      "id": "t1-reading-036",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The main purpose of the last paragraph of the passage about the Pony Express is to",
+      "options": [
+        "argue that the telegraph was a better invention",
+        "explain why it ended and how it is remembered",
+        "show that the company's owners were poor businessmen",
+        "describe the dangers that riders faced at night"
+      ],
+      "correct_index": 1,
+      "explanation": "The paragraph explains that the telegraph made the Pony Express unnecessary and ends by calling its riders \"an enduring symbol of the American West.\" It mentions that the company lost money, but its point is not to judge the owners or the telegraph."
+    },
+    {
+      "id": "t1-reading-037",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which phrase best describes what the passage about Mary Anning is mainly about?",
+      "options": [
+        "the strange sea reptiles that were buried in the cliffs of Lyme Regis",
+        "a poor family's long struggle to pay off its debts",
+        "the rules of the Geological Society of London",
+        "a pioneering fossil hunter and her lasting discoveries"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage follows Mary from childhood through her major finds to the recognition she receives \"Today.\" The sea reptiles and the family's debts are true details, but each is only part of her story."
+    },
+    {
+      "id": "t1-reading-038",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, who first found the skull of the ichthyosaur?",
+      "options": [
+        "Mary's father",
+        "Mary herself",
+        "a famous London scientist",
+        "Mary's brother, Joseph"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says, \"Around 1811, Joseph found the skull of a strange animal in the cliffs.\" Mary then uncovered the rest of the skeleton."
+    },
+    {
+      "id": "t1-reading-039",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which of these events in Mary Anning's life happened first?",
+      "options": [
+        "She uncovered the skeleton of an ichthyosaur.",
+        "She discovered a nearly complete plesiosaur.",
+        "Her father died, leaving the family in debt.",
+        "A scientist suspected one of her finds was a fake."
+      ],
+      "correct_index": 2,
+      "explanation": "Her father died in 1810. The ichthyosaur was found around 1811, and the plesiosaur came \"years later.\" Watch the dates and time words such as later and following to put events in order."
+    },
+    {
+      "id": "t1-reading-040",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the last paragraph, the word 'recognized' most nearly means",
+      "options": [
+        "identified by her face",
+        "honored for her achievements",
+        "remembered only by name",
+        "discovered for the first time"
+      ],
+      "correct_index": 1,
+      "explanation": "She \"is recognized as one of the most important early fossil hunters,\" meaning she is honored for what she did. Identified by her face is the trap: it is the everyday meaning, as in recognizing a friend, but it does not fit being recognized as important."
+    },
+    {
+      "id": "t1-reading-041",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Based on the passage, which statement about Mary Anning's fossils is most likely true?",
+      "options": [
+        "Scientists valued them but often left out her name.",
+        "Most of them were found by her brother, Joseph.",
+        "She sold them only to tourists on the beach.",
+        "She stopped collecting them after a landslide."
+      ],
+      "correct_index": 0,
+      "explanation": "The passage says \"Scientists bought her fossils and wrote about them, often without mentioning her name.\" Buying and writing about the fossils shows they were valued. Selling to tourists was her father's business, and Joseph found only the first skull."
+    },
+    {
+      "id": "t1-reading-042",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author most likely includes the final sentence of the passage about Mary Anning in order to",
+      "options": [
+        "explain how ichthyosaurs and plesiosaurs became extinct",
+        "point out that other scientists took credit for her fossils",
+        "describe the dangers she faced on the cliffs",
+        "show that her work is now valued for its importance to science"
+      ],
+      "correct_index": 3,
+      "explanation": "The final sentence moves to the present: \"Today, however, she is recognized as one of the most important early fossil hunters.\" The credit choice describes the sentence before it, and the passage never explains how the reptiles died out."
+    },
+    {
+      "id": "t1-reading-043",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The passage suggests that Mary Anning received little credit during her lifetime mainly because",
+      "options": [
+        "the scientific world of her time did not treat women as equals",
+        "she sold her fossils, so they no longer belonged to her",
+        "she made most of her discoveries with her brother",
+        "she did not understand what her fossils were"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage connects the two facts: she \"was not allowed to join the Geological Society of London, because it did not accept women,\" and scientists wrote about her finds without naming her. Selling a fossil does not change who discovered it."
+    },
+    {
+      "id": "t1-reading-044",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best expresses the main idea of the story about Nora and Theo?",
+      "options": [
+        "Nora finds that time with Theo matters more than a perfect flight.",
+        "Nora's homemade kite breaks in the wind but is repaired with tape.",
+        "Theo proves that he is better at fixing things than Nora is.",
+        "The green kite flies higher than Nora's red kite."
+      ],
+      "correct_index": 0,
+      "explanation": "The broken and taped kite is what happens in the story, which makes that choice tempting, but the story's point comes at the end: Nora \"did not mind that the green kite had flown higher\" because she had been watching her brother's face."
+    },
+    {
+      "id": "t1-reading-045",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the story, what did Nora use to make her kite's tail?",
+      "options": [
+        "strips of red tissue paper",
+        "pieces of tape from her dad's car",
+        "her grandmother's old ribbons",
+        "string from the library"
+      ],
+      "correct_index": 2,
+      "explanation": "The first paragraph says the kite had \"a tail made from her grandmother's old ribbons.\" Tissue paper was used for the body of the kite, not the tail."
+    },
+    {
+      "id": "t1-reading-046",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the story, the word 'trailing' most nearly means",
+      "options": [
+        "losing a race",
+        "leaving tracks",
+        "dragging on the ground",
+        "following behind"
+      ],
+      "correct_index": 3,
+      "explanation": "Theo came up the hill \"trailing behind and asking questions,\" so he was following his sister. Losing a race is the trap: a team that is trailing is behind in a game, but no one is competing here."
+    },
+    {
+      "id": "t1-reading-047",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "When Nora answers Theo \"more sharply than she meant to,\" the reader can tell that she",
+      "options": [
+        "is certain her kite will fly the highest",
+        "wants him to go home right away",
+        "is angry with her grandmother",
+        "is tense and impatient"
+      ],
+      "correct_index": 3,
+      "explanation": "Theo has just asked a string of questions, including \"What if it falls?\" Nora's sharp reply, which she did not intend, shows she is tense about her new kite and impatient with the questions. Her words sound confident, but the sharp tone shows nerves."
+    },
+    {
+      "id": "t1-reading-048",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What happened right after the kite climbed above the trees?",
+      "options": [
+        "Theo held the string with both hands.",
+        "Nora wrapped the broken stick with tape.",
+        "A gust twisted it, and it fell.",
+        "Theo ran to the car to get tape."
+      ],
+      "correct_index": 2,
+      "explanation": "The story says that for one moment the kite climbed above the trees. \"Then a gust twisted it sideways.\" The word then signals the next event. The taping and Theo holding the string happen later."
+    },
+    {
+      "id": "t1-reading-049",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The detail that Nora \"almost told him that tape would never work\" shows that she",
+      "options": [
+        "knew much more about kites than Theo did",
+        "was certain the kite could never fly again",
+        "wanted to buy a new kite instead",
+        "held back a discouraging reply"
+      ],
+      "correct_index": 3,
+      "explanation": "Nora almost said something discouraging, but \"Instead, she looked at his hopeful face and sighed\" and agreed. The word almost shows she held back. She doubted the tape, but she was not certain, and she changed her mind."
+    },
+    {
+      "id": "t1-reading-050",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which word best describes how Nora feels at the end of the story?",
+      "options": [
+        "disappointed",
+        "jealous",
+        "content",
+        "embarrassed"
+      ],
+      "correct_index": 2,
+      "explanation": "Walking home, Nora \"did not mind that the green kite had flown higher.\" Disappointed is the trap: the kite did fly lower than before, but the story says she is at peace with that."
+    },
+    {
+      "id": "t1-reading-051",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Based on the passage, why do workers most likely remove garden hoses before the material reaches the machines?",
+      "options": [
+        "Hoses are too valuable to recycle with everything else.",
+        "Long, bendable items could tangle in the spinning parts.",
+        "Hoses would be pulled out by the magnets.",
+        "Hoses cannot be pressed into bales."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage explains that plastic bags \"wrap around the spinning parts of the machines and jam them.\" A long garden hose could wrap around those same parts. The passage never says hoses are valuable or magnetic."
+    },
+    {
+      "id": "t1-reading-052",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why are plastic bags a big problem at recycling plants?",
+      "options": [
+        "They jam the spinning parts of machines.",
+        "They are too heavy for the conveyor belt to carry.",
+        "They stick to the powerful magnets.",
+        "They cannot be seen by the light sensors."
+      ],
+      "correct_index": 0,
+      "explanation": "The passage says plastic bags are a problem \"because they wrap around the spinning parts of the machines and jam them.\" The signal word because points straight to the reason."
+    },
+    {
+      "id": "t1-reading-053",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, what happens right after the material passes over the rotating screens and the glass falls through?",
+      "options": [
+        "Workers remove hoses and old clothing.",
+        "The materials are pressed into bales.",
+        "Magnets lift out the steel cans.",
+        "A sensor shines a light on each piece of plastic."
+      ],
+      "correct_index": 2,
+      "explanation": "The third paragraph gives the order: the screens separate flat and round items, glass falls through, and \"Powerful magnets then lift out steel cans.\" Removing hoses happens before the screens; bales are made last."
+    },
+    {
+      "id": "t1-reading-054",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the third paragraph, the word 'trick' most nearly means",
+      "options": [
+        "joke played on someone",
+        "magic act",
+        "dishonest plan",
+        "clever method"
+      ],
+      "correct_index": 3,
+      "explanation": "The plant \"uses a different trick\" to remove aluminum: spinning magnets that push the cans off the belt. That is a clever method, not a joke or a deception."
+    },
+    {
+      "id": "t1-reading-055",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which conclusion is best supported by the passage about the recycling plant?",
+      "options": [
+        "Plastic bags are the biggest problem that recycling plants face.",
+        "Recycling plants depend on both human workers and machines.",
+        "Aluminum cans are harder to recycle than steel cans.",
+        "Most of the sorting at a plant is done by hand."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says \"The first step is done by hand,\" and then describes screens, magnets, and light sensors. The other choices stretch single details: bags are \"an especially big problem,\" not the biggest, and aluminum just needs a different method, not a harder one."
+    },
+    {
+      "id": "t1-reading-056",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author's main purpose in the final sentence of the passage about recycling is to",
+      "options": [
+        "encourage readers to follow their town's recycling rules",
+        "show how much material a plant can sort each hour",
+        "warn readers that recycling plants are dangerous places",
+        "explain how factories make new products from bales"
+      ],
+      "correct_index": 0,
+      "explanation": "The sentence mentions how many tons a plant sorts, but its point comes after the word but: a plant \"works best when people recycle only the items their town accepts.\" The author is turning to what readers can do."
+    },
+    {
+      "id": "t1-reading-057",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, the Japanese word \"kami\" means",
+      "options": [
+        "to fold",
+        "paper",
+        "art",
+        "square"
+      ],
+      "correct_index": 1,
+      "explanation": "The first sentence explains the name: ori means \"to fold,\" and kami means \"paper.\" To fold is the trap, since it belongs to the other half of the word."
+    },
+    {
+      "id": "t1-reading-058",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred that origami became a pastime anyone could enjoy mainly because",
+      "options": [
+        "paper became cheap enough for ordinary people",
+        "Yoshizawa wrote down the folds with symbols",
+        "engineers began using folding patterns",
+        "the rule against cutting was dropped"
+      ],
+      "correct_index": 0,
+      "explanation": "At first paper was \"so expensive\" that folding was saved for special occasions. \"As paper became cheaper, origami grew into a pastime that anyone could enjoy.\" Yoshizawa's symbols came centuries later, in the twentieth century."
+    },
+    {
+      "id": "t1-reading-059",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about origami?",
+      "options": [
+        "Origami grew from a costly craft into a worldwide art and tool.",
+        "Yoshizawa's symbols allowed people everywhere to share origami.",
+        "Engineers use origami patterns to fold solar panels for space.",
+        "Origami takes its name from two Japanese words."
+      ],
+      "correct_index": 0,
+      "explanation": "Each wrong choice is true, but each comes from just one paragraph. Only the keyed answer covers the whole passage: expensive paper saved for gifts, a pastime for everyone, a written system, and modern engineering."
+    },
+    {
+      "id": "t1-reading-060",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, why was Yoshizawa's system of symbols important?",
+      "options": [
+        "It showed the folds more clearly than any book before it.",
+        "It could be understood in any language.",
+        "It allowed folders to use scissors and glue.",
+        "It was the first time origami was taught in schools."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says, \"Because his symbols could be understood by anyone, people around the world could follow the same instructions, no matter what language they spoke.\" The passage never compares his symbols with earlier books, so that choice goes beyond the text."
+    },
+    {
+      "id": "t1-reading-061",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred from the passage that before Yoshizawa's system, learning origami was hardest for people who",
+      "options": [
+        "had no one nearby to show them the folds",
+        "could not afford expensive paper",
+        "lived outside of China",
+        "wanted to fold animals"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage says \"most people learned origami by watching someone else fold.\" Someone with no teacher to watch would have had no clear way to learn, which is the problem Yoshizawa's written symbols solved."
+    },
+    {
+      "id": "t1-reading-062",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author most likely ends the passage with the sentence beginning \"Not bad for a hobby\" in order to",
+      "options": [
+        "stress how much has grown from a simple beginning",
+        "suggest that origami is only a hobby, not a science",
+        "remind readers that origami needs no cutting or glue",
+        "encourage readers to take up origami themselves"
+      ],
+      "correct_index": 0,
+      "explanation": "After describing satellites and medical devices, the author notes that it all \"begins with an ordinary square of paper.\" The word hobby is said with admiration, not to dismiss origami. Nothing in the sentence asks readers to start folding."
+    }
+  ],
+  "passages": [
+    {
+      "id": "t1-p1",
+      "title": "The Water Bears",
+      "text": "In 1773, a German pastor studying a drop of water under his microscope spotted a tiny creature lumbering along on eight stubby legs. He named it a \"little water bear.\" Today scientists call these animals tardigrades, which means \"slow steppers,\" and they have become famous for being remarkably hard to kill.\n\nMost tardigrades are less than a millimeter long, so you would need a microscope to see one. They live almost everywhere: in ocean mud, in hot springs, on mountaintops, and in the damp moss that grows on rooftops and old walls. Wherever they live, they need a thin film of water around their bodies in order to move, eat, and breathe.\n\nWhat happens when that water dries up is what makes tardigrades extraordinary. Instead of dying, a tardigrade first pulls in its legs and head. Next, it curls into a dry little ball called a tun. Then it loses nearly all the water in its body. Its metabolism, the chemical activity that keeps it alive, slows almost to a stop. In this state, a tardigrade can survive freezing cold, scorching heat, and years without a drop of water. When water returns, it can swell back to its normal shape and walk away within hours.\n\nIn 2007, scientists even sent dried tardigrades into orbit and exposed them to the vacuum of outer space. Many survived the trip. Researchers now study the special proteins that protect tardigrades as they dry out, hoping to learn how to preserve medicines that normally must be kept cold.",
+      "question_ids": [
+        "t1-reading-023",
+        "t1-reading-024",
+        "t1-reading-025",
+        "t1-reading-026",
+        "t1-reading-027",
+        "t1-reading-028",
+        "t1-reading-029"
+      ]
+    },
+    {
+      "id": "t1-p2",
+      "title": "Riders of the Pony Express",
+      "text": "In the spring of 1860, mail sent from the East Coast to California could take three weeks or more to arrive by stagecoach or by ship. A group of businessmen believed they could do much better. Their plan was the Pony Express, a relay of riders on fast horses that would carry letters nearly 2,000 miles from St. Joseph, Missouri, to Sacramento, California, in about ten days.\n\nTo make the plan work, the company built a chain of more than 150 stations across the plains, deserts, and mountains of the West. A rider galloped from one station to the next, a distance of roughly ten to fifteen miles, where a fresh horse stood waiting. In about two minutes he switched horses, taking the mail with him in a leather cover that fit over the saddle, and raced on. After riding about 75 miles, he handed the mail to a new rider.\n\nRiders had to be light, so the company preferred small, wiry young men, many of them teenagers. The work was exhausting and lonely. Riders crossed rivers, deserts, and snowy mountain passes in every kind of weather, often at night.\n\nYet the Pony Express lasted only about eighteen months. In October 1861, workers completed a telegraph line that stretched across the country. Now a message could cross the continent in minutes instead of days. Two days later, the Pony Express announced that it would stop carrying mail. Although the company lost money, its daring riders became an enduring symbol of the American West.",
+      "question_ids": [
+        "t1-reading-030",
+        "t1-reading-031",
+        "t1-reading-032",
+        "t1-reading-033",
+        "t1-reading-034",
+        "t1-reading-035",
+        "t1-reading-036"
+      ]
+    },
+    {
+      "id": "t1-p3",
+      "title": "The Fossil Hunter of Lyme Regis",
+      "text": "On the coast of southern England, near the town of Lyme Regis, the cliffs are slowly crumbling into the sea. Every storm washes away rock and uncovers the remains of creatures that lived millions of years ago. In the early 1800s, a young woman named Mary Anning made these cliffs her life's work.\n\nMary was born in 1799 to a poor family. Her father, a cabinetmaker, collected fossils on the beach and sold them to tourists, and he often took Mary and her brother, Joseph, along. When he died in 1810, the family was left deep in debt, and fossil hunting became a way to put food on the table.\n\nAround 1811, Joseph found the skull of a strange animal in the cliffs. Over the following months, Mary uncovered the rest of the skeleton. It turned out to be an ichthyosaur, a sea reptile shaped something like a dolphin. Years later, Mary discovered the first nearly complete skeleton of a plesiosaur, a long-necked swimming reptile so odd-looking that one famous scientist at first suspected it was a fake.\n\nThe work was dangerous. Mary searched the cliffs in winter, when storms exposed the most fossils, and she once barely escaped a landslide.\n\nDespite her discoveries, Mary was not allowed to join the Geological Society of London, because it did not accept women. Scientists bought her fossils and wrote about them, often without mentioning her name. Today, however, she is recognized as one of the most important early fossil hunters, and her finds helped scientists understand that whole kinds of animals had once lived on Earth and then disappeared.",
+      "question_ids": [
+        "t1-reading-037",
+        "t1-reading-038",
+        "t1-reading-039",
+        "t1-reading-040",
+        "t1-reading-041",
+        "t1-reading-042",
+        "t1-reading-043"
+      ]
+    },
+    {
+      "id": "t1-p4",
+      "title": "The Red Kite",
+      "text": "Every Saturday in April, the hill behind the Harmon Street library filled with kites. Nora had watched them for years from her bedroom window, but this spring she had finally built her own: a red diamond of tissue paper and thin wooden sticks, with a tail made from her grandmother's old ribbons.\n\nShe carried it up the hill with her younger brother, Theo, trailing behind and asking questions. \"Will it fly higher than the green one? Can I hold the string? What if it falls?\"\n\n\"It won't fall,\" Nora said, more sharply than she meant to.\n\nThe wind was steady and cool. Nora ran, let out the string, and felt the kite tug upward. For one glorious moment it climbed above the trees. Then a gust twisted it sideways, and it plunged into the grass, one stick snapped clean in half.\n\nNora stared at the broken kite. Her throat felt tight. Theo knelt beside it and picked up the two pieces of stick.\n\n\"We could tape it,\" he offered. \"Dad has tape in the car.\"\n\nNora almost told him that tape would never work. Instead, she looked at his hopeful face and sighed. \"Okay. Go get it.\"\n\nThey wrapped the stick with so much tape that it looked like a cast on a broken arm. The kite was heavier now, and lopsided, and it would not climb as high as before. But it flew. Theo held the string with both hands, laughing every time it dipped and rose again.\n\nWalking home, Nora realized she did not mind that the green kite had flown higher. She had spent the afternoon watching her brother's face instead of the sky.",
+      "question_ids": [
+        "t1-reading-044",
+        "t1-reading-045",
+        "t1-reading-046",
+        "t1-reading-047",
+        "t1-reading-048",
+        "t1-reading-049",
+        "t1-reading-050"
+      ]
+    },
+    {
+      "id": "t1-p5",
+      "title": "Where Your Recycling Goes",
+      "text": "When you drop a can or a cereal box into a recycling bin, your job is done. For the workers and machines at a recycling plant, the job is just beginning. In many towns, all recyclables go into a single bin, so the plant must separate a jumble of paper, plastic, metal, and glass before any of it can be reused.\n\nThe first step is done by hand. Workers standing beside a moving conveyor belt pull out items that do not belong, such as plastic bags, garden hoses, and old clothing. Plastic bags are an especially big problem because they wrap around the spinning parts of the machines and jam them.\n\nNext, the stream of material passes over rows of rotating discs called screens. Flat, light items like cardboard and paper ride up and over the discs, while round, heavier objects like bottles and cans drop down between them. Broken glass falls through to the bottom. Powerful magnets then lift out steel cans. Aluminum cans are not magnetic, so the plant uses a different trick: a fast-spinning set of magnets creates electric currents inside each aluminum can, and those currents push the can off the belt and into its own bin.\n\nPlastics are sorted by machines that shine a special light on each item. Different kinds of plastic reflect the light differently, and when a sensor recognizes a certain type, a quick puff of air blows that item into the right container.\n\nFinally, each sorted material is pressed into large blocks called bales and sold to factories that turn it into new products. A plant can sort many tons of material every hour, but it works best when people recycle only the items their town accepts.",
+      "question_ids": [
+        "t1-reading-051",
+        "t1-reading-052",
+        "t1-reading-053",
+        "t1-reading-054",
+        "t1-reading-055",
+        "t1-reading-056"
+      ]
+    },
+    {
+      "id": "t1-p6",
+      "title": "From a Single Square",
+      "text": "Origami, the art of folding paper into shapes, takes its name from two Japanese words: ori, meaning \"to fold,\" and kami, meaning \"paper.\" The art could not exist until paper itself was invented in China nearly two thousand years ago. When papermaking later spread to Japan, paper was so expensive that folded paper was saved for special occasions, such as decorating gifts.\n\nAs paper became cheaper, origami grew into a pastime that anyone could enjoy. Traditional origami follows a simple rule: a model is made from a single square sheet, with no cutting and no glue. Within that rule, folders have created an astonishing variety of shapes, from frogs that hop when you press their backs to cranes with outstretched wings.\n\nFor centuries, most people learned origami by watching someone else fold. In the twentieth century, a Japanese artist named Akira Yoshizawa helped change that. He developed a system of dotted lines, dashed lines, and arrows that showed each fold clearly on paper. Because his symbols could be understood by anyone, people around the world could follow the same instructions, no matter what language they spoke.\n\nToday, origami is more than an art. Engineers study folding patterns to solve practical problems. A large panel that can be folded small is easier to launch into space, and some satellites have used origami-inspired designs to pack their solar panels tightly and then spread them out once in orbit. Scientists have even designed tiny medical devices that unfold inside the body.\n\nNot bad for a hobby that begins with an ordinary square of paper.",
+      "question_ids": [
+        "t1-reading-057",
+        "t1-reading-058",
+        "t1-reading-059",
+        "t1-reading-060",
+        "t1-reading-061",
+        "t1-reading-062"
+      ]
+    }
+  ]
+}

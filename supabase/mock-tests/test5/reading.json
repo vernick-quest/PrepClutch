@@ -1,0 +1,958 @@
+{
+  "test": 5,
+  "section": "reading",
+  "questions": [
+    {
+      "id": "t5-reading-001",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na BRISK walk",
+      "options": [
+        "quick",
+        "slow",
+        "long",
+        "lonely"
+      ],
+      "correct_index": 0,
+      "explanation": "Brisk means quick and full of energy. Slow is the opposite; long describes distance, not pace."
+    },
+    {
+      "id": "t5-reading-002",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na GLEEFUL shout",
+      "options": [
+        "delighted",
+        "angry",
+        "sudden",
+        "faint"
+      ],
+      "correct_index": 0,
+      "explanation": "Gleeful means full of joy, so delighted is the match. Angry is close to the opposite."
+    },
+    {
+      "id": "t5-reading-003",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na LOFTY tower",
+      "options": [
+        "narrow",
+        "ancient",
+        "crooked",
+        "tall"
+      ],
+      "correct_index": 3,
+      "explanation": "Lofty means very high, so a lofty tower is a tall one."
+    },
+    {
+      "id": "t5-reading-004",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na VAST desert",
+      "options": [
+        "huge",
+        "tiny",
+        "hot",
+        "empty"
+      ],
+      "correct_index": 0,
+      "explanation": "Vast means extremely large, so huge is the match. Hot and empty describe deserts, but neither means large."
+    },
+    {
+      "id": "t5-reading-005",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na GRIMY window",
+      "options": [
+        "cracked",
+        "open",
+        "dirty",
+        "clean"
+      ],
+      "correct_index": 2,
+      "explanation": "Grimy means covered with dirt, so dirty is the match. Clean is the opposite."
+    },
+    {
+      "id": "t5-reading-006",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na SPACIOUS kitchen",
+      "options": [
+        "cramped",
+        "roomy",
+        "modern",
+        "bright"
+      ],
+      "correct_index": 1,
+      "explanation": "Spacious means having plenty of space, so roomy is the match. Cramped is the opposite."
+    },
+    {
+      "id": "t5-reading-007",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FRAGRANT rose",
+      "options": [
+        "sweet-smelling",
+        "thorny",
+        "wilted",
+        "red"
+      ],
+      "correct_index": 0,
+      "explanation": "Fragrant means having a pleasant smell. Thorny and red describe roses, but not their smell."
+    },
+    {
+      "id": "t5-reading-008",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na BENIGN climate",
+      "options": [
+        "dry",
+        "mild",
+        "tropical",
+        "harsh"
+      ],
+      "correct_index": 1,
+      "explanation": "Benign means gentle and not harmful, so a benign climate is mild. Harsh is the opposite; tropical is the near miss, since a tropical climate can be very harsh."
+    },
+    {
+      "id": "t5-reading-009",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto THWART a plan",
+      "options": [
+        "foil",
+        "delay",
+        "reveal",
+        "improve"
+      ],
+      "correct_index": 0,
+      "explanation": "To thwart a plan is to stop it from succeeding, which is what foil means. Delay is the near miss: a delayed plan can still succeed, while a thwarted one cannot."
+    },
+    {
+      "id": "t5-reading-010",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nERRATIC driving",
+      "options": [
+        "fast",
+        "careful",
+        "illegal",
+        "unsteady"
+      ],
+      "correct_index": 3,
+      "explanation": "Erratic means irregular and unpredictable, so erratic driving swerves and changes without pattern. Fast is the near miss: a driver can be fast and perfectly steady."
+    },
+    {
+      "id": "t5-reading-011",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto EMULATE her hero",
+      "options": [
+        "admire",
+        "copy",
+        "meet",
+        "envy"
+      ],
+      "correct_index": 1,
+      "explanation": "To emulate someone is to try to match or copy them. Admire is the near miss: people usually admire the heroes they emulate, but admiring is a feeling, while emulating is an action."
+    },
+    {
+      "id": "t5-reading-012",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na TENTATIVE step",
+      "options": [
+        "first",
+        "clumsy",
+        "giant",
+        "hesitant"
+      ],
+      "correct_index": 3,
+      "explanation": "Tentative means done without confidence, as if testing. First is the near miss: a first step is often tentative, but first describes order, not manner."
+    },
+    {
+      "id": "t5-reading-013",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na LUCRATIVE business",
+      "options": [
+        "famous",
+        "risky",
+        "large",
+        "profitable"
+      ],
+      "correct_index": 3,
+      "explanation": "Lucrative means producing a lot of money, so profitable is the match. Large is the near miss: a big business can lose money, and a small one can be lucrative."
+    },
+    {
+      "id": "t5-reading-014",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto ABHOR cruelty",
+      "options": [
+        "notice",
+        "fear",
+        "excuse",
+        "hate"
+      ],
+      "correct_index": 3,
+      "explanation": "To abhor something is to hate it deeply. Fear is the near miss: people may fear what they abhor, but abhor means strong dislike, not fright."
+    },
+    {
+      "id": "t5-reading-015",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na VERSATILE tool",
+      "options": [
+        "adaptable",
+        "expensive",
+        "sturdy",
+        "simple"
+      ],
+      "correct_index": 0,
+      "explanation": "Versatile means able to be used for many different purposes, so adaptable is the match. Sturdy is the near miss: a tool can be strong yet good for only one job."
+    },
+    {
+      "id": "t5-reading-016",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto AMELIORATE living conditions",
+      "options": [
+        "investigate",
+        "describe",
+        "improve",
+        "worsen"
+      ],
+      "correct_index": 2,
+      "explanation": "To ameliorate is to make something bad better, so improve is the match. Worsen is the opposite, and investigate is the near miss: studying a problem does not fix it."
+    },
+    {
+      "id": "t5-reading-017",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan EBULLIENT coach",
+      "options": [
+        "strict",
+        "talkative",
+        "experienced",
+        "enthusiastic"
+      ],
+      "correct_index": 3,
+      "explanation": "Ebullient means bubbling over with energy and excitement, so enthusiastic is the match. Talkative is the near miss: an ebullient person may talk a lot, but the word describes high spirits."
+    },
+    {
+      "id": "t5-reading-018",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na LANGUID summer afternoon",
+      "options": [
+        "unhurried",
+        "humid",
+        "chilly",
+        "busy"
+      ],
+      "correct_index": 0,
+      "explanation": "Languid means slow, relaxed, and without energy, so unhurried is the match. Humid is the near miss: hot, sticky days often feel languid, but humid describes the air, not the pace."
+    },
+    {
+      "id": "t5-reading-019",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nOBLIVIOUS to the danger",
+      "options": [
+        "accustomed",
+        "unaware",
+        "afraid",
+        "opposed"
+      ],
+      "correct_index": 1,
+      "explanation": "Oblivious means not aware of what is happening around you, so unaware is the match. Accustomed is the near miss: being used to a danger means you know about it."
+    },
+    {
+      "id": "t5-reading-020",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na MERCURIAL temper",
+      "options": [
+        "fiery",
+        "changeable",
+        "violent",
+        "mild"
+      ],
+      "correct_index": 1,
+      "explanation": "Mercurial means changing moods quickly and unpredictably, so changeable is the match. Fiery is the near miss: a fiery temper is hot, while a mercurial one shifts suddenly."
+    },
+    {
+      "id": "t5-reading-021",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na STOIC hiker",
+      "options": [
+        "silent",
+        "uncomplaining",
+        "exhausted",
+        "experienced"
+      ],
+      "correct_index": 1,
+      "explanation": "Stoic means enduring pain or hardship without complaining, so uncomplaining is the match. Silent is the near miss: a stoic person may talk freely, just not complain."
+    },
+    {
+      "id": "t5-reading-022",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na VOLUBLE dinner guest",
+      "options": [
+        "loud",
+        "rude",
+        "talkative",
+        "welcome"
+      ],
+      "correct_index": 2,
+      "explanation": "Voluble means talking easily and at great length, so talkative is the match. Loud is the near miss: a voluble guest talks a lot, whether loudly or softly."
+    },
+    {
+      "id": "t5-reading-023",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, where does the hummingbird get its name?",
+      "options": [
+        "from the sound its wings make",
+        "from its long, lapping tongue",
+        "from its ability to hover in place",
+        "from the flowers it visits"
+      ],
+      "correct_index": 0,
+      "explanation": "The wings beat so fast that they \"make the humming sound that gives the bird its name.\""
+    },
+    {
+      "id": "t5-reading-024",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about hummingbirds?",
+      "options": [
+        "Hummingbirds are the only birds that can fly backward.",
+        "Hummingbirds have special ways to get and save energy.",
+        "Ruby-throated hummingbirds cross the Gulf of Mexico each fall.",
+        "Hummingbirds eat insects as well as sugary nectar."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage connects the bird's speed to its huge energy needs, its constant feeding, its nightly torpor, and its fat-burning migration. Flying backward is a striking detail from the first paragraph, but it is only one fact."
+    },
+    {
+      "id": "t5-reading-025",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "In the phrase \"slows to a fraction of its daytime rate,\" the word 'fraction' most nearly means",
+      "options": [
+        "number written with a numerator",
+        "broken piece",
+        "sudden stop",
+        "small part"
+      ],
+      "correct_index": 3,
+      "explanation": "During torpor the heartbeat drops far below its daytime speed, so a fraction here means a small part of the usual rate. The math meaning is the trap; the sentence is about slowing down, not about writing numbers."
+    },
+    {
+      "id": "t5-reading-026",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why do hummingbirds eat tiny insects?",
+      "options": [
+        "Nectar is hard to find in the evening.",
+        "Insects help them hover longer.",
+        "The insects supply protein.",
+        "Insects contain more sugar than nectar."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says a hummingbird \"also eats tiny insects, which supply protein.\""
+    },
+    {
+      "id": "t5-reading-027",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred that hummingbirds visit hundreds of flowers a day mainly because",
+      "options": [
+        "their fast-moving bodies use up energy very quickly",
+        "each flower holds only a few insects",
+        "they are searching for safe places to sleep",
+        "they are spreading pollen from plant to plant"
+      ],
+      "correct_index": 0,
+      "explanation": "The second paragraph begins \"All this activity takes enormous amounts of energy. To fuel it, a hummingbird visits hundreds of flowers.\" Spreading pollen may be true in real life, but the passage never mentions it, so it cannot be the answer here."
+    },
+    {
+      "id": "t5-reading-028",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which statement about torpor is best supported by the passage?",
+      "options": [
+        "It lasts through the whole winter.",
+        "It helps hummingbirds survive nights when they cannot eat.",
+        "It happens only during migration.",
+        "It raises the birds' body temperature."
+      ],
+      "correct_index": 1,
+      "explanation": "Hummingbirds enter torpor \"To survive until morning,\" and \"At dawn, they warm up again.\" The whole-winter choice confuses torpor with true hibernation, and body temperature drops rather than rises."
+    },
+    {
+      "id": "t5-reading-029",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Based on the passage, why do ruby-throated hummingbirds nearly double their weight before they migrate?",
+      "options": [
+        "Heavier birds are able to fly faster.",
+        "They need extra warmth in Central America.",
+        "They cannot feed while crossing the Gulf.",
+        "The added weight protects them from storms."
+      ],
+      "correct_index": 2,
+      "explanation": "Many make \"a single nonstop flight of about five hundred miles\" across the Gulf of Mexico, where there are no flowers. The stored fat is fuel \"to burn along the way\" because they cannot eat during the crossing."
+    },
+    {
+      "id": "t5-reading-030",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "What is the main purpose of the second paragraph of the passage about Roman roads?",
+      "options": [
+        "to describe the people who used the roads",
+        "to explain why the army needed the roads",
+        "to describe the milestones beside the roads",
+        "to explain how the roads were built to last"
+      ],
+      "correct_index": 3,
+      "explanation": "The second paragraph walks through the trench, the layers of stone, and the raised center that kept rain from weakening the road. The army's needs come in the first paragraph and the travelers in the last."
+    },
+    {
+      "id": "t5-reading-031",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why were Roman roads built higher in the middle than at the edges?",
+      "options": [
+        "so that two carts could pass each other",
+        "so soldiers could see farther ahead",
+        "so the road would be easier to repair",
+        "so rainwater would drain into the ditches"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says the road was higher in the middle \"so rainwater ran off into ditches on either side instead of collecting in puddles.\""
+    },
+    {
+      "id": "t5-reading-032",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "In the phrase \"the army had first claim on them,\" the word 'claim' most nearly means",
+      "options": [
+        "statement that something is true",
+        "piece of land staked out for mining",
+        "right to use something",
+        "complaint about poor service"
+      ],
+      "correct_index": 2,
+      "explanation": "The army had first claim on the roads, meaning it had the first right to use them, even though many others traveled them too. A statement that something is true is the common meaning, but it does not fit having a claim on a road."
+    },
+    {
+      "id": "t5-reading-033",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did the Roman army need good roads?",
+      "options": [
+        "to carry goods to merchants",
+        "to reach trouble spots quickly",
+        "to collect taxes from travelers",
+        "to hold festivals in distant towns"
+      ],
+      "correct_index": 1,
+      "explanation": "The first paragraph says a legion on \"a firm, straight road could reach a trouble spot far sooner\" than one struggling through mud and forest."
+    },
+    {
+      "id": "t5-reading-034",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred that Roman roads ran in straight lines mainly because",
+      "options": [
+        "the Romans could not build curved roads",
+        "straight routes let armies move faster",
+        "straight roads needed fewer milestones",
+        "merchants refused to use winding roads"
+      ],
+      "correct_index": 1,
+      "explanation": "The first paragraph says the roads were built so a legion on \"a firm, straight road could reach a trouble spot far sooner.\" Combined with the third paragraph's straight lines that cut \"through hills,\" the purpose is speed for the army."
+    },
+    {
+      "id": "t5-reading-035",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author's attitude toward the Roman road builders is best described as",
+      "options": [
+        "critical",
+        "uninterested",
+        "impressed",
+        "suspicious"
+      ],
+      "correct_index": 2,
+      "explanation": "The author calls their approach \"methodical,\" explains their careful layers and drainage, and ends with the word \"Remarkably\" to note that some roads are still used. Each detail shows admiration."
+    },
+    {
+      "id": "t5-reading-036",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence from the passage best supports the idea that the roads helped spread culture?",
+      "options": [
+        "Stone markers called milestones stood beside the road at regular intervals.",
+        "Ideas, news, and customs moved along with them.",
+        "These roads were not built primarily for merchants or travelers.",
+        "The finished road was higher in the middle than at the edges."
+      ],
+      "correct_index": 1,
+      "explanation": "Culture includes ideas and customs, and only one sentence says these traveled the roads. The other sentences are true but describe markers, purpose, and construction."
+    },
+    {
+      "id": "t5-reading-037",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what did Ada draw up plans for as a girl?",
+      "options": [
+        "a flying machine",
+        "a calculating machine",
+        "a book of poems",
+        "a set of punched cards"
+      ],
+      "correct_index": 0,
+      "explanation": "The first paragraph says, \"As a girl, she drew up plans for a flying machine.\" The calculating machine was Babbage's invention, which she learned about later."
+    },
+    {
+      "id": "t5-reading-038",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did Ada's mother make sure she studied mathematics and science?",
+      "options": [
+        "Ada's father asked her to.",
+        "She wanted Ada to work for Babbage.",
+        "She feared Ada would be like her father.",
+        "Ada had no talent for writing."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says her mother was \"determined that Ada would not grow up to be a moody poet like her father.\""
+    },
+    {
+      "id": "t5-reading-039",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'ambitious' most nearly means",
+      "options": [
+        "eager to become rich and famous",
+        "bold and difficult to achieve",
+        "carefully finished",
+        "kept secret"
+      ],
+      "correct_index": 1,
+      "explanation": "Here ambitious describes a plan, not a person: a steam-powered machine that could follow instructions on its own was a huge, daring goal, and it \"was never built.\" Eager to become rich and famous is the meaning when ambitious describes a person."
+    },
+    {
+      "id": "t5-reading-040",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "It can be inferred that Ada's notes are remembered more than the article she translated because",
+      "options": [
+        "they contained her own original ideas",
+        "they were written in French",
+        "Babbage wrote most of them",
+        "the article was never published"
+      ],
+      "correct_index": 0,
+      "explanation": "Her notes were \"nearly three times longer than the article,\" and they held the step-by-step method historians call the first program, plus her idea that the machine could handle any symbol. The article itself was in French; she translated it into English."
+    },
+    {
+      "id": "t5-reading-041",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best expresses the main idea of the passage about Ada Lovelace?",
+      "options": [
+        "Lovelace foresaw what computers could do.",
+        "Lovelace was the daughter of the poet Lord Byron.",
+        "Babbage built the first working computer in 1843.",
+        "Lovelace translated an article from French into English."
+      ],
+      "correct_index": 0,
+      "explanation": "The passage builds toward her program, her idea that machines could handle \"any kind of symbol,\" and her rediscovery once \"modern computers began doing many of the things she had imagined.\" Her father and the translation are details; Babbage's engine \"was never built.\""
+    },
+    {
+      "id": "t5-reading-042",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "When the author says Ada \"saw even further than Babbage,\" the author means that she",
+      "options": [
+        "had better eyesight than he did",
+        "traveled farther to study the engine",
+        "predicted exactly when it would be built",
+        "imagined more uses for the machine than he did"
+      ],
+      "correct_index": 3,
+      "explanation": "The next sentence explains: Babbage saw a calculator, \"but she suggested that it could work with any kind of symbol.\" Seeing further is a figure of speech for imagining more, not eyesight or travel."
+    },
+    {
+      "id": "t5-reading-043",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The passage suggests that Ada's notes were rediscovered because",
+      "options": [
+        "the Analytical Engine was finally built",
+        "computers caught up with her ideas",
+        "a programming language had been named after her",
+        "historians found a copy of Babbage's lost engine"
+      ],
+      "correct_index": 1,
+      "explanation": "The notes were rediscovered \"when modern computers began doing many of the things she had imagined.\" The programming language came afterward, in her honor, so it could not be the cause; and the engine \"was never built.\""
+    },
+    {
+      "id": "t5-reading-044",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the story, where did Priya learn to use a telescope?",
+      "options": [
+        "in the school astronomy club",
+        "on the roof with her father",
+        "from her teacher, Mr. Delgado",
+        "at a summer science camp"
+      ],
+      "correct_index": 1,
+      "explanation": "The story says she and her father \"had spent hundreds of nights on the roof with his old telescope.\""
+    },
+    {
+      "id": "t5-reading-045",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The comparison of the lunchroom conversations to \"a river around a rock\" suggests that Priya",
+      "options": [
+        "was too stubborn to join in",
+        "disliked the noise in the lunchroom",
+        "felt left out as others talked around her",
+        "was the center of everyone's attention"
+      ],
+      "correct_index": 2,
+      "explanation": "A river flows past a rock without including it, just as the talk flowed past Priya, who sat alone \"pretending to read.\" Stubborn is the trap: a rock can suggest stubbornness, but Priya is lonely, not refusing to join."
+    },
+    {
+      "id": "t5-reading-046",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "Why did Priya raise her hand so quickly when Mr. Delgado mentioned the astronomy club?",
+      "options": [
+        "She wanted extra credit in science.",
+        "Mr. Delgado had asked her to join.",
+        "She had years of stargazing experience.",
+        "Her father ran the astronomy club."
+      ],
+      "correct_index": 2,
+      "explanation": "Right after her hand shoots up, the story explains that she had spent \"hundreds of nights on the roof\" with a telescope."
+    },
+    {
+      "id": "t5-reading-047",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "When Jonah calls Priya \"Our resident astronomer,\" the word 'resident' suggests that she is",
+      "options": [
+        "the group's own expert",
+        "living in the same building as Jonah",
+        "visiting the school for a short time",
+        "paid to teach the astronomy club"
+      ],
+      "correct_index": 0,
+      "explanation": "Jonah is introducing her to his friends as the person among them who knows about the stars. Living in a building is the common meaning of resident, but he is praising her knowledge, not her address."
+    },
+    {
+      "id": "t5-reading-048",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "What can be inferred from the fact that only four students came to star-watching night?",
+      "options": [
+        "Most students disliked Mr. Delgado.",
+        "Astronomy was not yet a popular activity at Westbrook.",
+        "The other students already owned telescopes.",
+        "Priya had kept the event a secret."
+      ],
+      "correct_index": 1,
+      "explanation": "The club \"needed members,\" and only four students came, so few were interested yet. The story gives no evidence for the other choices; Mr. Delgado announced the event to the class."
+    },
+    {
+      "id": "t5-reading-049",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which statement best expresses a theme of the story about Priya?",
+      "options": [
+        "New students should always join clubs right away.",
+        "Skills learned at home are useless at school.",
+        "Sharing your skills can help you belong.",
+        "Teachers must know how to use their equipment."
+      ],
+      "correct_index": 2,
+      "explanation": "Priya goes from eating alone to being called \"Our resident astronomer\" after she uses her skill to help. Joining the club mattered, but always goes too far, and her skill from home turned out to be exactly what the club needed."
+    },
+    {
+      "id": "t5-reading-050",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "How do the other students' attitudes toward Priya change during the story?",
+      "options": [
+        "They go from admiring her to being jealous of her.",
+        "They go from ignoring her to valuing her knowledge.",
+        "They go from teasing her to apologizing to her.",
+        "They go from liking her to finding her bossy."
+      ],
+      "correct_index": 1,
+      "explanation": "At first conversations \"swirled around her\" without including her. By the end \"the others were asking her questions faster than she could answer them,\" and Jonah invites her to his table. No one teases her in the story."
+    },
+    {
+      "id": "t5-reading-051",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what do the letters ZIP stand for?",
+      "options": [
+        "Zone Identification Program",
+        "Zip Into Place",
+        "Zoned Index of Post Offices",
+        "Zone Improvement Plan"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says, \"The letters ZIP stand for Zone Improvement Plan.\""
+    },
+    {
+      "id": "t5-reading-052",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, the first digit of a ZIP code stands for",
+      "options": [
+        "a central processing center",
+        "a particular post office",
+        "a single city block",
+        "a broad group of states"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says \"The first digit stands for a broad group of states.\" The other choices describe later digits or the ZIP+4 numbers."
+    },
+    {
+      "id": "t5-reading-053",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, two letters whose ZIP codes share the same first three digits are most likely",
+      "options": [
+        "going to the exact same city block",
+        "delivered by the same post office",
+        "sorted at the same central processing center",
+        "headed to different groups of states"
+      ],
+      "correct_index": 2,
+      "explanation": "The first digit names a group of states, and \"The next two digits identify a central processing center.\" Matching first three digits therefore means the same center. Only the last two digits name a particular post office, so those could still differ."
+    },
+    {
+      "id": "t5-reading-054",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The final sentence of the passage about ZIP codes mainly",
+      "options": [
+        "describes how machines read addresses",
+        "explains why ZIP+4 was created",
+        "sums up the idea behind the whole system",
+        "predicts that mail will be sorted by hand again"
+      ],
+      "correct_index": 2,
+      "explanation": "The sentence says the system \"depends on the same simple idea that began in 1963: by breaking a big problem into smaller and smaller pieces.\" Machines are described in the sentence before it, which makes that choice tempting."
+    },
+    {
+      "id": "t5-reading-055",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Why does the author explain that the name ZIP was \"meant to suggest that mail would now zip along faster\"?",
+      "options": [
+        "to prove that ZIP codes made trucks drive faster",
+        "to explain what the letters Z, I, and P stand for",
+        "to suggest that the Postal Service exaggerated",
+        "to point out the name's second, playful meaning"
+      ],
+      "correct_index": 3,
+      "explanation": "The letters already stand for Zone Improvement Plan, so the word \"also\" signals a second meaning: zip as in move quickly. It is wordplay, not a claim about vehicle speed."
+    },
+    {
+      "id": "t5-reading-056",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which statement best expresses the main idea of the passage about ZIP codes?",
+      "options": [
+        "Machines now sort most mail by reading addresses.",
+        "ZIP+4 can direct a letter to a single building.",
+        "ZIP codes were created because mail was increasing.",
+        "Each ZIP code digit narrows where mail goes."
+      ],
+      "correct_index": 3,
+      "explanation": "Each digit \"narrows down where a letter is headed,\" and the last sentence repeats the idea of breaking a big problem \"into smaller and smaller pieces.\" The machines, ZIP+4, and the reason for the change are supporting details."
+    },
+    {
+      "id": "t5-reading-057",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What is the author's main claim in the passage about cooking?",
+      "options": [
+        "Frozen pizza is unhealthy and should be avoided.",
+        "Teenagers should train to become chefs.",
+        "Young people should learn basic cooking.",
+        "Restaurants cost too much for most families."
+      ],
+      "correct_index": 2,
+      "explanation": "The first paragraph states the claim: \"every young person should learn to cook at least a few simple meals before leaving home.\" The author says there is \"nothing wrong with an occasional frozen pizza.\""
+    },
+    {
+      "id": "t5-reading-058",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the author, how does a homemade pot of chili save money?",
+      "options": [
+        "It uses only vegetables from a garden.",
+        "It can be frozen and sold to neighbors.",
+        "It takes less than thirty minutes to make.",
+        "It is cheaper than eating out."
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says chili \"can feed a family for less than the cost of one restaurant meal, and the leftovers make tomorrow's lunch.\""
+    },
+    {
+      "id": "t5-reading-059",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author says someone who can cook \"will never be helpless in a kitchen.\" This means the person will",
+      "options": [
+        "never need help from family again",
+        "never get hurt while cooking",
+        "always be able to make something to eat",
+        "always cook perfect meals"
+      ],
+      "correct_index": 2,
+      "explanation": "The sentence follows the examples of making \"a pot of soup or a pan of scrambled eggs.\" Not helpless means able to take care of yourself in the kitchen; it does not promise perfect meals or no injuries."
+    },
+    {
+      "id": "t5-reading-060",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The paragraph that begins \"Some people say they simply do not have time\" mainly serves to",
+      "options": [
+        "answer a likely objection",
+        "give a fourth reason for cooking",
+        "describe the author's own busy schedule",
+        "explain how to cook a meal quickly"
+      ],
+      "correct_index": 0,
+      "explanation": "The paragraph states an objection, admits \"busy schedules make cooking harder,\" and then answers it. It mentions quick meals, but only as part of the answer, not as instructions."
+    },
+    {
+      "id": "t5-reading-061",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about cooking most likely agree with?",
+      "options": [
+        "Even a few cooking skills are worth having.",
+        "Frozen meals should never be eaten.",
+        "Everyone should train to become a chef.",
+        "Cooking is always faster than a drive-through."
+      ],
+      "correct_index": 0,
+      "explanation": "The author asks readers to learn \"at least a few simple meals\" and says \"You do not need to become a chef.\" The author also says there is \"nothing wrong with an occasional frozen pizza,\" and it says many good meals, not all, take under thirty minutes."
+    },
+    {
+      "id": "t5-reading-062",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The tone of the passage about cooking is best described as",
+      "options": [
+        "scolding",
+        "nostalgic",
+        "encouraging",
+        "neutral"
+      ],
+      "correct_index": 2,
+      "explanation": "The author gives friendly reasons and ends with simple advice: \"Start with one recipe.\" Scolding is the trap: the opening mentions boxed dinners and drive-throughs, but immediately says there is \"nothing wrong\" with an occasional frozen pizza."
+    }
+  ],
+  "passages": [
+    {
+      "id": "t5-p1",
+      "title": "Life in Fast Forward",
+      "text": "Hummingbirds live life at top speed. A typical hummingbird beats its wings dozens of times every second, so fast that the wings blur and make the humming sound that gives the bird its name. Its heart can beat more than a thousand times a minute while it is flying. And unlike any other group of birds, hummingbirds can hover in one spot, fly straight up, and even fly backward.\n\nAll this activity takes enormous amounts of energy. To fuel it, a hummingbird visits hundreds of flowers a day, sipping sugary nectar with a long tongue that laps up liquid many times a second. It also eats tiny insects, which supply protein. In a single day, a hummingbird may consume more than half its body weight in food.\n\nSuch a fast-burning body creates a problem at night, when the bird cannot feed. To survive until morning, many hummingbirds enter a state called torpor. Their body temperature drops sharply, their heartbeat slows to a fraction of its daytime rate, and they use far less energy, almost like a short hibernation each night. At dawn, they warm up again and return to the flowers.\n\nSome hummingbirds also make astonishing journeys. Each fall, the ruby-throated hummingbird, which weighs about as much as a penny, flies from North America to Central America. Many cross the Gulf of Mexico in a single nonstop flight of about five hundred miles. Before leaving, they eat so much that they nearly double their weight, storing the extra as fat to burn along the way.",
+      "question_ids": [
+        "t5-reading-023",
+        "t5-reading-024",
+        "t5-reading-025",
+        "t5-reading-026",
+        "t5-reading-027",
+        "t5-reading-028",
+        "t5-reading-029"
+      ]
+    },
+    {
+      "id": "t5-p2",
+      "title": "Every Road to Rome",
+      "text": "At its height, the Roman Empire was bound together by more than 50,000 miles of paved roads, a network that stretched from Britain to the deserts of the Middle East. These roads were not built primarily for merchants or travelers; they were built for the army. A legion that could march twenty miles a day on a firm, straight road could reach a trouble spot far sooner than one struggling through mud and forest.\n\nRoman engineers took a methodical approach to construction. After surveyors marked the route, laborers dug a trench several feet deep and filled it in layers: large stones at the bottom for a stable foundation, then smaller stones and gravel, and finally a smooth surface of tightly fitted paving stones. The finished road was higher in the middle than at the edges, so rainwater ran off into ditches on either side instead of collecting in puddles that would weaken it.\n\nWherever possible, the roads ran in straight lines, cutting through hills and crossing valleys on bridges rather than winding around obstacles. Stone markers called milestones stood beside the road at regular intervals, telling travelers how far they had come.\n\nAlthough the army had first claim on them, the roads soon carried far more than soldiers. Merchants hauled goods, officials carried government messages, and ordinary people traveled to visit family or attend festivals. Ideas, news, and customs moved along with them. The network was so central to Roman life that it inspired a saying still heard today: \"All roads lead to Rome.\" Remarkably, sections of some Roman roads remain in use two thousand years after they were laid.",
+      "question_ids": [
+        "t5-reading-030",
+        "t5-reading-031",
+        "t5-reading-032",
+        "t5-reading-033",
+        "t5-reading-034",
+        "t5-reading-035",
+        "t5-reading-036"
+      ]
+    },
+    {
+      "id": "t5-p3",
+      "title": "Ada and the Engine",
+      "text": "Ada Lovelace was born in London in 1815, the daughter of the famous poet Lord Byron. Her parents separated when she was a baby, and her mother, determined that Ada would not grow up to be a moody poet like her father, made sure she studied mathematics and science from an early age. Ada turned out to love these subjects, and she had a lively imagination as well. As a girl, she drew up plans for a flying machine.\n\nWhen she was seventeen, Ada met Charles Babbage, an inventor who was designing machines to perform calculations. His most ambitious plan was the Analytical Engine, a steam-powered machine that could be given instructions on punched cards and could carry out long series of calculations on its own. Ada was fascinated, and the two began a long friendship.\n\nIn 1843, Ada translated an article about the Analytical Engine from French into English. She added her own notes, which ended up nearly three times longer than the article itself. In one note, she laid out step by step how the engine could calculate a complicated series of numbers. Many historians consider this the first published computer program.\n\nAda saw even further than Babbage. He thought of his machine mainly as a powerful calculator, but she suggested that it could work with any kind of symbol, not just numbers. Someday, she wrote, such a machine might even compose music.\n\nThe Analytical Engine was never built, and Ada died in 1852, at only thirty-six. More than a century later, when modern computers began doing many of the things she had imagined, her notes were rediscovered, and a computer programming language was named Ada in her honor.",
+      "question_ids": [
+        "t5-reading-037",
+        "t5-reading-038",
+        "t5-reading-039",
+        "t5-reading-040",
+        "t5-reading-041",
+        "t5-reading-042",
+        "t5-reading-043"
+      ]
+    },
+    {
+      "id": "t5-p4",
+      "title": "Saturn at Westbrook",
+      "text": "On her first day at Westbrook Middle School, Priya ate lunch alone at the end of a long table, pretending to read. At her old school she had known everyone. Here, conversations swirled around her like a river around a rock.\n\nIn the second week, her science teacher, Mr. Delgado, announced that the astronomy club needed members for a star-watching night on Friday. Priya's hand shot up before she could think. Back home, she and her father had spent hundreds of nights on the roof with his old telescope, and she could find Saturn faster than he could.\n\nOn Friday only four students showed up, and the club's new telescope turned out to be a tangle of parts that nobody knew how to assemble. Mr. Delgado frowned at the instructions. The other students looked at one another.\n\nPriya hesitated. Then she knelt down, sorted the pieces, and began fitting them together, the way she had done a hundred times with her father. \"The finder scope goes here,\" she said quietly. \"You line it up first, or you'll never find anything.\"\n\nTwenty minutes later, a boy named Jonah pressed his eye to the eyepiece and gasped. \"Are those rings? Are those real?\"\n\n\"That's Saturn,\" Priya said. \"The rings are mostly ice.\"\n\nBy the end of the night, the others were asking her questions faster than she could answer them. On Monday at lunch, Jonah waved her over to his table. \"Our resident astronomer,\" he announced to his friends, and Priya, for the first time at Westbrook, did not need a book to hide behind.",
+      "question_ids": [
+        "t5-reading-044",
+        "t5-reading-045",
+        "t5-reading-046",
+        "t5-reading-047",
+        "t5-reading-048",
+        "t5-reading-049",
+        "t5-reading-050"
+      ]
+    },
+    {
+      "id": "t5-p5",
+      "title": "Five Digits to Your Door",
+      "text": "Every day, the United States Postal Service handles hundreds of millions of pieces of mail. Getting each one to the right door depends partly on a five-digit number that most people write without a second thought: the ZIP code.\n\nZIP codes were introduced in 1963, when the amount of mail was growing faster than postal workers could sort it by hand. The letters ZIP stand for Zone Improvement Plan, and the name was also meant to suggest that mail would now zip along faster.\n\nEach digit in a ZIP code narrows down where a letter is headed. The first digit stands for a broad group of states, numbered from 0 in the Northeast to 9 in the far West. The next two digits identify a central processing center within that region, where mail from many towns is gathered and sorted. The last two digits point to a particular post office or delivery area. So a letter addressed to a ZIP code beginning with 9 is headed somewhere in the western states, perhaps California or Washington, before anyone even reads the street address.\n\nIn 1983, the Postal Service added four optional digits after a hyphen, known as ZIP+4. These extra numbers can narrow a delivery down to a single city block, one side of a street, or even one large office building.\n\nToday, most mail is sorted by machines that read addresses and print a pattern of bars on each envelope. Still, the system depends on the same simple idea that began in 1963: by breaking a big problem into smaller and smaller pieces, millions of letters can find their way to the right door.",
+      "question_ids": [
+        "t5-reading-051",
+        "t5-reading-052",
+        "t5-reading-053",
+        "t5-reading-054",
+        "t5-reading-055",
+        "t5-reading-056"
+      ]
+    },
+    {
+      "id": "t5-p6",
+      "title": "Everyone Should Learn to Cook",
+      "text": "Ask most teenagers what they had for dinner last night, and many will name something that came from a box, a bag, or a drive-through window. There is nothing wrong with an occasional frozen pizza. But every young person should learn to cook at least a few simple meals before leaving home, and here is why.\n\nFirst, cooking is a basic life skill, like swimming or managing money. Someone who can make a pot of soup or a pan of scrambled eggs will never be helpless in a kitchen. That independence becomes more valuable every year.\n\nSecond, cooking saves money. A homemade pot of chili can feed a family for less than the cost of one restaurant meal, and the leftovers make tomorrow's lunch. Over a year, those savings add up.\n\nThird, people who cook usually know more about what they eat. When you make a meal yourself, you choose the ingredients and see exactly how much salt, sugar, and oil goes into it. You may even discover that you like vegetables you once refused to touch.\n\nSome people say they simply do not have time. It is true that busy schedules make cooking harder. But many good meals take less than thirty minutes, and cooking with family or friends can turn a chore into time spent together.\n\nYou do not need to become a chef. Start with one recipe. Make it until you no longer need the instructions, and then learn another. Before long, you will have something no drive-through can offer.",
+      "question_ids": [
+        "t5-reading-057",
+        "t5-reading-058",
+        "t5-reading-059",
+        "t5-reading-060",
+        "t5-reading-061",
+        "t5-reading-062"
+      ]
+    }
+  ]
+}
