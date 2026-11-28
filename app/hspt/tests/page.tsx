@@ -4,7 +4,7 @@ import Link from 'next/link'
 import TopBar from '@/components/ui/TopBar'
 import Footer from '@/components/ui/Footer'
 import MockTestsGrid from '@/components/mock/MockTestsGrid'
-import { finishExpired, requestTime, loadMockAttempts, loadMockCatalog } from '@/lib/mock-tests'
+import { finishExpired, requestTime, loadMockAttempts, loadMockCatalog, loadTimeFactor } from '@/lib/mock-tests'
 import { loginUrl } from '@/lib/tracks'
 
 export const dynamic = 'force-dynamic'
@@ -21,6 +21,7 @@ export default async function MockTestsPage() {
   const catalog = await loadMockCatalog(supabase)
   if (catalog) await finishExpired(supabase)
   const attempts = catalog ? (await loadMockAttempts(supabase, user.id)) ?? [] : []
+  const factor = catalog ? await loadTimeFactor(supabase, user.id) : null
 
   return (
     <div className="min-h-screen bg-[#0a0a0f]">
@@ -32,7 +33,7 @@ export default async function MockTestsPage() {
           <p className="text-zinc-400 mt-1">Five full-length HSPT tests, just like test day: real number of questions, real time limits.</p>
         </div>
         {catalog ? (
-          <MockTestsGrid catalog={catalog} attempts={attempts} nowMs={requestTime()} />
+          <MockTestsGrid catalog={catalog} attempts={attempts} nowMs={requestTime()} factor={factor ?? 1} canSetFactor={factor !== null} />
         ) : (
           <div className="text-center py-16 bg-white/[0.02] border border-white/5 rounded-2xl">
             <p className="text-4xl mb-3">🛠️</p>

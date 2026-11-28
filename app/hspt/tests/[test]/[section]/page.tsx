@@ -4,7 +4,7 @@ import Link from 'next/link'
 import TopBar from '@/components/ui/TopBar'
 import Footer from '@/components/ui/Footer'
 import MockIntro from '@/components/mock/MockIntro'
-import { cellKey, finishExpired, requestTime, isMockSection, isMockTest, loadMockAttempts, loadMockCatalog } from '@/lib/mock-tests'
+import { cellKey, finishExpired, requestTime, isMockSection, isMockTest, loadMockAttempts, loadMockCatalog, loadTimeFactor } from '@/lib/mock-tests'
 import { loginUrl } from '@/lib/tracks'
 
 export const dynamic = 'force-dynamic'
@@ -30,6 +30,7 @@ export default async function MockIntroPage({ params, searchParams }: {
   if (catalog) await finishExpired(supabase)
   const mine = ((catalog ? await loadMockAttempts(supabase, user.id) : null) ?? [])
     .filter(a => a.test === test && a.section === section)
+  const factor = catalog ? (await loadTimeFactor(supabase, user.id)) ?? 1 : 1
 
   return (
     <div className="min-h-screen bg-[#0a0a0f]">
@@ -50,6 +51,7 @@ export default async function MockIntroPage({ params, searchParams }: {
             official={mine.find(a => a.attempt_no === 1 && a.submitted_at) ?? null}
             nowMs={requestTime()}
             retake={retake}
+            factor={factor}
           />
         )}
       </div>

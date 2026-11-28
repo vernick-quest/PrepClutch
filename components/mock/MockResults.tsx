@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { SECTION_CONFIG, formatAttemptTime } from '@/lib/constants'
 import {
-  MOCK_SECTION_SPEC, SUBTYPE_LABEL, attemptLabel, clock, extraTime, subtypeBreakdown, weakestSubtype,
+  SUBTYPE_LABEL, attemptLabel, attemptSeconds, clock, extraTime, factorLabel, subtypeBreakdown, weakestSubtype,
 } from '@/lib/mock-tests'
 import type { MockAttempt, MockKeyedQuestion, MockPassage } from '@/lib/mock-tests'
 import type { Section } from '@/types/database'
@@ -41,6 +41,9 @@ export default function MockResults({ test, section, attempt, attempts, question
   // are the same as the answers.
   const timed = attempt.timed_answers ?? answers
   const extra = extraTime(attempt)
+  // The time this sitting was given: the student's extended time (083) or standard.
+  const allowed = clock(attemptSeconds(attempt))
+  const ext = factorLabel(attempt.time_factor)
   const afterTime = (id: string) => timed[id] !== answers[id]
   const flags = new Set(attempt.flags ?? [])
   const score = attempt.score ?? 0
@@ -80,6 +83,7 @@ export default function MockResults({ test, section, attempt, attempts, question
               <span className={`text-[11px] font-bold px-2 py-0.5 rounded-full border ${attempt.attempt_no === 1 ? 'border-amber-400/50 text-amber-300 bg-amber-500/10' : 'border-white/15 text-zinc-300 bg-white/5'}`}>
                 {attemptLabel(attempt)}
               </span>
+              {ext && <span className="text-[11px] font-bold px-2 py-0.5 rounded-full border border-amber-400/40 text-amber-200 bg-amber-500/10">⏱ {ext} extended time</span>}
               {attempt.submitted_at && <span className="text-xs text-zinc-500">{formatAttemptTime(attempt.submitted_at)}</span>}
             </div>
           </div>
@@ -91,7 +95,7 @@ export default function MockResults({ test, section, attempt, attempts, question
             <div className={`text-sm font-bold mt-1 ${pct >= 80 ? 'text-emerald-300' : pct >= 60 ? 'text-amber-300' : 'text-rose-300'}`}>{pct}% correct</div>
           </div>
           <div className="text-sm text-zinc-400">
-            <div>⏱ {clock(attempt.time_used_s ?? 0)} <span className="text-zinc-600">of {MOCK_SECTION_SPEC[section].minutes}:00</span></div>
+            <div>⏱ {clock(attempt.time_used_s ?? 0)} <span className="text-zinc-600">of {allowed}</span></div>
             <div>{counts.unanswered === 0 ? 'Every question answered' : `${counts.unanswered} left blank`}</div>
           </div>
           {extra && (
@@ -106,7 +110,7 @@ export default function MockResults({ test, section, attempt, attempts, question
         </div>
         {extra && (
           <p className="text-xs text-zinc-300 bg-white/5 border border-white/10 rounded-xl px-3 py-2 mt-4">
-            On test day the clock stops you at {MOCK_SECTION_SPEC[section].minutes}:00, so your <span className="font-bold text-white">test-day score</span> is the one to watch.
+            On test day the clock stops you at {allowed}{ext ? ` (your ${ext} time)` : ''}, so your <span className="font-bold text-white">test-day score</span> is the one to watch.
             {extra.gain > 0 ? ` The extra time was worth ${extra.gain} more: working a little faster is where those points are.` : ''}
             {' '}Answers you gave or changed after time was up are marked ⏰ below.
           </p>

@@ -26,7 +26,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import { SECTION_CONFIG } from '@/lib/constants'
-import { MOCK_SECTION_SPEC, clock } from '@/lib/mock-tests'
+import { clock, factorLabel, minutesLabel, sectionSeconds } from '@/lib/mock-tests'
 import MockFigure from '@/components/mock/MockFigure'
 import type { MockPassage, MockQuestion } from '@/lib/mock-tests'
 import type { Section } from '@/types/database'
@@ -43,6 +43,9 @@ export interface MockRunnerProps {
   test:           number
   section:        Section
   deadlineMs:     number
+  /** The sitting's extended time (083), 1 = standard. Display only: the
+   *  deadline already includes it. */
+  timeFactor?:    number
   /** Server time when the page was rendered, to correct a wrong device clock. */
   serverNowMs:    number
   initialAnswers: Record<string, number>
@@ -321,7 +324,9 @@ function Runner(props: MockRunnerProps) {
           <a href={exitHref} onClick={() => { flush() }} className="text-zinc-500 hover:text-zinc-200 text-sm shrink-0" title="Leave. The clock keeps running.">← Leave</a>
           <div className="w-0 flex-1 min-w-0">
             <div className={`text-sm font-bold truncate ${cfg.color}`}>{cfg.emoji} {cfg.label}</div>
-            <div className="text-[11px] text-zinc-500 truncate">Practice Test {test} · {MOCK_SECTION_SPEC[section].minutes} min</div>
+            <div className="text-[11px] text-zinc-500 truncate">{factorLabel(props.timeFactor)
+              ? <>Test {test} · <span className="text-amber-300/90">⏱ {minutesLabel(sectionSeconds(section, Number(props.timeFactor)))} ({factorLabel(props.timeFactor)})</span></>
+              : <>Practice Test {test} · {minutesLabel(sectionSeconds(section))}</>}</div>
           </div>
           <div className={`shrink-0 rounded-xl border px-3 py-1 text-right ${timerBox}`} role="timer" aria-live="off">
             <div className={`text-2xl font-black tabular-nums leading-none ${timerTone} ${remainingS <= 60 && remainingS > 0 ? 'animate-pulse' : ''}`}>{timerText}</div>

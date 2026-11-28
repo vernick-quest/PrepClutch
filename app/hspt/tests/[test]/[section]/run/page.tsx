@@ -46,6 +46,7 @@ export default async function MockRunPage({ params }: { params: Promise<{ test: 
         test={test}
         section={section}
         deadlineMs={new Date(open.deadline_at).getTime()}
+        timeFactor={open.time_factor ?? 1}
         serverNowMs={requestTime()}
         initialAnswers={open.answers ?? {}}
         initialFlags={open.flags ?? []}

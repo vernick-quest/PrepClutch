@@ -1,5 +1,6 @@
-// PGlite run of migrations 076 (HSPT mock tests: schema) and 082 (keep going
-// after time is up) plus the fixture's content migration, each applied twice, against a stub of the Supabase
+// PGlite run of migrations 076 (HSPT mock tests: schema), 082 (keep going
+// after time is up) and 083 (extended time) plus the fixture's content
+// migration, each applied twice, against a stub of the Supabase
 // schema (auth.users, auth.uid(), profiles with is_admin, roles anon and
 // authenticated, and Supabase's default grants to both on every new table
 // and function, which 076 must take back).
@@ -18,7 +19,8 @@
 // key, with junk answers dropped; the clock (082: the answers held at 0:00
 // frozen as the test-day score, extra-time answers scored separately, a
 // sitting left untouched past its deadline closed, one still being worked on
-// left open); retakes labelled; RLS (own
+// left open); extended time (083: a private per-student setting, copied onto
+// each sitting at start, the deadline and time-up counted from it); retakes labelled; RLS (own
 // attempts, admins all, anon nothing); privileges; nothing written to
 // user_question_history or quiz_attempts. Expected numbers come from the
 // fixture JSON and lib/mock-tests.ts, never typed in.
@@ -34,6 +36,7 @@ const read = f => fs.readFileSync(`${REPO}/supabase/migrations/${f}`, 'utf8')
 // SQL076=<file> runs a mutated copy (to prove these checks can fail).
 const SQL076 = process.env.SQL076 ? fs.readFileSync(process.env.SQL076, 'utf8') : read('076_mock_tests.sql')
 const SQL082 = process.env.SQL082 ? fs.readFileSync(process.env.SQL082, 'utf8') : read('082_mock_extra_time.sql')
+const SQL083 = process.env.SQL083 ? fs.readFileSync(process.env.SQL083, 'utf8') : read('083_mock_extended_time.sql')
 const fxOut = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'mock-fx-')), 'fixture.sql')
 execFileSync(process.execPath, ['--no-warnings', `${REPO}/supabase/mock-tests/build.mts`, '--fixture', '--out', fxOut], { stdio: 'pipe' })
 const SQLFX = fs.readFileSync(fxOut, 'utf8')
@@ -131,6 +134,26 @@ r = await db.exec('BEGIN;\n' + SQL082 + '\nCOMMIT;')
 check('082: re-run gives the identical verification', JSON.stringify(verification(r)) === JSON.stringify(v082))
 check('082: mock_idle = lib MOCK_IDLE_CLOSE_MIN', Number((await db.query(`SELECT EXTRACT(EPOCH FROM mock_idle()) AS n`)).rows[0].n) === lib.MOCK_IDLE_CLOSE_MIN * 60)
 check('082: pure ASCII (the SQL editor paste)', !/[^\x00-\x7f]/.test(SQL082))
+
+// ── 1c. 083, twice ───────────────────────────────────────────────────────────
+r = await db.exec('BEGIN;\n' + SQL083 + '\nCOMMIT;')
+const v083 = verification(r)
+console.log('083 verification:', JSON.stringify(v083))
+const want083 = {
+  settings_table: true, settings_private: true, settings_writable_by_students: false,
+  sitting_column: true, start_uses_factor: true, close_cap_fixed: true,
+  setter_callable_by_students: true, setter_callable_by_anon: false, sittings_all_standard: true,
+}
+check('083: verification row as commented', Object.entries(want083).every(([k, v]) => v083[k] === v), JSON.stringify(v083))
+const c083 = expectedComment(SQL083)
+check('083: the comment above the SELECT says the same', Object.entries(want083).every(([k, v]) => c083[k] === String(v)), JSON.stringify(c083))
+r = await db.exec('BEGIN;\n' + SQL083 + '\nCOMMIT;')
+check('083: re-run gives the identical verification', JSON.stringify(verification(r)) === JSON.stringify(v083))
+check('083: pure ASCII (the SQL editor paste)', !/[^\x00-\x7f]/.test(SQL083))
+check('083: factors = lib MOCK_TIME_FACTORS', (await Promise.all(lib.MOCK_TIME_FACTORS.map(async f =>
+  !(await refused(A, 'SELECT set_mock_time_factor($1)', [f]))))).every(Boolean)
+  && /must be 1, 1.5 or 2/.test(await refused(A, 'SELECT set_mock_time_factor($1)', [1.25])))
+await db.query('DELETE FROM mock_settings')
 check('before content: catalogue is empty (UI says "Coming soon")', (await q(A, 'SELECT * FROM mock_catalog()')).length === 0)
 check('before content: start refused', /not available/.test(await refused(A, 'SELECT start_mock_section(1, $1)', ['verbal'])))
 
@@ -355,6 +378,64 @@ check('signed out: every entry point refuses', /not signed in/.test(await refuse
   check('submit with nothing answered: 0, not an error', (await q(A, 'SELECT score FROM mock_section_attempts WHERE id = $1', [rd.id]))[0].score === 0)
 }
 
+// ── 7b. Extended time (083) ──────────────────────────────────────────────────
+{
+  const W = FX.verbal.questions
+  const allW = JSON.stringify(Object.fromEntries(W.map(x => [uuid(x.id), x.correct_index])))
+  const span = a => (new Date(a.deadline_at).getTime() - new Date(a.started_at).getTime()) / 1000
+  check('setting: nobody has one until they choose', (await q(A, 'SELECT * FROM mock_settings')).length === 0)
+  check('setting: refused signed out, for anon, and for junk',
+    /not signed in/.test(await refused(null, 'SELECT set_mock_time_factor(1.5)'))
+    && /permission denied/.test(await refused(null, 'SELECT set_mock_time_factor(1.5)', [], 'anon'))
+    && /must be 1, 1.5 or 2/.test(await refused(A, 'SELECT set_mock_time_factor(3)'))
+    && /must be 1, 1.5 or 2/.test(await refused(A, 'SELECT set_mock_time_factor(NULL)')))
+  check('setting: no writing the table directly',
+    /permission denied/.test(await refused(A, `INSERT INTO mock_settings (user_id, time_factor) VALUES ('${A}', 2)`))
+    && /permission denied/.test(await refused(A, 'UPDATE mock_settings SET time_factor = 2')))
+  check('setting: saved through the toggle', Number(await rpc(A, 'set_mock_time_factor', [1.5])) === 1.5
+    && Number((await q(A, 'SELECT time_factor FROM mock_settings'))[0].time_factor) === 1.5)
+  check('setting: private (another student, an admin and anon see nothing)',
+    (await q(B, 'SELECT * FROM mock_settings')).length === 0 && (await q(D, 'SELECT * FROM mock_settings')).length === 0
+    && /permission denied/.test(await refused(null, 'SELECT * FROM mock_settings', [], 'anon')))
+
+  const e = await rpc(A, 'start_mock_section', [1, 'verbal', true])
+  check('1.5x: the clock is 24 min, not 16, and the sitting says 1.5',
+    span(e) === lib.sectionSeconds('verbal', 1.5) && span(e) === 24 * 60 && Number(e.time_factor) === 1.5)
+  await rpc(A, 'set_mock_time_factor', [2])
+  const e2 = await rpc(A, 'start_mock_section', [1, 'verbal'])
+  check('changing the setting never moves a sitting already running', e2.id === e.id && e2.deadline_at === e.deadline_at && Number(e2.time_factor) === 1.5)
+  // 20 minutes in: past the standard 16, inside their 24.
+  await db.query(`UPDATE mock_section_attempts SET started_at = now() - interval '20 minutes',
+    deadline_at = now() - interval '20 minutes' + make_interval(secs => 24 * 60) WHERE id = $1`, [e.id])
+  const sv = await rpc(A, 'save_mock_answers', [e.id, allW, '[]'])
+  let row = await rowOf(A, e.id)
+  check('1.5x: a save at 20 min is NOT extra time (nothing frozen)', sv.overtime === false && row.time_up_at === null && row.timed_answers === null)
+  const s = await rpc(A, 'submit_mock_section', [e.id, allW, '[]'])
+  row = await rowOf(A, e.id)
+  check('1.5x: handed in at 20 min = on time, everything in the test-day score, no extra-time score',
+    s.finish === 'on_time' && s.score === W.length && s.final_score === null && s.overtime_s === 0 && lib.extraTime(row) === null)
+  check('1.5x: time used is the real 20 min (not capped at 16)', row.time_used_s >= 20 * 60 && row.time_used_s <= 20 * 60 + 2)
+
+  // At 2x, past THEIR deadline: extra time counts from it.
+  const f = await rpc(A, 'start_mock_section', [1, 'verbal', true])
+  check('2x: the clock is 32 min', span(f) === lib.sectionSeconds('verbal', 2) && Number(f.time_factor) === 2)
+  await db.query(`UPDATE mock_section_attempts SET started_at = now() - make_interval(secs => 32 * 60 + 300),
+    deadline_at = now() - interval '300 seconds' WHERE id = $1`, [f.id])
+  const late = await rpc(A, 'submit_mock_section', [f.id, allW, '[]'])
+  row = await rowOf(A, f.id)
+  check('2x: 5 min past their deadline = extra time, time used capped at their 32 min',
+    late.finish === 'overtime' && late.score === 0 && late.final_score === W.length && row.overtime_s >= 300 && row.overtime_s <= 302
+    && row.time_used_s === 32 * 60)
+
+  await rpc(A, 'set_mock_time_factor', [1])
+  const g = await rpc(A, 'start_mock_section', [1, 'verbal', true])
+  check('back to standard: 16 min again', span(g) === 16 * 60 && Number(g.time_factor) === 1)
+  await rpc(A, 'submit_mock_section', [g.id, '{}', '[]'])
+  const h = await rpc(B, 'start_mock_section', [1, 'verbal'])
+  check('another student without the setting: standard time', span(h) === 16 * 60 && Number(h.time_factor) === 1)
+  check('an admin sees which clock a sitting was on', Number((await q(D, 'SELECT time_factor FROM mock_section_attempts WHERE id = $1', [e.id]))[0].time_factor) === 1.5)
+}
+
 // ── 8. Separate from the practice bank ───────────────────────────────────────
 check('no writes to user_question_history', Number((await db.query('SELECT COUNT(*) AS n FROM user_question_history')).rows[0].n) === 1)
 check('no writes to quiz_attempts', Number((await db.query('SELECT COUNT(*) AS n FROM quiz_attempts')).rows[0].n) === 1)
@@ -362,9 +443,11 @@ check('no writes to quiz_attempts', Number((await db.query('SELECT COUNT(*) AS n
   const src = SQL076.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
   check('076 never names questions, user_question_history, quiz_attempts or leaderboards',
     !/\b(user_question_history|quiz_attempts|leaderboard_view|achievement|FROM questions|INTO questions)\b/i.test(src))
-  const src2 = SQL082.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
-  check('082 never names them either',
-    !/\b(user_question_history|quiz_attempts|leaderboard_view|achievement|FROM questions|INTO questions)\b/i.test(src2))
+  for (const [name, sql] of [['082', SQL082], ['083', SQL083]]) {
+    const src2 = sql.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
+    check(`${name} never names them either`,
+      !/\b(user_question_history|quiz_attempts|leaderboard_view|achievement|FROM questions|INTO questions)\b/i.test(src2))
+  }
 }
 
 console.log(fails ? `\n${fails} FAILED` : '\nall passed')

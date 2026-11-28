@@ -1,15 +1,20 @@
 import Link from 'next/link'
 import { SECTION_CONFIG } from '@/lib/constants'
-import { MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, cellKey, clock, officialAttempts } from '@/lib/mock-tests'
+import { MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, cellKey, clock, factorLabel, minutesLabel, officialAttempts, sectionSeconds } from '@/lib/mock-tests'
 import type { MockAttempt, MockCatalog } from '@/lib/mock-tests'
 
 // Test 1-5 x the five sections. Each cell: not started, in progress (time
 // left on its clock), or the official score. A test whose content migration
 // is not applied yet says "Coming soon", so Test 1 can go live on its own.
-export default function MockTestsGrid({ catalog, attempts, nowMs }: {
+// Times shown are on the student's own clock (083: extended time).
+export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSetFactor }: {
   catalog:  MockCatalog
   attempts: MockAttempt[]
   nowMs:    number
+  /** The student's extended-time setting, 1 = standard. */
+  factor:   number
+  /** 083 is applied, so the profile has the setting to point at. */
+  canSetFactor: boolean
 }) {
   const official = officialAttempts(attempts)
   const open = new Map(attempts.filter(a => !a.submitted_at).map(a => [cellKey(a.test, a.section), a]))
@@ -26,6 +31,11 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
           <li>When time runs out, your answers so far are your <span className="text-zinc-200 font-semibold">test-day score</span>. You can keep going to finish, and you&rsquo;ll see a second score with the extra time.</li>
           <li>Once you start, the clock keeps running even if you leave the page.</li>
           <li>Your first try at a section is your official score. Retakes are for practice.</li>
+          {factor !== 1 ? (
+            <li><span className="text-amber-300 font-semibold">⏱ Extended time is on ({factorLabel(factor)})</span>: every section you start gets {factorLabel(factor)} the time. <Link href="/profile" className="text-amber-400 hover:underline">Change it in your profile</Link>.</li>
+          ) : canSetFactor && (
+            <li>Approved for extended time on the real HSPT? <Link href="/profile" className="text-amber-400 hover:underline">Turn it on in your profile</Link>.</li>
+          )}
         </ul>
       </div>
 
@@ -68,6 +78,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
                       {off.final_score != null && off.final_score !== off.score && (
                         <span className="text-zinc-500" title="With extra time"> · ⏰{off.final_score}</span>
                       )}
+                      {factorLabel(off.time_factor) && <span className="text-zinc-500" title="Taken with extended time"> · ⏱{factorLabel(off.time_factor)}</span>}
                       {r > 0 && <span className="text-zinc-500"> · {r} retake{r === 1 ? '' : 's'}</span>}
                     </span>
                   )
@@ -80,7 +91,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
                     <span className="text-xl shrink-0 sm:text-2xl">{cfg.emoji}</span>
                     <span className="w-0 flex-1 sm:w-auto sm:flex-none min-w-0 flex flex-col sm:items-center">
                       <span className={`text-sm font-bold truncate ${count ? cfg.color : 'text-zinc-600'}`}>{cfg.label}</span>
-                      <span className="text-[11px] text-zinc-500">{spec.questions} Q · {spec.minutes} min</span>
+                      <span className="text-[11px] text-zinc-500">{spec.questions} Q · {minutesLabel(sectionSeconds(s, factor))}</span>
                     </span>
                     <span className="shrink-0 text-xs sm:mt-1 text-right sm:text-center">{status}</span>
                   </>

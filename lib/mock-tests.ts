@@ -8,7 +8,9 @@ import type { Section } from '@/types/database'
 // they can move back and forth, skip, flag and change answers. When the clock
 // runs out they can keep going and finish (082): the answers they had at 0:00
 // are the TEST-DAY score (`score`), everything they finish with is the score
-// WITH EXTRA TIME (`final_score`).
+// WITH EXTRA TIME (`final_score`). A student approved for extended time on
+// the real HSPT sets it on their profile (083): every section they start runs
+// on their clock (1.5x or 2x), and time-up counts from THEIR deadline.
 //
 // Kept apart from everything else on purpose: no Clutch Points, no
 // user_question_history, not in any practice pool or leaderboard. The answer
@@ -40,6 +42,11 @@ export const MOCK_GRACE_S = 60
  *  closed for the student (they walked away). 082's mock_idle() must agree. */
 export const MOCK_IDLE_CLOSE_MIN = 30
 
+/** Extended time a student can set on their profile (083), a testing
+ *  accommodation. 1 = standard. 083's set_mock_time_factor() must agree. */
+export const MOCK_TIME_FACTORS = [1, 1.5, 2] as const
+export type MockTimeFactor = typeof MOCK_TIME_FACTORS[number]
+
 export const MOCK_SUBTYPES: Record<Section, string[]> = {
   verbal:       ['synonym', 'antonym', 'analogy', 'logic', 'classification'],
   quantitative: ['series', 'geometric_comparison', 'nongeometric_comparison', 'manipulation'],
@@ -70,26 +77,37 @@ export const SUBTYPE_LABEL: Record<string, string> = {
 /** Section tips shown on the intro screen. */
 export const MOCK_TIPS: Record<Section, string[]> = {
   verbal: [
-    'Verbal is the fastest section: 60 questions in 16 minutes is about 16 seconds each.',
+    'Verbal is the fastest section: {questions} questions in {minutes} is about {pace} seconds each.',
     'Don’t get stuck. Answer your best guess, flag it, and come back if there is time.',
     'Logic questions: use only what the statements say, not what you know about the world.',
   ],
   quantitative: [
-    'About 35 seconds per question. Number series: find the rule, then check it on every step.',
+    'About {pace} seconds per question. Number series: find the rule, then check it on every step.',
     'Comparisons: work out each of (a), (b) and (c) before you read the choices.',
   ],
   reading: [
-    'About 24 seconds per question including the reading, so read each passage once, carefully.',
+    'About {pace} seconds per question including the reading, so read each passage once, carefully.',
     'The passage stays on screen while you answer its questions. Answers come from the passage, not outside knowledge.',
   ],
   math: [
-    'About 42 seconds per question. Estimate first, so you can spot a choice that cannot be right.',
+    'About {pace} seconds per question. Estimate first, so you can spot a choice that cannot be right.',
     'No calculator on the HSPT. Keep scratch paper next to you, just like test day.',
   ],
   language: [
-    'About 25 seconds per question. “No mistakes” is sometimes the right answer.',
+    'About {pace} seconds per question. “No mistakes” is sometimes the right answer.',
     'Read each choice in your head. Errors often sound wrong before you can say why.',
   ],
+}
+
+/** A section's tips, with the pace worked out on the student's own clock
+ *  (083: extended time), so a student on 1.5x is not told to rush. */
+export function mockTips(section: Section, factor: number = 1): string[] {
+  const secs = sectionSeconds(section, factor)
+  const qs = MOCK_SECTION_SPEC[section].questions
+  return MOCK_TIPS[section].map(t => t
+    .replace('{questions}', String(qs))
+    .replace('{minutes}', minutesLabel(secs).replace(' min', ' minutes'))
+    .replace('{pace}', String(Math.round(secs / qs))))
 }
 
 // ── Shapes returned by 076's RPCs ────────────────────────────────────────────
@@ -145,6 +163,9 @@ export interface MockAttempt {
   final_score?:   number | null
   /** Seconds past 0:00 at hand-in (or at the last save, if they walked away). */
   overtime_s?:    number | null
+  // From 083:
+  /** The student's extended time when the sitting started (1 = standard). */
+  time_factor?:   number | null
 }
 
 /** Columns read from mock_section_attempts by the pages (RLS: own rows, or
@@ -152,8 +173,42 @@ export interface MockAttempt {
  *  after 082 adds the extra-time ones (naming a missing column is an error). */
 export const ATTEMPT_COLUMNS = '*'
 
-export function sectionSeconds(section: Section): number {
-  return MOCK_SECTION_SPEC[section].minutes * 60
+/** A section's time on a student's clock (083 multiplies the same way). */
+export function sectionSeconds(section: Section, factor: number = 1): number {
+  return MOCK_SECTION_SPEC[section].minutes * 60 * factor
+}
+
+/** The time a sitting was given: its own clock, standard before 083. */
+export function attemptSeconds(a: Pick<MockAttempt, 'section' | 'time_factor'>): number {
+  return sectionSeconds(a.section, Number(a.time_factor ?? 1) || 1)
+}
+
+/** A setting read back from the database, or standard. */
+export function toTimeFactor(v: unknown): MockTimeFactor {
+  const n = Number(v)
+  return (MOCK_TIME_FACTORS as readonly number[]).includes(n) ? n as MockTimeFactor : 1
+}
+
+/** "1.5×", or null for standard time. (A NUMERIC can arrive as a string.) */
+export function factorLabel(factor: number | string | null | undefined): string | null {
+  const n = Number(factor)
+  return n && n !== 1 ? `${n}×` : null
+}
+
+/** "24 min", "37½ min". */
+export function minutesLabel(seconds: number): string {
+  const m = seconds / 60
+  return Number.isInteger(m) ? `${m} min` : m * 2 === Math.round(m * 2) ? `${Math.floor(m)}½ min` : `${clock(seconds)} min`
+}
+
+/** The student's extended-time setting (083). Private: RLS lets only them
+ *  read it. Standard when they never set one. null before 083 is applied
+ *  (the profile hides the toggle, everything else treats it as standard). */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function loadTimeFactor(supabase: any, userId: string): Promise<MockTimeFactor | null> {
+  const { data, error } = await supabase.from('mock_settings').select('time_factor').eq('user_id', userId).maybeSingle()
+  if (error) return null
+  return toTimeFactor(data?.time_factor)
 }
 
 export function isMockSection(s: string): s is Section {
