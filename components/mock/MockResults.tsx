@@ -15,8 +15,11 @@ const LETTERS = ['A', 'B', 'C', 'D']
 // answer, the right one and why. A student who kept going after time was up
 // (082) sees the TEST-DAY score as the headline, the score WITH EXTRA TIME
 // under it, and a ⏰ on every answer given or changed after 0:00. The review
-// below shows the answers they finished with. Rendered on the server from get_mock_review,
-// the only way to read the key, and only once the section is submitted.
+// below shows the answers they finished with. A map of every question
+// (right / wrong / blank, with the student's 🚩 flags kept) sits on top, and
+// each cell jumps to that question in the review. Rendered on the server from
+// get_mock_review, the only way to read the key, and only once the section is
+// submitted.
 export default function MockResults({ test, section, attempt, attempts, questions, passages, filter, baseHref, introHref, owner }: {
   test:      number
   section:   Section
@@ -58,6 +61,12 @@ export default function MockResults({ test, section, attempt, attempts, question
     filter === 'wrong' ? isWrong(q) : filter === 'unanswered' ? isBlank(q) : filter === 'flagged' ? flags.has(q.id) : true)
   const passageById = new Map(passages.map(p => [p.id, p]))
   const href = (a: string, f: ReviewFilter) => `${baseHref}?a=${a}${f === 'all' ? '' : `&f=${f}`}`
+  // A map cell jumps within the current filter when its question is listed
+  // there, else to the same question in the full list.
+  const shownIds = new Set(shown.map(x => x.q.id))
+  const jump = (q: MockKeyedQuestion, i: number) =>
+    shownIds.has(q.id) ? `#q-${i + 1}` : `${href(attempt.id, 'all')}#q-${i + 1}`
+  const result = (q: MockKeyedQuestion): Result => isBlank(q) ? 'blank' : isWrong(q) ? 'wrong' : 'right'
 
   return (
     <div className="space-y-6">
@@ -112,6 +121,35 @@ export default function MockResults({ test, section, attempt, attempts, question
             ⏰ This section was left open after time ran out, so it was handed in for you with the answers that were saved.
           </p>
         )}
+      </div>
+
+      {/* Question map */}
+      <div id="map" className="scroll-mt-24 bg-white/[0.03] border border-white/10 rounded-2xl p-5">
+        <div className="flex flex-wrap items-baseline gap-x-2 mb-3">
+          <h2 className="text-base font-bold text-white">Question map</h2>
+          <span className="text-xs text-zinc-500">tap a number to jump to it</span>
+        </div>
+        <div className="grid grid-cols-8 min-[400px]:grid-cols-10 sm:grid-cols-12 gap-1.5">
+          {questions.map((q, i) => {
+            const r = result(q), f = flags.has(q.id), late = afterTime(q.id)
+            return (
+              <a key={q.id} href={jump(q, i)}
+                aria-label={`Question ${i + 1}: ${r === 'right' ? 'correct' : r === 'wrong' ? 'wrong' : 'no answer'}${f ? ', flagged' : ''}${late ? ', extra time' : ''}`}
+                className={`relative h-9 flex items-center justify-center rounded-lg border text-xs font-bold tabular-nums hover:brightness-125 ${resultClass(r)}`}>
+                {i + 1}
+                {f && <span className="absolute -top-1.5 -right-1 text-[10px] leading-none">🚩</span>}
+                {late && <span className="absolute -bottom-1.5 -right-1 text-[9px] leading-none">⏰</span>}
+              </a>
+            )
+          })}
+        </div>
+        <div className="flex flex-wrap gap-x-4 gap-y-1.5 mt-3 text-[11px] text-zinc-400">
+          <MapKey r="right" label={`Correct (${questions.length - counts.wrong - counts.unanswered})`} />
+          <MapKey r="wrong" label={`Wrong (${counts.wrong})`} />
+          <MapKey r="blank" label={`No answer (${counts.unanswered})`} />
+          {counts.flagged > 0 && <span>🚩 You flagged it ({counts.flagged})</span>}
+          {extra && <span>⏰ Answered in extra time</span>}
+        </div>
       </div>
 
       {/* Sittings */}
@@ -177,7 +215,7 @@ export default function MockResults({ test, section, attempt, attempts, question
             const mine = answers[q.id]
             const right = mine === q.correct_index
             return (
-              <div key={q.id}>
+              <div key={q.id} id={`q-${i + 1}`} className="scroll-mt-24">
                 {newPassage && (
                   <details className="mb-3 bg-emerald-500/5 border border-emerald-500/20 rounded-2xl">
                     <summary className="cursor-pointer px-4 py-3 text-sm font-bold text-emerald-200">📖 {passage!.title} <span className="font-normal text-zinc-500">· tap to read the passage</span></summary>
@@ -199,6 +237,7 @@ export default function MockResults({ test, section, attempt, attempts, question
                     <span className={`ml-auto font-bold ${right ? 'text-emerald-300' : mine === undefined ? 'text-zinc-400' : 'text-rose-300'}`}>
                       {right ? '✓ Correct' : mine === undefined ? '— No answer' : '✗ Wrong'}
                     </span>
+                    <a href="#map" className="text-zinc-500 hover:text-white" aria-label="Back to the question map">↑ map</a>
                   </div>
                   <p className="text-[15px] font-semibold text-white leading-relaxed whitespace-pre-line break-words">{q.prompt}</p>
                   {q.figure_svg && <MockFigure svg={q.figure_svg} />}
@@ -228,5 +267,24 @@ export default function MockResults({ test, section, attempt, attempts, question
         </div>
       </div>
     </div>
+  )
+}
+
+type Result = 'right' | 'wrong' | 'blank'
+
+function resultClass(r: Result): string {
+  switch (r) {
+    case 'right': return 'bg-emerald-500/25 border-emerald-400/60 text-white'
+    case 'wrong': return 'bg-rose-500/25 border-rose-400/60 text-white'
+    default:      return 'bg-transparent border-white/20 border-dashed text-zinc-400'
+  }
+}
+
+function MapKey({ r, label }: { r: Result; label: string }) {
+  return (
+    <span className="flex items-center gap-1.5">
+      <span className={`w-4 h-4 rounded border ${resultClass(r)}`} />
+      {label}
+    </span>
   )
 }
