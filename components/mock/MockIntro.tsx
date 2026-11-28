@@ -47,14 +47,16 @@ export default function MockIntro({ test, section, count, open, official, nowMs,
         <ul className="text-sm text-zinc-400 space-y-1.5 list-disc pl-5">
           <li>{spec.minutes} minutes for the whole section, like the real HSPT. It starts when you tap Start.</li>
           <li>It keeps running if you leave the page, and your answers are saved as you go.</li>
-          <li>At 0:00 your answers are handed in automatically.</li>
+          <li>At 0:00 your answers so far become your test-day score. You can keep going to finish the section, and you&rsquo;ll also see your score with the extra time.</li>
         </ul>
       </div>
 
       {open ? (
         <div className="space-y-2">
           <Link href={`${base}/run`} className={`${startCls} inline-block text-center`}>
-            Resume · {clock((new Date(open.deadline_at).getTime() - nowMs) / 1000)} left
+            {new Date(open.deadline_at).getTime() > nowMs
+              ? <>Resume · {clock((new Date(open.deadline_at).getTime() - nowMs) / 1000)} left</>
+              : <>Resume · in extra time</>}
           </Link>
           <p className="text-xs text-zinc-500">You started this section already. The clock has been running.</p>
         </div>

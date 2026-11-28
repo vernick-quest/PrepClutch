@@ -8,8 +8,13 @@
 //
 // The clock is ABSOLUTE: the server set the deadline when the section started
 // (start_mock_section), so leaving the page never pauses it. The device clock
-// is corrected by the server's time at page load. At 0 the section submits
-// itself; the server accepts answers up to MOCK_GRACE_S late.
+// is corrected by the server's time at page load.
+//
+// At 0:00 nothing is taken away. The page saves at once, and the server
+// freezes those answers as the TEST-DAY score (082). The student is told time
+// is up and can keep going: the clock counts up in red ("+2:15 extra time")
+// and whatever they finish with becomes the score WITH EXTRA TIME. Both
+// scores show on the results.
 //
 // Progress (answers, flags, where you were) is written to localStorage on
 // every change, keyed by student + test + section + sitting, and autosaved to
@@ -27,7 +32,9 @@ import type { MockPassage, MockQuestion } from '@/lib/mock-tests'
 import type { Section } from '@/types/database'
 
 export interface MockRunnerApi {
-  save(answers: Record<string, number>, flags: string[]): Promise<{ saved: boolean; timeUp?: boolean; submitted?: boolean }>
+  /** submitted = the sitting was already closed (another tab, or it sat
+   *  untouched too long), so the page should go to the results. */
+  save(answers: Record<string, number>, flags: string[]): Promise<{ saved: boolean; submitted?: boolean }>
   /** Throws if the server did not take it. */
   submit(answers: Record<string, number>, flags: string[]): Promise<void>
 }
@@ -111,9 +118,12 @@ function Runner(props: MockRunnerProps) {
   const [passageOpen, setPassageOpen] = useState(true)
   const [now, setNow]         = useState(() => Date.now())
   const [phase, setPhase]     = useState<'live' | 'submitting' | 'failed' | 'done'>('live')
-  const [timeUp, setTimeUp]   = useState(false)
+  const [timeUpOpen, setTimeUpOpen] = useState(false)
+  // Opened the page after the clock had already run out (came back later).
+  const [cameBackLate] = useState(() => deadlineMs - (Date.now() + boot.skew) <= 0)
 
   const remainingS = (deadlineMs - (now + boot.skew)) / 1000
+  const overtime = remainingS <= 0
   const q = questions[idx]
   const flagSet = useMemo(() => new Set(flags), [flags])
   const status = useCallback((qq: MockQuestion): Status => {
@@ -131,11 +141,10 @@ function Runner(props: MockRunnerProps) {
   const phaseRef = useRef(phase)
   useEffect(() => { phaseRef.current = phase }, [phase])
 
-  const submit = useCallback(async (why: 'student' | 'clock') => {
+  const submit = useCallback(async () => {
     if (phaseRef.current === 'submitting' || phaseRef.current === 'done') return
     phaseRef.current = 'submitting'
     setPhase('submitting')
-    if (why === 'clock') setTimeUp(true)
     if (saveTimer.current) clearTimeout(saveTimer.current)
     try {
       await api.submit(latest.current.answers, latest.current.flags)
@@ -154,11 +163,26 @@ function Runner(props: MockRunnerProps) {
     dirty.current = false
     try {
       const r = await api.save(latest.current.answers, latest.current.flags)
-      if (r.timeUp) submit('clock')
+      if (r.submitted) submit()   // already closed: submit returns its result
     } catch {
       dirty.current = true   // offline: the local copy has it; try again on the next change
     }
   }, [api, submit])
+
+  // At 0:00: save NOW, whether or not anything changed. The first save the
+  // server gets after the deadline is what it freezes as the test-day answers.
+  const checkpointed = useRef(false)
+  const checkpoint = useCallback(async () => {
+    if (saveTimer.current) clearTimeout(saveTimer.current)
+    dirty.current = false
+    try {
+      const r = await api.save(latest.current.answers, latest.current.flags)
+      if (r.submitted) submit()
+    } catch {
+      dirty.current = true   // offline: the next change (or leaving) tries again
+    }
+  }, [api, submit])
+  const timeUpSeenKey = `${storageKey}:timeup`
 
   useEffect(() => {
     latest.current = { answers, flags }
@@ -186,12 +210,23 @@ function Runner(props: MockRunnerProps) {
     const tick = () => {
       const t = Date.now()
       setNow(t)
-      if (deadlineMs - (t + boot.skew) <= 0 && phaseRef.current === 'live') submit('clock')
+      if (deadlineMs - (t + boot.skew) <= 0 && phaseRef.current === 'live' && !checkpointed.current) {
+        checkpointed.current = true
+        checkpoint()
+        let seen = false
+        try { seen = localStorage.getItem(timeUpSeenKey) === '1' } catch { /* show it */ }
+        if (!seen) setTimeUpOpen(true)
+      }
     }
     tick()
     const id = setInterval(tick, 250)
     return () => clearInterval(id)
-  }, [deadlineMs, boot.skew, submit])
+  }, [deadlineMs, boot.skew, checkpoint, timeUpSeenKey])
+
+  const closeTimeUp = () => {
+    setTimeUpOpen(false)
+    try { localStorage.setItem(timeUpSeenKey, '1') } catch { /* fine */ }
+  }
 
   // ── Actions ────────────────────────────────────────────────────────────────
   const choose = (i: number) => {
@@ -218,7 +253,7 @@ function Runner(props: MockRunnerProps) {
   // Desktop keys: arrows move, A-D or 1-4 answer, F flags.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (view !== 'question' || mapOpen || confirmOpen || phase !== 'live' || e.metaKey || e.ctrlKey || e.altKey) return
+      if (view !== 'question' || mapOpen || confirmOpen || timeUpOpen || phase !== 'live' || e.metaKey || e.ctrlKey || e.altKey) return
       const k = e.key.toLowerCase()
       if (k === 'arrowright') setIdx(i => Math.min(i + 1, n - 1))
       else if (k === 'arrowleft') setIdx(i => Math.max(i - 1, 0))
@@ -230,7 +265,7 @@ function Runner(props: MockRunnerProps) {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [view, mapOpen, confirmOpen, phase, n, q, markDirty])
+  }, [view, mapOpen, confirmOpen, timeUpOpen, phase, n, q, markDirty])
 
   // ── Layout bits ────────────────────────────────────────────────────────────
   const passage = q?.passage_id ? passages.find(p => p.id === q.passage_id) ?? null : null
@@ -245,6 +280,7 @@ function Runner(props: MockRunnerProps) {
 
   const timerTone = remainingS <= 60 ? 'text-rose-400' : remainingS <= 300 ? 'text-amber-300' : 'text-white'
   const timerBox  = remainingS <= 60 ? 'border-rose-500/50 bg-rose-500/10' : remainingS <= 300 ? 'border-amber-400/40 bg-amber-500/10' : 'border-white/10 bg-white/5'
+  const timerText = overtime ? `+${clock(-remainingS)}` : clock(remainingS)
   const nudge = phase === 'live' && remainingS <= 120 && remainingS > 0 && unanswered.length > 0
 
   const renderMap = (compact = false) => (
@@ -288,8 +324,8 @@ function Runner(props: MockRunnerProps) {
             <div className="text-[11px] text-zinc-500 truncate">Practice Test {test} · {MOCK_SECTION_SPEC[section].minutes} min</div>
           </div>
           <div className={`shrink-0 rounded-xl border px-3 py-1 text-right ${timerBox}`} role="timer" aria-live="off">
-            <div className={`text-2xl font-black tabular-nums leading-none ${timerTone} ${remainingS <= 60 && remainingS > 0 ? 'animate-pulse' : ''}`}>{clock(remainingS)}</div>
-            <div className="text-[10px] text-zinc-500 mt-0.5">time left</div>
+            <div className={`text-2xl font-black tabular-nums leading-none ${timerTone} ${remainingS <= 60 && remainingS > 0 ? 'animate-pulse' : ''}`}>{timerText}</div>
+            <div className={`text-[10px] mt-0.5 ${overtime ? 'text-rose-300 font-semibold' : 'text-zinc-500'}`}>{overtime ? 'extra time' : 'time left'}</div>
           </div>
         </div>
         <div className="max-w-6xl mx-auto px-4 pb-2 flex items-center gap-2">
@@ -311,6 +347,11 @@ function Runner(props: MockRunnerProps) {
         {nudge && (
           <button onClick={() => go(unanswered[0].i)} className="w-full bg-amber-500/15 border-t border-amber-500/30 text-amber-200 text-xs font-semibold py-2 px-4">
             ⏰ {unanswered.length} unanswered: pick your best guess. There&rsquo;s no penalty for guessing. <span className="underline">Go to #{unanswered[0].i + 1}</span>
+          </button>
+        )}
+        {overtime && phase === 'live' && (
+          <button onClick={() => setTimeUpOpen(true)} className="w-full bg-rose-500/10 border-t border-rose-500/30 text-rose-200 text-xs font-semibold py-2 px-4">
+            ⏰ Time&rsquo;s up. Your test-day score is locked in. Keep going to finish, then submit. <span className="underline">What counts?</span>
           </button>
         )}
       </div>
@@ -472,16 +513,39 @@ function Runner(props: MockRunnerProps) {
                 ? <>You still have <span className="text-rose-300 font-bold">{unanswered.length} unanswered</span>. A guess can&rsquo;t cost you anything. </>
                 : 'Every question is answered. '}
               You can&rsquo;t change answers after this.
+              {overtime && <> Your test-day score was locked in at 0:00. This hands in your extra-time answers too.</>}
             </p>
             <div className="flex gap-2 mt-5">
               <button onClick={() => setConfirmOpen(false)} className="w-0 flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-zinc-200 font-semibold">Not yet</button>
-              <button onClick={() => { setConfirmOpen(false); submit('student') }} className="w-0 flex-1 py-3 rounded-xl bg-amber-500 text-black font-black">Submit</button>
+              <button onClick={() => { setConfirmOpen(false); submit() }} className="w-0 flex-1 py-3 rounded-xl bg-amber-500 text-black font-black">Submit</button>
             </div>
           </div>
         </div>
       )}
 
-      {/* ── Submitting / time up / failed ──────────────────────────────────── */}
+      {/* ── Time's up: keep going or hand in ───────────────────────────────── */}
+      {timeUpOpen && phase === 'live' && (
+        <div className="absolute inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+          <div className="w-full max-w-sm bg-[#12121a] border border-rose-500/30 rounded-3xl p-6 text-center">
+            <p className="text-4xl mb-2">⏰</p>
+            <h2 className="text-xl font-black text-white">Time&rsquo;s up!</h2>
+            <p className="text-sm text-zinc-300 mt-3">
+              {cameBackLate ? 'The clock ran out while you were away. ' : ''}
+              On the real HSPT this is pencils down. The answers you had at 0:00 are locked in as your <span className="text-white font-bold">test-day score</span>.
+            </p>
+            <p className="text-sm text-zinc-400 mt-2">
+              You can keep going and finish the section. Whatever you answer or change now counts toward a second score, <span className="text-white font-semibold">with extra time</span>.
+              {unanswered.length > 0 && <> You have {unanswered.length} unanswered.</>}
+            </p>
+            <div className="flex gap-2 mt-5">
+              <button onClick={() => { closeTimeUp(); setConfirmOpen(true) }} className="w-0 flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-zinc-200 font-semibold">Hand it in</button>
+              <button onClick={closeTimeUp} className="w-0 flex-1 py-3 rounded-xl bg-amber-500 text-black font-black">Keep going</button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── Submitting / failed ────────────────────────────────────────────── */}
       {phase !== 'live' && (
         <div className="absolute inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
           <div className="w-full max-w-sm bg-[#12121a] border border-white/10 rounded-3xl p-6 text-center">
@@ -490,13 +554,13 @@ function Runner(props: MockRunnerProps) {
                 <p className="text-3xl mb-2">📡</p>
                 <h2 className="text-lg font-black text-white">Couldn&rsquo;t reach the server</h2>
                 <p className="text-sm text-zinc-400 mt-2">Your answers are saved on this device. Check your connection and try again.</p>
-                <button onClick={() => { phaseRef.current = 'live'; submit(timeUp ? 'clock' : 'student') }} className="w-full mt-5 py-3 rounded-xl bg-amber-500 text-black font-black">Try again</button>
+                <button onClick={() => { phaseRef.current = 'live'; submit() }} className="w-full mt-5 py-3 rounded-xl bg-amber-500 text-black font-black">Try again</button>
               </>
             ) : (
               <>
-                <p className="text-3xl mb-2">{timeUp ? '⏰' : '📨'}</p>
-                <h2 className="text-lg font-black text-white">{timeUp ? 'Time’s up!' : 'Submitting…'}</h2>
-                <p className="text-sm text-zinc-400 mt-2">{timeUp ? 'Pencils down. Handing in your answers…' : 'Scoring your section…'}</p>
+                <p className="text-3xl mb-2">📨</p>
+                <h2 className="text-lg font-black text-white">Submitting…</h2>
+                <p className="text-sm text-zinc-400 mt-2">Scoring your section…</p>
               </>
             )}
           </div>

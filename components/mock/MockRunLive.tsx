@@ -1,6 +1,6 @@
 'use client'
 
-// MockRunner wired to Supabase (076's save_mock_answers / submit_mock_section).
+// MockRunner wired to Supabase (save_mock_answers / submit_mock_section, 076 + 082).
 // Functions cannot cross from a server page to a client component, so the
 // server page renders this instead of MockRunner directly.
 
@@ -21,7 +21,7 @@ export default function MockRunLive({ attemptId, resultsHref, ...props }: Omit<M
       async save(answers, flags) {
         const { data, error } = await sb.rpc('save_mock_answers', { p_attempt: attemptId, p_answers: answers, p_flags: flags })
         if (error) throw error
-        return { saved: !!data?.saved, timeUp: !!data?.time_up, submitted: !!data?.submitted }
+        return { saved: !!data?.saved, submitted: !!data?.submitted }
       },
       async submit(answers, flags) {
         const { error } = await sb.rpc('submit_mock_section', { p_attempt: attemptId, p_answers: answers, p_flags: flags })

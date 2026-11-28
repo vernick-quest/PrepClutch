@@ -1,5 +1,5 @@
-// PGlite run of migration 076 (HSPT mock tests: schema) plus the fixture's
-// content migration, each applied twice, against a stub of the Supabase
+// PGlite run of migrations 076 (HSPT mock tests: schema) and 082 (keep going
+// after time is up) plus the fixture's content migration, each applied twice, against a stub of the Supabase
 // schema (auth.users, auth.uid(), profiles with is_admin, roles anon and
 // authenticated, and Supabase's default grants to both on every new table
 // and function, which 076 must take back).
@@ -15,8 +15,10 @@
 // so this also proves the generator's SQL runs. Covers: both migrations
 // idempotent with their verification rows as commented; the key hidden before
 // submit (no table, column or RPC path) and returned after; scoring from the
-// key, with junk answers dropped; the time limit (grace, late answers stored
-// but not scored, abandoned sittings closed); retakes labelled; RLS (own
+// key, with junk answers dropped; the clock (082: the answers held at 0:00
+// frozen as the test-day score, extra-time answers scored separately, a
+// sitting left untouched past its deadline closed, one still being worked on
+// left open); retakes labelled; RLS (own
 // attempts, admins all, anon nothing); privileges; nothing written to
 // user_question_history or quiz_attempts. Expected numbers come from the
 // fixture JSON and lib/mock-tests.ts, never typed in.
@@ -31,6 +33,7 @@ const REPO = process.env.REPO ?? '/Users/robert/PrepClutch'
 const read = f => fs.readFileSync(`${REPO}/supabase/migrations/${f}`, 'utf8')
 // SQL076=<file> runs a mutated copy (to prove these checks can fail).
 const SQL076 = process.env.SQL076 ? fs.readFileSync(process.env.SQL076, 'utf8') : read('076_mock_tests.sql')
+const SQL082 = process.env.SQL082 ? fs.readFileSync(process.env.SQL082, 'utf8') : read('082_mock_extra_time.sql')
 const fxOut = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'mock-fx-')), 'fixture.sql')
 execFileSync(process.execPath, ['--no-warnings', `${REPO}/supabase/mock-tests/build.mts`, '--fixture', '--out', fxOut], { stdio: 'pipe' })
 const SQLFX = fs.readFileSync(fxOut, 'utf8')
@@ -112,6 +115,22 @@ check('076: re-run gives the identical verification', JSON.stringify(verificatio
 check('076: mock_section_seconds = lib MOCK_SECTION_SPEC', (await Promise.all(lib.MOCK_SECTIONS.map(async s =>
   Number((await db.query('SELECT mock_section_seconds($1) AS n', [s])).rows[0].n) === lib.MOCK_SECTION_SPEC[s].minutes * 60))).every(Boolean))
 check('076: mock_grace = lib MOCK_GRACE_S', Number((await db.query(`SELECT EXTRACT(EPOCH FROM mock_grace()) AS n`)).rows[0].n) === lib.MOCK_GRACE_S)
+
+// ── 1b. 082, twice ───────────────────────────────────────────────────────────
+r = await db.exec('BEGIN;\n' + SQL082 + '\nCOMMIT;')
+const v082 = verification(r)
+console.log('082 verification:', JSON.stringify(v082))
+const want082 = {
+  new_columns: 4, overtime_allowed: true, helpers: 7, helpers_callable_by_students: 0,
+  entry_points_callable_by_anon: 0, entry_points_callable_by_students: 7, attempts_writable_by_students: false,
+}
+check('082: verification row as commented', Object.entries(want082).every(([k, v]) => (typeof v === 'number' ? Number(v082[k]) === v : v082[k] === v)), JSON.stringify(v082))
+const c082 = expectedComment(SQL082)
+check('082: the comment above the SELECT says the same', Object.entries(want082).every(([k, v]) => c082[k] === String(v)), JSON.stringify(c082))
+r = await db.exec('BEGIN;\n' + SQL082 + '\nCOMMIT;')
+check('082: re-run gives the identical verification', JSON.stringify(verification(r)) === JSON.stringify(v082))
+check('082: mock_idle = lib MOCK_IDLE_CLOSE_MIN', Number((await db.query(`SELECT EXTRACT(EPOCH FROM mock_idle()) AS n`)).rows[0].n) === lib.MOCK_IDLE_CLOSE_MIN * 60)
+check('082: pure ASCII (the SQL editor paste)', !/[^\x00-\x7f]/.test(SQL082))
 check('before content: catalogue is empty (UI says "Coming soon")', (await q(A, 'SELECT * FROM mock_catalog()')).length === 0)
 check('before content: start refused', /not available/.test(await refused(A, 'SELECT start_mock_section(1, $1)', ['verbal'])))
 
@@ -181,7 +200,8 @@ check('autosave: accepted, junk dropped (other section, unknown id, out-of-range
   && JSON.stringify(row1.flags) === JSON.stringify([uuid(V[1].id)]))
 const sub = await rpc(A, 'submit_mock_section', [a1.id, JSON.stringify({ ...junk, [uuid(V[3].id)]: '1' }), JSON.stringify([uuid(V[1].id)])])
 const scoreWithStringDropped = expectScore - 1   // the string "1" for V[3] is dropped, so it counts as unanswered
-check(`submit: scored on the server from the key (${scoreWithStringDropped}/${V.length})`, sub.score === scoreWithStringDropped && sub.total === V.length && sub.finish === 'on_time' && sub.late_count === null)
+check(`submit: scored on the server from the key (${scoreWithStringDropped}/${V.length})`, sub.score === scoreWithStringDropped && sub.total === V.length && sub.finish === 'on_time' && sub.late_count === null
+  && sub.final_score === null && sub.overtime_s === 0)
 const sub2 = await rpc(A, 'submit_mock_section', [a1.id, JSON.stringify(Object.fromEntries(V.map(x => [uuid(x.id), x.correct_index]))), '[]'])
 check('submit twice: the second returns the first result, nothing re-scored', sub2.already === true && sub2.score === sub.score)
 const rev = await rpc(A, 'get_mock_review', [a1.id])
@@ -201,50 +221,116 @@ check('retake: both kept, attempt 1 still the official score', mine.length === 2
   && lib.officialAttempts(await q(A, 'SELECT * FROM mock_section_attempts')).get('1:verbal').attempt_no === 1)
 check('retake: labels', lib.attemptLabel({ attempt_no: 1 }) === 'Official attempt' && lib.attemptLabel({ attempt_no: 2 }) === 'Retake 1 (practice)')
 
-// ── 6. The clock ─────────────────────────────────────────────────────────────
+// ── 6. The clock (082: keep going after time is up) ─────────────────────────
 const L = FX.language.questions
-const allRight = Object.fromEntries(L.map(x => [uuid(x.id), x.correct_index]))
-const firstTwo = Object.fromEntries(L.slice(0, 2).map(x => [uuid(x.id), x.correct_index]))
+const ans = n => Object.fromEntries(L.slice(0, n).map(x => [uuid(x.id), x.correct_index]))
+const allRight = ans(L.length)
+// Moves a sitting's clock so its deadline was `secondsPastDeadline` ago. A
+// save already made moves with it, to just before the deadline.
 const shift = async (id, secondsPastDeadline) => db.query(
   `UPDATE mock_section_attempts SET started_at = now() - make_interval(secs => mock_section_seconds(section) + $2),
-     deadline_at = now() - make_interval(secs => $2) WHERE id = $1`, [id, secondsPastDeadline])
+     deadline_at = now() - make_interval(secs => $2),
+     saved_at = CASE WHEN saved_at IS NULL THEN NULL ELSE now() - make_interval(secs => $2 + 1) END WHERE id = $1`, [id, secondsPastDeadline])
+const rowOf = async (uid, id) => (await q(uid, 'SELECT * FROM mock_section_attempts WHERE id = $1', [id]))[0]
+const same = (x, y) => JSON.stringify(Object.entries(x ?? {}).sort()) === JSON.stringify(Object.entries(y ?? {}).sort())
 {
-  // Within the grace: everything counts.
+  // Handed in just after 0:00, inside the grace, nothing changed since: all of it is the test-day score.
   const b = await rpc(B, 'start_mock_section', [1, 'language'])
   await shift(b.id, lib.MOCK_GRACE_S - 20)
   const s = await rpc(B, 'submit_mock_section', [b.id, JSON.stringify(allRight), '[]'])
   check(`clock: submitted ${lib.MOCK_GRACE_S - 20}s after 0 (inside the grace) counts in full`, s.score === L.length && s.finish === 'on_time')
-  const t = (await q(B, 'SELECT time_used_s FROM mock_section_attempts WHERE id = $1', [b.id]))[0]
+  const t = await rowOf(B, b.id)
   check('clock: time used capped at the section limit', t.time_used_s === 25 * 60)
+  check('clock: a few seconds over with nothing gained is not shown as extra time', lib.extraTime(t) === null && t.final_score === L.length)
 }
 {
-  // Past the grace: score what was saved in time, store the rest as late.
+  // The page saves at 0:00 (the checkpoint), then the student keeps going.
   const b = await rpc(B, 'start_mock_section', [1, 'language', true])
-  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(firstTwo), '[]'])
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(ans(2)), '[]'])
+  let row = await rowOf(B, b.id)
+  check('clock: a save before 0:00 freezes nothing', row.time_up_at === null && row.timed_answers === null)
+  await shift(b.id, 3)
+  const cp = await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(ans(3)), '[]'])
+  row = await rowOf(B, b.id)
+  check('clock: the first save after 0:00 (inside the grace) freezes what it sent as the test-day answers',
+    cp.saved === true && cp.overtime === true && row.time_up_at !== null && same(row.timed_answers, ans(3)))
+  const later = await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(allRight), '[]'])
+  row = await rowOf(B, b.id)
+  check('clock: saves in extra time are accepted but never touch the test-day answers',
+    later.saved === true && same(row.timed_answers, ans(3)) && same(row.answers, allRight))
+  await shift(b.id, 600)
+  const s = await rpc(B, 'submit_mock_section', [b.id, JSON.stringify(allRight), '[]'])
+  row = await rowOf(B, b.id)
+  check(`clock: finished 10 min over: test-day score 3, with extra time ${L.length}`,
+    s.score === 3 && s.final_score === L.length && s.finish === 'overtime' && row.overtime_s >= 600 && row.overtime_s <= 605)
+  const x = lib.extraTime(row)
+  check('clock: results show the extra-time score and the gain', x && x.final === L.length && x.gain === L.length - 3 && x.overtimeS === row.overtime_s)
+  check('clock: review keeps both sets of answers', same(row.answers, allRight) && same(row.timed_answers, ans(3)))
+}
+{
+  // Offline through 0:00: the first save arrives after the grace, so the
+  // test-day answers are the last ones the server took in time.
+  const b = await rpc(B, 'start_mock_section', [1, 'language', true])
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(ans(2)), '[]'])
   await shift(b.id, lib.MOCK_GRACE_S + 30)
   const late = await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(allRight), '[]'])
-  check('clock: autosave past the grace is refused (time_up)', late.saved === false && late.time_up === true)
+  const row = await rowOf(B, b.id)
+  check('clock: a first save past the grace freezes the answers saved in time, not the ones it sent',
+    late.saved === true && same(row.timed_answers, ans(2)) && same(row.answers, allRight))
   const s = await rpc(B, 'submit_mock_section', [b.id, JSON.stringify(allRight), '[]'])
-  const row = (await q(B, 'SELECT answers, late_answers, late_count, finish FROM mock_section_attempts WHERE id = $1', [b.id]))[0]
-  check(`clock: late submit scores only the answers saved in time (${Object.keys(firstTwo).length}/${L.length})`, s.score === 2 && s.finish === 'late')
-  check(`clock: the ${L.length - 2} late answers are stored, not scored`, row.late_count === L.length - 2
-    && JSON.stringify(Object.keys(row.late_answers).sort()) === JSON.stringify(L.slice(2).map(x => uuid(x.id)).sort())
-    && JSON.stringify(row.answers) === JSON.stringify(firstTwo))
+  check('clock: test-day 2, with extra time all of them', s.score === 2 && s.final_score === L.length && s.finish === 'overtime')
 }
 {
-  // Abandoned: closed by finish_expired_mock_sections (and by start).
-  const b = await rpc(B, 'start_mock_section', [1, 'math'])
+  // Offline through 0:00 and the first thing to arrive is the submit.
+  const b = await rpc(B, 'start_mock_section', [1, 'language', true])
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(ans(2)), '[]'])
+  await shift(b.id, lib.MOCK_GRACE_S + 30)
+  const s = await rpc(B, 'submit_mock_section', [b.id, JSON.stringify(allRight), '[]'])
+  check('clock: a submit past the grace with no save since 0:00 scores the in-time answers for test day',
+    s.score === 2 && s.final_score === L.length && s.finish === 'overtime')
+}
+{
+  // Walked away before time was up.
   const M = FX.math.questions
+  const b = await rpc(B, 'start_mock_section', [1, 'math'])
   await rpc(B, 'save_mock_answers', [b.id, JSON.stringify({ [uuid(M[0].id)]: M[0].correct_index }), JSON.stringify([uuid(M[1].id)])])
-  await shift(b.id, 10)
-  check('clock: not closed while still inside the grace', (await rpc(B, 'finish_expired_mock_sections', [])) === 0)
   await shift(b.id, lib.MOCK_GRACE_S + 5)
-  check('clock: abandoned sitting closed once past the grace', (await rpc(B, 'finish_expired_mock_sections', [])) === 1)
-  const row = (await q(B, 'SELECT score, total, finish, flags, submitted_at FROM mock_section_attempts WHERE id = $1', [b.id]))[0]
-  check('clock: abandoned sitting scored from its autosave, flags kept', row.score === 1 && row.total === M.length && row.finish === 'expired' && row.flags.length === 1 && row.submitted_at)
-  const b2 = await rpc(B, 'start_mock_section', [1, 'reading'])
-  await shift(b2.id, lib.MOCK_GRACE_S + 5)
-  check('clock: start closes an expired sitting instead of resuming it', /already submitted/.test(await refused(B, "SELECT start_mock_section(1, 'reading')")))
+  check('clock: not closed just after time is up (they may come back to finish)', (await rpc(B, 'finish_expired_mock_sections', [])) === 0)
+  await shift(b.id, lib.MOCK_IDLE_CLOSE_MIN * 60 - 60)
+  check(`clock: not closed ${lib.MOCK_IDLE_CLOSE_MIN - 1} min after the deadline`, (await rpc(B, 'finish_expired_mock_sections', [])) === 0)
+  await shift(b.id, lib.MOCK_IDLE_CLOSE_MIN * 60 + 60)
+  check(`clock: closed once untouched ${lib.MOCK_IDLE_CLOSE_MIN} min past the deadline`, (await rpc(B, 'finish_expired_mock_sections', [])) === 1)
+  const row = await rowOf(B, b.id)
+  check('clock: abandoned sitting scored from its autosave, flags kept, no extra-time score',
+    row.score === 1 && row.total === M.length && row.finish === 'expired' && row.flags.length === 1 && row.submitted_at && row.final_score === null)
+}
+{
+  // Working in extra time, long after the deadline: left open.
+  const Q = FX.quantitative.questions
+  const b = await rpc(B, 'start_mock_section', [1, 'quantitative'])
+  await shift(b.id, lib.MOCK_IDLE_CLOSE_MIN * 60 + 600)
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify({ [uuid(Q[0].id)]: Q[0].correct_index }), '[]'])
+  check('clock: a sitting saved in extra time just now stays open, however late', (await rpc(B, 'finish_expired_mock_sections', [])) === 0)
+  const s = await rpc(B, 'submit_mock_section', [b.id, JSON.stringify({ [uuid(Q[0].id)]: Q[0].correct_index }), '[]'])
+  check('clock: nothing saved before 0:00 = test-day 0, extra time 1', s.score === 0 && s.final_score === 1 && s.finish === 'overtime')
+}
+{
+  // Walked away IN extra time: test-day from 0:00, extra time from the last save.
+  const R = FX.reading.questions
+  const one = { [uuid(R[0].id)]: R[0].correct_index }
+  const two = { ...one, [uuid(R[1].id)]: R[1].correct_index }
+  const b = await rpc(B, 'start_mock_section', [1, 'reading'])
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(one), '[]'])
+  await shift(b.id, lib.MOCK_GRACE_S + 10)
+  await rpc(B, 'save_mock_answers', [b.id, JSON.stringify(two), '[]'])
+  await db.query(`UPDATE mock_section_attempts SET deadline_at = now() - interval '45 minutes',
+    started_at = now() - interval '45 minutes' - make_interval(secs => mock_section_seconds(section)),
+    saved_at = now() - interval '36 minutes' WHERE id = $1`, [b.id])
+  check('clock: left in extra time and untouched since: closed', (await rpc(B, 'finish_expired_mock_sections', [])) === 1)
+  const row = await rowOf(B, b.id)
+  check('clock: ...test-day score from 0:00, extra-time score from the last save, 9 min over',
+    row.score === 1 && row.final_score === 2 && row.finish === 'expired' && row.overtime_s === 540)
+  check('clock: start after that does not reopen it', /already submitted/.test(await refused(B, "SELECT start_mock_section(1, 'reading')")))
 }
 
 // ── 7. Who sees what ─────────────────────────────────────────────────────────
@@ -276,6 +362,9 @@ check('no writes to quiz_attempts', Number((await db.query('SELECT COUNT(*) AS n
   const src = SQL076.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
   check('076 never names questions, user_question_history, quiz_attempts or leaderboards',
     !/\b(user_question_history|quiz_attempts|leaderboard_view|achievement|FROM questions|INTO questions)\b/i.test(src))
+  const src2 = SQL082.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')
+  check('082 never names them either',
+    !/\b(user_question_history|quiz_attempts|leaderboard_view|achievement|FROM questions|INTO questions)\b/i.test(src2))
 }
 
 console.log(fails ? `\n${fails} FAILED` : '\nall passed')

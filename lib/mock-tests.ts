@@ -5,8 +5,10 @@ import type { Section } from '@/types/database'
 // Five full-length practice tests (migration 076 + one content migration per
 // test, 077-081). Each SECTION is its own timed sitting at the real size and
 // time, so a student can do Verbal today and Math tomorrow. Inside a section
-// they can move back and forth, skip, flag and change answers until the clock
-// runs out.
+// they can move back and forth, skip, flag and change answers. When the clock
+// runs out they can keep going and finish (082): the answers they had at 0:00
+// are the TEST-DAY score (`score`), everything they finish with is the score
+// WITH EXTRA TIME (`final_score`).
 //
 // Kept apart from everything else on purpose: no Clutch Points, no
 // user_question_history, not in any practice pool or leaderboard. The answer
@@ -29,10 +31,14 @@ export const MOCK_SECTION_SPEC: Record<Section, { questions: number; minutes: nu
   language:     { questions: 60, minutes: 25 },
 }
 
-/** Answers saved or submitted up to this long after the clock hits 0 still
- *  count: it covers the auto-submit's own round trip and a slow network.
- *  076's mock_grace() must agree. */
+/** Answers that reach the server up to this long after the clock hits 0
+ *  still count toward the TEST-DAY score: it covers the page's own save at
+ *  0:00 and a slow network. 076's mock_grace() must agree. */
 export const MOCK_GRACE_S = 60
+
+/** An open sitting past its deadline that nobody has touched for this long is
+ *  closed for the student (they walked away). 082's mock_idle() must agree. */
+export const MOCK_IDLE_CLOSE_MIN = 30
 
 export const MOCK_SUBTYPES: Record<Section, string[]> = {
   verbal:       ['synonym', 'antonym', 'analogy', 'logic', 'classification'],
@@ -124,16 +130,27 @@ export interface MockAttempt {
   flags:        string[]
   late_answers: Record<string, number> | null
   late_count:   number | null
-  finish:       'on_time' | 'late' | 'expired' | null
+  /** on_time = handed in by 0:00 (+ grace). overtime = finished in extra
+   *  time. expired = walked away, closed for them. late = scored before 082. */
+  finish:       'on_time' | 'late' | 'expired' | 'overtime' | null
+  /** The TEST-DAY score: the answers held when the clock hit 0:00. */
   score:        number | null
   total:        number | null
   time_used_s:  number | null
+  // From 082 (absent before it is applied):
+  /** The answers held at 0:00, frozen. `answers` is what they finished with. */
+  timed_answers?: Record<string, number> | null
+  time_up_at?:    string | null
+  /** The score WITH EXTRA TIME. null = handed in before time was up. */
+  final_score?:   number | null
+  /** Seconds past 0:00 at hand-in (or at the last save, if they walked away). */
+  overtime_s?:    number | null
 }
 
 /** Columns read from mock_section_attempts by the pages (RLS: own rows, or
- *  every row for an admin). */
-export const ATTEMPT_COLUMNS =
-  'id, user_id, test, section, attempt_no, started_at, deadline_at, saved_at, submitted_at, answers, flags, late_answers, late_count, finish, score, total, time_used_s'
+ *  every row for an admin). Every column, so the same build works before and
+ *  after 082 adds the extra-time ones (naming a missing column is an error). */
+export const ATTEMPT_COLUMNS = '*'
 
 export function sectionSeconds(section: Section): number {
   return MOCK_SECTION_SPEC[section].minutes * 60
@@ -220,13 +237,24 @@ export async function loadMockAttempts(supabase: any, userId: string): Promise<M
   return error ? null : (data as MockAttempt[])
 }
 
-/** Scores every one of the caller's attempts whose clock ran out more than
- *  the grace period ago, from the answers saved before then. Called before a
- *  page shows a student their tests, so a section they walked away from shows
- *  its score instead of "in progress" forever. Harmless before 076. */
+/** Closes every one of the caller's sittings that is past its clock and
+ *  untouched for MOCK_IDLE_CLOSE_MIN (they walked away). A sitting still being
+ *  finished in extra time stays open. Called before a page shows a student
+ *  their tests, so an abandoned section shows its score instead of "in
+ *  progress" forever. Harmless before 076. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function finishExpired(supabase: any): Promise<void> {
   await supabase.rpc('finish_expired_mock_sections')
+}
+
+/** The extra-time result worth showing, or null: handed in on time, scored
+ *  before 082, or only a few seconds over with nothing changed. */
+export function extraTime(a: Pick<MockAttempt, 'score' | 'final_score' | 'overtime_s'>): { final: number; gain: number; overtimeS: number } | null {
+  if (a.final_score === null || a.final_score === undefined) return null
+  const overtimeS = a.overtime_s ?? 0
+  const gain = a.final_score - (a.score ?? 0)
+  if (gain === 0 && overtimeS <= MOCK_GRACE_S) return null
+  return { final: a.final_score, gain, overtimeS }
 }
 
 /** Score per subtype, in the order the section lists its subtypes. */

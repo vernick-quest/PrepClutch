@@ -22,7 +22,8 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
         <ul className="text-sm text-zinc-400 space-y-1.5 list-disc pl-5">
           <li>Each section is timed on its own, at the real HSPT time. Do one today and another tomorrow.</li>
           <li><span className="text-zinc-200 font-semibold">No penalty for guessing.</span> A blank scores 0, so answer every question.</li>
-          <li>Inside a section you can skip, flag 🚩 and go back to change answers until time runs out.</li>
+          <li>Inside a section you can skip, flag 🚩 and go back to change answers.</li>
+          <li>When time runs out, your answers so far are your <span className="text-zinc-200 font-semibold">test-day score</span>. You can keep going to finish, and you&rsquo;ll see a second score with the extra time.</li>
           <li>Once you start, the clock keeps running even if you leave the page.</li>
           <li>Your first try at a section is your official score. Retakes are for practice.</li>
         </ul>
@@ -56,7 +57,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
                   const left = (new Date(live.deadline_at).getTime() - nowMs) / 1000
                   status = left > 0
                     ? <span className="text-amber-300 font-semibold">⏳ In progress · {clock(left)} left</span>
-                    : <span className="text-amber-300 font-semibold">⏰ Time&rsquo;s up · tap to finish</span>
+                    : <span className="text-rose-300 font-semibold">⏰ Extra time · tap to finish</span>
                   href = `${base}/run`
                 } else if (off) {
                   const pct = off.total ? (off.score ?? 0) / off.total : 0
@@ -64,6 +65,9 @@ export default function MockTestsGrid({ catalog, attempts, nowMs }: {
                   status = (
                     <span>
                       <span className={`font-black tabular-nums ${pct >= 0.8 ? 'text-emerald-300' : pct >= 0.6 ? 'text-amber-300' : 'text-rose-300'}`}>{off.score}/{off.total}</span>
+                      {off.final_score != null && off.final_score !== off.score && (
+                        <span className="text-zinc-500" title="With extra time"> · ⏰{off.final_score}</span>
+                      )}
                       {r > 0 && <span className="text-zinc-500"> · {r} retake{r === 1 ? '' : 's'}</span>}
                     </span>
                   )
