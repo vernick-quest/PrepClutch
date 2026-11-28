@@ -92,13 +92,13 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The kitten is sleeping on my pillow.",
+        "The puppy is chewing on a sock.",
         "The kittens is sleeping in a pile of laundry.",
         "My cats are both orange.",
         "No mistakes."
       ],
       "correct_index": 1,
-      "explanation": "Kittens is plural, so it needs the plural verb are: the kittens are sleeping. The kitten and my cats sentences already match their verbs."
+      "explanation": "Kittens is plural, so it needs the plural verb are: the kittens are sleeping. The puppy and my cats sentences already match their verbs."
     },
     {
       "id": "t3-language-008",
@@ -218,7 +218,7 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "\"Is everyone buckled in?\" Dad asked.",
+        "\"Who wants to sing?\" Grandpa asked.",
         "Mom said, \"We will stop for lunch soon.\"",
         "Dad asked \"Is everyone buckled in?\"",
         "No mistakes."
@@ -344,13 +344,13 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "This recipe uses less sugar than the one on the box.",
+        "There is less snow this winter than last winter.",
         "This recipe uses less eggs than the one on the box.",
         "There were fewer than ten people in line.",
         "No mistakes."
       ],
       "correct_index": 1,
-      "explanation": "Eggs can be counted one by one, so the sentence needs fewer eggs. Less is for amounts you measure rather than count, such as sugar."
+      "explanation": "Eggs can be counted one by one, so the sentence needs fewer eggs. Less is for amounts you measure rather than count, such as snow."
     },
     {
       "id": "t3-language-026",
