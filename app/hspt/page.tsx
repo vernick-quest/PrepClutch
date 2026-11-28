@@ -127,6 +127,20 @@ export default async function DashboardPage() {
           </p>
         </div>
 
+        {/* Practice tests: full-length, timed like the real HSPT, one section at
+            a time. Up top because the real test is close. */}
+        <Link
+          href="/hspt/tests"
+          className="group flex items-center gap-4 rounded-3xl border border-amber-400/40 bg-gradient-to-r from-amber-500/20 via-amber-500/10 to-transparent p-5 transition-transform hover:scale-[1.01] active:scale-[0.99]"
+        >
+          <span className="text-4xl shrink-0">📝</span>
+          <span className="w-0 flex-1 min-w-0">
+            <span className="block text-lg sm:text-xl font-black text-white">Practice Tests — just like test day</span>
+            <span className="block text-sm text-zinc-300 mt-0.5">5 full-length HSPT tests. Real question counts and time limits, one section at a time.</span>
+          </span>
+          <span className="shrink-0 text-amber-300 font-bold text-sm group-hover:translate-x-0.5 transition-transform">Open →</span>
+        </Link>
+
         {/* Training — above the quizzes on purpose. A student who does not yet
             know the question types should meet them here first, one at a time
             and explained, rather than be timed on them. */}

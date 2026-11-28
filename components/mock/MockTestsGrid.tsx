@@ -1,0 +1,95 @@
+import Link from 'next/link'
+import { SECTION_CONFIG } from '@/lib/constants'
+import { MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, cellKey, clock, officialAttempts } from '@/lib/mock-tests'
+import type { MockAttempt, MockCatalog } from '@/lib/mock-tests'
+
+// Test 1-5 x the five sections. Each cell: not started, in progress (time
+// left on its clock), or the official score. A test whose content migration
+// is not applied yet says "Coming soon", so Test 1 can go live on its own.
+export default function MockTestsGrid({ catalog, attempts, nowMs }: {
+  catalog:  MockCatalog
+  attempts: MockAttempt[]
+  nowMs:    number
+}) {
+  const official = officialAttempts(attempts)
+  const open = new Map(attempts.filter(a => !a.submitted_at).map(a => [cellKey(a.test, a.section), a]))
+  const retakes = (t: number, s: string) => attempts.filter(a => a.test === t && a.section === s && a.submitted_at && a.attempt_no > 1).length
+
+  return (
+    <div className="space-y-6">
+      <div className="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5">
+        <h2 className="text-sm font-bold text-white mb-2">How test day works</h2>
+        <ul className="text-sm text-zinc-400 space-y-1.5 list-disc pl-5">
+          <li>Each section is timed on its own, at the real HSPT time. Do one today and another tomorrow.</li>
+          <li><span className="text-zinc-200 font-semibold">No penalty for guessing.</span> A blank scores 0, so answer every question.</li>
+          <li>Inside a section you can skip, flag 🚩 and go back to change answers until time runs out.</li>
+          <li>Once you start, the clock keeps running even if you leave the page.</li>
+          <li>Your first try at a section is your official score. Retakes are for practice.</li>
+        </ul>
+      </div>
+
+      {MOCK_TESTS.map(t => {
+        const ready = MOCK_SECTIONS.some(s => (catalog.get(cellKey(t, s)) ?? 0) > 0)
+        const done = MOCK_SECTIONS.filter(s => official.has(cellKey(t, s))).length
+        return (
+          <div key={t} className={`border rounded-2xl p-4 ${ready ? 'bg-white/[0.03] border-white/10' : 'bg-white/[0.015] border-white/5'}`}>
+            <div className={`flex items-center justify-between gap-2 ${ready ? 'mb-3' : ''}`}>
+              <h2 className={`text-lg font-black ${ready ? 'text-white' : 'text-zinc-600'}`}>Practice Test {t}</h2>
+              <span className="text-xs text-zinc-500 shrink-0">{ready ? `${done} of 5 sections done` : 'Coming soon'}</span>
+            </div>
+            {/* A test with no content yet is one line, not five empty cells. */}
+            {ready && <div className="grid grid-cols-1 sm:grid-cols-5 gap-2">
+              {MOCK_SECTIONS.map(s => {
+                const cfg = SECTION_CONFIG[s]
+                const spec = MOCK_SECTION_SPEC[s]
+                const k = cellKey(t, s)
+                const count = catalog.get(k) ?? 0
+                const off = official.get(k)
+                const live = open.get(k)
+                const base = `/hspt/tests/${t}/${s}`
+                let status: React.ReactNode
+                let href: string | null = base
+                if (count === 0) {
+                  status = <span className="text-zinc-600">Coming soon</span>
+                  href = null
+                } else if (live) {
+                  const left = (new Date(live.deadline_at).getTime() - nowMs) / 1000
+                  status = left > 0
+                    ? <span className="text-amber-300 font-semibold">⏳ In progress · {clock(left)} left</span>
+                    : <span className="text-amber-300 font-semibold">⏰ Time&rsquo;s up · tap to finish</span>
+                  href = `${base}/run`
+                } else if (off) {
+                  const pct = off.total ? (off.score ?? 0) / off.total : 0
+                  const r = retakes(t, s)
+                  status = (
+                    <span>
+                      <span className={`font-black tabular-nums ${pct >= 0.8 ? 'text-emerald-300' : pct >= 0.6 ? 'text-amber-300' : 'text-rose-300'}`}>{off.score}/{off.total}</span>
+                      {r > 0 && <span className="text-zinc-500"> · {r} retake{r === 1 ? '' : 's'}</span>}
+                    </span>
+                  )
+                  href = `${base}/results?a=${off.id}`
+                } else {
+                  status = <span className="text-zinc-400">Not started</span>
+                }
+                const body = (
+                  <>
+                    <span className="text-xl shrink-0 sm:text-2xl">{cfg.emoji}</span>
+                    <span className="w-0 flex-1 sm:w-auto sm:flex-none min-w-0 flex flex-col sm:items-center">
+                      <span className={`text-sm font-bold truncate ${count ? cfg.color : 'text-zinc-600'}`}>{cfg.label}</span>
+                      <span className="text-[11px] text-zinc-500">{spec.questions} Q · {spec.minutes} min</span>
+                    </span>
+                    <span className="shrink-0 text-xs sm:mt-1 text-right sm:text-center">{status}</span>
+                  </>
+                )
+                const cls = `flex sm:flex-col items-center gap-3 sm:gap-1 rounded-xl border px-3 py-3 sm:py-4 sm:text-center ${count ? `${cfg.bg} ${cfg.border}` : 'border-white/5'}`
+                return href
+                  ? <Link key={s} href={href} className={`${cls} transition-transform hover:scale-[1.02] active:scale-[0.99]`}>{body}</Link>
+                  : <div key={s} className={`${cls} opacity-60`}>{body}</div>
+              })}
+            </div>}
+          </div>
+        )
+      })}
+    </div>
+  )
+}

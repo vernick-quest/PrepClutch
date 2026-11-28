@@ -1,0 +1,258 @@
+import type { Section } from '@/types/database'
+
+// ── HSPT mock tests ──────────────────────────────────────────────────────────
+//
+// Five full-length practice tests (migration 076 + one content migration per
+// test, 077-081). Each SECTION is its own timed sitting at the real size and
+// time, so a student can do Verbal today and Math tomorrow. Inside a section
+// they can move back and forth, skip, flag and change answers until the clock
+// runs out.
+//
+// Kept apart from everything else on purpose: no Clutch Points, no
+// user_question_history, not in any practice pool or leaderboard. The answer
+// key is unreadable until the student submits the section (see 076).
+//
+// This file is also imported by the Node scripts in supabase/mock-tests/, so it
+// must stay free of runtime imports (types only).
+
+export const MOCK_TESTS = [1, 2, 3, 4, 5] as const
+
+export const MOCK_SECTIONS: Section[] = ['verbal', 'quantitative', 'reading', 'math', 'language']
+
+/** The real HSPT: questions and minutes per section. 076's
+ *  mock_section_seconds() must agree (the PGlite test checks it). */
+export const MOCK_SECTION_SPEC: Record<Section, { questions: number; minutes: number }> = {
+  verbal:       { questions: 60, minutes: 16 },
+  quantitative: { questions: 52, minutes: 30 },
+  reading:      { questions: 62, minutes: 25 },
+  math:         { questions: 64, minutes: 45 },
+  language:     { questions: 60, minutes: 25 },
+}
+
+/** Answers saved or submitted up to this long after the clock hits 0 still
+ *  count: it covers the auto-submit's own round trip and a slow network.
+ *  076's mock_grace() must agree. */
+export const MOCK_GRACE_S = 60
+
+export const MOCK_SUBTYPES: Record<Section, string[]> = {
+  verbal:       ['synonym', 'antonym', 'analogy', 'logic', 'classification'],
+  quantitative: ['series', 'geometric_comparison', 'nongeometric_comparison', 'manipulation'],
+  reading:      ['comprehension', 'vocabulary'],
+  math:         ['concepts', 'problem_solving'],
+  language:     ['usage', 'spelling', 'composition'],
+}
+
+export const SUBTYPE_LABEL: Record<string, string> = {
+  synonym: 'Synonyms',
+  antonym: 'Antonyms',
+  analogy: 'Analogies',
+  logic: 'Logic',
+  classification: 'Which word doesn’t belong',
+  series: 'Number series',
+  geometric_comparison: 'Geometric comparison',
+  nongeometric_comparison: 'Non-geometric comparison',
+  manipulation: 'Number manipulation',
+  comprehension: 'Comprehension',
+  vocabulary: 'Vocabulary',
+  concepts: 'Math concepts',
+  problem_solving: 'Problem solving',
+  usage: 'Usage & punctuation',
+  spelling: 'Spelling',
+  composition: 'Composition',
+}
+
+/** Section tips shown on the intro screen. */
+export const MOCK_TIPS: Record<Section, string[]> = {
+  verbal: [
+    'Verbal is the fastest section: 60 questions in 16 minutes is about 16 seconds each.',
+    'Don’t get stuck. Answer your best guess, flag it, and come back if there is time.',
+    'Logic questions: use only what the statements say, not what you know about the world.',
+  ],
+  quantitative: [
+    'About 35 seconds per question. Number series: find the rule, then check it on every step.',
+    'Comparisons: work out each of (a), (b) and (c) before you read the choices.',
+  ],
+  reading: [
+    'About 24 seconds per question including the reading, so read each passage once, carefully.',
+    'The passage stays on screen while you answer its questions. Answers come from the passage, not outside knowledge.',
+  ],
+  math: [
+    'About 42 seconds per question. Estimate first, so you can spot a choice that cannot be right.',
+    'No calculator on the HSPT. Keep scratch paper next to you, just like test day.',
+  ],
+  language: [
+    'About 25 seconds per question. “No mistakes” is sometimes the right answer.',
+    'Read each choice in your head. Errors often sound wrong before you can say why.',
+  ],
+}
+
+// ── Shapes returned by 076's RPCs ────────────────────────────────────────────
+
+export interface MockQuestion {
+  id:          string
+  seq:         number
+  subtype:     string
+  difficulty:  number
+  prompt:      string
+  options:     string[]
+  figure_svg:  string | null
+  passage_id:  string | null
+}
+
+export interface MockKeyedQuestion extends MockQuestion {
+  correct_index: number
+  explanation:   string
+}
+
+export interface MockPassage {
+  id:    string
+  title: string
+  body:  string
+}
+
+export interface MockAttempt {
+  id:           string
+  user_id:      string
+  test:         number
+  section:      Section
+  attempt_no:   number
+  started_at:   string
+  deadline_at:  string
+  saved_at:     string | null
+  submitted_at: string | null
+  answers:      Record<string, number>
+  flags:        string[]
+  late_answers: Record<string, number> | null
+  late_count:   number | null
+  finish:       'on_time' | 'late' | 'expired' | null
+  score:        number | null
+  total:        number | null
+  time_used_s:  number | null
+}
+
+/** Columns read from mock_section_attempts by the pages (RLS: own rows, or
+ *  every row for an admin). */
+export const ATTEMPT_COLUMNS =
+  'id, user_id, test, section, attempt_no, started_at, deadline_at, saved_at, submitted_at, answers, flags, late_answers, late_count, finish, score, total, time_used_s'
+
+export function sectionSeconds(section: Section): number {
+  return MOCK_SECTION_SPEC[section].minutes * 60
+}
+
+export function isMockSection(s: string): s is Section {
+  return (MOCK_SECTIONS as string[]).includes(s)
+}
+
+export function isMockTest(n: number): boolean {
+  return Number.isInteger(n) && n >= 1 && n <= MOCK_TESTS.length
+}
+
+export function cellKey(test: number, section: string): string {
+  return `${test}:${section}`
+}
+
+/** The server's time for this request. Pages are rendered once per request
+ *  (force-dynamic), so reading the clock here is what we want: it is the
+ *  "now" a page's countdowns start from and what MockRunner uses to correct
+ *  a device whose clock is wrong. */
+export function requestTime(): number {
+  return Date.now()
+}
+
+/** "12:05" from seconds. */
+export function clock(totalSeconds: number): string {
+  const s = Math.max(0, Math.ceil(totalSeconds))
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+/** A figure as an <img> source. Never rendered as markup: an <img> cannot run
+ *  script or load anything, whatever the SVG says. Works in Node and browsers. */
+export function svgDataUri(svg: string): string {
+  const bytes = new TextEncoder().encode(svg)
+  let bin = ''
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000))
+  return `data:image/svg+xml;base64,${btoa(bin)}`
+}
+
+/** The OFFICIAL attempt of each test section: the first one, once submitted.
+ *  Retakes are practice and never replace it. */
+export function officialAttempts(attempts: MockAttempt[]): Map<string, MockAttempt> {
+  const out = new Map<string, MockAttempt>()
+  for (const a of attempts) {
+    if (!a.submitted_at || a.attempt_no !== 1) continue
+    out.set(cellKey(a.test, a.section), a)
+  }
+  return out
+}
+
+export function attemptLabel(a: Pick<MockAttempt, 'attempt_no'>): string {
+  return a.attempt_no === 1 ? 'Official attempt' : `Retake ${a.attempt_no - 1} (practice)`
+}
+
+// ── Readiness (migrations are applied by hand, often after the deploy) ───────
+
+export type MockCatalog = Map<string, number>   // cellKey -> question count
+
+/** null = 076 is not applied yet (the RPC is missing: PostgREST answers
+ *  PGRST202, never Postgres's 42883) or could not be read. A test whose
+ *  content migration is not applied simply has no rows in the catalogue. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function loadMockCatalog(supabase: any): Promise<MockCatalog | null> {
+  const { data, error } = await supabase.rpc('mock_catalog')
+  if (error) return null
+  const out: MockCatalog = new Map()
+  for (const r of (data ?? []) as { test: number; section: string; questions: number }[]) {
+    out.set(cellKey(r.test, r.section), Number(r.questions))
+  }
+  return out
+}
+
+/** A student's attempts, every test and section, oldest first. null before
+ *  076 is applied (or on any read error); empty when the viewer may not read
+ *  them (RLS: own rows, admins all). */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function loadMockAttempts(supabase: any, userId: string): Promise<MockAttempt[] | null> {
+  const { data, error } = await supabase
+    .from('mock_section_attempts')
+    .select(ATTEMPT_COLUMNS)
+    .eq('user_id', userId)
+    .order('started_at', { ascending: true })
+  return error ? null : (data as MockAttempt[])
+}
+
+/** Scores every one of the caller's attempts whose clock ran out more than
+ *  the grace period ago, from the answers saved before then. Called before a
+ *  page shows a student their tests, so a section they walked away from shows
+ *  its score instead of "in progress" forever. Harmless before 076. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function finishExpired(supabase: any): Promise<void> {
+  await supabase.rpc('finish_expired_mock_sections')
+}
+
+/** Score per subtype, in the order the section lists its subtypes. */
+export function subtypeBreakdown(
+  section: Section,
+  questions: MockKeyedQuestion[],
+  answers: Record<string, number>,
+): { subtype: string; correct: number; total: number }[] {
+  const order = MOCK_SUBTYPES[section]
+  const rows = new Map<string, { subtype: string; correct: number; total: number }>()
+  for (const q of questions) {
+    const r = rows.get(q.subtype) ?? { subtype: q.subtype, correct: 0, total: 0 }
+    r.total++
+    if (answers[q.id] === q.correct_index) r.correct++
+    rows.set(q.subtype, r)
+  }
+  return [...rows.values()].sort((a, b) => {
+    const ia = order.indexOf(a.subtype), ib = order.indexOf(b.subtype)
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)
+  })
+}
+
+/** The subtype to work on: the lowest share right, among subtypes with at
+ *  least 2 questions (one question is too few to call a weakness). */
+export function weakestSubtype(rows: { subtype: string; correct: number; total: number }[]): string | null {
+  const eligible = rows.filter(r => r.total >= 2 && r.correct < r.total)
+  if (eligible.length === 0) return null
+  return eligible.reduce((w, r) => (r.correct / r.total < w.correct / w.total ? r : w)).subtype
+}

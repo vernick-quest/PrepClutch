@@ -1,0 +1,62 @@
+{
+  "test": 1,
+  "section": "language",
+  "questions": [
+    {
+      "id": "t1-language-001",
+      "subtype": "usage",
+      "difficulty": 1,
+      "prompt": "Which sentence has an error in punctuation?",
+      "options": [
+        "My brother, who loves trains visited the museum.",
+        "We packed sandwiches, apples, and water.",
+        "After lunch, the class went outside.",
+        "No mistakes"
+      ],
+      "correct_index": 0,
+      "explanation": "The extra information \"who loves trains\" needs a comma on both sides. The comma after trains is missing."
+    },
+    {
+      "id": "t1-language-002",
+      "subtype": "spelling",
+      "difficulty": 2,
+      "prompt": "Which sentence has a spelling error?",
+      "options": [
+        "The library was quiet.",
+        "She felt nervous before the game.",
+        "He recieved a letter from his aunt.",
+        "No mistakes"
+      ],
+      "correct_index": 2,
+      "explanation": "Received follows the rule i before e except after c, so it is spelled r-e-c-e-i-v-e-d."
+    },
+    {
+      "id": "t1-language-003",
+      "subtype": "composition",
+      "difficulty": 2,
+      "prompt": "Choose the word that best joins the two ideas.\nIt began to rain. ___, the game went on.",
+      "options": [
+        "Because",
+        "Nevertheless",
+        "Therefore",
+        "Similarly"
+      ],
+      "correct_index": 1,
+      "explanation": "The game going on is the opposite of what rain would lead you to expect, so a contrast word is needed. Nevertheless means in spite of that."
+    },
+    {
+      "id": "t1-language-004",
+      "subtype": "usage",
+      "difficulty": 3,
+      "prompt": "Which sentence uses the verb correctly?",
+      "options": [
+        "Neither of the puppies are sleeping.",
+        "The cookies in the jar is gone.",
+        "Each of the students bring a pencil.",
+        "Everyone on the bus was singing."
+      ],
+      "correct_index": 3,
+      "explanation": "Everyone is singular, so it takes was. Neither and each are singular too, so they need is and brings, and cookies is plural, so it needs are."
+    }
+  ]
+}
