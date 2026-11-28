@@ -187,7 +187,7 @@
     {
       "id": "t1-quantitative-014",
       "subtype": "series",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Look at this series: 1, 4, 10, ____, 46, 94. What number should fill the blank?",
       "options": [
         "22",
@@ -201,7 +201,7 @@
     {
       "id": "t1-quantitative-015",
       "subtype": "series",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Look at this series: 2, 5, 7, 12, ____, 31. What number should fill the blank?",
       "options": [
         "19",
@@ -215,7 +215,7 @@
     {
       "id": "t1-quantitative-016",
       "subtype": "series",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Look at this series: 1, 40, 3, 36, 9, 32, 27, ... What number should come next?",
       "options": [
         "81",
@@ -243,7 +243,7 @@
     {
       "id": "t1-quantitative-018",
       "subtype": "series",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Look at this series: Z1, W4, T9, Q16, ... What term should come next?",
       "options": [
         "N24",
@@ -377,7 +377,7 @@
     {
       "id": "t1-quantitative-027",
       "subtype": "geometric_comparison",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "All angles are right angles and lengths are in centimeters. Let (a), (b), and (c) stand for the PERIMETERS of the three figures. Find the best answer.",
       "options": [
         "(a) and (b) are equal, and both are greater than (c)",
@@ -420,7 +420,7 @@
     {
       "id": "t1-quantitative-030",
       "subtype": "nongeometric_comparison",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 30% of 50\n(b) 50% of 30\n(c) 1/4 of 64",
       "options": [
         "(a) is greater than (b)",
@@ -434,7 +434,7 @@
     {
       "id": "t1-quantitative-031",
       "subtype": "nongeometric_comparison",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 2⁵\n(b) 5²\n(c) 3³",
       "options": [
         "(a) and (b) are equal",
@@ -490,7 +490,7 @@
     {
       "id": "t1-quantitative-035",
       "subtype": "nongeometric_comparison",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) 5/8\n(b) 0.62\n(c) 63%",
       "options": [
         "(c) is greater than (a), and (a) is greater than (b)",
@@ -504,7 +504,7 @@
     {
       "id": "t1-quantitative-036",
       "subtype": "nongeometric_comparison",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Examine (a), (b), and (c) and find the best answer.\n(a) (3/4)²\n(b) 0.56\n(c) 9/16",
       "options": [
         "(b) and (c) are equal",
@@ -574,7 +574,7 @@
     {
       "id": "t1-quantitative-041",
       "subtype": "manipulation",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "What number is 5 less than 20% of 45?",
       "options": [
         "9",
@@ -588,7 +588,7 @@
     {
       "id": "t1-quantitative-042",
       "subtype": "manipulation",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What number is 2/3 of 3/4 of 48?",
       "options": [
         "32",
@@ -672,7 +672,7 @@
     {
       "id": "t1-quantitative-048",
       "subtype": "manipulation",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What number is 6 more than 3/4 of the difference between 9² and 7²?",
       "options": [
         "24",
@@ -686,7 +686,7 @@
     {
       "id": "t1-quantitative-049",
       "subtype": "manipulation",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "If 5 is added to 1/3 of a number, the result is 3 less than 20. What is the number?",
       "options": [
         "36",
@@ -700,7 +700,7 @@
     {
       "id": "t1-quantitative-050",
       "subtype": "manipulation",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What number is 25% more than 2/3 of 54?",
       "options": [
         "45",
@@ -714,7 +714,7 @@
     {
       "id": "t1-quantitative-051",
       "subtype": "manipulation",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "When a number is doubled and then 7 is subtracted, the result is 1/2 of 50. What is the number?",
       "options": [
         "9",
@@ -728,7 +728,7 @@
     {
       "id": "t1-quantitative-052",
       "subtype": "manipulation",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The square root of 144 is divided by 3, and the result is cubed. What number results?",
       "options": [
         "64",
