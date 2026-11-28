@@ -18,7 +18,7 @@
     {
       "id": "t5-verbal-002",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "DEFERENCE most nearly means:",
       "options": [
         "delay",
@@ -32,16 +32,16 @@
     {
       "id": "t5-verbal-003",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "murky",
-        "vague",
-        "obscure",
-        "explicit"
+        "cumulus",
+        "stratus",
+        "cirrus",
+        "basalt"
       ],
       "correct_index": 3,
-      "explanation": "Obscure, vague and murky all describe something unclear. Explicit means stated clearly and in full detail."
+      "explanation": "Cumulus, cirrus and stratus are types of clouds. Basalt is a dark rock formed from cooled lava."
     },
     {
       "id": "t5-verbal-004",
@@ -60,7 +60,7 @@
     {
       "id": "t5-verbal-005",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Only students in the band went on the field trip.\nRosa is not in the band.\nRosa went on the field trip.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -73,7 +73,7 @@
     {
       "id": "t5-verbal-006",
       "subtype": "antonym",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "COMPETENT means the opposite of:",
       "options": [
         "capable",
@@ -101,7 +101,7 @@
     {
       "id": "t5-verbal-008",
       "subtype": "logic",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Train X is faster than Train Y.\nTrain Z is slower than Train Y.\nTrain X is slower than Train Z.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -128,15 +128,15 @@
       "id": "t5-verbal-010",
       "subtype": "synonym",
       "difficulty": 3,
-      "prompt": "INSATIABLE most nearly means:",
+      "prompt": "MERCURIAL most nearly means:",
       "options": [
-        "not clean enough",
-        "unsteady on its feet",
-        "not interested",
-        "impossible to satisfy"
+        "cheerful",
+        "merciful",
+        "metallic",
+        "changeable"
       ],
       "correct_index": 3,
-      "explanation": "Insatiable means impossible to satisfy, like an insatiable appetite for mystery novels. The sat- inside it is the same root as in satisfy; the other choices are traps for unstable, unsanitary and uninterested."
+      "explanation": "A mercurial person's mood changes quickly and often, like the fast-moving messenger god Mercury. Metallic is a trap for anyone thinking of the metal mercury."
     },
     {
       "id": "t5-verbal-011",
@@ -182,16 +182,16 @@
     {
       "id": "t5-verbal-014",
       "subtype": "synonym",
-      "difficulty": 1,
-      "prompt": "AUTUMN most nearly means:",
+      "difficulty": 3,
+      "prompt": "IMPETUOUS most nearly means:",
       "options": [
-        "spring",
-        "holiday",
-        "fall",
-        "harvest"
+        "impressive",
+        "patient",
+        "impulsive",
+        "imperfect"
       ],
       "correct_index": 2,
-      "explanation": "Autumn is another name for fall, the season between summer and winter. Harvest happens in autumn, but it is an activity, not the season."
+      "explanation": "An impetuous person acts suddenly, without stopping to think, like jumping into a lake before checking how cold it is. Patient is close to the opposite."
     },
     {
       "id": "t5-verbal-015",
@@ -210,16 +210,16 @@
     {
       "id": "t5-verbal-016",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "childlike",
-        "childish",
-        "youthful",
-        "young-at-heart"
+        "trapezoid",
+        "cylinder",
+        "rhombus",
+        "parallelogram"
       ],
       "correct_index": 1,
-      "explanation": "Childlike, youthful and young-at-heart describe a fresh, lively spirit in a positive way. Childish means acting immature, with a negative feeling."
+      "explanation": "A rhombus, trapezoid and parallelogram are all flat four-sided shapes. A cylinder is a solid, three-dimensional shape like a can."
     },
     {
       "id": "t5-verbal-017",
@@ -238,7 +238,7 @@
     {
       "id": "t5-verbal-018",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "scorn",
@@ -294,7 +294,7 @@
     {
       "id": "t5-verbal-022",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Some of the guests at the party wore hats.\nNone of the guests who wore hats felt cold.\nSome of the guests at the party did not feel cold.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -307,7 +307,7 @@
     {
       "id": "t5-verbal-023",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Garage is to car as hangar is to:",
       "options": [
         "pilot",
@@ -321,7 +321,7 @@
     {
       "id": "t5-verbal-024",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "Pacific",
@@ -349,16 +349,16 @@
     {
       "id": "t5-verbal-026",
       "subtype": "antonym",
-      "difficulty": 2,
-      "prompt": "ASCEND means the opposite of:",
+      "difficulty": 3,
+      "prompt": "AMELIORATE means the opposite of:",
       "options": [
-        "climb",
-        "float",
-        "attend",
-        "descend"
+        "amaze",
+        "improve",
+        "alter",
+        "worsen"
       ],
       "correct_index": 3,
-      "explanation": "To ascend is to go up, and to descend is to go down. Climb is the synonym trap."
+      "explanation": "To ameliorate a problem is to make it better, as a fan ameliorates a hot room. Worsen is the opposite; improve is the synonym trap."
     },
     {
       "id": "t5-verbal-027",
@@ -404,7 +404,7 @@
     {
       "id": "t5-verbal-030",
       "subtype": "antonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "REFUTE means the opposite of:",
       "options": [
         "confirm",
@@ -418,21 +418,21 @@
     {
       "id": "t5-verbal-031",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "beam",
-        "smile",
-        "grin",
-        "smirk"
+        "emperor",
+        "pharaoh",
+        "czar",
+        "senator"
       ],
       "correct_index": 3,
-      "explanation": "To smile, grin or beam is to show warm, friendly happiness. A smirk is a smug, unkind smile, so it carries a negative feeling."
+      "explanation": "A pharaoh, czar and emperor are all monarchs who ruled a whole country, usually for life. A senator is an elected lawmaker who serves a set term."
     },
     {
       "id": "t5-verbal-032",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "liver",
@@ -460,7 +460,7 @@
     {
       "id": "t5-verbal-034",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "INCREDULOUS most nearly means:",
       "options": [
         "amazing",
@@ -474,7 +474,7 @@
     {
       "id": "t5-verbal-035",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "object",
@@ -514,16 +514,16 @@
     {
       "id": "t5-verbal-038",
       "subtype": "synonym",
-      "difficulty": 1,
-      "prompt": "BRIEF most nearly means:",
+      "difficulty": 2,
+      "prompt": "NONCHALANT most nearly means:",
       "options": [
-        "long",
-        "sudden",
-        "bright",
-        "short"
+        "anxious",
+        "nonstop",
+        "enchanted",
+        "unconcerned"
       ],
       "correct_index": 3,
-      "explanation": "Brief means lasting only a short time, as in a brief visit. Long is the opposite."
+      "explanation": "A nonchalant person seems calm and relaxed, as if nothing could worry them. Anxious is the opposite; nonstop and enchanted only share letters."
     },
     {
       "id": "t5-verbal-039",
@@ -542,7 +542,7 @@
     {
       "id": "t5-verbal-040",
       "subtype": "synonym",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "VIGOROUS most nearly means:",
       "options": [
         "energetic",
@@ -556,21 +556,21 @@
     {
       "id": "t5-verbal-041",
       "subtype": "analogy",
-      "difficulty": 1,
-      "prompt": "Chirp is to bird as bark is to:",
+      "difficulty": 2,
+      "prompt": "Hypocrite is to sincerity as coward is to:",
       "options": [
-        "dog",
-        "tree",
-        "cat",
-        "loud"
+        "courage",
+        "lion",
+        "hero",
+        "fear"
       ],
       "correct_index": 0,
-      "explanation": "A chirp is the sound a bird makes, and a bark is the sound a dog makes. Tree is a trap that uses the other meaning of bark."
+      "explanation": "A hypocrite lacks sincerity, and a coward lacks courage. Fear is the trap: it is what a coward has too much of, not what a coward lacks."
     },
     {
       "id": "t5-verbal-042",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Teacher is to students as shepherd is to:",
       "options": [
         "flock",
@@ -681,7 +681,7 @@
     {
       "id": "t5-verbal-050",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Prelude is to opera as appetizer is to:",
       "options": [
         "menu",
@@ -709,7 +709,7 @@
     {
       "id": "t5-verbal-052",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Tadpole is to frog as caterpillar is to:",
       "options": [
         "cocoon",
@@ -723,16 +723,16 @@
     {
       "id": "t5-verbal-053",
       "subtype": "analogy",
-      "difficulty": 1,
-      "prompt": "Octagon is to eight as pentagon is to:",
+      "difficulty": 2,
+      "prompt": "Cygnet is to swan as kid is to:",
       "options": [
-        "five",
-        "six",
-        "four",
-        "sides"
+        "goat",
+        "lamb",
+        "duckling",
+        "child"
       ],
       "correct_index": 0,
-      "explanation": "An octagon has eight sides, and a pentagon has five. Six belongs to a hexagon and four to a square."
+      "explanation": "A cygnet is a baby swan, and a kid is a baby goat. Child is the trap that uses the everyday meaning of kid."
     },
     {
       "id": "t5-verbal-054",
@@ -751,7 +751,7 @@
     {
       "id": "t5-verbal-055",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Mason is to stone as tailor is to:",
       "options": [
         "suit",
@@ -765,7 +765,7 @@
     {
       "id": "t5-verbal-056",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "tiny",
@@ -779,7 +779,7 @@
     {
       "id": "t5-verbal-057",
       "subtype": "synonym",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "TREPIDATION most nearly means:",
       "options": [
         "fear",
@@ -793,7 +793,7 @@
     {
       "id": "t5-verbal-058",
       "subtype": "antonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "PROLIFIC means the opposite of:",
       "options": [
         "prolonged",
@@ -807,30 +807,30 @@
     {
       "id": "t5-verbal-059",
       "subtype": "antonym",
-      "difficulty": 1,
-      "prompt": "HEALTHY means the opposite of:",
+      "difficulty": 2,
+      "prompt": "PERILOUS means the opposite of:",
       "options": [
-        "strong",
-        "fit",
-        "hungry",
-        "ill"
+        "periodic",
+        "precious",
+        "dangerous",
+        "safe"
       ],
       "correct_index": 3,
-      "explanation": "Healthy means well and strong; ill means sick. Strong and fit are synonyms."
+      "explanation": "A perilous journey is full of danger, or peril. Safe is the opposite; dangerous is the synonym trap."
     },
     {
       "id": "t5-verbal-060",
       "subtype": "analogy",
-      "difficulty": 3,
-      "prompt": "Abridge is to shorten as amplify is to:",
+      "difficulty": 2,
+      "prompt": "Ravenous is to food as parched is to:",
       "options": [
-        "abbreviate",
-        "music",
-        "increase",
-        "decrease"
+        "heat",
+        "dry",
+        "water",
+        "desert"
       ],
       "correct_index": 2,
-      "explanation": "To abridge a book is to shorten it, so the two words mean the same. Amplify means to make larger or louder, so increase is its match; decrease flips the meaning."
+      "explanation": "A ravenous person badly needs food, and a parched person badly needs water. Dry describes being parched, not what is needed."
     }
   ]
 }

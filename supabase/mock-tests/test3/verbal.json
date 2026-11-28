@@ -5,16 +5,16 @@
     {
       "id": "t3-verbal-001",
       "subtype": "analogy",
-      "difficulty": 3,
-      "prompt": "Stethoscope is to physician as gavel is to:",
+      "difficulty": 2,
+      "prompt": "Quarry is to stone as mine is to:",
       "options": [
-        "judge",
-        "courtroom",
-        "hammer",
-        "lawyer"
+        "ore",
+        "miner",
+        "tunnel",
+        "shovel"
       ],
       "correct_index": 0,
-      "explanation": "A stethoscope is a tool a physician uses, and a gavel is the small hammer a judge uses. Hammer describes what a gavel is, not who uses it."
+      "explanation": "Stone is dug out of a quarry, and ore, the rock that holds metal, is dug out of a mine. Tunnel and shovel are parts of the work, not what is taken out."
     },
     {
       "id": "t3-verbal-002",
@@ -60,7 +60,7 @@
     {
       "id": "t3-verbal-005",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "TENUOUS most nearly means:",
       "options": [
         "tense",
@@ -144,7 +144,7 @@
     {
       "id": "t3-verbal-011",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "transparent",
@@ -186,21 +186,21 @@
     {
       "id": "t3-verbal-014",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "inquisitive",
-        "nosy",
-        "curious",
-        "interested"
+        "sonnet",
+        "novella",
+        "haiku",
+        "limerick"
       ],
       "correct_index": 1,
-      "explanation": "Inquisitive, curious and interested describe wanting to learn in a neutral or positive way. Nosy means the same urge in a negative way, prying into other people's business."
+      "explanation": "A sonnet, haiku and limerick are all kinds of poems. A novella is a short novel, written in prose."
     },
     {
       "id": "t3-verbal-015",
       "subtype": "antonym",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "DORMANT means the opposite of:",
       "options": [
         "dirty",
@@ -214,7 +214,7 @@
     {
       "id": "t3-verbal-016",
       "subtype": "antonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "LUCRATIVE means the opposite of:",
       "options": [
         "lucky",
@@ -284,16 +284,16 @@
     {
       "id": "t3-verbal-021",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
-        "damp",
-        "drenched",
-        "moist",
-        "dewy"
+        "ewe",
+        "stallion",
+        "mare",
+        "doe"
       ],
       "correct_index": 1,
-      "explanation": "Damp, moist and dewy all mean slightly wet. Drenched means completely soaked, a much stronger degree."
+      "explanation": "A ewe, mare and doe are all female animals: a female sheep, horse and deer. A stallion is a male horse."
     },
     {
       "id": "t3-verbal-022",
@@ -311,7 +311,7 @@
     {
       "id": "t3-verbal-023",
       "subtype": "analogy",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Prohibit is to allow as conceal is to:",
       "options": [
         "steal",
@@ -339,7 +339,7 @@
     {
       "id": "t3-verbal-025",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "BREVITY most nearly means:",
       "options": [
         "bravery",
@@ -353,7 +353,7 @@
     {
       "id": "t3-verbal-026",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Rust is to iron as tarnish is to:",
       "options": [
         "stain",
@@ -367,16 +367,16 @@
     {
       "id": "t3-verbal-027",
       "subtype": "synonym",
-      "difficulty": 2,
-      "prompt": "OBSOLETE most nearly means:",
+      "difficulty": 3,
+      "prompt": "PERFUNCTORY most nearly means:",
       "options": [
-        "broken",
-        "outdated",
-        "useful",
-        "absolute"
+        "punctual",
+        "halfhearted",
+        "thorough",
+        "perfect"
       ],
       "correct_index": 1,
-      "explanation": "Something obsolete is no longer used because something newer replaced it, like a pay phone. It may still work perfectly, so broken is wrong."
+      "explanation": "A perfunctory wave is done quickly, with no real care or interest, just to get it over with. Thorough is the opposite; perfect and punctual only sound alike."
     },
     {
       "id": "t3-verbal-028",
@@ -423,7 +423,7 @@
     {
       "id": "t3-verbal-031",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Every player on the soccer team is a fast runner.\nSome students in the art club are fast runners.\nSome students in the art club are on the soccer team.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -436,7 +436,7 @@
     {
       "id": "t3-verbal-032",
       "subtype": "logic",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Mila finished the race before Noah.\nNoah finished the race before Owen.\nOwen finished the race before Mila.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -559,7 +559,7 @@
     {
       "id": "t3-verbal-041",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "unyielding",
@@ -628,7 +628,7 @@
     {
       "id": "t3-verbal-046",
       "subtype": "logic",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "All of the flowers in Ms. Lee's garden are tulips.\nSome tulips are yellow.\nSome of the flowers in Ms. Lee's garden are yellow.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -655,7 +655,7 @@
     {
       "id": "t3-verbal-048",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "soprano",
@@ -669,7 +669,7 @@
     {
       "id": "t3-verbal-049",
       "subtype": "analogy",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Sip is to gulp as nibble is to:",
       "options": [
         "bite",
@@ -697,7 +697,7 @@
     {
       "id": "t3-verbal-051",
       "subtype": "logic",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "All of the players who practice daily make the team.\nJo made the team.\nJo practices daily.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
@@ -710,7 +710,7 @@
     {
       "id": "t3-verbal-052",
       "subtype": "classification",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "enigmatic",
@@ -752,7 +752,7 @@
     {
       "id": "t3-verbal-055",
       "subtype": "classification",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which word does not belong with the others?",
       "options": [
         "glider",
@@ -780,7 +780,7 @@
     {
       "id": "t3-verbal-057",
       "subtype": "synonym",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "PRECOCIOUS most nearly means:",
       "options": [
         "fussy about details",
@@ -809,14 +809,14 @@
       "id": "t3-verbal-059",
       "subtype": "logic",
       "difficulty": 2,
-      "prompt": "No marbles in the bag are blue.\nAll of the glass marbles in the bag are blue.\nSome marbles in the bag are glass.\nIf the first two statements are true, the third is:",
+      "prompt": "No marbles in the bag are blue.\nEvery glass marble is blue.\nSome marbles in the bag are glass.\nIf the first two statements are true, the third is:",
       "options": [
         "True",
         "False",
         "Uncertain"
       ],
       "correct_index": 1,
-      "explanation": "Any glass marble in the bag would have to be blue, but no marble in the bag is blue. So the bag holds no glass marbles at all."
+      "explanation": "Every glass marble is blue, but no marble in the bag is blue. So no marble in the bag can be glass, and the third statement is false."
     },
     {
       "id": "t3-verbal-060",
