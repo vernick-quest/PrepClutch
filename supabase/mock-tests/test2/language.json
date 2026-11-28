@@ -23,17 +23,17 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Nobody answered the door when we knocked.",
-        "Nobody never answers the phone at that store.",
         "I never eat breakfast before seven.",
+        "Nobody never answers the phone at that store.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Nobody and never are both negative words, so using them together is a double negative. Write nobody ever answers or nobody answers."
     },
     {
       "id": "t2-language-003",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "When the storm finally passed, the old oak tree had lost most of it's leaves and two large branches.",
@@ -47,7 +47,7 @@
     {
       "id": "t2-language-004",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Dr. Okafor checked my ears and throat.",
@@ -61,15 +61,15 @@
     {
       "id": "t2-language-005",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "The students in Mr. Brown's class is planning a bake sale.",
         "The leader of the hikers carries the map.",
         "My parents and my aunt are coming to the play.",
-        "The students in Mr. Brown's class is planning a bake sale.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "The subject is students, which is plural, so the verb must be are planning. The words in Mr. Brown's class sit between the subject and verb but do not change it."
     },
     {
@@ -107,11 +107,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "To whom should I give this letter?",
-        "Who left the lights on in the gym?",
         "Whom is going to bring the snacks for the trip?",
+        "Who left the lights on in the gym?",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Use who for the person doing an action and whom for the person receiving it. Here the person is doing the bringing, so it should be who is going to bring the snacks."
     },
     {
@@ -121,26 +121,26 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "When the bell rang, everyone hurried outside.",
-        "I like apples, but my brother prefers pears.",
         "My sister loves to paint, she has a whole box of brushes.",
+        "I like apples, but my brother prefers pears.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Two complete sentences joined by only a comma make a comma splice. Use a period, a semicolon, or add a word like and: My sister loves to paint, and she has a whole box of brushes."
     },
     {
       "id": "t2-language-010",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The Northeast gets a lot of snow in January.",
-        "Every winter, my grandparents drive to the South to escape the cold, and then they head North in April.",
         "The lake is about two miles east of our school.",
+        "Every winter, my grandparents drive to the South to escape the cold, and then they head North in April.",
         "No mistakes."
       ],
-      "correct_index": 1,
-      "explanation": "North here only tells which way they drive, so it stays lowercase: head north. The South and the Northeast are capitalized because they are names of regions."
+      "correct_index": 2,
+      "explanation": "The rule: capitalize words like north and south when they name a region (the South, the Northeast), and keep them lowercase when they only give a direction. Head north just tells which way they drive, so north should be lowercase."
     },
     {
       "id": "t2-language-011",
@@ -162,12 +162,12 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "My favorite season is fall; because the leaves change color.",
         "The sky grew dark; a storm was coming.",
         "We packed three snacks: pretzels, grapes, and cheese.",
+        "My favorite season is fall; because the leaves change color.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "A semicolon needs a complete sentence on both sides, and because the leaves change color cannot stand alone. No punctuation is needed: My favorite season is fall because the leaves change color."
     },
     {
@@ -176,12 +176,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The library was quiet all afternoon.",
         "Please be quite during the test.",
+        "The library was quiet all afternoon.",
         "The movie was quite long.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Quiet means silent, while quite means very or completely. Asking people not to make noise needs quiet: please be quiet during the test."
     },
     {
@@ -190,26 +190,26 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Just between you and I, the surprise party is on Friday.",
         "My brother and I are planning it ourselves.",
         "Mom asked my brother and me to keep it a secret.",
+        "Just between you and I, the surprise party is on Friday.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Between is a preposition, and pronouns that follow a preposition must be object pronouns. It should be between you and me. The other two sentences use I as a subject and me as an object, which is correct."
     },
     {
       "id": "t2-language-015",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The bus's engine made a strange noise.",
-        "The students lockers were cleaned over the weekend.",
         "Both of my cousins are visiting.",
+        "The students lockers were cleaned over the weekend.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "The lockers belong to many students, so the word needs a plural possessive with the apostrophe after the s: students' lockers. Bus's is the correct possessive of one bus."
     },
     {
@@ -247,11 +247,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "\"I can't wait,\" whispered Jada, \"for the show to start.\"",
-        "Coach Diaz said, \"practice starts at three.\"",
         "Did you hear him say, \"Good morning\"?",
+        "Coach Diaz said, \"practice starts at three.\"",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "A quoted sentence starts with a capital letter, so it should be \"Practice starts at three.\" The Jada sentence is one quoted sentence split in two, so its second part correctly stays lowercase."
     },
     {
@@ -260,12 +260,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "We go apple picking every fall.",
         "My birthday is in june, right before summer vacation.",
+        "We go apple picking every fall.",
         "School starts again in September.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Months of the year are proper nouns, so June needs a capital J. Seasons like summer and fall are not capitalized."
     },
     {
@@ -274,12 +274,12 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "A large number of birds sat on the wire.",
         "A large amount of students signed up for the chess club.",
+        "A large number of birds sat on the wire.",
         "We used a small amount of glue.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Use number for things you can count, such as students and birds, and amount for things you measure, such as glue. It should be a large number of students."
     },
     {
@@ -313,21 +313,21 @@
     {
       "id": "t2-language-023",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Thank you, Ms. Ruiz, for the ride home.",
-        "Sam can you help me lift this table?",
-        "Yes, the game starts at noon.",
+        "Either my aunt or my cousins are driving us to the game.",
+        "The twins and their mother live next door.",
+        "Neither the twins nor their mother were home when we stopped by.",
         "No mistakes."
       ],
-      "correct_index": 1,
-      "explanation": "When you speak directly to someone by name, set the name off with a comma: Sam, can you help me lift this table? The Ms. Ruiz sentence does this correctly."
+      "correct_index": 2,
+      "explanation": "With neither...nor, the verb agrees with the subject closer to it. Mother is singular, so it should be was home. In the either...or sentence, cousins is closer and plural, so are is right; and joins the twins and their mother into a plural subject."
     },
     {
       "id": "t2-language-024",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The scissors are in the top drawer.",
@@ -344,12 +344,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "We put are coats on the bed.",
         "Our coats were wet from the rain.",
         "Are you ready to go?",
-        "We put are coats on the bed.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Are is a verb, while our shows that something belongs to us. The coats belong to us, so the sentence needs our coats."
     },
     {
@@ -369,7 +369,7 @@
     {
       "id": "t2-language-027",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My uncle owns a restaurant in Boston, Massachusetts.",
@@ -387,25 +387,25 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The author of the book visited our school.",
-        "My best friend, Talia, is moving to Texas.",
         "Our principal Mrs. Banks, welcomed the new families.",
+        "My best friend, Talia, is moving to Texas.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The name Mrs. Banks adds information about our principal, so it needs a comma on both sides: Our principal, Mrs. Banks, welcomed the new families. Talia is set off correctly with two commas."
     },
     {
       "id": "t2-language-029",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "\"Are we there yet?\" my little brother asked for the tenth time.",
-        "Grandpa always says, \"Practice makes progress.\"",
         "My favorite chapter is called \"The Long Walk Home\", and I have read it three times.",
+        "Grandpa always says, \"Practice makes progress.\"",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "In American English, commas and periods always go inside the closing quotation mark, even after a title. It should be \"The Long Walk Home,\" and I have read it three times."
     },
     {
@@ -425,21 +425,21 @@
     {
       "id": "t2-language-031",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Bring only one thing to the test: a sharpened pencil.",
-        "We need to buy: flour, sugar, eggs, and butter.",
         "Some students walk to school; others ride bikes.",
+        "We need to buy: flour, sugar, eggs, and butter.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "A colon should come after a complete sentence. We need to buy is not complete on its own, so drop the colon: We need to buy flour, sugar, eggs, and butter."
     },
     {
       "id": "t2-language-032",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Whom did the coach choose as team captain?",
@@ -453,15 +453,15 @@
     {
       "id": "t2-language-033",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "We left early; even so, we were stuck in traffic.",
-        "The bus was late, therefore, we missed the opening act.",
         "The bus was late, so we missed the first song.",
+        "The bus was late, therefore, we missed the opening act.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Therefore cannot join two sentences with commas the way so can. Use a semicolon before it: The bus was late; therefore, we missed the opening act."
     },
     {
@@ -484,12 +484,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "On Saturday my dad and i fixed the fence.",
         "My dad and I painted it on Sunday.",
+        "On Saturday my dad and i fixed the fence.",
         "We bought nails at the hardware store.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "The pronoun I is always capitalized, no matter where it appears in a sentence. It should be my dad and I fixed the fence."
     },
     {
@@ -498,12 +498,12 @@
       "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Have you seen the movie \"Return To Crystal Lake\"?",
         "In English class, we read a poem called \"The Sound of Rain.\"",
         "Mom used to work for the Department of Parks and Recreation.",
+        "Have you seen the movie \"Return To Crystal Lake\"?",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "In titles, short words like to, of, and the stay lowercase unless they come first or last, so it should be Return to Crystal Lake. The question mark is correctly outside because the whole sentence is the question, not the title."
     },
     {
@@ -523,15 +523,15 @@
     {
       "id": "t2-language-038",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "We hadn't barely started the game when it began to pour.",
         "There was hardly any snow this winter.",
         "I didn't hear anything strange last night.",
-        "We hadn't barely started the game when it began to pour.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Barely is already a negative word, so hadn't barely is a double negative. Write we had barely started the game. Didn't hear anything is fine because anything is not negative."
     },
     {
@@ -554,12 +554,12 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "\"I think,\" said Nora, \"That we should leave now.\"",
         "\"Wait for me!\" called Hugo.",
         "The coach told us to \"keep our eyes on the ball.\"",
+        "\"I think,\" said Nora, \"That we should leave now.\"",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Nora speaks one sentence that is split by said Nora, so the second part continues that sentence and should begin with a lowercase letter: \"that we should leave now.\""
     },
     {
@@ -582,12 +582,12 @@
       "difficulty": 1,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "probly",
         "although",
+        "probly",
         "minute",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Probably has three syllables: prob-a-bly. People often drop the middle a-b when they say it fast, but it must be written out."
     },
     {
@@ -596,13 +596,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "explaination",
         "cafeteria",
-        "calender",
         "category",
         "No mistakes."
       ],
-      "correct_index": 1,
-      "explanation": "Calendar ends in -ar, not -er. Cafeteria and category are both spelled correctly."
+      "correct_index": 0,
+      "explanation": "Explanation drops the i that explain has: ex-pla-na-tion. Cafeteria and category are both spelled correctly."
     },
     {
       "id": "t2-language-044",
@@ -610,12 +610,12 @@
       "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "restaraunt",
         "lightning",
         "temperature",
+        "restaraunt",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Restaurant is spelled r-e-s-t-a-u-r-a-n-t; the au comes after the t, and there is only one a-u in the word. Lightning and temperature are spelled correctly."
     },
     {
@@ -625,11 +625,11 @@
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "receipt",
-        "height",
         "wierd",
+        "height",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Weird breaks the i-before-e rule: it is spelled w-e-i-r-d. Receipt (with a silent p) and height are both correct."
     },
     {
@@ -638,26 +638,26 @@
       "difficulty": 3,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "millenium",
         "millionaire",
+        "millenium",
         "questionnaire",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Millennium has a double l and a double n, because it comes from Latin words for thousand and year. Millionaire and questionnaire are correct."
     },
     {
       "id": "t2-language-047",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "priviledge",
         "acquire",
         "guarantee",
+        "priviledge",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Privilege has no d: p-r-i-v-i-l-e-g-e. Acquire (with a c before the q) and guarantee (with a u after the g) are both correct."
     },
     {
@@ -691,15 +691,15 @@
     {
       "id": "t2-language-050",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word is spelled correctly?",
       "options": [
-        "maneuver",
         "lisence",
         "pronounciation",
-        "indispensible"
+        "indispensible",
+        "maneuver"
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "Maneuver is spelled correctly. The others should be license (c first, then s), pronunciation (no o after the first n, even though pronounce has one), and indispensable (ends in -able)."
     },
     {
@@ -720,29 +720,29 @@
       "id": "t2-language-052",
       "subtype": "composition",
       "difficulty": 3,
-      "prompt": "Which sentence best fills the blank in this paragraph?\nMany people think bats are blind, but this is a myth. ______ In fact, some bats can see better than humans in dim light. Bats also find insects in the dark by sending out sounds and listening for the echoes.",
+      "prompt": "Read the paragraph below. Where would this sentence fit best?\nBy then, the tiny sprouts have grown tall enough to move into their own pots.\n(1) Every spring, our school holds a plant sale to raise money for the library. (2) For weeks before the sale, students grow tomato and pepper seedlings in the science room. (3) On sale day, parents line up early to get the healthiest plants. (4) Last year, the money paid for forty new books.",
       "options": [
-        "Bats are the only mammals that can truly fly.",
-        "All bats have eyes and are able to see.",
-        "This skill of using echoes is called echolocation.",
-        "Some bats eat fruit instead of insects."
+        "After sentence 1",
+        "After sentence 2",
+        "After sentence 3",
+        "After sentence 4"
       ],
       "correct_index": 1,
-      "explanation": "The blank comes between the claim that bat blindness is a myth and in fact, some bats see better than humans, so it must say that bats can see. The echolocation sentence is about a later idea and would break the flow."
+      "explanation": "The sprouts must already be mentioned, and by then has to point to a time when they are still growing. After sentence 2, by then means after those weeks of growing, just before the sale. After sentence 3 seems possible, but by sale day the plants are already being sold, so it is too late for them to move into pots."
     },
     {
       "id": "t2-language-053",
       "subtype": "composition",
       "difficulty": 2,
-      "prompt": "Which of these best combines the two sentences into one?\nMy grandmother knits scarves. She gives them to her neighbors.",
+      "prompt": "Which of these best combines the two sentences into one?\nMaya found an old map. It was tucked inside a library book.",
       "options": [
-        "My grandmother knits scarves, she gives them to her neighbors.",
-        "My grandmother, who gives them to her neighbors, knits scarves.",
-        "Knitting scarves, my grandmother's neighbors receive them.",
-        "My grandmother knits scarves and gives them to her neighbors."
+        "Tucked inside a library book, Maya found an old map.",
+        "Maya, tucked inside a library book, found an old map.",
+        "Maya found an old map, and it was tucked, inside a library book.",
+        "Maya found an old map tucked inside a library book."
       ],
       "correct_index": 3,
-      "explanation": "Joining the two actions with and keeps both ideas clear in a natural order. The other versions create a comma splice, use them before we know what them means, or make the neighbors do the knitting."
+      "explanation": "The map was tucked inside the book, so tucked inside a library book must sit right after map. The first two wrong choices put that phrase next to Maya, which makes it sound as if Maya was inside the book; the last adds commas that break up the sentence."
     },
     {
       "id": "t2-language-054",
@@ -762,20 +762,20 @@
       "id": "t2-language-055",
       "subtype": "composition",
       "difficulty": 2,
-      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nAt 3 p.m. in the afternoon, the class went outside to go see the eclipse of the sun.",
+      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nAll of the students in the eighth grade who signed up for the trip need to turn in their permission slips by Monday morning.",
       "options": [
-        "At 3 p.m., the class went outside to see the solar eclipse.",
-        "At 3 p.m. in the afternoon, the class went outside to see the solar eclipse.",
-        "At 3 p.m., the class went outside to go see the eclipse of the sun.",
-        "In the afternoon at 3 p.m., the class went out to see the eclipse."
+        "Eighth graders must turn in permission slips by Monday.",
+        "Students who signed up must turn in their slips.",
+        "All of the eighth-grade students who signed up for the trip need to turn in their permission slips by Monday morning.",
+        "Eighth graders who signed up for the trip must turn in permission slips by Monday morning."
       ],
-      "correct_index": 0,
-      "explanation": "P.m. already means in the afternoon, to go see can be just to see, and solar eclipse says eclipse of the sun in fewer words. Only one choice removes all three bits of extra wording."
+      "correct_index": 3,
+      "explanation": "The best choice keeps every fact: which students, which trip, and the Monday morning deadline. The two shortest choices leave out who must turn in slips or when, and the longest one barely changes the wordy original."
     },
     {
       "id": "t2-language-056",
       "subtype": "composition",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Read this topic sentence: Volunteering at an animal shelter teaches young people responsibility.\nWhich sentence best supports this topic sentence?",
       "options": [
         "Volunteers must feed the animals and clean their cages on a regular schedule.",
@@ -789,29 +789,29 @@
     {
       "id": "t2-language-057",
       "subtype": "composition",
-      "difficulty": 1,
-      "prompt": "Choose the word that best fills the blank.\nCheetahs are the fastest land animals in the world. ______, they can keep up their top speed for less than a minute.",
+      "difficulty": 2,
+      "prompt": "Choose the word or phrase that best fills the blank.\nThe museum's new dinosaur exhibit is free for students. ______, it stays open until nine o'clock on Fridays so that families can visit after work.",
       "options": [
-        "Furthermore",
+        "In addition",
+        "However",
         "As a result",
-        "For example",
-        "However"
+        "Instead"
       ],
-      "correct_index": 3,
-      "explanation": "Running out of speed so quickly is a surprise after hearing that cheetahs are the fastest, so the sentence needs a contrast word: however. Furthermore adds a similar idea, and as a result shows cause and effect."
+      "correct_index": 0,
+      "explanation": "Both sentences describe good things about the exhibit, so the second one adds to the first: in addition. However would signal a contrast, and as a result would mean the free tickets caused the late hours, which the sentences do not say."
     },
     {
       "id": "t2-language-058",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which of these best combines the two sentences into one?\nThe Amazon rainforest covers parts of nine countries. It is home to millions of kinds of insects.",
       "options": [
+        "The Amazon rainforest, which covers parts of nine countries, is home to millions of kinds of insects.",
         "The Amazon rainforest covers parts of nine countries, it is home to millions of kinds of insects.",
         "Covering parts of nine countries, millions of kinds of insects live in the Amazon rainforest.",
-        "The Amazon rainforest, which covers parts of nine countries, is home to millions of kinds of insects.",
         "The Amazon rainforest covers parts of nine countries, which is home to millions of kinds of insects."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Putting which covers parts of nine countries right after the Amazon rainforest makes it clear that the rainforest is home to the insects. The other versions create a comma splice, say the insects cover nine countries, or make it sound like the countries are home to the insects."
     },
     {
@@ -831,16 +831,16 @@
     {
       "id": "t2-language-060",
       "subtype": "composition",
-      "difficulty": 3,
-      "prompt": "Which sentence is written most clearly?",
+      "difficulty": 2,
+      "prompt": "Which sentence does not belong in the paragraph below?\n(1) Hot-air balloons fly because hot air is lighter than cool air. (2) A burner under the balloon heats the air inside it. (3) Balloon pilots often fly early in the morning, when the winds are calm. (4) As that air warms, the balloon rises off the ground. (5) To come back down, the pilot lets the air inside the balloon cool.",
       "options": [
-        "When Ella handed Rosa the trophy, she smiled.",
-        "Ella handed Rosa the trophy, and she smiled at her.",
-        "When Ella handed Rosa the trophy, Rosa smiled.",
-        "Smiling, the trophy was handed to Rosa by Ella."
+        "Sentence 2",
+        "Sentence 3",
+        "Sentence 4",
+        "Sentence 5"
       ],
-      "correct_index": 2,
-      "explanation": "When two girls are mentioned, she could mean either one. Only the sentence that repeats the name Rosa makes it clear who smiled; the version that begins with smiling even makes it sound as if the trophy was smiling."
+      "correct_index": 1,
+      "explanation": "The opening sentence says the paragraph explains why hot-air balloons fly. Every sentence follows how heating and cooling the air moves the balloon, except the one about when pilots like to fly. It is about balloons, but not about how they rise and fall."
     }
   ]
 }

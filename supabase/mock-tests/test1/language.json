@@ -5,7 +5,7 @@
     {
       "id": "t1-language-001",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "We drove south for three hours to reach the beach.",
@@ -14,7 +14,7 @@
         "No mistakes."
       ],
       "correct_index": 1,
-      "explanation": "West Coast is the name of a region of the country, so it is capitalized, just like the Midwest. Directions such as south stay lowercase when they only tell which way someone is going."
+      "explanation": "The rule: capitalize words like west and south when they name a region (the West Coast, the Midwest), and keep them lowercase when they only give a direction (we drove south). Here west coast names a region, so it should be West Coast."
     },
     {
       "id": "t1-language-002",
@@ -33,7 +33,7 @@
     {
       "id": "t1-language-003",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Mr. Patel teaches science on the second floor.",
@@ -61,7 +61,7 @@
     {
       "id": "t1-language-005",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The soup tastes delicious.",
@@ -103,7 +103,7 @@
     {
       "id": "t1-language-008",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Because the game was canceled, we went home early.",
@@ -117,7 +117,7 @@
     {
       "id": "t1-language-009",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The team is boarding the bus now.",
@@ -131,7 +131,7 @@
     {
       "id": "t1-language-010",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My brother and I stayed after school to help.",
@@ -173,7 +173,7 @@
     {
       "id": "t1-language-013",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Tired from the long hike, we sat down by the stream.",
@@ -274,18 +274,18 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "One of my shoes are missing.",
-        "Both of my shoes are muddy.",
-        "Everyone in the class has a partner.",
+        "One of the paintings that hang in the hallway were painted by my aunt.",
+        "Several of the paintings are for sale.",
+        "The artist who painted them lives on our street.",
         "No mistakes."
       ],
       "correct_index": 0,
-      "explanation": "The subject is one, not shoes, so the verb must be singular: one of my shoes is missing. Both is plural and takes are, and everyone is singular and takes has."
+      "explanation": "The subject is one, not paintings, so the main verb must be singular: one of the paintings...was painted by my aunt. That hang is correct because hang goes with paintings inside the phrase."
     },
     {
       "id": "t1-language-021",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "On Friday, March 3, we have a field trip.",
@@ -313,7 +313,7 @@
     {
       "id": "t1-language-023",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "I can hardly wait for summer.",
@@ -411,7 +411,7 @@
     {
       "id": "t1-language-030",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "We sang \"A Song for the Harvest\" at the fall concert.",
@@ -420,12 +420,12 @@
         "No mistakes."
       ],
       "correct_index": 1,
-      "explanation": "In a title, small words such as of and the are lowercase unless they come first. The title should be The Secret of the Old Clock Tower. Professor and history stay lowercase because they are not part of a name."
+      "explanation": "This question tests capitalization only; plain text cannot show the italics a printed book title would have. In a title, small words such as of and the are lowercase unless they come first, so it should be The Secret of the Old Clock Tower. Professor and history stay lowercase because they are not part of a name."
     },
     {
       "id": "t1-language-031",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The students who finished early were allowed to read.",
@@ -509,7 +509,7 @@
     {
       "id": "t1-language-037",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Dad asked, \"Who wants pancakes?\"",
@@ -537,7 +537,7 @@
     {
       "id": "t1-language-039",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The museum was free on Sunday, however, the line was too long to wait in.",
@@ -691,7 +691,7 @@
     {
       "id": "t1-language-050",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word is spelled correctly?",
       "options": [
         "seige",
@@ -719,16 +719,16 @@
     {
       "id": "t1-language-052",
       "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Choose the word that best fills the blank.\nThe tomato is usually cooked and served as a vegetable. ______, scientists classify it as a fruit because it grows from a flower and contains seeds.",
+      "difficulty": 3,
+      "prompt": "Choose the word or phrase that best fills the blank.\nOctopuses have no bones in their bodies. ______, they can squeeze through openings much smaller than their own bodies.",
       "options": [
-        "Therefore",
-        "Likewise",
-        "Moreover",
-        "Nevertheless"
+        "However",
+        "Even so",
+        "For example",
+        "Because of this"
       ],
       "correct_index": 3,
-      "explanation": "Being classified as a fruit goes against what we would expect from a food served as a vegetable, so the blank needs a contrast word: nevertheless. Therefore would mean being served as a vegetable is the reason it is a fruit, which makes no sense."
+      "explanation": "Having no bones is the reason octopuses can squeeze through tiny openings, so the blank needs a cause-and-effect phrase. However and even so would treat the squeezing as a surprise that goes against having no bones, but it is actually the result of it."
     },
     {
       "id": "t1-language-053",
@@ -748,48 +748,48 @@
       "id": "t1-language-054",
       "subtype": "composition",
       "difficulty": 3,
-      "prompt": "Read the paragraph below. Where would this sentence fit best?\nThey spent three weekends hauling away junk and building raised beds.\n(1) For years, the empty lot on Pine Street was full of weeds and trash. (2) Last spring, a group of neighbors decided to change that. (3) Now the lot is a garden where families grow vegetables and flowers. (4) Every Saturday, kids from the neighborhood help water the plants.",
+      "prompt": "Read the paragraph below. Where would this sentence fit best?\nMost of them were students heading to Easton High School.\n(1) Before 1920, people in Millbrook had to drive forty miles around the lake to reach the town of Easton. (2) That year, Millbrook started a small ferry that crossed the lake in twenty minutes. (3) Within a year, more than two hundred people rode it every morning. (4) Because of this, Easton High School moved its first bell ten minutes later. (5) Today, a bridge has replaced the ferry.",
       "options": [
-        "After sentence 1",
         "After sentence 2",
         "After sentence 3",
-        "After sentence 4"
+        "After sentence 4",
+        "After sentence 5"
       ],
       "correct_index": 1,
-      "explanation": "They must refer to the group of neighbors, and the cleanup has to happen after they decide to change the lot but before it becomes a garden. That places it right after sentence 2."
+      "explanation": "Them needs a group of people to point back to, and the two hundred riders in sentence 3 are that group. It also explains why the school changed its bell in sentence 4. After sentence 4 looks tempting because it mentions the school, but there them would have nothing to refer to."
     },
     {
       "id": "t1-language-055",
       "subtype": "composition",
       "difficulty": 2,
-      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nIn my opinion, I think that the field trip should be moved to a later date.",
+      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nThe team's practice, which usually starts at four o'clock, will start an hour later than usual, at five o'clock, on Friday.",
       "options": [
-        "In my opinion, I think the field trip should be moved later.",
-        "I think that, in my opinion, the trip should be put off to a later date.",
-        "The field trip, I think, should be moved to a date that is later.",
-        "I think the field trip should be postponed."
+        "On Friday, the team's practice will start later.",
+        "The team's practice will start at five o'clock.",
+        "On Friday, the team's practice will start an hour later than usual, at five o'clock.",
+        "On Friday, the team's practice will start at five o'clock instead of four."
       ],
       "correct_index": 3,
-      "explanation": "In my opinion and I think say the same thing, so only one is needed, and postponed means moved to a later date in a single word. The other versions keep at least one of those repeated ideas."
+      "explanation": "The best choice keeps every fact (Friday, five o'clock, and the usual time of four) without repeating anything. The two shorter choices drop facts, and the longest one still says an hour later and at five, which mean the same thing."
     },
     {
       "id": "t1-language-056",
       "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Which sentence would best begin a paragraph that continues with these sentences?\nStudents who walk or bike to school often arrive more alert. Fewer cars near the building make the morning drop-off safer. Families also save money on gas.",
+      "difficulty": 3,
+      "prompt": "Which of these best combines the two sentences into one?\nThe coach praised the team. The team had practiced every day all summer.",
       "options": [
-        "Every student should be required to walk to school.",
-        "Biking to school is faster than walking.",
-        "Many families spend a lot of money on gas.",
-        "Walking or biking to school has several benefits."
+        "The coach, who had practiced every day all summer, praised the team.",
+        "Having practiced every day all summer, the coach praised the team.",
+        "The coach praised the team because he had practiced every day all summer.",
+        "The coach praised the team, which had practiced every day all summer."
       ],
       "correct_index": 3,
-      "explanation": "A good opening sentence covers every detail that follows: alertness, safety, and saving money. Requiring everyone to walk goes beyond what the paragraph says, and the gas sentence covers only one detail."
+      "explanation": "It was the team that practiced all summer, so the added words must attach to the team. The other choices make it sound as if the coach did the practicing, which changes the meaning."
     },
     {
       "id": "t1-language-057",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which sentence would best conclude this paragraph?\nOctopuses are surprisingly clever. They can twist open jars to reach food inside. Some have escaped from aquarium tanks by squeezing through tiny gaps. Scientists have even watched them carry coconut shells to use as shelters.",
       "options": [
         "Octopuses are fascinating creatures found in oceans around the world.",
@@ -803,7 +803,7 @@
     {
       "id": "t1-language-058",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which sentence does not belong in the paragraph below?\n(1) The design of the bicycle changed a great deal during the 1800s. (2) The earliest bicycles had no pedals, so riders pushed themselves along with their feet. (3) Later, pedals were attached directly to the front wheel. (4) Early bicycles were costly, and many families could not afford one. (5) By the end of the century, a chain linked the pedals to the back wheel, much like on bikes today.",
       "options": [
         "Sentence 2",
@@ -831,16 +831,16 @@
     {
       "id": "t1-language-060",
       "subtype": "composition",
-      "difficulty": 1,
-      "prompt": "Choose the word that best fills the blank.\nI wanted to go swimming, ______ the pool was closed for repairs.",
+      "difficulty": 2,
+      "prompt": "Choose the word or phrase that best fills the blank.\nThe new library has twice as many books as the old one. ______, it has far fewer places to sit and read.",
       "options": [
-        "so",
-        "but",
-        "because",
-        "or"
+        "In addition",
+        "On the other hand",
+        "For this reason",
+        "For instance"
       ],
       "correct_index": 1,
-      "explanation": "The second part goes against what the writer wanted, so the sentence needs a contrast word. But shows that contrast; so and because show cause, and or offers a choice."
+      "explanation": "More books is a good thing and fewer seats is a drawback, so the two sentences contrast. On the other hand shows that contrast. In addition would treat fewer seats as another benefit, and for this reason would mean the books caused the lost seats."
     }
   ]
 }

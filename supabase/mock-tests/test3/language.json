@@ -8,26 +8,26 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "My family is driving to florida for spring break.",
         "Our neighbors have a garden full of sunflowers.",
         "The library has a new computer lab.",
-        "My family is driving to florida for spring break.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Florida is the name of a state, so it must start with a capital letter. Spring is a season, so spring break correctly stays lowercase."
     },
     {
       "id": "t3-language-002",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The concert was sold out, we watched it online instead.",
         "Since the tickets were gone, we stayed home.",
         "The band played for two hours, and the crowd loved it.",
+        "The concert was sold out, we watched it online instead.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Two complete sentences cannot be joined with only a comma; that is a comma splice. Add so after the comma, or use a semicolon: The concert was sold out; we watched it online instead."
     },
     {
@@ -65,11 +65,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Lay the blanket over the sleeping puppy.",
-        "Yesterday the cat lay under the porch for hours.",
         "The dog has laid by the fireplace all morning.",
+        "Yesterday the cat lay under the porch for hours.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Lie means to rest, and its form after has is lain, so the dog has lain by the fireplace. Laid belongs to lay, which means to put something down, as in lay the blanket. Lay is also the past of lie, so the cat sentence is right."
     },
     {
@@ -93,25 +93,25 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The puppy is chewing on a sock.",
-        "The kittens is sleeping in a pile of laundry.",
         "My cats are both orange.",
+        "The kittens is sleeping in a pile of laundry.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Kittens is plural, so it needs the plural verb are: the kittens are sleeping. The puppy and my cats sentences already match their verbs."
     },
     {
       "id": "t3-language-008",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "The student whom won the art contest will have her painting hung in the library.",
         "The artist whom we met at the museum signed our sketchbooks.",
         "Who do you think painted this picture?",
-        "The student whom won the art contest will have her painting hung in the library.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Use who for the person doing the action. The student won the contest, so it should be the student who won. Whom is right for the artist because we met that person, and who is right as the subject of painted."
     },
     {
@@ -120,12 +120,12 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The team played so bad in the first half that the coach called a time-out.",
         "I feel bad about losing your book.",
+        "The team played so bad in the first half that the coach called a time-out.",
         "The paint on the fence is peeling badly.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Bad is an adjective, but here it tells how the team played, which is an action, so it needs the adverb badly. Feel bad is correct because feel is a linking verb that describes a person."
     },
     {
@@ -135,11 +135,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "You're the first one here.",
-        "Your welcome to join us for lunch.",
         "Is that your bike by the fence?",
+        "Your welcome to join us for lunch.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Your shows that something belongs to you, and you're is short for you are. This sentence means you are welcome, so it needs you're."
     },
     {
@@ -159,15 +159,15 @@
     {
       "id": "t3-language-012",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The principal gave us students an extra recess.",
-        "We students voted for a longer lunch period.",
         "Us students were not allowed to leave the building during the fire drill.",
+        "We students voted for a longer lunch period.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Drop the word students and the sentence becomes us were not allowed, which is wrong. The subject needs we: We students were not allowed. Us students is correct only as an object, as in gave us students an extra recess."
     },
     {
@@ -176,40 +176,40 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The childrens' playground has a new slide.",
         "The women's soccer team won the tournament.",
+        "The childrens' playground has a new slide.",
         "My cousins' house is on the next block.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Children is already plural, so its possessive adds 's: children's playground. Women's follows the same pattern, and cousins' is right because the house belongs to more than one cousin."
     },
     {
       "id": "t3-language-014",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Next summer we will go to the mountains.",
-        "Last summer we goes to the lake every weekend.",
-        "Every weekend my dad grills burgers.",
+        "Dev and I stacked the cones by the fence.",
+        "The coach thanked us for helping.",
+        "The coach asked Dev and I to collect the cones after practice.",
         "No mistakes."
       ],
-      "correct_index": 1,
-      "explanation": "Last summer puts the action in the past, so the verb must be past tense too: we went to the lake. Goes is present tense and does not match."
+      "correct_index": 2,
+      "explanation": "Dev and I receives the action of asked, so it needs the object pronoun me. Drop Dev and you get the coach asked I, which is clearly wrong; it should be the coach asked Dev and me."
     },
     {
       "id": "t3-language-015",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Covered in mud, the dog needed a bath.",
         "After finishing my homework, the dog needed to go for a walk.",
+        "Covered in mud, the dog needed a bath.",
         "After I finished my homework, I took the dog for a walk.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The opening phrase after finishing my homework describes whatever comes after the comma, which is the dog. The dog did not do the homework, so name the person: After I finished my homework, the dog needed a walk."
     },
     {
@@ -218,12 +218,12 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "Dad asked \"Is everyone buckled in?\"",
         "\"Who wants to sing?\" Grandpa asked.",
         "Mom said, \"We will stop for lunch soon.\"",
-        "Dad asked \"Is everyone buckled in?\"",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "When a quotation comes after words like Dad asked, a comma separates them: Dad asked, \"Is everyone buckled in?\" The other two quotations are punctuated correctly."
     },
     {
@@ -243,15 +243,15 @@
     {
       "id": "t3-language-018",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Here is the list of names you asked for.",
-        "On the top shelf sits two old trophies from my dad's school.",
         "Under the bridge live three families of ducks.",
+        "On the top shelf sits two old trophies from my dad's school.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "When a sentence is flipped so the subject comes after the verb, find the subject first. Here it is trophies, which is plural, so the verb must be sit. The duck sentence does this correctly with live."
     },
     {
@@ -260,12 +260,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Everyone accept Mia came to soccer practice.",
         "Please accept my apology.",
+        "Everyone accept Mia came to soccer practice.",
         "Everyone except the goalie wore blue.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Accept is a verb that means to receive, and except means leaving out. Everyone but Mia came to practice, so it should be everyone except Mia."
     },
     {
@@ -274,26 +274,26 @@
       "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "My mom has one rule; homework before video games.",
         "I have one goal for this year: to read twenty books.",
         "The rain kept falling; the river kept rising.",
-        "My mom has one rule; homework before video games.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "A semicolon must have a complete sentence on both sides, and homework before video games is not a sentence. To introduce an explanation or example, use a colon: one rule: homework before video games."
     },
     {
       "id": "t3-language-021",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "My Mom and Dad are coming to the concert tonight.",
         "Did Mom remember to pack the snacks?",
+        "My Mom and Dad are coming to the concert tonight.",
         "My uncle is meeting Aunt Grace at the airport.",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Words like mom and dad are capitalized only when they are used as names. After my, they are common nouns, so it should be my mom and dad. In did Mom remember, Mom is used as a name, so it is capitalized."
     },
     {
@@ -313,29 +313,29 @@
     {
       "id": "t3-language-023",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The museum has a display about the Great Depression.",
         "My great-grandmother grew up during the great depression.",
+        "The museum has a display about the Great Depression.",
         "My grandfather lived through hard times as a boy.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "The Great Depression is the name of a particular period in history, so both words are capitalized, just as in the museum sentence."
     },
     {
       "id": "t3-language-024",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Our class read the story \"The Clockmaker's Apprentice.\"",
-        "Mr. Vance asked, \"Who would like to read first?\"",
         "The poem \"Fog Over the Harbor,\" is my favorite one in the book.",
+        "Mr. Vance asked, \"Who would like to read first?\"",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "The title is the subject of the sentence, and a comma should not separate a subject from its verb. Remove it: The poem \"Fog Over the Harbor\" is my favorite one in the book."
     },
     {
@@ -345,11 +345,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "There is less snow this winter than last winter.",
-        "This recipe uses less eggs than the one on the box.",
         "There were fewer than ten people in line.",
+        "This recipe uses less eggs than the one on the box.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "Eggs can be counted one by one, so the sentence needs fewer eggs. Less is for amounts you measure rather than count, such as snow."
     },
     {
@@ -383,21 +383,21 @@
     {
       "id": "t3-language-028",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "The thunder rumbled; then the lights flickered.",
-        "We finished washing the dishes, then we watched a movie.",
-        "I stretched, and then I ran two laps.",
+        "The library was quiet; only the clock was ticking.",
+        "My little brother loves to read, he finishes a new book almost every week.",
+        "Because he reads so much, he knows a lot of big words.",
         "No mistakes."
       ],
       "correct_index": 1,
-      "explanation": "Then is not a joining word like and or so, so it cannot join two complete sentences with only a comma. Add and, or use a semicolon: We finished washing the dishes, and then we watched a movie."
+      "explanation": "Two complete sentences joined only by a comma make a comma splice. Use a semicolon, a period, or a comma plus and: My little brother loves to read, and he finishes a new book almost every week."
     },
     {
       "id": "t3-language-029",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "I went to that camp last July.",
@@ -411,16 +411,16 @@
     {
       "id": "t3-language-030",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 3,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "I am going to the dentist.",
-        "Wow, that sounds like fun!",
-        "Where are you going after school.",
+        "All of the players who tried out have been given jerseys.",
+        "Each of the jerseys has a number on the back.",
+        "Every one of the players who tried out for the team have been given a jersey.",
         "No mistakes."
       ],
       "correct_index": 2,
-      "explanation": "This sentence asks a question, so it must end with a question mark. The statement ends with a period and the exclamation ends with an exclamation point, which is correct."
+      "explanation": "The subject is every one, which is singular, so the verb must be has been given. Who tried out for the team describes the players, and those words in between do not change the subject."
     },
     {
       "id": "t3-language-031",
@@ -439,7 +439,7 @@
     {
       "id": "t3-language-032",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The principle reason we moved was to be closer to my grandparents.",
@@ -457,11 +457,11 @@
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "There was barely enough room on the bus.",
-        "I can't find my other glove anywhere.",
         "There wasn't scarcely enough pizza for everyone at the party.",
+        "I can't find my other glove anywhere.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 1,
       "explanation": "Scarcely is already a negative word, so wasn't scarcely is a double negative. Write there was scarcely enough pizza. Can't find...anywhere is fine because anywhere is not negative."
     },
     {
@@ -470,12 +470,12 @@
       "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "Mom showed me how to knead the dough.",
         "Mom and me baked bread this morning.",
+        "Mom showed me how to knead the dough.",
         "My sister and I ate the first slice.",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Mom and me is the subject of baked, so it needs the subject pronoun I. Drop Mom and you get me baked bread, which sounds wrong. Write Mom and I baked bread."
     },
     {
@@ -495,15 +495,15 @@
     {
       "id": "t3-language-036",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "Be careful not to loose your ticket before the show.",
         "My shoelace came loose during the race.",
         "Did you lose your gloves again?",
-        "Be careful not to loose your ticket before the show.",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Loose means not tight, and lose means to misplace something. Misplacing a ticket needs lose: be careful not to lose your ticket."
     },
     {
@@ -582,12 +582,12 @@
       "difficulty": 1,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
+        "finaly",
         "carefully",
         "really",
-        "finaly",
         "No mistakes."
       ],
-      "correct_index": 2,
+      "correct_index": 0,
       "explanation": "Finally is final plus -ly, so it keeps both l's. Carefully and really follow the same pattern and are spelled correctly."
     },
     {
@@ -596,12 +596,12 @@
       "difficulty": 1,
       "prompt": "Which word is spelled correctly?",
       "options": [
-        "Wednesday",
         "beutiful",
+        "Wednesday",
         "intresting",
         "allways"
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Wednesday is spelled correctly, even though the first d is silent. The others should be beautiful, interesting, and always."
     },
     {
@@ -624,12 +624,12 @@
       "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "muscle",
         "tounge",
+        "muscle",
         "island",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Tongue is spelled t-o-n-g-u-e, with the o before the n. Muscle and island have silent letters, but both are spelled correctly."
     },
     {
@@ -638,12 +638,12 @@
       "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "begining",
         "writing",
         "committee",
+        "begining",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Beginning doubles the n before adding -ing because the stress falls on the last syllable, gin. Writing does not double the t, and committee has a double m, double t, and double e."
     },
     {
@@ -663,15 +663,15 @@
     {
       "id": "t3-language-048",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "liesure",
         "seize",
+        "liesure",
         "fluorescent",
         "No mistakes."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "Leisure is spelled l-e-i-s-u-r-e, with e before i. Seize is another e-before-i word, and fluorescent begins with f-l-u-o, so both are correct."
     },
     {
@@ -680,26 +680,26 @@
       "difficulty": 3,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "boundary",
         "exhilerate",
+        "boundary",
         "camouflage",
         "No mistakes."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Exhilarate has an a after the l: ex-hil-a-rate. It comes from the same root as hilarious. Boundary and camouflage are spelled correctly."
     },
     {
       "id": "t3-language-050",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word is spelled correctly?",
       "options": [
-        "silhouette",
         "mischievious",
         "noticable",
+        "silhouette",
         "miniture"
       ],
-      "correct_index": 0,
+      "correct_index": 2,
       "explanation": "Silhouette is spelled correctly, with a silent h. The others should be mischievous (no i before -ous), noticeable (keep the e after the c), and miniature (an a after the i)."
     },
     {
@@ -709,11 +709,11 @@
       "prompt": "Which sentence would be the best topic sentence for a paragraph about the jobs of a zookeeper?",
       "options": [
         "Lions sleep up to twenty hours a day.",
-        "Zookeepers have many important jobs to do each day.",
         "My favorite zoo animal is the giraffe.",
+        "Zookeepers have many important jobs to do each day.",
         "Some zoos stay open late in the summer."
       ],
-      "correct_index": 1,
+      "correct_index": 2,
       "explanation": "A topic sentence states the main idea of the whole paragraph. Only the sentence about the jobs zookeepers do matches the topic; the others are details about animals or zoo hours."
     },
     {
@@ -733,114 +733,114 @@
     {
       "id": "t3-language-053",
       "subtype": "composition",
-      "difficulty": 1,
-      "prompt": "Choose the word that best fills the blank.\nOur dog is afraid of thunder. ______ a storm starts, he hides under my bed.",
+      "difficulty": 3,
+      "prompt": "Choose the word or phrase that best fills the blank.\nSome animals are nocturnal. ______, they sleep during the day and are active at night.",
       "options": [
-        "Although",
-        "Unless",
-        "Instead of",
-        "Whenever"
+        "For example",
+        "As a result",
+        "However",
+        "In other words"
       ],
       "correct_index": 3,
-      "explanation": "The dog hides each time a storm starts, so the blank needs a word about time: whenever. Although shows contrast, and unless would mean he hides only when there is no storm."
+      "explanation": "The words after the blank explain what nocturnal means; they say the same idea in plainer words, so in other words fits. For example would need a particular animal, and as a result would mean that being nocturnal causes the sleeping pattern, when it is the sleeping pattern."
     },
     {
       "id": "t3-language-054",
       "subtype": "composition",
       "difficulty": 2,
-      "prompt": "Which of these best combines the two sentences into one?\nThe science fair is next Thursday. Our project is not finished yet.",
-      "options": [
-        "The science fair is next Thursday, so our project is not finished yet.",
-        "The science fair is next Thursday our project is not finished yet.",
-        "The science fair is next Thursday, but our project is not finished yet.",
-        "Because our project is not finished yet, the science fair is next Thursday."
-      ],
-      "correct_index": 2,
-      "explanation": "The two ideas are in tension: the fair is soon, yet the project is not done. But shows that contrast. So and because say one causes the other, and the version with no joining word is a run-on."
-    },
-    {
-      "id": "t3-language-055",
-      "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nThe book that I am reading right now at this moment is very, very exciting.",
-      "options": [
-        "The book I am reading now is very exciting.",
-        "The book that I am reading right now at this moment is very exciting.",
-        "The book I am reading right now at this moment is exciting.",
-        "At this moment, right now, the book I read is very exciting."
-      ],
-      "correct_index": 0,
-      "explanation": "Right now and at this moment mean the same thing, and very, very repeats itself. The concise version keeps the full meaning and says each idea only once."
-    },
-    {
-      "id": "t3-language-056",
-      "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Read this topic sentence: Our town's public library offers much more than books.\nWhich sentence best supports this topic sentence?",
-      "options": [
-        "The library was built more than fifty years ago.",
-        "Many people enjoy reading mystery novels.",
-        "The library is closed on national holidays.",
-        "Visitors can borrow board games, use 3D printers, and join free coding classes."
-      ],
-      "correct_index": 3,
-      "explanation": "The topic sentence says the library offers more than books, so the best support lists things other than books that it offers. The other choices are about the building's age, books, or its schedule."
-    },
-    {
-      "id": "t3-language-057",
-      "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Which of these sentences is written most clearly?",
-      "options": [
-        "Wearing his new cleats, the winning goal was scored by Sam.",
-        "The winning goal, wearing his new cleats, was scored by Sam.",
-        "Sam's winning goal, while wearing his new cleats, was scored.",
-        "Wearing his new cleats, Sam scored the winning goal."
-      ],
-      "correct_index": 3,
-      "explanation": "The person wearing the cleats is Sam, so the phrase wearing his new cleats should sit right next to Sam. The other versions make it sound as if the goal was wearing the cleats."
-    },
-    {
-      "id": "t3-language-058",
-      "subtype": "composition",
-      "difficulty": 3,
-      "prompt": "Read the paragraph below. Where would this sentence fit best?\nOnce it is fully grown, it hangs upside down and forms a hard case called a chrysalis.\n(1) A monarch butterfly begins its life as a tiny egg on a milkweed leaf. (2) When the caterpillar hatches, it eats almost nonstop for about two weeks. (3) Inside the chrysalis, its body slowly changes into a butterfly. (4) After about ten days, the adult butterfly breaks out and dries its wings.",
+      "prompt": "Read the paragraph below. Where would this sentence fit best?\nOnly the heat of a fire can melt the resin and open the cones.\n(1) Wildfires are a natural part of life in many forests. (2) Some pine trees even depend on fire to spread their seeds. (3) Their cones are sealed shut with a sticky resin. (4) Once the seeds are free, they sprout in the fresh, ash-rich soil.",
       "options": [
         "After sentence 1",
         "After sentence 2",
         "After sentence 3",
         "After sentence 4"
       ],
+      "correct_index": 2,
+      "explanation": "The new sentence talks about the resin, so it must come after the resin is introduced in sentence 3. It also explains how the seeds get free, which sentence 4 depends on. After sentence 2 looks reasonable because it mentions fire, but the resin has not been mentioned yet."
+    },
+    {
+      "id": "t3-language-055",
+      "subtype": "composition",
+      "difficulty": 2,
+      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nBecause it was raining very hard outside, the referee made the decision that she would stop the soccer game for a period of thirty minutes.",
+      "options": [
+        "The referee stopped the game because of rain.",
+        "The referee stopped the soccer game for thirty minutes.",
+        "Because it was raining very hard, the referee decided to stop the soccer game for a period of thirty minutes.",
+        "Because of the heavy rain, the referee stopped the soccer game for thirty minutes."
+      ],
+      "correct_index": 3,
+      "explanation": "The best choice keeps the reason, the game, and the thirty minutes while cutting made the decision that she would and a period of. The shorter choices drop either the reason or how long the game stopped, and the longest one still keeps a period of."
+    },
+    {
+      "id": "t3-language-056",
+      "subtype": "composition",
+      "difficulty": 1,
+      "prompt": "Read this topic sentence: Our town's public library offers much more than books.\nWhich sentence best supports this topic sentence?",
+      "options": [
+        "The library was built more than fifty years ago.",
+        "Visitors can borrow board games, use 3D printers, and join free coding classes.",
+        "Many people enjoy reading mystery novels.",
+        "The library is closed on national holidays."
+      ],
       "correct_index": 1,
-      "explanation": "Sentence 3 talks about the chrysalis as if we already know what it is, so the chrysalis must be introduced just before it. The new sentence also follows the caterpillar's eating, since it happens once the caterpillar is fully grown."
+      "explanation": "The topic sentence says the library offers more than books, so the best support lists things other than books that it offers. The other choices are about the building's age, books, or its schedule."
+    },
+    {
+      "id": "t3-language-057",
+      "subtype": "composition",
+      "difficulty": 1,
+      "prompt": "Which of these sentences is written most clearly?",
+      "options": [
+        "Wearing his new cleats, the winning goal was scored by Sam.",
+        "Wearing his new cleats, Sam scored the winning goal.",
+        "The winning goal, wearing his new cleats, was scored by Sam.",
+        "Sam's winning goal, while wearing his new cleats, was scored."
+      ],
+      "correct_index": 1,
+      "explanation": "The person wearing the cleats is Sam, so the phrase wearing his new cleats should sit right next to Sam. The other versions make it sound as if the goal was wearing the cleats."
+    },
+    {
+      "id": "t3-language-058",
+      "subtype": "composition",
+      "difficulty": 3,
+      "prompt": "Which of these best combines the two sentences into one?\nThe museum was closed for repairs. We visited the aquarium instead.",
+      "options": [
+        "Because we visited the aquarium instead, the museum was closed for repairs.",
+        "Closed for repairs, we visited the aquarium instead.",
+        "The museum was closed for repairs, although we visited the aquarium instead.",
+        "Since the museum was closed for repairs, we visited the aquarium instead."
+      ],
+      "correct_index": 3,
+      "explanation": "The closed museum is the reason we went to the aquarium, so since belongs with the museum. One choice flips the cause, one makes it sound as if we were closed for repairs, and although wrongly signals a contrast."
     },
     {
       "id": "t3-language-059",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Which sentence would best conclude this paragraph?\nIn many cities, rooftops are being turned into gardens. These green roofs soak up rainwater that would otherwise flood the streets. They keep buildings cooler in summer, which saves energy. Some even give birds and bees a place to live.",
       "options": [
-        "Green roofs, it turns out, help both cities and the creatures that live in them.",
         "Rooftop gardens can be expensive to build and care for.",
+        "Green roofs, it turns out, help both cities and the creatures that live in them.",
         "Flooding after heavy rain is a serious problem in many cities.",
         "Many people enjoy growing vegetables in their backyards."
       ],
-      "correct_index": 0,
+      "correct_index": 1,
       "explanation": "A good conclusion sums up all the details: less flooding, energy savings, and homes for birds and bees. The flooding sentence covers only one detail, and the cost sentence brings up a new point instead of wrapping up."
     },
     {
       "id": "t3-language-060",
       "subtype": "composition",
       "difficulty": 3,
-      "prompt": "Which sentence does not belong in the paragraph below?\n(1) A sloth's slow, quiet life helps it survive in the rainforest. (2) Because it moves so little, tiny plants called algae grow in its fur and turn it greenish. (3) Sloths are related to anteaters and armadillos. (4) The green tint helps the sloth blend in with the leaves and hide from predators. (5) Moving slowly also saves energy, which matters because a diet of leaves gives the sloth very little.",
+      "prompt": "Which sentence does not belong in the paragraph below?\n(1) A camel's body is built for life in the desert. (2) For centuries, traders used camels to carry goods across the Sahara. (3) Its hump stores fat, which the camel can use for energy when food is scarce. (4) Thick eyelashes and nostrils that close keep blowing sand out. (5) Wide, padded feet keep the camel from sinking into soft sand.",
       "options": [
         "Sentence 2",
         "Sentence 3",
         "Sentence 4",
         "Sentence 5"
       ],
-      "correct_index": 1,
-      "explanation": "The opening sentence says the paragraph is about how a sloth's slow life helps it survive. Its relatives are an interesting fact about sloths, but they have nothing to do with survival, so that sentence drifts off topic."
+      "correct_index": 0,
+      "explanation": "The opening sentence says the paragraph is about how a camel's body suits the desert. The sentence about traders is still about camels, but it is about how people used them, not about their bodies, so it drifts off topic."
     }
   ]
 }

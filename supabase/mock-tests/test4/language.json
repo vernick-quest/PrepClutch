@@ -19,7 +19,7 @@
     {
       "id": "t4-language-002",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "As the sun set, the sky turned pink.",
@@ -33,7 +33,7 @@
     {
       "id": "t4-language-003",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The coach handed the trophy to the twins and myself.",
@@ -61,7 +61,7 @@
     {
       "id": "t4-language-005",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My aunt works at a hospital in Chicago.",
@@ -89,7 +89,7 @@
     {
       "id": "t4-language-007",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Who is sitting next to you at lunch?",
@@ -131,7 +131,7 @@
     {
       "id": "t4-language-010",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Stuck in traffic, we missed the start of the movie.",
@@ -215,21 +215,21 @@
     {
       "id": "t4-language-016",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
-        "She and I are going to the rink tomorrow.",
-        "The coach gave her a pair of skates.",
-        "Her and her friends went skating at the rink.",
+        "My parents and I brought a big bowl of fruit salad.",
+        "The neighbors thanked us for coming.",
+        "Our neighbors invited my parents and I to their cookout on Saturday.",
         "No mistakes."
       ],
       "correct_index": 2,
-      "explanation": "The people doing the action need the subject pronoun she. Drop her friends and you get her went skating, which is wrong. Write she and her friends went skating."
+      "explanation": "My parents and I receives the action of invited, so it needs the object pronoun me. Drop my parents and you get our neighbors invited I, which is clearly wrong; it should be my parents and me."
     },
     {
       "id": "t4-language-017",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Every afternoon my grandpa lays down for a short nap.",
@@ -243,7 +243,7 @@
     {
       "id": "t4-language-018",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "It's going to be a busy week at the library.",
@@ -285,7 +285,7 @@
     {
       "id": "t4-language-021",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "My aunt lives in the Pacific Northwest.",
@@ -299,7 +299,7 @@
     {
       "id": "t4-language-022",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Next year I want to take French and science.",
@@ -313,7 +313,7 @@
     {
       "id": "t4-language-023",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The phone has rung twice already.",
@@ -341,7 +341,7 @@
     {
       "id": "t4-language-025",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The river that runs behind our school floods every spring.",
@@ -355,7 +355,7 @@
     {
       "id": "t4-language-026",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The band has played that march for years.",
@@ -453,7 +453,7 @@
     {
       "id": "t4-language-033",
       "subtype": "usage",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The leaves turn red and gold in the fall.",
@@ -467,7 +467,7 @@
     {
       "id": "t4-language-034",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Bright screens at night can affect your sleep.",
@@ -495,7 +495,7 @@
     {
       "id": "t4-language-036",
       "subtype": "usage",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "Whose jacket is on the bench?",
@@ -523,7 +523,7 @@
     {
       "id": "t4-language-038",
       "subtype": "usage",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the sentence that contains an error in punctuation, capitalization, or usage. If there is no error, choose \"No mistakes.\"",
       "options": [
         "The pond had frozen by early December.",
@@ -621,7 +621,7 @@
     {
       "id": "t4-language-045",
       "subtype": "spelling",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "suceed",
@@ -663,7 +663,7 @@
     {
       "id": "t4-language-048",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "eligible",
@@ -677,7 +677,7 @@
     {
       "id": "t4-language-049",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that is spelled incorrectly. If there is no error, choose \"No mistakes.\"",
       "options": [
         "maintainance",
@@ -691,16 +691,16 @@
     {
       "id": "t4-language-050",
       "subtype": "spelling",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which word is spelled correctly?",
       "options": [
         "rasberry",
-        "hinderance",
+        "rhinocerous",
         "porcelin",
         "pneumonia"
       ],
       "correct_index": 3,
-      "explanation": "Pneumonia is spelled correctly, with a silent p. The others should be raspberry (with a silent p), hindrance (no e after the d), and porcelain (ends in -ain)."
+      "explanation": "Pneumonia is spelled correctly, with a silent p. The others should be raspberry (with a silent p), rhinoceros (ends in -os, not -ous), and porcelain (ends in -ain)."
     },
     {
       "id": "t4-language-051",
@@ -733,30 +733,30 @@
     {
       "id": "t4-language-053",
       "subtype": "composition",
-      "difficulty": 1,
-      "prompt": "Choose the word or phrase that best fills the blank.\nI left my umbrella at home this morning. ______, I got soaked on the walk to school.",
+      "difficulty": 2,
+      "prompt": "Choose the word that best fills the blank.\n______ the hike was only three miles long, it took us all afternoon because the trail was so steep.",
       "options": [
-        "However",
-        "For example",
-        "In contrast",
-        "As a result"
+        "Because",
+        "Since",
+        "Once",
+        "Although"
       ],
       "correct_index": 3,
-      "explanation": "Getting soaked happened because the umbrella was left at home, so the blank needs a cause-and-effect phrase: as a result. However and in contrast show a difference, and for example introduces an example."
+      "explanation": "A short hike usually takes little time, so taking all afternoon is a surprise. Although shows that contrast. Because and since would make the short length the reason it took so long, which makes no sense; the real reason is the steep trail."
     },
     {
       "id": "t4-language-054",
       "subtype": "composition",
-      "difficulty": 2,
-      "prompt": "Which of these best combines the two sentences into one?\nThe puppy was tired. It fell asleep in its bed.",
+      "difficulty": 3,
+      "prompt": "Read the paragraph below. Where would this sentence fit best?\nThis slowed the game down, so players began looking for a better design.\n(1) Basketball was invented in 1891 by a teacher who needed an indoor game for the winter. (2) The first players used a soccer ball and two peach baskets nailed to a balcony. (3) Because the baskets still had bottoms, someone had to climb up and get the ball after every score. (4) Years later, the baskets were replaced with metal hoops and open nets.",
       "options": [
-        "The tired puppy fell asleep in its bed.",
-        "The puppy was tired, it fell asleep in its bed.",
-        "The puppy, it was tired, fell asleep in its bed.",
-        "Tired, its bed was where the puppy fell asleep."
+        "After sentence 1",
+        "After sentence 2",
+        "After sentence 3",
+        "After sentence 4"
       ],
-      "correct_index": 0,
-      "explanation": "Turning was tired into the describing word tired keeps both ideas in one short, clear sentence. The other versions are a comma splice, repeat the subject with it, or make it sound as if the bed was tired."
+      "correct_index": 2,
+      "explanation": "This must point to something that would slow a game down, and climbing up to get the ball after every score is exactly that. The sentence also sets up the new design in sentence 4. After sentence 2 is tempting, but the baskets alone do not slow anything until we learn they had bottoms."
     },
     {
       "id": "t4-language-055",
@@ -764,27 +764,27 @@
       "difficulty": 2,
       "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nThe red-colored bird flew up into the sky above us and then it was gone.",
       "options": [
-        "The red-colored bird flew up into the sky and was gone.",
         "The red bird flew into the sky and was gone.",
+        "The red-colored bird flew up into the sky and was gone.",
         "The red bird flew up into the sky above us, and then it was gone away.",
         "Up into the sky above us flew the red-colored bird, and then it was gone."
       ],
-      "correct_index": 1,
+      "correct_index": 0,
       "explanation": "Red is already a color, so red-colored repeats itself, and up and above us add nothing because the sky is always up. The concise version keeps the whole meaning in the fewest words."
     },
     {
       "id": "t4-language-056",
       "subtype": "composition",
       "difficulty": 2,
-      "prompt": "Read this topic sentence: Learning to cook is a useful skill for teenagers.\nWhich sentence best supports this topic sentence?",
+      "prompt": "Which is the most concise way to write this sentence without changing its meaning?\nThe big storm that hit our town last night knocked down power lines on Elm Street and Oak Street, and as a result of that, many houses lost their power.",
       "options": [
-        "Cooking shows are very popular on television.",
-        "My favorite food is my grandmother's lasagna.",
-        "Some kitchens have two ovens.",
-        "Teens who can cook can make healthy meals for themselves instead of relying on fast food."
+        "Last night's storm left many houses without power.",
+        "Last night's big storm knocked down power lines on Elm and Oak Streets, leaving many houses in our town without power.",
+        "The storm knocked down power lines.",
+        "The big storm that hit our town last night knocked down power lines on Elm Street and Oak Street, so many houses lost their power."
       ],
-      "correct_index": 3,
-      "explanation": "A supporting sentence gives a reason the topic sentence is true. Making healthy meals is a clear way cooking helps teenagers; the other choices are about television, a favorite food, or kitchens."
+      "correct_index": 1,
+      "explanation": "The best choice keeps when it happened, what fell, where, and what it caused, in fewer words. The two short choices drop the streets or the lost power, and the longest one is barely shorter than the original."
     },
     {
       "id": "t4-language-057",
@@ -792,18 +792,18 @@
       "difficulty": 2,
       "prompt": "Which sentence makes it clear that the aunt, not the dog, was wearing the yellow raincoat?",
       "options": [
-        "My aunt, wearing a yellow raincoat, walked her dog in the rain.",
         "My aunt walked her dog in the rain wearing a yellow raincoat.",
         "Wearing a yellow raincoat, the dog was walked by my aunt in the rain.",
-        "My aunt walked her dog, which wore a yellow raincoat, in the rain."
+        "My aunt walked her dog, which wore a yellow raincoat, in the rain.",
+        "My aunt, wearing a yellow raincoat, walked her dog in the rain."
       ],
-      "correct_index": 0,
+      "correct_index": 3,
       "explanation": "A describing phrase should sit right next to the word it describes. Placing wearing a yellow raincoat right after my aunt makes it clear she is wearing it. In the other choices, the phrase lands next to the dog or the rain."
     },
     {
       "id": "t4-language-058",
       "subtype": "composition",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Read the paragraph below. Where would this sentence fit best?\nOn a spinning wheel, she shapes the clay and then leaves the pot to dry for several days.\n(1) Making a clay pot takes patience. (2) First, the potter kneads the clay to remove any air bubbles. (3) Once the pot has dried, it is fired in a very hot oven called a kiln. (4) Finally, the potter paints the pot and fires it again to set the glaze.",
       "options": [
         "After sentence 1",
@@ -818,29 +818,29 @@
       "id": "t4-language-059",
       "subtype": "composition",
       "difficulty": 3,
-      "prompt": "Which sentence would best conclude this paragraph?\nFor many years, scientists believed that only humans used tools. Then researchers watched chimpanzees poke sticks into termite mounds to fish out a snack. Crows have been seen bending wire into hooks to grab food. Some sea otters even use rocks to crack open shells.",
+      "prompt": "Which sentence does not belong in the paragraph below?\n(1) The Statue of Liberty's green color comes from a chemical change. (2) When the statue was finished in 1886, its copper skin was a shiny brownish orange. (3) Over about thirty years, rain and air slowly turned the copper green. (4) This green coating, called a patina, actually protects the copper underneath. (5) The statue was a gift to the United States from the people of France.",
       "options": [
-        "Chimpanzees are closely related to humans.",
-        "Researchers should keep studying how crows solve problems.",
-        "Clearly, humans are not the only animals that use tools.",
-        "Termite mounds can be taller than a grown person."
+        "Sentence 2",
+        "Sentence 3",
+        "Sentence 4",
+        "Sentence 5"
       ],
-      "correct_index": 2,
-      "explanation": "The paragraph begins with an old belief and then gives three examples that prove it wrong, so the conclusion should state what those examples show. The crow sentence focuses on only one animal, and the others are side facts."
+      "correct_index": 3,
+      "explanation": "The opening sentence says the paragraph explains why the statue is green. The fact that it was a gift from France is about the statue, but not about its color, so it drifts off topic. The other sentences all describe the change from copper to green."
     },
     {
       "id": "t4-language-060",
       "subtype": "composition",
-      "difficulty": 3,
-      "prompt": "Which sentence best fills the blank in this paragraph?\nOur school's old water fountains were often broken. ______ Since then, students have filled more than ten thousand water bottles. The principal says that far fewer plastic bottles end up in the trash now.",
+      "difficulty": 2,
+      "prompt": "Which of these best combines the two sentences into one?\nMy cousin painted the mural. The mural covers the whole wall of the gym.",
       "options": [
-        "Plastic bottles can take hundreds of years to break down.",
-        "Some of the fountains were too low for older students to use.",
-        "Many students bring their lunch from home.",
-        "Last fall, the school replaced them with bottle-filling stations."
+        "My cousin painted the mural that covers the whole wall of the gym.",
+        "My cousin, who covers the whole wall of the gym, painted the mural.",
+        "Covering the whole wall of the gym, my cousin painted the mural.",
+        "My cousin painted the whole wall of the gym and the mural."
       ],
-      "correct_index": 3,
-      "explanation": "The words since then need an event to point back to, and the next sentence is about filling bottles. Only the sentence about installing bottle-filling stations gives that event and connects the broken fountains to the result."
+      "correct_index": 0,
+      "explanation": "It is the mural that covers the wall, so that covers the whole wall must come right after mural. The other choices make it sound as if the cousin covers the wall or say the cousin painted two separate things."
     }
   ]
 }
