@@ -1,0 +1,904 @@
+{
+  "test": 2,
+  "section": "math",
+  "questions": [
+    {
+      "id": "t2-math-001",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is the value of the digit 6 in the number 52.367?",
+      "options": [
+        "0.06",
+        "0.6",
+        "6",
+        "0.006"
+      ],
+      "correct_index": 0,
+      "explanation": "The 6 is two places to the right of the decimal point, which is the hundredths place, so it is worth 6 hundredths, or 0.06."
+    },
+    {
+      "id": "t2-math-002",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is 7.4962 rounded to the nearest hundredth?",
+      "options": [
+        "7.49",
+        "7.40",
+        "7.496",
+        "7.50"
+      ],
+      "correct_index": 3,
+      "explanation": "The hundredths digit is 9 and the next digit is 6, so round up. 7.49 becomes 7.50 because adding one hundredth to 7.49 carries over."
+    },
+    {
+      "id": "t2-math-003",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Which of these numbers is composite?",
+      "options": [
+        "49",
+        "41",
+        "43",
+        "47"
+      ],
+      "correct_index": 0,
+      "explanation": "A composite number has a factor other than 1 and itself. 49 = 7 × 7, while 41, 43, and 47 are all prime."
+    },
+    {
+      "id": "t2-math-004",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is the greatest common factor of 42, 56, and 70?",
+      "options": [
+        "7",
+        "28",
+        "14",
+        "840"
+      ],
+      "correct_index": 2,
+      "explanation": "14 divides all three (42 = 14 × 3, 56 = 14 × 4, 70 = 14 × 5), and 3, 4, and 5 share no other factor. 7 is a common factor but not the greatest."
+    },
+    {
+      "id": "t2-math-005",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "One light blinks every 6 seconds and another blinks every 15 seconds. They just blinked at the same time. In how many seconds will they next blink together?",
+      "options": [
+        "30",
+        "90",
+        "21",
+        "3"
+      ],
+      "correct_index": 0,
+      "explanation": "You need the least common multiple of 6 and 15. Multiples of 15 are 15, 30, ... and 30 is the first one divisible by 6."
+    },
+    {
+      "id": "t2-math-006",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is 0.45 written as a fraction in simplest form?",
+      "options": [
+        "4/5",
+        "9/20",
+        "9/2",
+        "9/25"
+      ],
+      "correct_index": 1,
+      "explanation": "0.45 = 45/100. Divide the top and bottom by 5 to get 9/20."
+    },
+    {
+      "id": "t2-math-007",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Which of the following is equal to 0.6%?",
+      "options": [
+        "0.06",
+        "0.6",
+        "6",
+        "0.006"
+      ],
+      "correct_index": 3,
+      "explanation": "Percent means \"divide by 100,\" so 0.6% = 0.6 ÷ 100 = 0.006. The trap is 0.6, which is 60%."
+    },
+    {
+      "id": "t2-math-008",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "If n = −2, what is the value of n³ − n²?",
+      "options": [
+        "−4",
+        "4",
+        "−12",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "n³ = (−2)³ = −8, because an odd power of a negative is negative. n² = (−2)² = 4. Then −8 − 4 = −12. Thinking n² is −4 leads to the trap −4."
+    },
+    {
+      "id": "t2-math-009",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is √0.49?",
+      "options": [
+        "0.07",
+        "0.7",
+        "0.245",
+        "7"
+      ],
+      "correct_index": 1,
+      "explanation": "0.7 × 0.7 = 0.49, so √0.49 = 0.7. Halving 0.49 (to get 0.245) finds half, not the square root."
+    },
+    {
+      "id": "t2-math-010",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is (8 × 10⁻³) × (5 × 10⁶)?",
+      "options": [
+        "4 × 10³",
+        "13 × 10³",
+        "4 × 10⁻¹⁸",
+        "4 × 10⁴"
+      ],
+      "correct_index": 3,
+      "explanation": "Multiply the fronts (8 × 5 = 40) and add the exponents (−3 + 6 = 3) to get 40 × 10³. To write it in scientific notation, 40 = 4 × 10¹, so the answer is 4 × 10⁴."
+    },
+    {
+      "id": "t2-math-011",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is the value of 4² − 12 ÷ 3 × 2?",
+      "options": [
+        "14",
+        "2 2/3",
+        "8",
+        "−4"
+      ],
+      "correct_index": 2,
+      "explanation": "Exponent first (16), then divide and multiply left to right: 12 ÷ 3 = 4 and 4 × 2 = 8. Finally 16 − 8 = 8."
+    },
+    {
+      "id": "t2-math-012",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is (−6) × (−4) − 30?",
+      "options": [
+        "−6",
+        "6",
+        "−54",
+        "54"
+      ],
+      "correct_index": 0,
+      "explanation": "A negative times a negative is positive: (−6) × (−4) = 24. Then 24 − 30 = −6."
+    },
+    {
+      "id": "t2-math-013",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "What is the value of (1/2)⁻³ + 5⁰?",
+      "options": [
+        "1 1/8",
+        "9",
+        "8",
+        "−7"
+      ],
+      "correct_index": 1,
+      "explanation": "A negative exponent flips the base: (1/2)⁻³ = 2³ = 8. Any nonzero number to the zero power is 1, so 5⁰ = 1. The total is 9."
+    },
+    {
+      "id": "t2-math-014",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Of 40 students surveyed, 22 have a dog, 17 have a cat, and 9 have both a dog and a cat. How many students have neither a dog nor a cat?",
+      "options": [
+        "1",
+        "19",
+        "30",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "Students with at least one pet = 22 + 17 − 9 = 30 (subtract the 9 who were counted twice). So 40 − 30 = 10 have neither."
+    },
+    {
+      "id": "t2-math-015",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "A car is traveling 66 feet per second. How many miles per hour is that? (1 mile = 5,280 feet)",
+      "options": [
+        "66",
+        "4.5",
+        "45",
+        "3,960"
+      ],
+      "correct_index": 2,
+      "explanation": "In one hour (3,600 seconds) the car goes 66 × 3,600 = 237,600 feet. Divide by 5,280 feet per mile: 45 miles per hour. 3,960 is only the feet per minute."
+    },
+    {
+      "id": "t2-math-016",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "A leaky faucet drips 1 drop every 3 seconds, and 20 drops make 1 milliliter. How many milliliters does the faucet drip in one day?",
+      "options": [
+        "28,800",
+        "1,440",
+        "60",
+        "4,320"
+      ],
+      "correct_index": 1,
+      "explanation": "A day has 24 × 60 × 60 = 86,400 seconds, so the faucet drips 86,400 ÷ 3 = 28,800 drops. At 20 drops per milliliter that is 28,800 ÷ 20 = 1,440 milliliters. 28,800 is the number of drops, not milliliters."
+    },
+    {
+      "id": "t2-math-017",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Angles A and B are complementary. Angle A measures 38°. What is the measure of angle B?",
+      "options": [
+        "142°",
+        "48°",
+        "52°",
+        "62°"
+      ],
+      "correct_index": 2,
+      "explanation": "Complementary angles add to 90°, so 90° − 38° = 52°. 142° would be the supplement, which uses 180°."
+    },
+    {
+      "id": "t2-math-018",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "The interior angles of a polygon add up to 900°. How many sides does the polygon have?",
+      "options": [
+        "7",
+        "5",
+        "9",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "A polygon with n sides has angles adding to (n − 2) × 180°. 900 ÷ 180 = 5, so n − 2 = 5 and n = 7."
+    },
+    {
+      "id": "t2-math-019",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "The radius of a circle is 9 centimeters. What is the diameter?",
+      "options": [
+        "4.5 centimeters",
+        "81 centimeters",
+        "18 centimeters",
+        "27 centimeters"
+      ],
+      "correct_index": 2,
+      "explanation": "The diameter goes all the way across the circle, so it is twice the radius: 2 × 9 = 18 centimeters."
+    },
+    {
+      "id": "t2-math-020",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Which number is divisible by 9?",
+      "options": [
+        "3,456",
+        "2,345",
+        "5,671",
+        "4,682"
+      ],
+      "correct_index": 0,
+      "explanation": "A number is divisible by 9 when its digits add to a multiple of 9. For 3,456: 3 + 4 + 5 + 6 = 18, which is a multiple of 9."
+    },
+    {
+      "id": "t2-math-021",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "What is 3/4% of 1,200?",
+      "options": [
+        "900",
+        "9",
+        "90",
+        "0.9"
+      ],
+      "correct_index": 1,
+      "explanation": "3/4% means three-fourths of ONE percent. 1% of 1,200 is 12, and 3/4 of 12 is 9. 900 is 3/4 of 1,200, which forgets the percent sign."
+    },
+    {
+      "id": "t2-math-022",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "The product of two whole numbers is 216, and their greatest common factor is 6. What is their least common multiple?",
+      "options": [
+        "1,296",
+        "36",
+        "72",
+        "216"
+      ],
+      "correct_index": 1,
+      "explanation": "For any two whole numbers, GCF × LCM = the product of the numbers. So 6 × LCM = 216 and the LCM is 36. (For example, 12 and 18 work.)"
+    },
+    {
+      "id": "t2-math-023",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Which of the following has the greatest value?",
+      "options": [
+        "(1/2)⁻¹",
+        "(1/2)²",
+        "√(1/4)",
+        "1/2 ÷ 2"
+      ],
+      "correct_index": 0,
+      "explanation": "(1/2)⁻¹ flips 1/2 to get 2. The others are all less than 1: (1/2)² = 1/4, √(1/4) = 1/2, and 1/2 ÷ 2 = 1/4."
+    },
+    {
+      "id": "t2-math-024",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "In the figure, two straight lines cross. What is the value of y?",
+      "options": [
+        "80",
+        "30",
+        "130",
+        "100"
+      ],
+      "correct_index": 3,
+      "explanation": "Vertical angles are equal: 3x − 10 = x + 50, so 2x = 60 and x = 30. That makes each of those angles 80°. Angle y sits beside an 80° angle on a straight line, so y = 180 − 80 = 100.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 170\" width=\"240\" height=\"170\"><line x1=\"15\" y1=\"85.0\" x2=\"225\" y2=\"85.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"103.5\" y1=\"178.6\" x2=\"136.5\" y2=\"-8.6\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"134\" y=\"69\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\">(3x − 10)°</text><text x=\"106\" y=\"111\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">(x + 50)°</text><text x=\"114\" y=\"69\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">y°</text></svg>"
+    },
+    {
+      "id": "t2-math-025",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Pencils cost $0.35 each. How much do 12 pencils cost?",
+      "options": [
+        "$3.50",
+        "$4.20",
+        "$42.00",
+        "$4.02"
+      ],
+      "correct_index": 1,
+      "explanation": "12 × $0.35: 10 pencils cost $3.50 and 2 more cost $0.70, for a total of $4.20."
+    },
+    {
+      "id": "t2-math-026",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A jar holds 30 coins, all dimes and quarters, worth $4.80 in all. How many quarters are in the jar?",
+      "options": [
+        "18",
+        "15",
+        "12",
+        "19"
+      ],
+      "correct_index": 2,
+      "explanation": "If all 30 coins were dimes they would be worth $3.00, which is $1.80 short. Each quarter is worth $0.15 more than a dime, so there are 1.80 ÷ 0.15 = 12 quarters (and 18 dimes)."
+    },
+    {
+      "id": "t2-math-027",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A 6-pack of juice costs $4.50. What is the cost of one bottle?",
+      "options": [
+        "$0.75",
+        "$1.33",
+        "$0.70",
+        "$27.00"
+      ],
+      "correct_index": 0,
+      "explanation": "Divide the total by the number of bottles: $4.50 ÷ 6 = $0.75. Dividing 6 by 4.50 gives 1.33, which is upside down."
+    },
+    {
+      "id": "t2-math-028",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A $48 pair of sneakers is marked 1/4 off. What is the sale price?",
+      "options": [
+        "$12",
+        "$44",
+        "$36",
+        "$60"
+      ],
+      "correct_index": 2,
+      "explanation": "1/4 of $48 is $12, the discount. The sale price is $48 − $12 = $36."
+    },
+    {
+      "id": "t2-math-029",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A jacket is on sale for $63 after a 30% discount. What was the original price?",
+      "options": [
+        "$81.90",
+        "$90",
+        "$93",
+        "$44.10"
+      ],
+      "correct_index": 1,
+      "explanation": "The sale price is 70% of the original, so the original is $63 ÷ 0.7 = $90. Adding 30% of $63 (to get $81.90) is the trap, because the discount was figured on the ORIGINAL price."
+    },
+    {
+      "id": "t2-math-030",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A store raises the $50 price of a game by 20%. Later, the new price is put on sale for 20% off. What is the sale price?",
+      "options": [
+        "$50",
+        "$40",
+        "$52",
+        "$48"
+      ],
+      "correct_index": 3,
+      "explanation": "The raise makes the price $50 + $10 = $60. Then 20% of $60 is $12, so the sale price is $48. The two 20%s do not cancel because they are taken from different amounts."
+    },
+    {
+      "id": "t2-math-031",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A bowl holds red and green apples in the ratio 5 : 3. After 8 red apples are eaten, the ratio of red to green is 1 : 1. How many green apples are in the bowl?",
+      "options": [
+        "20",
+        "8",
+        "4",
+        "12"
+      ],
+      "correct_index": 3,
+      "explanation": "Call the apples 5k red and 3k green. After 8 red are eaten, 5k − 8 = 3k, so k = 4. That makes 20 red and 12 green, and 20 − 8 = 12 matches the green."
+    },
+    {
+      "id": "t2-math-032",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A 10-liter bucket of paint is 20% blue paint. How many liters of blue paint must be added to make the mixture 50% blue?",
+      "options": [
+        "3",
+        "6",
+        "5",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "The bucket has 20% of 10 = 2 liters of blue. Adding b liters gives 2 + b liters of blue in 10 + b liters, and 2 + b = 0.5(10 + b) gives 0.5b = 3, so b = 6. Check: 8 out of 16 is 50%."
+    },
+    {
+      "id": "t2-math-033",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "If x − 17 = 29, what is x?",
+      "options": [
+        "12",
+        "36",
+        "56",
+        "46"
+      ],
+      "correct_index": 3,
+      "explanation": "Undo the subtraction by adding 17 to both sides: x = 29 + 17 = 46. Subtracting 17 again gives 12."
+    },
+    {
+      "id": "t2-math-034",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "If x/3 + 4 = 10, what is x?",
+      "options": [
+        "2",
+        "42",
+        "18",
+        "6"
+      ],
+      "correct_index": 2,
+      "explanation": "Subtract 4 first: x/3 = 6. Then multiply by 3: x = 18."
+    },
+    {
+      "id": "t2-math-035",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Solve for m: 2(3m − 1) = 4m + 9",
+      "options": [
+        "5 1/2",
+        "5",
+        "11",
+        "3 1/2"
+      ],
+      "correct_index": 0,
+      "explanation": "Distribute: 6m − 2 = 4m + 9. Subtract 4m (2m − 2 = 9), add 2 (2m = 11), and divide by 2: m = 5 1/2. Multiplying only the 3m by 2 gives the trap answer 5."
+    },
+    {
+      "id": "t2-math-036",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Solve for x: 5(x + 2) − 3x = 24",
+      "options": [
+        "11",
+        "7",
+        "1 3/4",
+        "17"
+      ],
+      "correct_index": 1,
+      "explanation": "Distribute: 5x + 10 − 3x = 24, so 2x + 10 = 24, 2x = 14, and x = 7. Forgetting to multiply the 2 by 5 leads to 11."
+    },
+    {
+      "id": "t2-math-037",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Which describes all solutions of 7 − 2x ≥ 15?",
+      "options": [
+        "x ≥ −4",
+        "x ≤ −4",
+        "x ≤ 4",
+        "x ≥ 4"
+      ],
+      "correct_index": 1,
+      "explanation": "Subtract 7 to get −2x ≥ 8. Dividing both sides by −2 flips the inequality sign, so x ≤ −4."
+    },
+    {
+      "id": "t2-math-038",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "At a snack bar, 3 pretzels and 2 lemonades cost $11.50. Two pretzels and 3 lemonades cost $10.50. What is the cost of one pretzel?",
+      "options": [
+        "$1.70",
+        "$2.20",
+        "$1.00",
+        "$2.70"
+      ],
+      "correct_index": 3,
+      "explanation": "Adding the orders gives 5 pretzels + 5 lemonades = $22, so one of each costs $4.40. The first order has one more pretzel and one fewer lemonade than the second, so a pretzel costs $1.00 more than a lemonade: $2.70 and $1.70."
+    },
+    {
+      "id": "t2-math-039",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Kara is 3 times as old as her brother. In 4 years, she will be twice as old as he will be. How old is Kara now?",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "correct_index": 2,
+      "explanation": "If her brother is b, Kara is 3b, and 3b + 4 = 2(b + 4). That gives b = 4, so Kara is 12. (Check: in 4 years they are 16 and 8.)"
+    },
+    {
+      "id": "t2-math-040",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "Each of the 8 students in a club gives a photo to every other student in the club. How many photos are given in all?",
+      "options": [
+        "28",
+        "56",
+        "64",
+        "16"
+      ],
+      "correct_index": 1,
+      "explanation": "Each student gives 7 photos (one to each of the others), so 8 × 7 = 56 photos change hands. 28 counts each PAIR of students once, but each pair trades two photos."
+    },
+    {
+      "id": "t2-math-041",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A shipping box is 6 inches wide, 8 inches long, and 24 inches tall. What is the length of the longest straight rod that fits inside the box, from one corner to the opposite corner?",
+      "options": [
+        "10 inches",
+        "26 inches",
+        "38 inches",
+        "676 inches"
+      ],
+      "correct_index": 1,
+      "explanation": "The diagonal of the bottom is √(6² + 8²) = √100 = 10 inches. That diagonal and the 24-inch height form another right triangle: √(10² + 24²) = √676 = 26 inches."
+    },
+    {
+      "id": "t2-math-042",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A triangle has an area of 36 square inches and a base of 9 inches. What is its height?",
+      "options": [
+        "4 inches",
+        "18 inches",
+        "27 inches",
+        "8 inches"
+      ],
+      "correct_index": 3,
+      "explanation": "Area = 1/2 × base × height, so 36 = 1/2 × 9 × h. That means 9 × h = 72 and h = 8 inches. Forgetting the 1/2 gives 4."
+    },
+    {
+      "id": "t2-math-043",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A bicycle wheel has a diameter of 50 centimeters. How far does the bicycle move when the wheel makes 10 full turns? Use 3.14 for π.",
+      "options": [
+        "1,570 centimeters",
+        "157 centimeters",
+        "3,140 centimeters",
+        "500 centimeters"
+      ],
+      "correct_index": 0,
+      "explanation": "One full turn rolls out the circumference: 3.14 × 50 = 157 centimeters. Ten turns go 10 × 157 = 1,570 centimeters. Using the diameter as a radius doubles the answer to 3,140."
+    },
+    {
+      "id": "t2-math-044",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A fish tank is 20 inches long, 10 inches wide, and 12 inches high. It is filled with water to a depth of 9 inches. How many cubic inches of water are in the tank?",
+      "options": [
+        "2,400 cubic inches",
+        "600 cubic inches",
+        "39 cubic inches",
+        "1,800 cubic inches"
+      ],
+      "correct_index": 3,
+      "explanation": "The water forms a box 20 by 10 by 9 inches, so its volume is 20 × 10 × 9 = 1,800 cubic inches. 2,400 would fill the tank to the top."
+    },
+    {
+      "id": "t2-math-045",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A right triangle has a hypotenuse of 17 and one leg of 8. How long is the other leg?",
+      "options": [
+        "9",
+        "15",
+        "25",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "Use a² + b² = c²: 8² + b² = 17², so b² = 289 − 64 = 225 and b = 15. Subtracting 17 − 8 = 9 skips the squares."
+    },
+    {
+      "id": "t2-math-046",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A rectangular park is 80 meters long and 60 meters wide. How many meters shorter is it to walk straight across the park diagonally than to walk along two sides?",
+      "options": [
+        "100",
+        "140",
+        "40",
+        "20"
+      ],
+      "correct_index": 2,
+      "explanation": "Walking two sides is 80 + 60 = 140 meters. The diagonal is √(80² + 60²) = √10,000 = 100 meters. The shortcut saves 140 − 100 = 40 meters."
+    },
+    {
+      "id": "t2-math-047",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Point M(1, 3) is the midpoint of segment AB. Point A is at (−3, 8). What are the coordinates of point B?",
+      "options": [
+        "(5, −2)",
+        "(−1, 5 1/2)",
+        "(4, −5)",
+        "(−7, 13)"
+      ],
+      "correct_index": 0,
+      "explanation": "To get from A to M, x goes up 4 (from −3 to 1) and y goes down 5 (from 8 to 3). B is the same distance past M: (1 + 4, 3 − 5) = (5, −2). (−1, 5 1/2) is the midpoint of A and M, not B."
+    },
+    {
+      "id": "t2-math-048",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A line passes through the points (2, 1) and (6, 9). At what point does the line cross the y-axis?",
+      "options": [
+        "(0, 3)",
+        "(1 1/2, 0)",
+        "(0, 2)",
+        "(0, −3)"
+      ],
+      "correct_index": 3,
+      "explanation": "The slope is (9 − 1) ÷ (6 − 2) = 2. Moving left from (2, 1) to x = 0 is 2 steps, so y drops by 2 × 2 = 4, to −3. (1 1/2, 0) is where it crosses the x-axis instead."
+    },
+    {
+      "id": "t2-math-049",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "On a quiz, the 15 students in Room A had a mean score of 88 and the 25 students in Room B had a mean score of 80. What was the mean score of all 40 students?",
+      "options": [
+        "84",
+        "82",
+        "83",
+        "85"
+      ],
+      "correct_index": 2,
+      "explanation": "Room A scored 15 × 88 = 1,320 points in all and Room B scored 25 × 80 = 2,000. Together that is 3,320 points for 40 students, and 3,320 ÷ 40 = 83. Averaging 88 and 80 (84) ignores that Room B has more students."
+    },
+    {
+      "id": "t2-math-050",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "The numbers of goals a team scored in 7 games were 3, 1, 4, 1, 5, 2, and 6. What is the median?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "Put the numbers in order: 1, 1, 2, 3, 4, 5, 6. The middle (4th) number is 3. 1 is the mode, not the median."
+    },
+    {
+      "id": "t2-math-051",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "What is the mode of 8, 3, 5, 8, 2, 5, 8, 6?",
+      "options": [
+        "5",
+        "6",
+        "8",
+        "5.5"
+      ],
+      "correct_index": 2,
+      "explanation": "The mode is the value that appears most often. 8 appears three times, more than any other number."
+    },
+    {
+      "id": "t2-math-052",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Leo's mean score on 4 tests is 82. His teacher drops his lowest score, which is 70. What is the mean of his other 3 scores?",
+      "options": [
+        "86",
+        "82",
+        "84",
+        "94"
+      ],
+      "correct_index": 0,
+      "explanation": "The 4 scores add to 4 × 82 = 328. Removing 70 leaves 258, and 258 ÷ 3 = 86. Dropping a score below the mean raises the mean."
+    },
+    {
+      "id": "t2-math-053",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "Ann, Ben, Cal, and Dee each write their name on a card. One card is drawn to choose the president, and then a second card is drawn from the remaining cards to choose the vice president. What is the probability that Ann is president and Ben is vice president?",
+      "options": [
+        "1/16",
+        "1/8",
+        "1/12",
+        "1/6"
+      ],
+      "correct_index": 2,
+      "explanation": "Ann is drawn first with probability 1/4. Then 3 cards remain, so Ben is drawn next with probability 1/3. Multiply: 1/4 × 1/3 = 1/12. 1/16 would be right only if Ann's card were put back."
+    },
+    {
+      "id": "t2-math-054",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A box has 3 red pens and 2 blue pens. Two pens are taken out, one at a time, without putting the first one back. What is the probability that both pens are red?",
+      "options": [
+        "9/25",
+        "6/25",
+        "3/5",
+        "3/10"
+      ],
+      "correct_index": 3,
+      "explanation": "The first pen is red with probability 3/5. Then 2 red pens remain out of 4, so the second is red with probability 2/4. Multiply: 3/5 × 2/4 = 6/20 = 3/10."
+    },
+    {
+      "id": "t2-math-055",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "The list shows the price of a movie ticket in different years.\n2019: $10\n2021: $12\n2023: $13\n2025: $15\nBy what percent did the price increase from 2019 to 2025?",
+      "options": [
+        "5%",
+        "33 1/3%",
+        "150%",
+        "50%"
+      ],
+      "correct_index": 3,
+      "explanation": "The price rose by $15 − $10 = $5. Compared with the starting price, 5 ÷ 10 = 0.5 = 50%. Dividing by the new price gives 33 1/3%."
+    },
+    {
+      "id": "t2-math-056",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "What is the value of x² − 4x when x = 6?",
+      "options": [
+        "−12",
+        "12",
+        "60",
+        "36"
+      ],
+      "correct_index": 1,
+      "explanation": "x² = 6 × 6 = 36 and 4x = 24, so 36 − 24 = 12. Treating x² as 2x gives the trap answer −12."
+    },
+    {
+      "id": "t2-math-057",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Simplify: 4(2y − 3) − 2(y − 5)",
+      "options": [
+        "6y − 22",
+        "6y − 7",
+        "6y − 2",
+        "10y − 2"
+      ],
+      "correct_index": 2,
+      "explanation": "Distribute: 8y − 12 − 2y + 10. The −2 times −5 makes +10. Combine like terms: 6y − 2."
+    },
+    {
+      "id": "t2-math-058",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A boat travels 24 miles upstream at 8 miles per hour and then returns the same 24 miles downstream at 12 miles per hour. What is its average speed for the whole round trip?",
+      "options": [
+        "9.6 miles per hour",
+        "10 miles per hour",
+        "9 miles per hour",
+        "20 miles per hour"
+      ],
+      "correct_index": 0,
+      "explanation": "Upstream takes 24 ÷ 8 = 3 hours and downstream takes 24 ÷ 12 = 2 hours, so the boat goes 48 miles in 5 hours: 48 ÷ 5 = 9.6 miles per hour. Averaging 8 and 12 (10) ignores that more time is spent going slowly."
+    },
+    {
+      "id": "t2-math-059",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A water tank is 3/8 full. After 30 gallons are added, it is 7/8 full. How many gallons does the tank hold when it is completely full?",
+      "options": [
+        "60",
+        "30",
+        "80",
+        "90"
+      ],
+      "correct_index": 0,
+      "explanation": "The 30 gallons filled 7/8 − 3/8 = 4/8 = 1/2 of the tank, so the full tank holds 2 × 30 = 60 gallons."
+    },
+    {
+      "id": "t2-math-060",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A salesperson earns $200 a week plus a 6% commission on her sales. One week she sold $2,500 worth of goods. How much did she earn that week?",
+      "options": [
+        "$150",
+        "$215",
+        "$1,700",
+        "$350"
+      ],
+      "correct_index": 3,
+      "explanation": "The commission is 6% of $2,500 = $150. Add the $200 weekly pay: $350. $150 is only the commission."
+    },
+    {
+      "id": "t2-math-061",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "In the triangle shown, the two marked sides are equal in length. What is the value of x?",
+      "options": [
+        "140",
+        "40",
+        "70",
+        "50"
+      ],
+      "correct_index": 2,
+      "explanation": "Equal sides mean the two base angles are equal. They share 180° − 40° = 140°, so each is 140 ÷ 2 = 70.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 266\" width=\"210\" height=\"266\"><polygon points=\"30.0,236.1 180.0,236.1 105.0,30.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"52\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text><text x=\"158\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text><text x=\"105\" y=\"82\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">40°</text><line x1=\"60.9\" y1=\"130.6\" x2=\"74.1\" y2=\"135.4\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"135.9\" y1=\"135.4\" x2=\"149.1\" y2=\"130.6\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/></svg>"
+    },
+    {
+      "id": "t2-math-062",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A model car is built at a scale of 1 : 24. The model is 7.5 inches long. How long is the real car, in feet?",
+      "options": [
+        "180 feet",
+        "15 feet",
+        "18 feet",
+        "30 feet"
+      ],
+      "correct_index": 1,
+      "explanation": "The real car is 24 times as long: 7.5 × 24 = 180 inches. Convert to feet by dividing by 12: 180 ÷ 12 = 15 feet."
+    },
+    {
+      "id": "t2-math-063",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "How many different 3-digit codes can be made from the digits 1, 2, 3, 4, and 5 if no digit may be used more than once?",
+      "options": [
+        "60",
+        "125",
+        "15",
+        "10"
+      ],
+      "correct_index": 0,
+      "explanation": "There are 5 choices for the first digit, 4 for the second, and 3 for the third: 5 × 4 × 3 = 60. 125 would allow repeats."
+    },
+    {
+      "id": "t2-math-064",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A phone plan costs $25 per month plus $0.10 for each text over 200 texts. A 10% tax is then added to the whole bill. In March, Dana sent 340 texts. What was her total bill for March?",
+      "options": [
+        "$39.00",
+        "$64.90",
+        "$40.40",
+        "$42.90"
+      ],
+      "correct_index": 3,
+      "explanation": "Extra texts: 340 − 200 = 140, and 140 × $0.10 = $14. Before tax the bill is $25 + $14 = $39. The 10% tax adds $3.90, for $42.90."
+    }
+  ]
+}

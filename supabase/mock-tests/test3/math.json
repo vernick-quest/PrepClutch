@@ -1,0 +1,905 @@
+{
+  "test": 3,
+  "section": "math",
+  "questions": [
+    {
+      "id": "t3-math-001",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Which number is equal to 4,000 + 300 + 6?",
+      "options": [
+        "4,306",
+        "4,360",
+        "4,036",
+        "40,306"
+      ],
+      "correct_index": 0,
+      "explanation": "There are 4 thousands, 3 hundreds, 0 tens, and 6 ones, so the number is 4,306. The 0 holds the tens place."
+    },
+    {
+      "id": "t3-math-002",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Round 72,649 to the nearest thousand.",
+      "options": [
+        "73,000",
+        "72,000",
+        "72,600",
+        "70,000"
+      ],
+      "correct_index": 0,
+      "explanation": "The thousands digit is 2 and the digit to its right is 6, which is 5 or more, so round up to 73,000."
+    },
+    {
+      "id": "t3-math-003",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Which of these numbers is a multiple of 7?",
+      "options": [
+        "57",
+        "74",
+        "63",
+        "48"
+      ],
+      "correct_index": 2,
+      "explanation": "63 = 7 × 9, so it is a multiple of 7. The nearby multiples 56 and 70 show that 57 and 74 are not."
+    },
+    {
+      "id": "t3-math-004",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "What is 2/5% of 2,000?",
+      "options": [
+        "800",
+        "80",
+        "0.8",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "2/5% means two-fifths of ONE percent. 1% of 2,000 is 20, and 2/5 of 20 is 8. 800 is 2/5 of 2,000, which forgets the percent sign."
+    },
+    {
+      "id": "t3-math-005",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "What is the value of −4² ÷ (−2)³?",
+      "options": [
+        "−2",
+        "8",
+        "2",
+        "−4"
+      ],
+      "correct_index": 2,
+      "explanation": "In −4² only the 4 is squared, so −4² = −16. (−2)³ = −8, because an odd power of a negative stays negative. Then −16 ÷ (−8) = 2. Reading −4² as 16 gives the trap −2."
+    },
+    {
+      "id": "t3-math-006",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "An angle measures 127°. What kind of angle is it?",
+      "options": [
+        "acute",
+        "obtuse",
+        "right",
+        "straight"
+      ],
+      "correct_index": 1,
+      "explanation": "An obtuse angle is more than 90° but less than 180°. 127° fits; an acute angle is less than 90°."
+    },
+    {
+      "id": "t3-math-007",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "What is the name for a segment that goes from the center of a circle to any point on the circle?",
+      "options": [
+        "diameter",
+        "chord",
+        "circumference",
+        "radius"
+      ],
+      "correct_index": 3,
+      "explanation": "A radius runs from the center to the edge. A diameter goes all the way across through the center, so it is two radii long."
+    },
+    {
+      "id": "t3-math-008",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Which of these numbers is NOT prime?",
+      "options": [
+        "89",
+        "97",
+        "83",
+        "91"
+      ],
+      "correct_index": 3,
+      "explanation": "91 looks prime, but 91 = 7 × 13. The other three have no factors except 1 and themselves."
+    },
+    {
+      "id": "t3-math-009",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Ms. Lee has 24 pencils, 40 erasers, and 32 stickers. She wants to make identical kits that use all of them with nothing left over. What is the greatest number of kits she can make?",
+      "options": [
+        "4",
+        "16",
+        "8",
+        "120"
+      ],
+      "correct_index": 2,
+      "explanation": "The number of kits must divide 24, 40, and 32 evenly, so find their greatest common factor: 8. Each kit gets 3 pencils, 5 erasers, and 4 stickers."
+    },
+    {
+      "id": "t3-math-010",
+      "subtype": "concepts",
+      "difficulty": 1,
+      "prompt": "Which fraction is equal to 0.875?",
+      "options": [
+        "5/8",
+        "8/7",
+        "7/8",
+        "3/4"
+      ],
+      "correct_index": 2,
+      "explanation": "0.875 = 875/1000. Dividing top and bottom by 125 gives 7/8. It helps to know 1/8 = 0.125, so 7/8 = 7 × 0.125 = 0.875."
+    },
+    {
+      "id": "t3-math-011",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is the value of 36 ÷ (2 + 4) × 3 − 5?",
+      "options": [
+        "13",
+        "−3",
+        "25",
+        "18"
+      ],
+      "correct_index": 0,
+      "explanation": "Parentheses first: 36 ÷ 6 × 3 − 5. Divide and multiply left to right: 36 ÷ 6 = 6 and 6 × 3 = 18. Then subtract: 18 − 5 = 13."
+    },
+    {
+      "id": "t3-math-012",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is −45 ÷ (−9) + (−7)?",
+      "options": [
+        "12",
+        "−12",
+        "−2",
+        "2"
+      ],
+      "correct_index": 2,
+      "explanation": "A negative divided by a negative is positive: −45 ÷ (−9) = 5. Then 5 + (−7) = −2."
+    },
+    {
+      "id": "t3-math-013",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "At 6 a.m. the temperature was −7°F. By noon it was 15 degrees warmer, and by midnight it was 30 degrees colder than at noon. What was the temperature at midnight?",
+      "options": [
+        "−8°F",
+        "22°F",
+        "8°F",
+        "−22°F"
+      ],
+      "correct_index": 3,
+      "explanation": "At noon it was −7 + 15 = 8°F. At midnight it was 8 − 30 = −22°F. 8°F is only the noon temperature."
+    },
+    {
+      "id": "t3-math-014",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Each interior angle of a regular polygon measures 140°. How many sides does the polygon have?",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "10"
+      ],
+      "correct_index": 0,
+      "explanation": "Each exterior angle is 180° − 140° = 40°, and the exterior angles of any polygon add to 360°. So there are 360 ÷ 40 = 9 sides."
+    },
+    {
+      "id": "t3-math-015",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "The blank in 52_ stands for one digit. What is the smallest digit that makes 52_ divisible by 6?",
+      "options": [
+        "0",
+        "4",
+        "8",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "A number divisible by 6 must be even AND have digits adding to a multiple of 3. 5 + 2 + 2 = 9 works and 522 is even. 520 fails because 5 + 2 + 0 = 7."
+    },
+    {
+      "id": "t3-math-016",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "The least common multiple of 8 and a number n is 40, and their greatest common factor is 2. What is n?",
+      "options": [
+        "5",
+        "20",
+        "10",
+        "80"
+      ],
+      "correct_index": 2,
+      "explanation": "For any two numbers, GCF × LCM = the product of the numbers, so 2 × 40 = 8 × n and n = 10. Check: 8 and 10 have GCF 2 and LCM 40."
+    },
+    {
+      "id": "t3-math-017",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "Which of these lengths is the longest?",
+      "options": [
+        "2.5 meters",
+        "245 centimeters",
+        "2,600 millimeters",
+        "0.0024 kilometers"
+      ],
+      "correct_index": 2,
+      "explanation": "Change everything to meters: 2,600 mm = 2.6 m, 245 cm = 2.45 m, and 0.0024 km = 2.4 m. The longest is 2,600 millimeters."
+    },
+    {
+      "id": "t3-math-018",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "What is (4.8 × 10⁶) ÷ (1.2 × 10⁻³)?",
+      "options": [
+        "4 × 10³",
+        "4 × 10⁻⁹",
+        "3.6 × 10⁹",
+        "4 × 10⁹"
+      ],
+      "correct_index": 3,
+      "explanation": "Divide the fronts (4.8 ÷ 1.2 = 4) and subtract the exponents: 6 − (−3) = 9. Subtracting a negative exponent adds, which is why 10³ is the trap."
+    },
+    {
+      "id": "t3-math-019",
+      "subtype": "concepts",
+      "difficulty": 3,
+      "prompt": "What is the value of −2³ + (−2)²?",
+      "options": [
+        "12",
+        "−12",
+        "−4",
+        "0"
+      ],
+      "correct_index": 2,
+      "explanation": "In −2³ only the 2 is cubed, so −2³ = −8. In (−2)² the negative is squared too, so (−2)² = 4. Then −8 + 4 = −4."
+    },
+    {
+      "id": "t3-math-020",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "In a group of 50 students, 32 take Spanish, 25 take art, and 6 take neither. How many students take both Spanish and art?",
+      "options": [
+        "7",
+        "13",
+        "57",
+        "19"
+      ],
+      "correct_index": 1,
+      "explanation": "Since 6 take neither, 50 − 6 = 44 take at least one. 32 + 25 = 57 counts the \"both\" students twice, so both = 57 − 44 = 13."
+    },
+    {
+      "id": "t3-math-021",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "If 2ᵃ × 3ᵇ = 72, where a and b are whole numbers, what is a + b?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "8"
+      ],
+      "correct_index": 0,
+      "explanation": "72 = 8 × 9 = 2³ × 3², so a = 3 and b = 2, and a + b = 5. Multiplying a × b gives the trap 6."
+    },
+    {
+      "id": "t3-math-022",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "30% of 60 is the same as 45% of what number?",
+      "options": [
+        "27",
+        "12",
+        "90",
+        "40"
+      ],
+      "correct_index": 3,
+      "explanation": "30% of 60 is 18. Now 45% of a number is 18, so the number is 18 ÷ 0.45 = 40. 27 is 45% of 60, which answers a different question."
+    },
+    {
+      "id": "t3-math-023",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "A rectangular rug is 2 yards wide and 3 yards long. What is its area in square feet?",
+      "options": [
+        "18",
+        "54",
+        "6",
+        "108"
+      ],
+      "correct_index": 1,
+      "explanation": "The rug is 6 feet by 9 feet (3 feet in a yard), so its area is 54 square feet. Each square yard is 3 × 3 = 9 square feet, not 3, which is why 18 is wrong."
+    },
+    {
+      "id": "t3-math-024",
+      "subtype": "concepts",
+      "difficulty": 2,
+      "prompt": "In the figure, one side of the triangle is extended. What is the value of x?",
+      "options": [
+        "35",
+        "30",
+        "80",
+        "40"
+      ],
+      "correct_index": 1,
+      "explanation": "An exterior angle equals the sum of the two interior angles that are not next to it: 3x − 10 = 50 + x. So 2x = 60 and x = 30.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 286\" width=\"300\" height=\"286\"><polygon points=\"30.0,256.3 180.0,256.3 219.9,30.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"62\" y=\"240\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">50°</text><text x=\"192\" y=\"90\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text><line x1=\"180.0\" y1=\"256.3\" x2=\"250.0\" y2=\"256.3\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"192\" y=\"246\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\">(3x − 10)°</text></svg>"
+    },
+    {
+      "id": "t3-math-025",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Leah earns $9 per hour babysitting. How much does she earn for 6 1/2 hours of babysitting?",
+      "options": [
+        "$58.50",
+        "$54.00",
+        "$15.50",
+        "$63.00"
+      ],
+      "correct_index": 0,
+      "explanation": "Multiply the hourly pay by the hours: 9 × 6 = 54, plus half of 9 = 4.50, for $58.50."
+    },
+    {
+      "id": "t3-math-026",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A car travels at 55 miles per hour. How long will it take to go 220 miles?",
+      "options": [
+        "5 hours",
+        "4 hours",
+        "3 hours",
+        "165 hours"
+      ],
+      "correct_index": 1,
+      "explanation": "Time = distance ÷ speed = 220 ÷ 55 = 4 hours."
+    },
+    {
+      "id": "t3-math-027",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Of the 85 students in the eighth grade, 40% walk to school. How many students walk to school?",
+      "options": [
+        "45",
+        "51",
+        "34",
+        "3.4"
+      ],
+      "correct_index": 2,
+      "explanation": "10% of 85 is 8.5, so 40% is 4 × 8.5 = 34 students. 51 is the 60% who do NOT walk."
+    },
+    {
+      "id": "t3-math-028",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "If 7y = 91, what is y?",
+      "options": [
+        "13",
+        "84",
+        "98",
+        "637"
+      ],
+      "correct_index": 0,
+      "explanation": "Undo multiplying by 7 by dividing both sides by 7: y = 91 ÷ 7 = 13."
+    },
+    {
+      "id": "t3-math-029",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "If 3x − 8 = 19, what is x?",
+      "options": [
+        "9",
+        "3 2/3",
+        "27",
+        "6"
+      ],
+      "correct_index": 0,
+      "explanation": "Add 8 to both sides to get 3x = 27, then divide by 3: x = 9. Subtracting 8 instead of adding leads to 3 2/3."
+    },
+    {
+      "id": "t3-math-030",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A box is 2 inches wide, 3 inches long, and 6 inches tall. What is the length of the longest straight stick that fits inside the box, from one corner to the opposite corner?",
+      "options": [
+        "11 inches",
+        "√13 inches",
+        "7 inches",
+        "49 inches"
+      ],
+      "correct_index": 2,
+      "explanation": "The bottom diagonal is √(2² + 3²) = √13. That diagonal and the 6-inch height form another right triangle: √(13 + 6²) = √49 = 7 inches. √13 is only the bottom diagonal."
+    },
+    {
+      "id": "t3-math-031",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A regular hexagon has sides that are each 7 centimeters long. What is its perimeter?",
+      "options": [
+        "42 centimeters",
+        "49 centimeters",
+        "35 centimeters",
+        "14 centimeters"
+      ],
+      "correct_index": 0,
+      "explanation": "A hexagon has 6 sides, and \"regular\" means they are all equal, so the perimeter is 6 × 7 = 42 centimeters."
+    },
+    {
+      "id": "t3-math-032",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A basketball team's 4 starters averaged 15 points each in a game, and the 6 bench players averaged 5 points each. What was the average number of points scored per player for all 10 players?",
+      "options": [
+        "10",
+        "7.5",
+        "6",
+        "9"
+      ],
+      "correct_index": 3,
+      "explanation": "The starters scored 4 × 15 = 60 points and the bench scored 6 × 5 = 30, for 90 points by 10 players: 90 ÷ 10 = 9. Averaging 15 and 5 (10) ignores that there are more bench players."
+    },
+    {
+      "id": "t3-math-033",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Five friends get weekly allowances of $10, $15, $10, $20, and $12. What is the mode of the allowances?",
+      "options": [
+        "$10",
+        "$12",
+        "$13.40",
+        "$15"
+      ],
+      "correct_index": 0,
+      "explanation": "The mode is the value that appears most often. $10 appears twice; every other amount appears once."
+    },
+    {
+      "id": "t3-math-034",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A bag holds 3 red tiles, 5 green tiles, and 2 yellow tiles. One tile is picked without looking. What is the probability that it is NOT green?",
+      "options": [
+        "1/5",
+        "1/2",
+        "3/10",
+        "2/5"
+      ],
+      "correct_index": 1,
+      "explanation": "There are 10 tiles and 3 + 2 = 5 are not green, so the probability is 5/10 = 1/2."
+    },
+    {
+      "id": "t3-math-035",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "What is the value of 2(n + 5) when n = 4?",
+      "options": [
+        "13",
+        "40",
+        "18",
+        "9"
+      ],
+      "correct_index": 2,
+      "explanation": "Add inside the parentheses first: 4 + 5 = 9. Then multiply by 2: 18. Multiplying only the n (2 × 4 + 5 = 13) is the trap."
+    },
+    {
+      "id": "t3-math-036",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "Mo walks 2 miles to school at 4 miles per hour and jogs home along the same route at 6 miles per hour. What is his average speed for the round trip?",
+      "options": [
+        "5 miles per hour",
+        "4.8 miles per hour",
+        "10 miles per hour",
+        "4.5 miles per hour"
+      ],
+      "correct_index": 1,
+      "explanation": "Walking takes 2 ÷ 4 = 1/2 hour and jogging takes 2 ÷ 6 = 1/3 hour, for 5/6 of an hour in all. He covers 4 miles, so his average speed is 4 ÷ 5/6 = 4.8 miles per hour. Averaging 4 and 6 (5) ignores that he spends longer at the slower speed."
+    },
+    {
+      "id": "t3-math-037",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A school's enrollment grew by 25% this year to 450 students. How many students were enrolled last year?",
+      "options": [
+        "337.5",
+        "425",
+        "360",
+        "90"
+      ],
+      "correct_index": 2,
+      "explanation": "This year's 450 is 125% of last year's number, so last year = 450 ÷ 1.25 = 360. Taking 25% off 450 (337.5) is the trap, since the 25% was figured on LAST year's number."
+    },
+    {
+      "id": "t3-math-038",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Solve for k: 12 − 2k = 3k − 8",
+      "options": [
+        "−4",
+        "4",
+        "20",
+        "4/5"
+      ],
+      "correct_index": 1,
+      "explanation": "Add 2k to both sides: 12 = 5k − 8. Add 8: 20 = 5k. Divide by 5: k = 4."
+    },
+    {
+      "id": "t3-math-039",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Solve for x: (2x − 1) ÷ 5 = (x + 4) ÷ 3",
+      "options": [
+        "7",
+        "23",
+        "17",
+        "3"
+      ],
+      "correct_index": 1,
+      "explanation": "Cross-multiply: 3(2x − 1) = 5(x + 4), so 6x − 3 = 5x + 20 and x = 23. Check: 45 ÷ 5 = 9 and 27 ÷ 3 = 9."
+    },
+    {
+      "id": "t3-math-040",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Jen has $40. She buys a book for $14 and wants to spend the rest on bookmarks that cost $3 each. What is the greatest number of bookmarks she can buy?",
+      "options": [
+        "9",
+        "13",
+        "26",
+        "8"
+      ],
+      "correct_index": 3,
+      "explanation": "She has $40 − $14 = $26 left. 26 ÷ 3 = 8 with $2 left over, and she cannot buy part of a bookmark, so the answer is 8."
+    },
+    {
+      "id": "t3-math-041",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A trapezoid has parallel bases of 8 centimeters and 14 centimeters and a height of 5 centimeters. What is its area?",
+      "options": [
+        "55 square centimeters",
+        "110 square centimeters",
+        "27 square centimeters",
+        "70 square centimeters"
+      ],
+      "correct_index": 0,
+      "explanation": "Area of a trapezoid = average of the bases × height = (8 + 14) ÷ 2 × 5 = 11 × 5 = 55. Forgetting to divide by 2 gives 110."
+    },
+    {
+      "id": "t3-math-042",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A circular garden has a circumference of 31.4 meters. Using 3.14 for π, what is the radius of the garden?",
+      "options": [
+        "10 meters",
+        "2.5 meters",
+        "5 meters",
+        "25 meters"
+      ],
+      "correct_index": 2,
+      "explanation": "Circumference = 2 × π × radius, so 31.4 = 6.28 × r and r = 5 meters. 10 meters is the diameter."
+    },
+    {
+      "id": "t3-math-043",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "A cube has a volume of 125 cubic centimeters. How long is each edge of the cube?",
+      "options": [
+        "25 centimeters",
+        "41 2/3 centimeters",
+        "15 centimeters",
+        "5 centimeters"
+      ],
+      "correct_index": 3,
+      "explanation": "The volume of a cube is edge × edge × edge, and 5 × 5 × 5 = 125, so each edge is 5 centimeters. Dividing 125 by 3 confuses cubing with tripling."
+    },
+    {
+      "id": "t3-math-044",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A rectangle is 5 inches wide and 12 inches long. How long is its diagonal?",
+      "options": [
+        "17 inches",
+        "13 inches",
+        "7 inches",
+        "169 inches"
+      ],
+      "correct_index": 1,
+      "explanation": "The diagonal makes a right triangle with the sides, so diagonal² = 5² + 12² = 169, and the diagonal is √169 = 13 inches."
+    },
+    {
+      "id": "t3-math-045",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "What is the median of 2.5, 1.8, 3.1, 2.2, 4.0, and 1.5?",
+      "options": [
+        "2.65",
+        "2.2",
+        "2.5",
+        "2.35"
+      ],
+      "correct_index": 3,
+      "explanation": "In order: 1.5, 1.8, 2.2, 2.5, 3.1, 4.0. With six numbers, the median is halfway between the middle two: (2.2 + 2.5) ÷ 2 = 2.35."
+    },
+    {
+      "id": "t3-math-046",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "The list shows how many pens a school store sold each day.\nMonday: 14\nTuesday: 9\nWednesday: 16\nThursday: 11\nFriday: 15\nPens cost $1.50 each. How much money did the store collect for pens on the days it sold more than 12 pens?",
+      "options": [
+        "$67.50",
+        "$97.50",
+        "$45.00",
+        "$30.00"
+      ],
+      "correct_index": 0,
+      "explanation": "Monday, Wednesday, and Friday each had more than 12: 14 + 16 + 15 = 45 pens. 45 × $1.50 = $67.50. $97.50 counts all five days."
+    },
+    {
+      "id": "t3-math-047",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Simplify: 3(x + 4) − 2(x − 1)",
+      "options": [
+        "x + 14",
+        "x + 10",
+        "x + 11",
+        "5x + 14"
+      ],
+      "correct_index": 0,
+      "explanation": "Distribute: 3x + 12 − 2x + 2. The −2 times −1 gives +2. Combine: x + 14."
+    },
+    {
+      "id": "t3-math-048",
+      "subtype": "problem_solving",
+      "difficulty": 1,
+      "prompt": "Mia's alarm goes off at 6:25 a.m. She needs 1 hour 50 minutes to get ready and travel to school. What is the earliest time she can arrive at school?",
+      "options": [
+        "8:25 a.m.",
+        "7:15 a.m.",
+        "8:15 a.m.",
+        "8:05 a.m."
+      ],
+      "correct_index": 2,
+      "explanation": "Add 1 hour to get 7:25 a.m., then 50 minutes: 35 minutes reaches 8:00 and 15 more makes 8:15 a.m."
+    },
+    {
+      "id": "t3-math-049",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A box holds 4 chocolate cookies and 6 vanilla cookies. Ali takes 2 cookies without looking. What is the probability that both cookies are chocolate?",
+      "options": [
+        "4/25",
+        "2/15",
+        "1/5",
+        "2/5"
+      ],
+      "correct_index": 1,
+      "explanation": "The first cookie is chocolate with probability 4/10. Then 3 chocolate remain out of 9, so the second is chocolate with probability 3/9. Multiply: 4/10 × 3/9 = 12/90 = 2/15. 4/25 would be right only if the first cookie went back in the box."
+    },
+    {
+      "id": "t3-math-050",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "In the right triangle shown, what is the value of x?",
+      "options": [
+        "50",
+        "40",
+        "25",
+        "65"
+      ],
+      "correct_index": 2,
+      "explanation": "The two acute angles of a right triangle add to 90°: (x + 15) + 2x = 90, so 3x = 75 and x = 25. 50 is the angle 2x, not x.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 186\" width=\"210\" height=\"186\"><polygon points=\"30.0,155.9 180.0,155.9 180.0,30.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"87\" y=\"144\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">(x + 15)°</text><text x=\"161\" y=\"68\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">2x°</text><polyline points=\"168.0,155.9 168.0,143.9 180.0,143.9\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/></svg>"
+    },
+    {
+      "id": "t3-math-051",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "At a party, each of 6 friends shakes hands exactly once with every other friend. How many handshakes are there?",
+      "options": [
+        "30",
+        "36",
+        "12",
+        "15"
+      ],
+      "correct_index": 3,
+      "explanation": "Each friend shakes 5 hands, giving 6 × 5 = 30, but that counts every handshake twice (once for each person). 30 ÷ 2 = 15."
+    },
+    {
+      "id": "t3-math-052",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "The ratio of cats to dogs at a shelter is 5 : 3. There are 12 more cats than dogs. How many dogs are at the shelter?",
+      "options": [
+        "30",
+        "18",
+        "6",
+        "20"
+      ],
+      "correct_index": 1,
+      "explanation": "The difference between the ratio numbers is 5 − 3 = 2 parts, and that equals 12 animals, so one part is 6. Dogs are 3 parts: 18. 30 is the number of cats."
+    },
+    {
+      "id": "t3-math-053",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "Pipe A can fill a tank in 4 hours. Pipe B can fill the same tank in 12 hours. If both pipes are turned on together, how long will it take to fill the tank?",
+      "options": [
+        "8 hours",
+        "16 hours",
+        "2 hours",
+        "3 hours"
+      ],
+      "correct_index": 3,
+      "explanation": "Each hour, Pipe A fills 1/4 of the tank and Pipe B fills 1/12. Together they fill 1/4 + 1/12 = 4/12 = 1/3 of the tank per hour, so the job takes 3 hours."
+    },
+    {
+      "id": "t3-math-054",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A $50 sweater is on sale for 20% off. A 6% sales tax is then added to the sale price. What is the final cost?",
+      "options": [
+        "$43.00",
+        "$40.00",
+        "$37.60",
+        "$42.40"
+      ],
+      "correct_index": 3,
+      "explanation": "The sale price is $50 − $10 = $40. Tax is 6% of $40 = $2.40, so the final cost is $42.40. Combining the two percents (20% − 6% = 14% off, or $43) does not work because they apply to different amounts."
+    },
+    {
+      "id": "t3-math-055",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A bike's price of $200 is raised by 10%. Later, the new price is lowered by 10%. What is the final price?",
+      "options": [
+        "$200",
+        "$198",
+        "$180",
+        "$202"
+      ],
+      "correct_index": 1,
+      "explanation": "After the raise the price is $220. Ten percent of $220 is $22, so the final price is $220 − $22 = $198. The two 10%s do not cancel because the second one is taken from a bigger number."
+    },
+    {
+      "id": "t3-math-056",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "Ryan has 18 coins, all dimes and quarters. Together they are worth $3.30. How many quarters does he have?",
+      "options": [
+        "10",
+        "8",
+        "12",
+        "13"
+      ],
+      "correct_index": 0,
+      "explanation": "If all 18 were dimes they would be worth $1.80, which is $1.50 short. Trading a dime for a quarter adds $0.15, so he needs 1.50 ÷ 0.15 = 10 quarters (and 8 dimes)."
+    },
+    {
+      "id": "t3-math-057",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "When a number is doubled and then increased by 7, the result is 3 less than four times the number. What is the number?",
+      "options": [
+        "2",
+        "5",
+        "10",
+        "4"
+      ],
+      "correct_index": 1,
+      "explanation": "Write it as 2n + 7 = 4n − 3. Subtract 2n and add 3: 10 = 2n, so n = 5. Check: 2 × 5 + 7 = 17 and 4 × 5 − 3 = 17."
+    },
+    {
+      "id": "t3-math-058",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Two hikers start at the same spot. One walks 16 miles due north, and the other walks 12 miles due west. How far apart are they?",
+      "options": [
+        "28 miles",
+        "4 miles",
+        "20 miles",
+        "24 miles"
+      ],
+      "correct_index": 2,
+      "explanation": "North and west are at a right angle, so the distance between them is the hypotenuse: √(16² + 12²) = √(256 + 144) = √400 = 20 miles."
+    },
+    {
+      "id": "t3-math-059",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "What is the distance between the points (−4, −1) and (8, 4)?",
+      "options": [
+        "17",
+        "13",
+        "7",
+        "12"
+      ],
+      "correct_index": 1,
+      "explanation": "Horizontally the points are 8 − (−4) = 12 apart, and vertically 4 − (−1) = 5 apart. The distance is √(12² + 5²) = √169 = 13. Adding 12 + 5 = 17 walks along the grid instead."
+    },
+    {
+      "id": "t3-math-060",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "The mean of 6 numbers is 11. When one of the numbers is removed, the mean of the remaining 5 numbers is 10. What number was removed?",
+      "options": [
+        "1",
+        "11",
+        "21",
+        "16"
+      ],
+      "correct_index": 3,
+      "explanation": "The 6 numbers add to 6 × 11 = 66 and the remaining 5 add to 5 × 10 = 50. The removed number is 66 − 50 = 16."
+    },
+    {
+      "id": "t3-math-061",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "Two number cubes, each numbered 1 to 6, are rolled. What is the probability that the two numbers add up to 7?",
+      "options": [
+        "1/6",
+        "1/12",
+        "7/36",
+        "1/11"
+      ],
+      "correct_index": 0,
+      "explanation": "There are 6 × 6 = 36 equally likely outcomes. Six of them add to 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). 6/36 = 1/6."
+    },
+    {
+      "id": "t3-math-062",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "A class spent 1/3 of its budget on a field trip and 1/4 of the budget on supplies. It has $150 left. What was the original budget?",
+      "options": [
+        "$200",
+        "$600",
+        "$300",
+        "$360"
+      ],
+      "correct_index": 3,
+      "explanation": "The class spent 1/3 + 1/4 = 7/12 of the budget, so 5/12 is left. If 5/12 of the budget is $150, then 1/12 is $30 and the whole budget is 12 × $30 = $360."
+    },
+    {
+      "id": "t3-math-063",
+      "subtype": "problem_solving",
+      "difficulty": 2,
+      "prompt": "A circle fits exactly inside a square whose sides are 10 centimeters long, touching all four sides. Using 3.14 for π, what is the area of the shaded region inside the square but outside the circle?",
+      "options": [
+        "21.5 square centimeters",
+        "78.5 square centimeters",
+        "68.6 square centimeters",
+        "50 square centimeters"
+      ],
+      "correct_index": 0,
+      "explanation": "The square's area is 10 × 10 = 100. The circle's diameter is 10, so its radius is 5 and its area is 3.14 × 25 = 78.5. The shaded part is 100 − 78.5 = 21.5 square centimeters.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 190\" width=\"200\" height=\"190\"><path d=\"M40,20 h140 v140 h-140 Z M40.0,90.0 a70.0,70.0 0 1,0 140.0,0 a70.0,70.0 0 1,0 -140.0,0 Z\" fill=\"#e4e4e7\" fill-opacity=\"0.3\" fill-rule=\"evenodd\" stroke=\"#e4e4e7\" stroke-width=\"2\"/><text x=\"110\" y=\"182\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">10 cm</text></svg>"
+    },
+    {
+      "id": "t3-math-064",
+      "subtype": "problem_solving",
+      "difficulty": 3,
+      "prompt": "One gallon of paint covers 350 square feet. Leo must paint 4 walls that are each 12 feet wide and 10 feet tall, and every wall needs 2 coats. Paint is sold only in whole gallons. How many gallons must he buy?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correct_index": 1,
+      "explanation": "The walls total 4 × 12 × 10 = 480 square feet, and 2 coats means 960 square feet of painting. 960 ÷ 350 is about 2.7, so 2 gallons is not enough and he must buy 3."
+    }
+  ]
+}
