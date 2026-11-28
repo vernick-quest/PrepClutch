@@ -145,7 +145,7 @@
     {
       "id": "t3-reading-011",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nto REPLENISH supplies",
       "options": [
         "inspect",
@@ -173,7 +173,7 @@
     {
       "id": "t3-reading-013",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nan OBSOLETE machine",
       "options": [
         "outdated",
@@ -215,7 +215,7 @@
     {
       "id": "t3-reading-016",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na VORACIOUS reader",
       "options": [
         "fast",
@@ -229,7 +229,7 @@
     {
       "id": "t3-reading-017",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nto wait with TREPIDATION",
       "options": [
         "excitement",
@@ -285,7 +285,7 @@
     {
       "id": "t3-reading-021",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na PROLIFIC author",
       "options": [
         "famous",
@@ -331,26 +331,26 @@
       "prompt": "Which sentence best states the main idea of the passage about camels?",
       "options": [
         "A camel's hump is a mound of fat, not a water tank.",
-        "Camels can drink more water at once than any other animal.",
-        "A camel's body is built to save water in the desert.",
+        "Camels can drink about thirty gallons in a short time.",
+        "A camel is built to survive the desert.",
         "Camels sweat more often than most other mammals."
       ],
       "correct_index": 2,
-      "explanation": "The passage covers the hump, temperature, droppings, drinking, blood cells, eyelashes, and feet, all ways the camel survives. The hump fact is true but covers only the first paragraph, so it is too narrow."
+      "explanation": "The passage covers the hump, saving water, drinking, and the eyelashes, feet, and fur, and it ends by calling the camel \"a carefully balanced survival machine.\" The hump and drinking facts are true but each covers one paragraph; the sweating choice reverses the passage."
     },
     {
       "id": "t3-reading-025",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the last paragraph, the word 'suited' most nearly means",
+      "prompt": "The phrase \"make up for lost time\" suggests that a camel that finds water",
       "options": [
-        "adapted",
-        "dressed",
-        "attracted",
-        "limited"
+        "drinks enough to replace lost water",
+        "travels faster to reach the next water",
+        "rests longer after a hard journey",
+        "eats extra food to rebuild its hump"
       ],
       "correct_index": 0,
-      "explanation": "A body that is \"well suited to its home\" is adapted to it, as the eyelashes, nostrils, and feet show. Dressed is the trap based on the clothing meaning of suit."
+      "explanation": "The very next sentence explains the phrase: a thirsty camel \"can drink about thirty gallons in less than a quarter of an hour.\" It is making up for the time it spent without water."
     },
     {
       "id": "t3-reading-026",
@@ -370,20 +370,20 @@
       "id": "t3-reading-027",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "The author compares a camel's feet to snowshoes to show that the feet",
+      "prompt": "What is the main purpose of the second paragraph of the passage about camels?",
       "options": [
-        "keep it from sinking into soft sand",
-        "are covered with thick, warm fur",
-        "help it walk through deep snow",
-        "are shaped like a narrow oval"
+        "to explain how a camel avoids losing water",
+        "to describe what a camel's hump is made of",
+        "to show how much water a camel can drink at once",
+        "to compare camels with hikers in the snow"
       ],
       "correct_index": 0,
-      "explanation": "The feet \"spread out on soft sand instead of sinking in, the way snowshoes keep a hiker on top of deep snow.\" Camels are not walking on snow; the comparison explains how the feet work on sand."
+      "explanation": "The second paragraph begins \"Camels survive in the desert not by carrying water but by wasting very little of it\" and then gives examples: delayed sweating and dry droppings. The hump and the drinking belong to other paragraphs."
     },
     {
       "id": "t3-reading-028",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, a camel whose hump is leaning to one side has most likely",
       "options": [
         "gone a long time without drinking water",
@@ -397,7 +397,7 @@
     {
       "id": "t3-reading-029",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Why does the author mention that a camel's droppings are dry enough to burn?",
       "options": [
         "to explain how desert travelers cook their food",
@@ -417,7 +417,7 @@
         "why silk was so expensive in ancient Rome",
         "the dangers travelers faced in deserts and mountains",
         "how a German geographer mapped the routes in 1877",
-        "how many routes carried goods and ideas"
+        "how a network of routes carried goods and ideas"
       ],
       "correct_index": 3,
       "explanation": "The passage explains what the Silk Road really was, how goods traveled, and why the ideas it carried mattered most. The price of silk in Rome is a true detail, but it belongs to only one paragraph."
@@ -439,7 +439,7 @@
     {
       "id": "t3-reading-032",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "As used in the first paragraph, the word 'forbidding' most nearly means",
       "options": [
         "not allowed",
@@ -454,15 +454,15 @@
       "id": "t3-reading-033",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, why was silk so expensive by the time it reached Rome?",
+      "prompt": "Which statement about Silk Road trade is best supported by the passage?",
       "options": [
-        "Roman law limited how much silk could be sold.",
-        "Each trader who handled it raised the price.",
-        "Much of the silk was damaged on the long journey.",
-        "Only one merchant carried silk the whole way."
+        "Most merchants traveled the entire distance.",
+        "Goods usually passed through many hands.",
+        "Silk was the only valuable product traded.",
+        "Trade stopped completely once sea travel began."
       ],
       "correct_index": 1,
-      "explanation": "The passage says a bolt of silk \"might pass through a dozen traders before reaching Rome, and each one raised the price.\" It also says few merchants traveled the entire distance, so silk did not travel with a single merchant."
+      "explanation": "The passage says goods moved \"in stages, changing hands many times at bustling market towns.\" The other choices contradict or overstate it: few merchants made the whole trip, silk was \"hardly the only\" product, and the routes declined rather than stopping completely."
     },
     {
       "id": "t3-reading-034",
@@ -481,16 +481,16 @@
     {
       "id": "t3-reading-035",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The author mentions papermaking as an example of",
+      "difficulty": 2,
+      "prompt": "As used in the last paragraph, the word 'significant' most nearly means",
       "options": [
-        "a product that camel caravans carried",
-        "the most valuable trade good of all",
-        "an invention that ended the Silk Road",
-        "knowledge that spread along the routes"
+        "large in size",
+        "secret",
+        "costly",
+        "important"
       ],
       "correct_index": 3,
-      "explanation": "Papermaking appears in the paragraph about cargo that \"could not be weighed or counted\": languages, inventions, and ideas. Paper itself was carried by caravans, which is the trap, but papermaking is the skill of making it, and that knowledge is what spread."
+      "explanation": "The \"most significant cargo\" was knowledge, which \"could not be weighed or counted,\" so significant cannot mean large in size. The author is saying that ideas were the most important thing the routes carried."
     },
     {
       "id": "t3-reading-036",
@@ -524,15 +524,15 @@
       "id": "t3-reading-038",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'steer' most nearly means",
+      "prompt": "In the phrase \"lighter topics,\" the word 'lighter' most nearly means",
       "options": [
-        "drive",
-        "warn",
-        "guide",
-        "trick"
+        "weighing less",
+        "brighter in color",
+        "less serious",
+        "shorter"
       ],
       "correct_index": 2,
-      "explanation": "Her editors tried to steer her \"back to lighter topics,\" meaning they tried to guide or direct her toward them. Drive is the trap: it is how you steer a car, not a reporter."
+      "explanation": "Bly wanted \"stories that mattered,\" and her editors tried to steer her back toward fashion and gardening. Lighter topics are less serious ones. Weighing less is the common meaning, but stories do not have weight."
     },
     {
       "id": "t3-reading-039",
@@ -566,20 +566,20 @@
       "id": "t3-reading-041",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Why did Bly most likely leave Pittsburgh for New York?",
+      "prompt": "It can be inferred that Bly's editors in Pittsburgh",
       "options": [
-        "She had been fired by the Pittsburgh paper for her undercover reporting.",
-        "She wanted to write about serious topics.",
-        "She hoped to meet Jules Verne there.",
-        "She had won a newspaper's travel contest."
+        "fired her for writing about factory workers",
+        "kept women on less serious stories",
+        "sent her to New York to work undercover",
+        "wanted her to write about Jules Verne"
       ],
       "correct_index": 1,
-      "explanation": "She \"wanted stories that mattered,\" and she left \"when her editors tried to steer her back to lighter topics.\" Her undercover work happened after she arrived in New York, so it could not have caused her to leave."
+      "explanation": "Most female reporters were \"assigned to cover fashion and gardening,\" and her editors \"tried to steer her back to lighter topics.\" Together these suggest they did not want a woman on serious stories. The passage says she left; it never says she was fired."
     },
     {
       "id": "t3-reading-042",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which sentence best expresses the main idea of the passage about Nellie Bly?",
       "options": [
         "Bly became famous mainly for circling the globe faster than anyone before her.",
@@ -593,16 +593,16 @@
     {
       "id": "t3-reading-043",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "What does the author suggest by saying that Bly's adventures \"were never just stunts\"?",
+      "difficulty": 2,
+      "prompt": "Why does the author include the detail that readers \"entered contests to guess her finishing time\"?",
       "options": [
-        "Her daring acts had serious purposes.",
-        "Her adventures were safer than they looked.",
-        "Her famous trip was faked to sell newspapers.",
-        "She disliked being famous."
+        "to show how much public excitement the trip created",
+        "to explain how Bly paid for the trip",
+        "to prove that she finished in seventy-two days",
+        "to show that newspapers doubted she would succeed"
       ],
       "correct_index": 0,
-      "explanation": "A stunt is something done only to attract attention. The next sentence explains the serious purpose: she used her daring \"to draw attention to the lives of ordinary people.\""
+      "explanation": "Newspapers printed updates and readers guessed her time, and when she returned \"Crowds cheered her arrival.\" These details show how closely the public followed her. Nothing says the contests paid for the trip."
     },
     {
       "id": "t3-reading-044",
@@ -622,29 +622,29 @@
       "id": "t3-reading-045",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "When Mrs. Okafor calls Biscuit \"an escape artist,\" she means that he",
+      "prompt": "Which detail from the beginning of the story best prepares the reader for what happens next?",
       "options": [
-        "likes to perform tricks for people",
-        "is afraid of being left alone",
-        "is good at getting out and running off",
-        "enjoys hiding in the backyard"
+        "Lena's promise to feed Biscuit twice a day",
+        "Mrs. Okafor scratching Biscuit behind the ears",
+        "Mrs. Okafor's warning about Biscuit",
+        "Lena's plan to walk him in the afternoon"
       ],
       "correct_index": 2,
-      "explanation": "She explains right away: \"Give him an inch and he's three blocks away.\" The phrase is not about art or tricks; it describes a dog who escapes easily."
+      "explanation": "Mrs. Okafor warns, \"Give him an inch and he's three blocks away,\" and in the next scene Biscuit slips out while Lena is gone \"less than a minute.\" The warning hints at the problem to come."
     },
     {
       "id": "t3-reading-046",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Why did Lena stand still instead of continuing to run up and down the street?",
+      "prompt": "Why does the story mention that \"Biscuit hated lawn mowers\"?",
       "options": [
-        "She was too tired to keep running.",
-        "She had decided to wait for Mrs. Okafor.",
-        "She was thinking about where he would go.",
-        "She heard Biscuit barking nearby."
+        "It shows that the neighborhood was very noisy.",
+        "It explains why Biscuit sat beside the truck's tire.",
+        "It helps Lena rule out one direction.",
+        "It shows that Lena did not know Biscuit well."
       ],
       "correct_index": 2,
-      "explanation": "Right after she stops, she notices the lawn mower and the ice cream truck and remembers what Biscuit likes. Mrs. Okafor later says, \"You stopped and thought about where he would go.\""
+      "explanation": "Lena hears two sounds, a lawn mower and the ice cream truck. Knowing Biscuit hates mowers tells her he probably did not go that way, and the truck becomes her best guess."
     },
     {
       "id": "t3-reading-047",
@@ -677,72 +677,72 @@
     {
       "id": "t3-reading-049",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Lena ties the gate shut with rope \"for good measure\" most likely because she",
+      "difficulty": 2,
+      "prompt": "Lena holds Biscuit \"so tightly that he squirmed\" most likely because she",
       "options": [
-        "knows that the latch on the gate is broken",
-        "is angry with Biscuit for running away",
-        "wants Mrs. Okafor to see how careful she is",
-        "wants to be extra sure Biscuit cannot get out again"
+        "is angry with him for running away",
+        "is cold after running to the playground",
+        "wants to keep him from eating more ice cream",
+        "is relieved and afraid of losing him again"
       ],
       "correct_index": 3,
-      "explanation": "She has already latched the gate, so the rope is an extra step, which is what for good measure means. The story never says the latch is broken; Biscuit got out while she was at the curb."
+      "explanation": "Lena had just spent a frightening few minutes searching while \"Her heart pounded.\" Holding him tight shows relief, and back home she latches and ties the gate so he cannot escape again. Nothing in the story suggests she is angry with the dog."
     },
     {
       "id": "t3-reading-050",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "What does Mrs. Okafor's response at the end of the story suggest?",
+      "difficulty": 2,
+      "prompt": "Which sentence best states a lesson of the story about Lena and Biscuit?",
       "options": [
-        "She values Lena's clear thinking.",
-        "She does not believe that Biscuit was ever really lost.",
-        "She plans to fix the gate before she travels again.",
-        "She is too relieved to think about what went wrong."
+        "Clear thinking beats panic.",
+        "Dogs should never be left alone in a backyard.",
+        "Telling the truth always leads to a reward.",
+        "Neighbors should not ask young people to watch their pets."
       ],
       "correct_index": 0,
-      "explanation": "Lena expects to be scolded, but Mrs. Okafor praises her for stopping to think and says she will call her \"the next time I travel.\" Trusting Lena again shows she values the clear thinking more than the slip."
+      "explanation": "Lena finds Biscuit only after she \"stood still\" and thinks, and Mrs. Okafor praises exactly that: \"You stopped and thought about where he would go.\" Honesty matters in the story too, but always goes too far, and the praise is for her thinking."
     },
     {
       "id": "t3-reading-051",
       "subtype": "comprehension",
-      "difficulty": 1,
-      "prompt": "According to the passage, how did many libraries arrange books before the Dewey system?",
+      "difficulty": 2,
+      "prompt": "It can be inferred that, before Dewey's system, books that arrived at a library in the same week were often",
       "options": [
-        "by subject",
-        "by size or by the date they arrived",
-        "by the author's last name",
-        "by the color of their covers"
+        "sorted into ten main classes",
+        "shelved together, whatever their subjects",
+        "arranged in order by their titles",
+        "placed beside other books about volcanoes"
       ],
       "correct_index": 1,
-      "explanation": "The passage says \"many libraries arranged books by size or by the date they arrived.\" Arranging by subject is what Dewey's system introduced."
+      "explanation": "Many libraries arranged books \"by the date they arrived,\" so books that came in together sat together, and \"A book's place on the shelf had nothing to do with its subject.\" Ten main classes is Dewey's own system, which came later."
     },
     {
       "id": "t3-reading-052",
       "subtype": "comprehension",
-      "difficulty": 1,
-      "prompt": "In the Dewey system, books about history and geography are found in the",
+      "difficulty": 2,
+      "prompt": "What is the purpose of the example of a book about weather shelved at 551.5?",
       "options": [
-        "500s",
-        "700s",
-        "550s",
-        "900s"
+        "to prove that weather books are the most popular",
+        "to explain why the 500s hold science and math",
+        "to show that every Dewey number has four digits",
+        "to show how each digit narrows a subject step by step"
       ],
       "correct_index": 3,
-      "explanation": "The passage lists the classes: science and mathematics in the 500s, arts in the 700s, and \"the 900s hold history and geography.\""
+      "explanation": "The example walks through the number: \"the 500s for science, the 550s for earth sciences, 551 for the study of the earth and its weather,\" and then the digit after the decimal. It shows how each digit makes the subject more specific."
     },
     {
       "id": "t3-reading-053",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'narrower' most nearly means",
+      "prompt": "In the sentence \"That decimal point is the key to the system,\" the word 'key' most nearly means",
       "options": [
-        "more specific",
-        "thinner",
-        "less important",
-        "shorter"
+        "most important part",
+        "tool for opening a lock",
+        "list of answers",
+        "musical note"
       ],
       "correct_index": 0,
-      "explanation": "Each class is divided into narrower divisions, and the example shows the subject shrinking from science to earth science to weather. Narrower means covering a smaller, more specific subject. Thinner is the everyday meaning, which does not fit a subject."
+      "explanation": "The next sentence explains why the decimal point matters so much: digits can always be added after it. Key here means the most important part. A tool for opening a lock is the everyday meaning, which does not fit a decimal point."
     },
     {
       "id": "t3-reading-054",
@@ -761,7 +761,7 @@
     {
       "id": "t3-reading-055",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, a book about a newly discovered kind of cloud would most likely receive",
       "options": [
         "a brand-new main class",
@@ -775,16 +775,16 @@
     {
       "id": "t3-reading-056",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Why does the author describe how libraries arranged books before Dewey's system?",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about the Dewey system most likely agree with?",
       "options": [
-        "to show the problem that Dewey's system solved",
-        "to explain how to find books about volcanoes",
-        "to argue that older libraries were easier to use",
-        "to show that Dewey copied an older system"
+        "Keeping books on one subject together makes research easier.",
+        "Dewey's system will never need any changes.",
+        "Libraries should shelve books by size to save space.",
+        "The 500s are the most important class in the system."
       ],
       "correct_index": 0,
-      "explanation": "The older method meant that finding books on one subject \"could mean searching the entire collection.\" Describing that problem sets up Dewey's solution. Volcanoes are just an example of the problem, not the reason for the paragraph."
+      "explanation": "The passage ends by saying a reader who finds one useful book \"has only to glance at its neighbors to discover several more.\" Never needing changes overstates the passage, which describes adding new numbers for new subjects."
     },
     {
       "id": "t3-reading-057",
@@ -832,43 +832,43 @@
       "id": "t3-reading-060",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'struck' most nearly means",
+      "prompt": "In the phrase \"music that depended on sudden changes,\" the word 'depended' most nearly means",
       "options": [
-        "hit",
-        "impressed",
-        "removed",
-        "tuned"
+        "required",
+        "trusted",
+        "hung down from",
+        "recorded"
       ],
       "correct_index": 0,
-      "explanation": "A hammer \"struck the string and then instantly fell back,\" so struck means hit. Impressed is the trap, from the phrase struck by something, meaning amazed by it."
+      "explanation": "The music depended on changes from soft to loud, meaning it required them and could not be played well without them. Trusted is the trap, from depending on a friend, but music cannot trust anything."
     },
     {
       "id": "t3-reading-061",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "According to the passage, why did music by composers such as Mozart and Beethoven help make the piano popular?",
+      "difficulty": 2,
+      "prompt": "According to the passage, which developments helped make the piano popular?",
       "options": [
-        "They built pianos of their own design in Vienna.",
-        "Their music needed sudden changes in volume.",
-        "Their music was too loud for any harpsichord to play.",
-        "They lived in Florence, where the piano began."
+        "a ban on harpsichords and cheaper pianos",
+        "better pianos and music that needed them",
+        "new museums and improved quills",
+        "Cristofori's fame and his many pianos"
       ],
       "correct_index": 1,
-      "explanation": "Their music \"depended on sudden changes from soft to loud, effects that a harpsichord simply could not produce.\" The loudness choice is the trap: builders made pianos louder, but the key was changing volume, not sheer loudness."
+      "explanation": "The last paragraph gives two developments after the slow start: builders improved the design, \"making it sturdier and louder,\" and composers wrote music with sudden changes in volume. Only then had the piano become \"the center of musical life.\""
     },
     {
       "id": "t3-reading-062",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The author's main purpose in the passage about the piano is to",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about the piano most likely agree with?",
       "options": [
-        "explain how the piano solved a harpsichord problem and caught on",
-        "describe the life and career of Bartolomeo Cristofori",
-        "argue that the harpsichord is a finer instrument than the piano",
-        "teach readers how to play soft and loud notes"
+        "Some inventions take years to catch on.",
+        "The harpsichord was a useless instrument.",
+        "Cristofori became famous as soon as he finished.",
+        "Pianos have barely changed since 1720."
       ],
       "correct_index": 0,
-      "explanation": "The passage begins with the harpsichord's limitation, shows how Cristofori's hammers solved it, and ends with the piano at \"the center of musical life.\" Cristofori is an important figure, but the passage tells us almost nothing about his life."
+      "explanation": "The piano was invented around 1700, yet \"At first, few people paid much attention,\" and it became the center of musical life only by the 1800s. The other choices contradict the passage: the harpsichord was once \"the most important keyboard instrument,\" and builders kept improving the piano."
     }
   ],
   "passages": [

@@ -131,7 +131,7 @@
     {
       "id": "t5-reading-010",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nERRATIC driving",
       "options": [
         "fast",
@@ -201,7 +201,7 @@
     {
       "id": "t5-reading-015",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\na VERSATILE tool",
       "options": [
         "adaptable",
@@ -257,7 +257,7 @@
     {
       "id": "t5-reading-019",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nOBLIVIOUS to the danger",
       "options": [
         "accustomed",
@@ -342,15 +342,15 @@
       "id": "t5-reading-025",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'consume' most nearly means",
+      "prompt": "In the phrase \"slows to a fraction of its daytime rate,\" the word 'fraction' most nearly means",
       "options": [
-        "waste",
-        "find",
-        "store",
-        "eat"
+        "number written with a numerator",
+        "broken piece",
+        "sudden stop",
+        "small part"
       ],
       "correct_index": 3,
-      "explanation": "A hummingbird may consume \"more than half its body weight in food\" in a day, so consume means eat. Store is the near miss: the birds do store fat before migrating, but that is a different sentence."
+      "explanation": "During torpor the heartbeat drops far below its daytime speed, so a fraction here means a small part of the usual rate. The math meaning is the trap; the sentence is about slowing down, not about writing numbers."
     },
     {
       "id": "t5-reading-026",
@@ -370,34 +370,34 @@
       "id": "t5-reading-027",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, why is nighttime a problem for hummingbirds?",
+      "prompt": "It can be inferred that hummingbirds visit hundreds of flowers a day mainly because",
       "options": [
-        "They cannot feed in the dark.",
-        "Their wings do not work well in cold air.",
-        "Predators hunt them at night.",
-        "Flowers close and hide their nectar."
+        "their fast-moving bodies use up energy very quickly",
+        "each flower holds only a few insects",
+        "they are searching for safe places to sleep",
+        "they are spreading pollen from plant to plant"
       ],
       "correct_index": 0,
-      "explanation": "The passage says \"Such a fast-burning body creates a problem at night, when the bird cannot feed.\" A body that burns energy fast needs food, and night cuts off the supply."
+      "explanation": "The second paragraph begins \"All this activity takes enormous amounts of energy. To fuel it, a hummingbird visits hundreds of flowers.\" Spreading pollen may be true in real life, but the passage never mentions it, so it cannot be the answer here."
     },
     {
       "id": "t5-reading-028",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The author compares torpor to \"a short hibernation\" to show that",
+      "difficulty": 2,
+      "prompt": "Which statement about torpor is best supported by the passage?",
       "options": [
-        "hummingbirds sleep through the whole winter in sheltered places",
-        "its body slows down, but only overnight",
-        "torpor is dangerous for small birds",
-        "hummingbirds hide in caves at night"
+        "It lasts through the whole winter.",
+        "It helps hummingbirds survive nights when they cannot eat.",
+        "It happens only during migration.",
+        "It raises the birds' body temperature."
       ],
       "correct_index": 1,
-      "explanation": "In torpor, body temperature and heartbeat drop and the birds \"use far less energy,\" like hibernating animals. But the word short and the phrase \"each night\" show it lasts only until dawn, so the whole-winter choice is the trap."
+      "explanation": "Hummingbirds enter torpor \"To survive until morning,\" and \"At dawn, they warm up again.\" The whole-winter choice confuses torpor with true hibernation, and body temperature drops rather than rises."
     },
     {
       "id": "t5-reading-029",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, why do ruby-throated hummingbirds nearly double their weight before they migrate?",
       "options": [
         "Heavier birds are able to fly faster.",
@@ -412,15 +412,15 @@
       "id": "t5-reading-030",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Which sentence best states the main idea of the passage about Roman roads?",
+      "prompt": "What is the main purpose of the second paragraph of the passage about Roman roads?",
       "options": [
-        "Roman roads were built in layers of stone and gravel.",
-        "The saying \"All roads lead to Rome\" is still heard today.",
-        "A Roman legion could march twenty miles in a day.",
-        "Rome's roads served its army and shaped daily life."
+        "to describe the people who used the roads",
+        "to explain why the army needed the roads",
+        "to describe the milestones beside the roads",
+        "to explain how the roads were built to last"
       ],
       "correct_index": 3,
-      "explanation": "The passage explains why the roads were built, how they were engineered, and how they came to carry people, goods, and ideas. The layers and the saying are true details, but each covers only one part."
+      "explanation": "The second paragraph walks through the trench, the layers of stone, and the raised center that kept rain from weakening the road. The army's needs come in the first paragraph and the travelers in the last."
     },
     {
       "id": "t5-reading-031",
@@ -440,15 +440,15 @@
       "id": "t5-reading-032",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'methodical' most nearly means",
+      "prompt": "In the phrase \"the army had first claim on them,\" the word 'claim' most nearly means",
       "options": [
-        "quick and rough",
-        "old-fashioned",
-        "careful and orderly",
-        "expensive"
+        "statement that something is true",
+        "piece of land staked out for mining",
+        "right to use something",
+        "complaint about poor service"
       ],
       "correct_index": 2,
-      "explanation": "The sentences that follow show the method: surveyors first, then a trench, then layers in a fixed order. Building step by step in a planned order is what methodical means."
+      "explanation": "The army had first claim on the roads, meaning it had the first right to use them, even though many others traveled them too. A statement that something is true is the common meaning, but it does not fit having a claim on a road."
     },
     {
       "id": "t5-reading-033",
@@ -468,43 +468,43 @@
       "id": "t5-reading-034",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "What did the laborers do right after digging the trench?",
+      "prompt": "It can be inferred that Roman roads ran in straight lines mainly because",
       "options": [
-        "They laid the smooth paving stones.",
-        "They laid a base of large stones.",
-        "They marked the route of the road.",
-        "They set milestones beside the road."
+        "the Romans could not build curved roads",
+        "straight routes let armies move faster",
+        "straight roads needed fewer milestones",
+        "merchants refused to use winding roads"
       ],
       "correct_index": 1,
-      "explanation": "The order given is: surveyors marked the route, laborers dug the trench, then filled it with \"large stones at the bottom for a stable foundation.\" The paving stones went on last."
+      "explanation": "The first paragraph says the roads were built so a legion on \"a firm, straight road could reach a trouble spot far sooner.\" Combined with the third paragraph's straight lines that cut \"through hills,\" the purpose is speed for the army."
     },
     {
       "id": "t5-reading-035",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Which statement about Roman roads is best supported by the passage?",
+      "difficulty": 2,
+      "prompt": "The author's attitude toward the Roman road builders is best described as",
       "options": [
-        "They were built mainly to help merchants move their goods.",
-        "They usually curved around hills to avoid steep climbs.",
-        "They helped spread ideas and customs.",
-        "They were used only by soldiers and government officials."
+        "critical",
+        "uninterested",
+        "impressed",
+        "suspicious"
       ],
       "correct_index": 2,
-      "explanation": "The passage says \"Ideas, news, and customs moved along with\" the travelers. Merchants are the trap: they did use the roads, but the passage says the roads \"were not built primarily for merchants.\""
+      "explanation": "The author calls their approach \"methodical,\" explains their careful layers and drainage, and ends with the word \"Remarkably\" to note that some roads are still used. Each detail shows admiration."
     },
     {
       "id": "t5-reading-036",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The author mentions the saying \"All roads lead to Rome\" mainly to",
+      "difficulty": 2,
+      "prompt": "Which sentence from the passage best supports the idea that the roads helped spread culture?",
       "options": [
-        "prove that every road in the empire ended in Rome",
-        "show how central the roads were to Roman life",
-        "explain how milestones helped travelers find Rome",
-        "suggest that Rome was difficult to avoid"
+        "Stone markers called milestones stood beside the road at regular intervals.",
+        "Ideas, news, and customs moved along with them.",
+        "These roads were not built primarily for merchants or travelers.",
+        "The finished road was higher in the middle than at the edges."
       ],
       "correct_index": 1,
-      "explanation": "The passage introduces the saying with \"The network was so central to Roman life that it inspired a saying.\" The saying is not meant literally, so the choice about every road ending in Rome misreads it."
+      "explanation": "Culture includes ideas and customs, and only one sentence says these traveled the roads. The other sentences are true but describe markers, purpose, and construction."
     },
     {
       "id": "t5-reading-037",
@@ -537,7 +537,7 @@
     {
       "id": "t5-reading-039",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "As used in the passage, the word 'ambitious' most nearly means",
       "options": [
         "eager to become rich and famous",
@@ -552,15 +552,15 @@
       "id": "t5-reading-040",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, how were Ada's notes different from the article she translated?",
+      "prompt": "It can be inferred that Ada's notes are remembered more than the article she translated because",
       "options": [
-        "They were nearly three times as long.",
-        "They were written in French.",
-        "They were written by Babbage.",
-        "They were published ten years later."
+        "they contained her own original ideas",
+        "they were written in French",
+        "Babbage wrote most of them",
+        "the article was never published"
       ],
       "correct_index": 0,
-      "explanation": "Her notes \"ended up nearly three times longer than the article itself.\" French is the trap: the original article was in French, and she translated it into English."
+      "explanation": "Her notes were \"nearly three times longer than the article,\" and they held the step-by-step method historians call the first program, plus her idea that the machine could handle any symbol. The article itself was in French; she translated it into English."
     },
     {
       "id": "t5-reading-041",
@@ -580,20 +580,20 @@
       "id": "t5-reading-042",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, how did Ada's view of the Analytical Engine differ from Babbage's?",
+      "prompt": "When the author says Ada \"saw even further than Babbage,\" the author means that she",
       "options": [
-        "She thought it was mainly a powerful calculator.",
-        "She thought it should run on steam power.",
-        "She thought it could never actually be built.",
-        "She saw it could handle more than numbers."
+        "had better eyesight than he did",
+        "traveled farther to study the engine",
+        "predicted exactly when it would be built",
+        "imagined more uses for the machine than he did"
       ],
       "correct_index": 3,
-      "explanation": "The passage says Babbage \"thought of his machine mainly as a powerful calculator, but she suggested that it could work with any kind of symbol.\" The calculator view was Babbage's, not hers."
+      "explanation": "The next sentence explains: Babbage saw a calculator, \"but she suggested that it could work with any kind of symbol.\" Seeing further is a figure of speech for imagining more, not eyesight or travel."
     },
     {
       "id": "t5-reading-043",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The passage suggests that Ada's notes were rediscovered because",
       "options": [
         "the Analytical Engine was finally built",
@@ -650,57 +650,57 @@
       "id": "t5-reading-047",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the story, the word 'assemble' most nearly means",
+      "prompt": "When Jonah calls Priya \"Our resident astronomer,\" the word 'resident' suggests that she is",
       "options": [
-        "put together",
-        "gather in a group",
-        "take apart",
-        "clean"
+        "the group's own expert",
+        "living in the same building as Jonah",
+        "visiting the school for a short time",
+        "paid to teach the astronomy club"
       ],
       "correct_index": 0,
-      "explanation": "The telescope was \"a tangle of parts\" that Priya then began \"fitting them together.\" Gather in a group is the trap: it is what assemble means when people assemble, as in a school assembly."
+      "explanation": "Jonah is introducing her to his friends as the person among them who knows about the stars. Living in a building is the common meaning of resident, but he is praising her knowledge, not her address."
     },
     {
       "id": "t5-reading-048",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Why did Priya most likely hesitate before helping with the telescope?",
+      "prompt": "What can be inferred from the fact that only four students came to star-watching night?",
       "options": [
-        "She did not know how to put it together.",
-        "She felt shy among new classmates.",
-        "She wanted Mr. Delgado to fail.",
-        "She thought the telescope was broken."
+        "Most students disliked Mr. Delgado.",
+        "Astronomy was not yet a popular activity at Westbrook.",
+        "The other students already owned telescopes.",
+        "Priya had kept the event a secret."
       ],
       "correct_index": 1,
-      "explanation": "Priya had assembled telescopes \"a hundred times,\" so she knew how. But she was new and had been sitting alone at lunch, which explains her pause before taking charge."
+      "explanation": "The club \"needed members,\" and only four students came, so few were interested yet. The story gives no evidence for the other choices; Mr. Delgado announced the event to the class."
     },
     {
       "id": "t5-reading-049",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Which statement best expresses a theme of the story?",
+      "difficulty": 2,
+      "prompt": "Which statement best expresses a theme of the story about Priya?",
       "options": [
-        "Telescopes are too complicated for most students.",
-        "Teachers should practice with equipment before using it.",
+        "New students should always join clubs right away.",
+        "Skills learned at home are useless at school.",
         "Sharing your skills can help you belong.",
-        "It is better to stay quiet when you are new somewhere."
+        "Teachers must know how to use their equipment."
       ],
       "correct_index": 2,
-      "explanation": "Priya goes from eating alone to being called \"Our resident astronomer\" after she uses her skill to help. The story shows that speaking up, not staying quiet, is what changed things for her."
+      "explanation": "Priya goes from eating alone to being called \"Our resident astronomer\" after she uses her skill to help. Joining the club mattered, but always goes too far, and her skill from home turned out to be exactly what the club needed."
     },
     {
       "id": "t5-reading-050",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The last sentence of the story suggests that Priya",
+      "difficulty": 2,
+      "prompt": "How do the other students' attitudes toward Priya change during the story?",
       "options": [
-        "has stopped bringing books to school",
-        "no longer feels like an outsider at Westbrook",
-        "has decided to quit the astronomy club",
-        "wishes she were back at her old school"
+        "They go from admiring her to being jealous of her.",
+        "They go from ignoring her to valuing her knowledge.",
+        "They go from teasing her to apologizing to her.",
+        "They go from liking her to finding her bossy."
       ],
       "correct_index": 1,
-      "explanation": "At the start, Priya pretended to read so she would not look alone. Not needing \"a book to hide behind\" means she now has friends to sit with. The book choice is the trap: it takes the sentence too literally."
+      "explanation": "At first conversations \"swirled around her\" without including her. By the end \"the others were asking her questions faster than she could answer them,\" and Jonah invites her to his table. No one teases her in the story."
     },
     {
       "id": "t5-reading-051",
@@ -733,35 +733,35 @@
     {
       "id": "t5-reading-053",
       "subtype": "comprehension",
-      "difficulty": 2,
-      "prompt": "Based on the passage, a letter with a ZIP code beginning with 0 is most likely headed to",
+      "difficulty": 3,
+      "prompt": "Based on the passage, two letters whose ZIP codes share the same first three digits are most likely",
       "options": [
-        "California or Washington",
-        "a processing center in the West",
-        "a state in the Northeast",
-        "a large office building"
+        "going to the exact same city block",
+        "delivered by the same post office",
+        "sorted at the same central processing center",
+        "headed to different groups of states"
       ],
       "correct_index": 2,
-      "explanation": "The first digit runs \"from 0 in the Northeast to 9 in the far West.\" California and Washington are examples for codes beginning with 9, the opposite end."
+      "explanation": "The first digit names a group of states, and \"The next two digits identify a central processing center.\" Matching first three digits therefore means the same center. Only the last two digits name a particular post office, so those could still differ."
     },
     {
       "id": "t5-reading-054",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'optional' most nearly means",
+      "prompt": "The final sentence of the passage about ZIP codes mainly",
       "options": [
-        "very expensive",
-        "automatic",
-        "not required",
-        "temporary"
+        "describes how machines read addresses",
+        "explains why ZIP+4 was created",
+        "sums up the idea behind the whole system",
+        "predicts that mail will be sorted by hand again"
       ],
       "correct_index": 2,
-      "explanation": "ZIP+4 digits are optional, meaning people may add them but do not have to. The regular five digits still work without them."
+      "explanation": "The sentence says the system \"depends on the same simple idea that began in 1963: by breaking a big problem into smaller and smaller pieces.\" Machines are described in the sentence before it, which makes that choice tempting."
     },
     {
       "id": "t5-reading-055",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Why does the author explain that the name ZIP was \"meant to suggest that mail would now zip along faster\"?",
       "options": [
         "to prove that ZIP codes made trucks drive faster",
@@ -775,7 +775,7 @@
     {
       "id": "t5-reading-056",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which statement best expresses the main idea of the passage about ZIP codes?",
       "options": [
         "Machines now sort most mail by reading addresses.",
@@ -818,57 +818,57 @@
       "id": "t5-reading-059",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "How does the author organize the reasons for learning to cook?",
+      "prompt": "The author says someone who can cook \"will never be helpless in a kitchen.\" This means the person will",
       "options": [
-        "by telling a story about the author's own childhood",
-        "by comparing how people cook in different countries",
-        "as a list of reasons given in order",
-        "by describing events in the order they happened"
+        "never need help from family again",
+        "never get hurt while cooking",
+        "always be able to make something to eat",
+        "always cook perfect meals"
       ],
       "correct_index": 2,
-      "explanation": "The three middle paragraphs begin \"First,\" \"Second,\" and \"Third,\" each giving one reason. That is a list of reasons, not a story or a timeline."
+      "explanation": "The sentence follows the examples of making \"a pot of soup or a pan of scrambled eggs.\" Not helpless means able to take care of yourself in the kitchen; it does not promise perfect meals or no injuries."
     },
     {
       "id": "t5-reading-060",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "How does the author respond to people who say they do not have time to cook?",
+      "prompt": "The paragraph that begins \"Some people say they simply do not have time\" mainly serves to",
       "options": [
-        "by noting that many meals are quick",
-        "by saying that busy people should not try to cook",
-        "by arguing that school schedules should change",
-        "by claiming that cooking takes almost no time"
+        "answer a likely objection",
+        "give a fourth reason for cooking",
+        "describe the author's own busy schedule",
+        "explain how to cook a meal quickly"
       ],
       "correct_index": 0,
-      "explanation": "The author grants that \"busy schedules make cooking harder\" but answers that \"many good meals take less than thirty minutes.\""
+      "explanation": "The paragraph states an objection, admits \"busy schedules make cooking harder,\" and then answers it. It mentions quick meals, but only as part of the answer, not as instructions."
     },
     {
       "id": "t5-reading-061",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "In the third paragraph, the phrase \"add up\" means that the savings",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about cooking most likely agree with?",
       "options": [
-        "grow into a large amount over time",
-        "must be calculated carefully",
-        "finally make sense",
-        "are spent on groceries"
+        "Even a few cooking skills are worth having.",
+        "Frozen meals should never be eaten.",
+        "Everyone should train to become a chef.",
+        "Cooking is always faster than a drive-through."
       ],
       "correct_index": 0,
-      "explanation": "The sentence says \"Over a year, those savings add up,\" meaning small savings from each meal build into a large total. Must be calculated is the trap: add up can mean doing arithmetic, but here it describes savings piling up."
+      "explanation": "The author asks readers to learn \"at least a few simple meals\" and says \"You do not need to become a chef.\" The author also says there is \"nothing wrong with an occasional frozen pizza,\" and it says many good meals, not all, take under thirty minutes."
     },
     {
       "id": "t5-reading-062",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "What does the author mean by saying you will have \"something no drive-through can offer\"?",
+      "difficulty": 2,
+      "prompt": "The tone of the passage about cooking is best described as",
       "options": [
-        "a dinner that costs less than any restaurant meal",
-        "a meal that is ready in a few seconds",
-        "the skill to make good meals on your own",
-        "a job working as a professional chef"
+        "scolding",
+        "nostalgic",
+        "encouraging",
+        "neutral"
       ],
       "correct_index": 2,
-      "explanation": "The final paragraph is about learning recipes until \"you no longer need the instructions.\" What you end up with is a skill, which a drive-through can never sell you. Saving money is a reason given earlier, but it is not what this sentence points to."
+      "explanation": "The author gives friendly reasons and ends with simple advice: \"Start with one recipe.\" Scolding is the trap: the opening mentions boxed dinners and drive-throughs, but immediately says there is \"nothing wrong\" with an occasional frozen pizza."
     }
   ],
   "passages": [

@@ -145,7 +145,7 @@
     {
       "id": "t4-reading-011",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nto AMEND the rules",
       "options": [
         "obey",
@@ -215,7 +215,7 @@
     {
       "id": "t4-reading-016",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan AUDACIOUS plan",
       "options": [
         "secret",
@@ -271,7 +271,7 @@
     {
       "id": "t4-reading-020",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan INNATE talent",
       "options": [
         "hidden",
@@ -299,7 +299,7 @@
     {
       "id": "t4-reading-022",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na CURSORY glance",
       "options": [
         "quick",
@@ -328,43 +328,43 @@
       "id": "t4-reading-024",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Which sentence best states the main idea of the passage about glaciers?",
+      "prompt": "It can be inferred from the passage that a glacier that is shrinking is most likely in a place where",
       "options": [
-        "Glaciers hold roughly two-thirds of Earth's fresh water.",
-        "Rivers carve V-shaped valleys, but glaciers carve U-shapes.",
-        "Glaciers form, flow, and reshape the land.",
-        "Glaciers move too slowly for anyone to notice."
+        "the ice has stopped flowing downhill",
+        "rivers are carving V-shaped valleys",
+        "less snow is piling up than is melting",
+        "the ground is too steep to hold ice"
       ],
       "correct_index": 2,
-      "explanation": "The paragraphs explain how glaciers form, how they move, how they change the land, and why they matter today. The fresh water and valley facts are true details, each from a single paragraph."
+      "explanation": "A glacier grows where \"more snow falls each winter than melts each summer.\" If it is shrinking, the opposite must be happening: more is melting than is being added. The passage never says shrinking ice stops flowing."
     },
     {
       "id": "t4-reading-025",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the third paragraph, the word 'advances' most nearly means",
+      "prompt": "In the phrase \"like coarse sandpaper,\" the word 'coarse' most nearly means",
       "options": [
-        "improves",
-        "melts away",
-        "grows heavier",
-        "moves forward"
+        "rude",
+        "thin",
+        "damp",
+        "rough"
       ],
       "correct_index": 3,
-      "explanation": "As a glacier \"advances,\" it scrapes and reshapes the land, so the word means moving forward. Improves is the trap: it is a common meaning of advance, as in advancing in school, but it does not fit ice."
+      "explanation": "Sandpaper that grinds \"stone into fine powder\" must be rough. Rude is the trap: coarse can describe crude language or manners, but that meaning does not fit sandpaper."
     },
     {
       "id": "t4-reading-026",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "The author compares glacial ice to \"extremely thick syrup\" to explain that",
+      "prompt": "Why does the author mention that rivers carve narrow, V-shaped valleys?",
       "options": [
-        "the ice melts into liquid as it moves",
-        "the surface of a glacier is soft and sticky",
-        "solid-looking ice can slowly flow",
-        "glaciers move faster on warm days"
+        "to show that rivers are stronger than glaciers",
+        "to explain where moraines come from",
+        "to show, by contrast, the shape glaciers carve",
+        "to suggest that glaciers began as rivers"
       ],
       "correct_index": 2,
-      "explanation": "The comparison is introduced with \"Though it seems solid\" and followed by the ice that \"flows downhill.\" Syrup pours slowly without being water, just as the ice flows without melting."
+      "explanation": "The sentence sets the two side by side: rivers carve V-shapes, while \"glaciers widen and deepen them into broad U-shapes.\" The river detail is there to make the glacier's work clearer."
     },
     {
       "id": "t4-reading-027",
@@ -383,7 +383,7 @@
     {
       "id": "t4-reading-028",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, a long ridge of rock and gravel found far from any glacier most likely shows that",
       "options": [
         "a river once carved a V-shaped valley there",
@@ -397,16 +397,16 @@
     {
       "id": "t4-reading-029",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The main purpose of the last paragraph of the passage about glaciers is to",
       "options": [
         "warn that every glacier will soon disappear",
         "describe how Antarctica and Greenland formed",
-        "explain why glaciers matter to scientists today",
+        "explain why glaciers still matter today",
         "explain how glaciers carve U-shaped valleys"
       ],
       "correct_index": 2,
-      "explanation": "The paragraph gives the amount of land and fresh water glaciers hold and says scientists watch them because they are \"one of the clearest records\" of climate change. It says many glaciers are shrinking, not that all will soon disappear."
+      "explanation": "The paragraph opens \"Glaciers still matter today\" and supports it with how much land and fresh water they hold and why scientists watch them. It says many glaciers are shrinking, not that all will soon disappear."
     },
     {
       "id": "t4-reading-030",
@@ -426,43 +426,43 @@
       "id": "t4-reading-031",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Which sentence best expresses the main idea of the passage about the Atlantic cable?",
+      "prompt": "The second paragraph of the passage about the Atlantic cable mainly serves to",
       "options": [
-        "The 1858 cable was celebrated with fireworks on both sides of the ocean.",
-        "The Great Eastern was the largest ship in the world in the 1860s.",
-        "Most people believed the cable would work from the very start.",
-        "Through persistence, Cyrus Field linked two continents by cable."
+        "describe how the cable was finally laid",
+        "give the exact depth of the whole ocean",
+        "show that Field was a skilled engineer",
+        "explain why the plan seemed hopeless"
       ],
       "correct_index": 3,
-      "explanation": "The passage follows Field from his idea, through failures, to success in 1866, stressing that he \"refused to give up.\" The fireworks and the ship are true details, not the main idea."
+      "explanation": "It begins \"Many people thought the idea was hopeless\" and then gives the reasons: the ocean's width and depth and the difficulty of building a strong cable that could still carry a weak signal."
     },
     {
       "id": "t4-reading-032",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'faint' most nearly means",
+      "prompt": "In the phrase \"in its enormous hold,\" the word 'hold' most nearly means",
       "options": [
-        "dizzy",
-        "delayed",
-        "secret",
-        "weak"
+        "a firm grip with the hands",
+        "a short delay",
+        "a place to keep prisoners",
+        "storage space inside a ship"
       ],
       "correct_index": 3,
-      "explanation": "A signal that was faint was weak and hard to detect, which is why the message took so long. Dizzy is the trap: it is the meaning in feeling faint, which applies to people, not signals."
+      "explanation": "The Great Eastern \"could carry the entire cable in its enormous hold,\" so the hold is the space where a ship carries cargo. A grip with the hands is the everyday meaning, but a ship does not grip its cargo."
     },
     {
       "id": "t4-reading-033",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, what happened to the cable completed in 1858?",
+      "prompt": "Based on the passage, why did the queen's short message take about sixteen hours to send?",
       "options": [
-        "It snapped and sank before it was finished.",
-        "It worked well for many years.",
-        "It stopped working within a few weeks.",
-        "It was replaced the next month."
+        "The message itself was very long.",
+        "The operators stopped to watch the fireworks.",
+        "The cable's signal was too faint to send it quickly.",
+        "The cable had snapped and sunk."
       ],
       "correct_index": 2,
-      "explanation": "The passage says \"within a few weeks the cable stopped working altogether.\" Snapping and sinking is the trap: that happened to the earlier attempts, before 1858."
+      "explanation": "The same sentence links the two facts: \"the signal was faint, the short message took about sixteen hours to send.\" The passage calls the message short, and the cable did not stop working until weeks later."
     },
     {
       "id": "t4-reading-034",
@@ -476,35 +476,35 @@
         "He decided to stop trying."
       ],
       "correct_index": 2,
-      "explanation": "The next paragraph begins, \"Field refused to give up,\" and continues, \"After years of raising money and improving the design, he tried again.\" The message and fireworks came earlier."
+      "explanation": "The next paragraph begins, \"Field refused to give up,\" and continues, \"After years of raising money, he had a new cable made\" and tried again. The message and fireworks came earlier."
     },
     {
       "id": "t4-reading-035",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "The author describes the 1858 celebration and then the cable's failure mainly to show that",
+      "difficulty": 2,
+      "prompt": "The author's attitude toward Cyrus Field is best described as",
       "options": [
-        "the early success was short-lived",
-        "the public did not care about the cable",
-        "the queen's message was far too long",
-        "fireworks damaged the new cable"
+        "respectful of his determination",
+        "critical of the money he wasted",
+        "doubtful about his claims",
+        "amused by his failures"
       ],
       "correct_index": 0,
-      "explanation": "Right after cities \"celebrated with fireworks,\" the passage turns with the word But to the faint signal and the cable that \"stopped working altogether.\" The contrast shows a triumph that quickly fell apart. The sixteen hours was caused by the weak signal, not a long message."
+      "explanation": "The author stresses that \"Field refused to give up\" and ends with the success that let two continents share news the same day. The passage mentions failures, but never mocks or criticizes him for them."
     },
     {
       "id": "t4-reading-036",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which statement is best supported by the passage about the Atlantic cable?",
       "options": [
-        "The 1858 cable failed because the Great Eastern was not used.",
+        "The 1858 cable failed only because the Great Eastern was not used.",
         "Most people supported Field's idea from the beginning.",
         "Ships carried news faster than the 1858 cable did.",
-        "A better design helped the 1866 cable succeed."
+        "A better-built cable helped the 1866 attempt succeed."
       ],
       "correct_index": 3,
-      "explanation": "The passage says Field spent \"years of raising money and improving the design\" before the 1866 success. It never says the 1858 failure was caused by not using the Great Eastern, and \"Many people thought the idea was hopeless.\""
+      "explanation": "Field had a new cable made \"that was thicker, stronger, and better protected, so it could carry a clearer signal,\" and the new cable \"worked so well.\" The passage never says the ship alone explains the earlier failure, and \"Many people thought the idea was hopeless.\""
     },
     {
       "id": "t4-reading-037",
@@ -527,12 +527,12 @@
       "prompt": "The passage about George Washington Carver mainly shows how he",
       "options": [
         "used science to help struggling farmers",
-        "became the first Black student to graduate from Iowa State",
-        "invented peanut butter and many other foods",
-        "taught Booker T. Washington about plants"
+        "developed hundreds of uses for peanuts",
+        "taught at the Tuskegee Institute in Alabama",
+        "invented peanut butter and other foods"
       ],
       "correct_index": 0,
-      "explanation": "Most of the passage describes how Carver solved farmers' problems with crop rotation, new uses for peanuts, and a traveling wagon. His degree is a true detail but only one part of the story, and he did not invent peanut butter."
+      "explanation": "Developing peanut products and teaching at Tuskegee are both true, but each is one part of a larger story about solving farmers' problems: worn-out soil, too many peanuts, and farmers who could not come to him. He did not invent peanut butter."
     },
     {
       "id": "t4-reading-039",
@@ -552,34 +552,34 @@
       "id": "t4-reading-040",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'rotate' most nearly means",
+      "prompt": "In the phrase \"the worn-out land,\" the word 'worn-out' most nearly means",
       "options": [
-        "spin in a circle",
-        "harvest early",
-        "take turns planting",
-        "fertilize"
+        "old-fashioned",
+        "tired from hard work",
+        "drained of what crops need",
+        "covered with old plants"
       ],
       "correct_index": 2,
-      "explanation": "The sentence explains the meaning: rotating crops means \"alternating cotton with peanuts, peas, and other plants.\" Spin in a circle is the everyday meaning of rotate, which does not fit fields."
+      "explanation": "The land was worn out because cotton \"drains the soil of nitrogen,\" so it \"produced smaller harvests every year.\" Tired from hard work is the meaning when people are worn out, which does not fit soil."
     },
     {
       "id": "t4-reading-041",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, what new problem did Carver's crop advice create?",
+      "prompt": "Which sequence of events does the passage about Carver describe?",
       "options": [
-        "The soil lost even more of its nitrogen.",
-        "Farmers had more peanuts than they could sell.",
-        "Farmers stopped growing cotton entirely.",
-        "Peanuts drained the soil of nutrients."
+        "extra peanuts, then worn-out soil, then crop rotation",
+        "worn-out soil, then rotation, then extra peanuts, then new products",
+        "new peanut products, then more cotton planted, then rich soil",
+        "crop rotation, then worn-out soil, then fewer peanuts grown"
       ],
       "correct_index": 1,
-      "explanation": "The passage says \"The advice worked, but it created a new problem: farmers now had more peanuts than they could sell.\" Peanuts return nitrogen to the soil, so the choice saying peanuts drain the soil reverses the passage."
+      "explanation": "Cotton wore out the soil, so Carver urged rotation; \"The advice worked, but\" farmers had too many peanuts, so he developed new uses for them. The choice that begins with extra peanuts reverses the cause and effect."
     },
     {
       "id": "t4-reading-042",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The author includes the sentence about peanut butter mainly in order to",
       "options": [
         "correct a common mistake about Carver's work",
@@ -593,16 +593,16 @@
     {
       "id": "t4-reading-043",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Based on the last paragraph, Carver most likely helped design the wagon because he",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about Carver most likely agree with?",
       "options": [
-        "needed a way to sell extra peanuts to farmers",
-        "preferred traveling to teaching in a classroom",
-        "had no laboratory at Tuskegee",
-        "wanted to bring his lessons to farmers"
+        "Carver's greatest achievement was inventing peanut butter.",
+        "Carver preferred his laboratory to helping farmers.",
+        "Carver's advice to farmers did more harm than good.",
+        "Carver cared about putting science to practical use."
       ],
       "correct_index": 3,
-      "explanation": "The paragraph says he \"wanted his knowledge to reach farmers who could not come to him,\" and the wagon carried \"tools, seeds, and lessons straight to their farms.\" Selling peanuts is tempting because of the surplus, but the wagon carried lessons, not peanuts."
+      "explanation": "Every achievement in the passage solves a real problem, and he even designed a wagon to bring \"lessons straight to their farms.\" His advice did create a surplus, but he solved that too, and the passage says he did not invent peanut butter."
     },
     {
       "id": "t4-reading-044",
@@ -622,15 +622,15 @@
       "id": "t4-reading-045",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "What does Grandma Rosa's comment \"I never measured anything\" suggest about her?",
+      "prompt": "In the phrase \"falls off the spoon in a ribbon,\" a ribbon is",
       "options": [
-        "She did not care how her cakes turned out.",
-        "She baked by watching, not measuring.",
-        "She had never actually made the cake herself.",
-        "She hoped Daniel would give up."
+        "a strip of cloth tied in a bow",
+        "a long, smooth strip",
+        "a prize for winning a contest",
+        "a thin crack"
       ],
       "correct_index": 1,
-      "explanation": "She explains that she \"just watched the batter\" and knew by its look when it was ready. That is baking by experience. She clearly cared, since she made the cake for every family birthday."
+      "explanation": "Later the batter \"fell from the spoon in a long, smooth ribbon,\" which explains the comparison. The cloth ribbon is the everyday meaning, and Grandma Rosa's old ribbons do not appear in this story."
     },
     {
       "id": "t4-reading-046",
@@ -650,34 +650,34 @@
       "id": "t4-reading-047",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "When Grandma Rosa says the batter should look like \"pale sunshine,\" she is describing its",
+      "prompt": "Why does Daniel say \"Well, I don't know\" to the empty kitchen?",
       "options": [
-        "warm temperature",
-        "sweet smell",
-        "thin texture",
-        "light yellow color"
+        "He is asking his mother for help.",
+        "He has forgotten which cake to make.",
+        "He is practicing what to tell his grandmother.",
+        "The card leaves out what he needs."
       ],
       "correct_index": 3,
-      "explanation": "The word looks tells you she is describing appearance, and pale sunshine is a soft yellow. Warm temperature is the trap: sunshine is warm, but she said looks like, not feels like."
+      "explanation": "The card ends with \"The rest you know,\" and Daniel answers it out loud even though no one is there. His reply shows his frustration that the card skips steps he has never learned."
     },
     {
       "id": "t4-reading-048",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Why does Daniel most likely write notes as he bakes?",
+      "prompt": "What does it suggest when Daniel's mother takes one bite and closes her eyes?",
       "options": [
-        "to mail them to Grandma Rosa",
-        "to remember which cake his mother liked",
-        "to make a list of things to buy",
-        "to keep track of what to fix next time"
+        "She is too tired to finish the cake.",
+        "She does not like the cake at all.",
+        "She is surprised that Daniel baked it.",
+        "The taste brings back memories."
       ],
       "correct_index": 3,
-      "explanation": "His notes record mistakes and corrections: \"too much flour; oven too hot; zest two lemons, not one.\" Each note tells him what to change on the next try."
+      "explanation": "She closes her eyes and says, \"It tastes exactly like hers.\" Closing her eyes shows she is enjoying the flavor and remembering all the birthdays when Grandma Rosa made it."
     },
     {
       "id": "t4-reading-049",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "On the third try, Daniel knew \"without anyone telling him\" that the batter was right because",
       "options": [
         "it matched what Grandma Rosa had described",
@@ -691,7 +691,7 @@
     {
       "id": "t4-reading-050",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The final line Daniel adds to his new card suggests that he",
       "options": [
         "still does not understand how to make the cake",
@@ -734,57 +734,57 @@
       "id": "t4-reading-053",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "Which of the following would be another good title for the passage about water treatment?",
+      "prompt": "Which sentence best states the main idea of the passage about drinking water?",
       "options": [
-        "The Journey of Clean Water",
-        "Why Towns Build Tall Water Towers",
-        "How Chlorine Was Discovered",
-        "Protecting Fish in Rivers and Lakes"
+        "Tap water is cleaned in several steps.",
+        "Water towers use gravity to push water through the pipes.",
+        "Chlorine kills germs that are too small to see.",
+        "Most towns take their water from rivers and lakes."
       ],
       "correct_index": 0,
-      "explanation": "The passage follows water from its source, through each treatment step, to the faucet. Water towers appear only in the last paragraph, so that title is too narrow."
+      "explanation": "The passage follows water from its source through screens, floc, settling, filters, and disinfectant to the tower and the faucet. The other choices are true, but each is one step of that journey."
     },
     {
       "id": "t4-reading-054",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'draw' most nearly means",
+      "prompt": "In the phrase \"large, calm tanks,\" the word 'calm' most nearly means",
       "options": [
-        "sketch",
-        "take",
-        "attract",
-        "pour"
+        "relaxed",
+        "still",
+        "warm",
+        "empty"
       ],
       "correct_index": 1,
-      "explanation": "Towns \"draw their water from a river, a lake, or wells,\" meaning they take or pull it from those sources. Sketch is the most common meaning of draw, but it does not fit water."
+      "explanation": "The water rests in calm tanks so \"the heavy floc slowly sinks to the bottom,\" which can happen only in water that is not moving. Relaxed is the meaning when people are calm, but tanks do not have feelings."
     },
     {
       "id": "t4-reading-055",
       "subtype": "comprehension",
       "difficulty": 3,
-      "prompt": "Based on the passage, why does the water rest in calm tanks before it is filtered?",
+      "prompt": "Based on the passage, what would most likely happen if the chemicals that form floc were left out?",
       "options": [
-        "so the chlorine has time to kill germs",
-        "so the water can cool down before use",
-        "so the heavy floc can sink out first",
-        "so fish can be removed from it"
+        "Germs would survive the trip through the pipes.",
+        "Sticks and leaves would reach the filters.",
+        "More dirt would stay floating in the water.",
+        "The water tower would lose its pressure."
       ],
       "correct_index": 2,
-      "explanation": "In the tanks, \"the heavy floc slowly sinks to the bottom,\" and only then does the water go through filters that trap \"smaller particles that are still floating.\" Chlorine is the trap: it is added at the end, after filtering."
+      "explanation": "The chemicals make \"tiny particles of dirt\" stick together into floc, which is heavy enough to sink. Without them, the tiny particles would not clump and settle. Screens, not chemicals, catch sticks and leaves, and chlorine is what kills germs."
     },
     {
       "id": "t4-reading-056",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Why does the author say that a water tower \"may look like a simple giant can\"?",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about water treatment most likely agree with?",
       "options": [
-        "to contrast its plain look with its important job",
-        "to explain how water towers are built",
-        "to suggest that water towers are not really needed",
-        "to show that water is stored in metal cans"
+        "Clean tap water depends on unseen work.",
+        "Water towers are the most important part of the system.",
+        "Water from deep wells needs no treatment at all.",
+        "Chlorine is added at the very start of treatment."
       ],
       "correct_index": 0,
-      "explanation": "The sentence continues, \"but it does important work.\" The word but sets up a contrast between the tower's ordinary appearance and its job of using gravity to push water through town."
+      "explanation": "The passage opens by noting that water pours out \"almost instantly\" but has passed through \"several stages of treatment\" first. The other choices overstate or contradict it; chlorine is added \"Finally.\""
     },
     {
       "id": "t4-reading-057",
@@ -818,48 +818,48 @@
       "id": "t4-reading-059",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, why did Naismith place the target high above the players' heads?",
+      "prompt": "Naismith wanted a game that rewarded skill rather than strength. Which choice from the passage best supports that goal?",
       "options": [
-        "so that players could not see the score",
-        "so that accuracy would matter most",
-        "so that the ball would not bounce away",
-        "so that the balcony would be used"
+        "using a soccer ball instead of a new kind of ball",
+        "placing the target high above the players' heads",
+        "nailing the baskets to the railing of a balcony",
+        "posting a list of thirteen rules"
       ],
       "correct_index": 1,
-      "explanation": "Naismith put the target high, \"where accuracy mattered more than muscle,\" because a goal on the ground \"could be defended by force.\""
+      "explanation": "The passage says he placed the target high, \"where accuracy mattered more than muscle.\" Nailing the baskets to the balcony is how the janitor's baskets were hung, a practical detail, not the reason for the design."
     },
     {
       "id": "t4-reading-060",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "In the third paragraph, the phrase \"get it out\" tells the reader that",
+      "prompt": "As used in the first paragraph, the word 'restless' most nearly means",
       "options": [
-        "the ball often fell through the basket",
-        "the ball stayed inside the basket after each score",
-        "players were not allowed to touch the basket",
-        "the janitor kept the ball after each game"
+        "unable to fall asleep",
+        "eager for a change",
+        "angry with their teacher",
+        "worn out from exercise"
       ],
       "correct_index": 1,
-      "explanation": "Someone had to climb up and get the ball out \"because the baskets still had their bottoms.\" A basket with a bottom holds the ball, which is why open nets later replaced them."
+      "explanation": "The students \"were bored with marching and gymnastics,\" so a restless class is one that wants something new to do. Unable to fall asleep is the common meaning, but these students are in a gym, not in bed."
     },
     {
       "id": "t4-reading-061",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Which sentence best states the main idea of the passage about basketball?",
+      "difficulty": 2,
+      "prompt": "The last paragraph of the passage about basketball mainly shows that",
       "options": [
-        "Peach baskets were used because the janitor could not find boxes.",
-        "Basketball was designed as a safe game of skill and caught on fast.",
-        "Basketball became an Olympic sport only forty-five years after it began.",
-        "Early basketball games had very low scores."
+        "Naismith disliked the changes made to his game",
+        "the game kept changing and growing after it began",
+        "peach baskets worked better than nets",
+        "basketball was played only in schools"
       ],
       "correct_index": 1,
-      "explanation": "The passage explains why Naismith invented the game, how he designed it to reward \"skill rather than strength,\" and how it \"spread quickly.\" The peach baskets and the Olympics are memorable details, but each covers only part of the story."
+      "explanation": "The paragraph describes the game spreading, players beginning to bounce the ball, nets replacing baskets, and an Olympic debut. Nothing suggests Naismith disliked the changes; he was there to watch in 1936."
     },
     {
       "id": "t4-reading-062",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Based on the passage, how did the rule against running with the ball make the game safer?",
       "options": [
         "Players would move more slowly and get less tired.",
@@ -875,7 +875,7 @@
     {
       "id": "t4-p1",
       "title": "Rivers of Ice",
-      "text": "A glacier begins as snow, but not ordinary snow. In places where more snow falls each winter than melts each summer, the leftover snow piles up year after year. As new layers press down on the old, the delicate flakes are crushed into grainy pellets and eventually, over decades or even centuries, into dense, solid ice. When that mass of ice grows thick enough, it begins to do something remarkable: it moves.\n\nThough it seems solid, glacial ice behaves somewhat like extremely thick syrup. Under the immense pressure of its own weight, the ice near the bottom slowly changes shape and flows downhill, while meltwater beneath the glacier can help it slide over the rock. Most glaciers creep forward only inches or a few feet a day, far too slowly to notice by watching.\n\nAs it advances, a glacier reshapes the land. Rocks frozen into its base scrape the ground like coarse sandpaper, grinding stone into fine powder. Rivers typically carve narrow, V-shaped valleys; glaciers widen and deepen them into broad U-shapes. When a glacier finally melts back, it leaves behind ridges of rock and gravel called moraines, which mark how far the ice once reached.\n\nToday glaciers cover about a tenth of Earth's land, most of it in Antarctica and Greenland, and they hold roughly two-thirds of the planet's fresh water. Many glaciers are now shrinking. Scientists watch them closely, because a glacier's growth or retreat is one of the clearest records of how a region's climate is changing.",
+      "text": "A glacier begins as snow, but not ordinary snow. In places where more snow falls each winter than melts each summer, the leftover snow piles up year after year. As new layers press down on the old, the delicate flakes are crushed into grainy pellets and eventually, over decades or even centuries, into dense, solid ice. When that mass of ice grows thick enough, it begins to do something remarkable: it moves.\n\nThough it seems solid, glacial ice behaves somewhat like extremely thick syrup. Under the immense pressure of its own weight, the ice near the bottom slowly changes shape and flows downhill, while meltwater beneath the glacier can help it slide over the rock. Most glaciers creep forward only inches or a few feet a day, far too slowly to notice by watching.\n\nAs it advances, a glacier reshapes the land. Rocks frozen into its base scrape the ground like coarse sandpaper, grinding stone into fine powder. Rivers typically carve narrow, V-shaped valleys; glaciers widen and deepen them into broad U-shapes. When a glacier finally melts back, it leaves behind ridges of rock and gravel called moraines, which mark how far the ice once reached.\n\nGlaciers still matter today. They cover about a tenth of Earth's land, most of it in Antarctica and Greenland, and they hold roughly two-thirds of the planet's fresh water. Many are now shrinking, and scientists watch them closely, because a glacier's growth or retreat is one of the clearest records of how a region's climate is changing.",
       "question_ids": [
         "t4-reading-023",
         "t4-reading-024",
@@ -889,7 +889,7 @@
     {
       "id": "t4-p2",
       "title": "A Cable Under the Sea",
-      "text": "In the 1850s, news traveled between Europe and North America no faster than a ship could sail, a voyage that took ten days or more. On land, telegraph wires already carried messages in minutes. An American businessman named Cyrus Field became convinced that a cable laid across the floor of the Atlantic Ocean could do the same between continents.\n\nMany people thought the idea was hopeless. The ocean was about two thousand miles wide and, in places, more than two miles deep. The cable would have to be strong enough to survive being lowered into the sea, yet able to carry a weak electrical signal all the way across.\n\nThe first attempts failed when the cable snapped and sank. In 1858, a cable was finally completed, and Britain's Queen Victoria sent a message of congratulations to the American president. Cities on both sides of the ocean celebrated with fireworks. But the signal was faint, the short message took about sixteen hours to send, and within a few weeks the cable stopped working altogether.\n\nField refused to give up. After years of raising money and improving the design, he tried again using the Great Eastern, the largest ship in the world, which could carry the entire cable in its enormous hold. In 1866 the ship succeeded. The new cable worked so well that messages could cross the ocean in minutes, and within a few years more cables followed. For the first time, people on two continents could learn of each other's news on the same day it happened.",
+      "text": "In the 1850s, news traveled between Europe and North America no faster than a ship could sail, a voyage that took ten days or more. On land, telegraph wires already carried messages in minutes. An American businessman named Cyrus Field became convinced that a cable laid across the floor of the Atlantic Ocean could do the same between continents.\n\nMany people thought the idea was hopeless. The ocean was about two thousand miles wide and, in places, more than two miles deep. The cable would have to be strong enough to survive being lowered into the sea, yet able to carry a weak electrical signal all the way across.\n\nThe first attempts failed when the cable snapped and sank. In 1858, a cable was finally completed, and Britain's Queen Victoria sent a message of congratulations to the American president. Cities on both sides of the ocean celebrated with fireworks. But the signal was faint, the short message took about sixteen hours to send, and within a few weeks the cable stopped working altogether.\n\nField refused to give up. After years of raising money, he had a new cable made that was thicker, stronger, and better protected, so it could carry a clearer signal. He tried again using the Great Eastern, the largest ship in the world, which could carry the entire cable in its enormous hold. In 1866 the ship succeeded. The new cable worked so well that messages could cross the ocean in minutes, and within a few years more cables followed. For the first time, people on two continents could learn of each other's news on the same day it happened.",
       "question_ids": [
         "t4-reading-030",
         "t4-reading-031",

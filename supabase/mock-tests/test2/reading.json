@@ -159,7 +159,7 @@
     {
       "id": "t2-reading-012",
       "subtype": "vocabulary",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Choose the word that means the same as the capitalized word.\nto VERIFY the facts",
       "options": [
         "record",
@@ -215,7 +215,7 @@
     {
       "id": "t2-reading-016",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na BELLIGERENT neighbor",
       "options": [
         "noisy",
@@ -229,7 +229,7 @@
     {
       "id": "t2-reading-017",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na PENSIVE mood",
       "options": [
         "anxious",
@@ -257,7 +257,7 @@
     {
       "id": "t2-reading-019",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nINCESSANT chatter",
       "options": [
         "pointless",
@@ -285,7 +285,7 @@
     {
       "id": "t2-reading-021",
       "subtype": "vocabulary",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na SUCCINCT summary",
       "options": [
         "accurate",
@@ -328,29 +328,29 @@
       "id": "t2-reading-024",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "The passage about autumn leaves is mainly about",
+      "prompt": "Which sentence best states the main idea of the passage about autumn leaves?",
       "options": [
-        "what causes leaves to change color and fall",
-        "how trees make sugar from sunlight",
-        "why some autumns are more colorful than others",
-        "why maples are more colorful than oaks"
+        "Trees change in ways that color and drop their leaves.",
+        "Yellow pigments are hidden inside leaves all summer.",
+        "The brightest reds follow sunny days and cool nights.",
+        "Trees drop their leaves because the leaves have died."
       ],
       "correct_index": 0,
-      "explanation": "Each paragraph explains part of the autumn change: green fading, yellows appearing, reds forming, and leaves dropping. Why some autumns are more colorful is a true detail from the third paragraph, but it is too narrow to be the main idea."
+      "explanation": "The passage explains fading green, appearing yellows, newly made reds, and the sealing-off that makes leaves fall. The yellow and red choices are true but each is one detail. The choice about dead leaves is not supported: the tree seals off the leaf to protect itself."
     },
     {
       "id": "t2-reading-025",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the third paragraph, the word 'spectacular' most nearly means",
+      "prompt": "In the sentence \"Reds and purples have a different story,\" the word 'story' most nearly means",
       "options": [
-        "visible from far away",
-        "strikingly beautiful",
-        "surprisingly unusual",
-        "carefully planned"
+        "tale that someone made up",
+        "explanation",
+        "floor of a building",
+        "news report"
       ],
       "correct_index": 1,
-      "explanation": "The sentence contrasts a hillside that looks spectacular \"one year and plain the next.\" Spectacular must be the opposite of plain, so it means strikingly beautiful."
+      "explanation": "The sentences that follow explain where reds and purples come from, so their different story is a different explanation. A made-up tale is the most common meaning of story, but nothing here is invented."
     },
     {
       "id": "t2-reading-026",
@@ -384,43 +384,43 @@
       "id": "t2-reading-028",
       "subtype": "comprehension",
       "difficulty": 3,
-      "prompt": "Based on the passage, which weather would most likely produce the brightest red leaves?",
+      "prompt": "Based on the passage, why would a warm, cloudy autumn most likely produce duller reds?",
       "options": [
-        "warm, cloudy days and warm nights",
-        "sunny days with nights far below freezing",
-        "sunny days with chilly nights that stay above freezing",
-        "several weeks of steady rain"
+        "Clouds wash the red pigment out of the leaves.",
+        "Warm weather makes chlorophyll break down faster.",
+        "Less sun means less sugar to make red.",
+        "Yellow pigments grow stronger and cover the reds."
       ],
       "correct_index": 2,
-      "explanation": "The passage says \"The brightest reds usually follow a stretch of sunny days and cool, but not freezing, nights.\" Sunny days with freezing nights is the trap: it gets the days right but the nights wrong."
+      "explanation": "Two parts of the passage must be combined. The first paragraph says sunlight gives the tree energy to make sugar, and the third says red pigments are made \"from sugar trapped in the leaves.\" Fewer sunny days means less sugar, so less red. Cooler weather, not warm weather, is what goes with chlorophyll breaking down."
     },
     {
       "id": "t2-reading-029",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Which statement about the yellow color of autumn leaves is supported by the passage?",
+      "difficulty": 2,
+      "prompt": "What is the function of the sentence \"These colors were in the leaf all along; they were simply covered up\"?",
       "options": [
-        "It was in the leaf before autumn began.",
-        "It is made from sugar trapped in the leaf.",
-        "It appears only after the first freeze.",
-        "It is caused by the leaf drying out."
+        "It shows yellow is uncovered, not newly made.",
+        "It explains why red leaves are brighter than yellow ones.",
+        "It describes how chlorophyll captures sunlight.",
+        "It shows that leaves change color only on sunny days."
       ],
       "correct_index": 0,
-      "explanation": "The passage says the yellow and orange pigments \"were in the leaf all along; they were simply covered up.\" Being made from trapped sugar is true of the red pigments, not the yellow ones."
+      "explanation": "The sentence follows the statement that yellow and orange pigments \"become visible\" once the green fades. It makes clear that these colors were present all summer and are only uncovered, which sets up the contrast with reds, which are made new in the fall."
     },
     {
       "id": "t2-reading-030",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "What is the passage about the Brooklyn Bridge mainly about?",
+      "prompt": "Which sentence best states the main idea of the passage about the Brooklyn Bridge?",
       "options": [
-        "the dangers workers faced inside the caissons",
-        "why ferries were dangerous on the East River",
-        "how caissons were used to build bridge towers",
-        "one family's struggle to finish a famous bridge"
+        "Workers in the caissons suffered from a painful illness.",
+        "John Roebling designed a bridge he never saw finished.",
+        "Emily Roebling was the bridge's official chief engineer.",
+        "Three Roeblings kept the project alive."
       ],
       "correct_index": 3,
-      "explanation": "The passage follows three Roeblings through an injury, an illness, and fourteen years of work until the bridge opened. The dangers in the caissons are a true and important detail, but they are only one part of that larger story."
+      "explanation": "The passage follows John, Washington, and Emily as each carries the project forward after injury and illness. The caisson illness and John's death are true details. The passage says only that people \"came to believe\" Emily was running the project, not that she held the official job."
     },
     {
       "id": "t2-reading-031",
@@ -454,15 +454,15 @@
       "id": "t2-reading-033",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, why were the caissons filled with pressurized air?",
+      "prompt": "Based on the passage, Washington Roebling's illness was most likely caused by",
       "options": [
-        "to keep the river water out",
-        "to help workers breathe more easily",
-        "to make the wooden boxes float",
-        "to protect workers from the bends"
+        "coming up too quickly from a caisson",
+        "the ferry accident at the dock",
+        "an infection like the one his father had",
+        "the winter ice on the East River"
       ],
       "correct_index": 0,
-      "explanation": "The passage says the caissons were \"filled with pressurized air to keep the water out.\" The bends was actually a danger of working in them, not something the air prevented."
+      "explanation": "The passage says \"Many workers who came back up too quickly suffered\" from the bends, and then that \"Washington Roebling himself was struck.\" The word himself links him to those workers. The ferry accident and the infection belong to his father's story."
     },
     {
       "id": "t2-reading-034",
@@ -481,21 +481,21 @@
     {
       "id": "t2-reading-035",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Why did many people come to believe that Emily Roebling was running the project herself?",
+      "difficulty": 2,
+      "prompt": "The author's attitude toward Emily Roebling can best be described as",
       "options": [
-        "She was officially named chief engineer after her husband died.",
-        "She gave many newspaper interviews about the bridge.",
-        "She understood the work and dealt with the engineers daily.",
-        "She designed the stone towers of the bridge."
+        "doubtful",
+        "amused",
+        "admiring",
+        "disapproving"
       ],
       "correct_index": 2,
-      "explanation": "She studied until she \"understood the project in detail,\" and every day she carried instructions to the engineers and brought back their questions. Her husband did not die, so the choice about replacing him is false."
+      "explanation": "The author says she \"stepped in,\" studied until she \"understood the project in detail,\" and calls it fitting that she rode across first. Each detail praises her effort; nothing questions or mocks it."
     },
     {
       "id": "t2-reading-036",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The author uses the word 'Fittingly' in the last sentence to suggest that",
       "options": [
         "Emily had secretly been the true designer of the bridge",
@@ -526,27 +526,27 @@
       "difficulty": 2,
       "prompt": "Which statement best expresses the main idea of the passage about Benjamin Banneker?",
       "options": [
-        "Banneker taught himself skills that led to remarkable achievements.",
-        "Banneker built a wooden clock that kept accurate time for decades.",
-        "Banneker was the most famous clockmaker in the American colonies.",
-        "Banneker's almanacs sold better than any other books of his time."
+        "His achievements backed his call for equal rights.",
+        "He built a wooden clock that kept good time for decades.",
+        "He helped survey the boundaries of the new national capital.",
+        "His almanacs were popular with farmers in the 1790s."
       ],
       "correct_index": 0,
-      "explanation": "The passage stresses that \"Most of what he learned, he taught himself,\" and then lists his clock, his astronomy, his survey work, and his almanacs. The wooden clock is a true detail, but it is only one of his achievements, so it is too narrow."
+      "explanation": "Each wrong choice is a true achievement from one paragraph. The passage connects them all in its last line: his achievements \"made his argument hard to ignore.\" Only the keyed choice covers the whole passage."
     },
     {
       "id": "t2-reading-039",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'relied' most nearly means",
+      "prompt": "In the sentence \"The clock struck every hour,\" the word 'struck' most nearly means",
       "options": [
-        "commented",
-        "insisted",
-        "depended",
-        "experimented"
+        "hit something hard",
+        "stopped working",
+        "sounded the time",
+        "was damaged"
       ],
       "correct_index": 2,
-      "explanation": "Farmers relied on almanacs for information about sunrise, the moon, and the tides, meaning they depended on those books to plan their work."
+      "explanation": "A clock that strikes the hour rings or chimes to announce it. Hit something hard is the everyday meaning of struck, but a working clock that \"kept accurate time for decades\" was not hitting or breaking anything."
     },
     {
       "id": "t2-reading-040",
@@ -579,7 +579,7 @@
     {
       "id": "t2-reading-042",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The passage suggests that making an almanac required",
       "options": [
         "patience and skill in mathematics and astronomy",
@@ -593,16 +593,16 @@
     {
       "id": "t2-reading-043",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "What does the author mean by saying that Banneker's \"own achievements made his argument hard to ignore\"?",
+      "difficulty": 2,
+      "prompt": "Why does the author most likely end the passage with Banneker's letter to Jefferson?",
       "options": [
-        "His letter was too long for anyone to read.",
-        "His success proved his point.",
-        "His fame made other scientists jealous.",
-        "His almanac included arguments about farming."
+        "to prove that Jefferson admired Banneker's almanac",
+        "to show that his accomplishments mattered beyond science",
+        "to explain how Banneker got his job surveying the capital",
+        "to point out that Banneker's almanacs sold widely"
       ],
       "correct_index": 1,
-      "explanation": "Banneker argued that Black Americans \"were just as capable as anyone else.\" His clock, astronomy, and almanacs showed exactly that kind of ability, so his own life supported his argument."
+      "explanation": "The letter argues that Black Americans \"deserved the same rights,\" and the final sentence says his achievements supported that argument. The passage never says how Jefferson reacted, and the sales of the almanacs come from an earlier paragraph."
     },
     {
       "id": "t2-reading-044",
@@ -622,15 +622,15 @@
       "id": "t2-reading-045",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "The author compares the letters to \"startled birds\" to show that",
+      "prompt": "Why does the story mention that Marcus had spelled the word \"a dozen times at the kitchen table\"?",
       "options": [
-        "the gym was noisy and full of motion",
-        "the spelling suddenly fell apart in his mind",
-        "Marcus was thinking about being outdoors",
-        "the index cards had fallen to the floor"
+        "to show that his aunt was a strict teacher",
+        "to show that nerves, not ignorance, were the problem",
+        "to explain why he asked for the definition",
+        "to suggest that he had practiced too much"
       ],
       "correct_index": 1,
-      "explanation": "Startled birds fly off in every direction. Marcus \"knew this word,\" but under the lights the letters seemed to scatter, so the comparison shows his memory of the spelling coming apart. The gym was silent, not noisy."
+      "explanation": "The detail comes right after \"He knew this word\" and right before \"But now, under the bright lights,\" the letters scattered. The contrast shows that pressure, not a lack of practice, caused the problem. He asked for the definition to buy time, not because of his practice."
     },
     {
       "id": "t2-reading-046",
@@ -650,48 +650,48 @@
       "id": "t2-reading-047",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the story, the word 'traced' most nearly means",
+      "prompt": "The phrase \"polite clapping\" suggests that the audience",
       "options": [
-        "drew the shapes of",
-        "copied from a card",
-        "pointed at",
-        "erased"
+        "clapped to be kind",
+        "cheered loudly for Marcus",
+        "was rude to Marcus as he left",
+        "clapped for a long time"
       ],
       "correct_index": 0,
-      "explanation": "Marcus pressed his finger against his palm and \"slowly traced the letters,\" meaning he drew each letter's shape with his finger. He says the letters aloud only afterward."
+      "explanation": "Marcus had just misspelled a word and was leaving the stage. Polite clapping is the quiet applause people give to be kind, which contrasts with the louder applause after he spelled rhythm."
     },
     {
       "id": "t2-reading-048",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "What did Marcus do right before he spelled rhythm into the microphone?",
+      "prompt": "What can the reader infer from the detail that Marcus \"let out a breath he hadn't known he was holding\"?",
       "options": [
-        "He asked for the word to be used in a sentence.",
-        "He misspelled the word silhouette.",
-        "He traced the letters on his palm.",
-        "He asked his aunt for help."
+        "He expected to win the whole spelling bee.",
+        "He was annoyed that the judge took so long.",
+        "He had been more tense than he realized.",
+        "He wanted the audience to cheer louder."
       ],
       "correct_index": 2,
-      "explanation": "He remembered his aunt's trick, \"pressed his finger against his palm,\" and traced the letters. Then he spelled the word aloud. Asking for a sentence came earlier, before he remembered the trick, and misspelling silhouette happened two rounds later."
+      "explanation": "Holding a breath without noticing is a sign of hidden tension. He lets it out only when the judge nods and the bell rings, so the detail shows how nervous he had been."
     },
     {
       "id": "t2-reading-049",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What does the aunt's final comment suggest about her?",
       "options": [
-        "She is disappointed that Marcus lost the bee.",
-        "She thinks he should have asked for more definitions.",
-        "She did not see him misspell the last word.",
-        "She values his calm effort more than whether he won."
+        "She is relieved that the long contest is finally over.",
+        "She believes he would have won if he had not panicked.",
+        "She wants him to practice harder for next year.",
+        "She values his calm more than the result."
       ],
       "correct_index": 3,
-      "explanation": "She hugs him and says, \"You didn't panic,\" adding that this is the part she will remember. She cares most about how he handled the pressure, not the result."
+      "explanation": "She says, \"You didn't panic,\" and that this is the part she will remember, even though he lost. The choice about panicking reverses the story: she praises him precisely because he did not panic."
     },
     {
       "id": "t2-reading-050",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The comparison of the letters to \"stepping stones across a creek\" suggests that",
       "options": [
         "the rest of the letters came one by one",
@@ -705,7 +705,7 @@
     {
       "id": "t2-reading-051",
       "subtype": "comprehension",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "According to the passage, how often are weather balloons released at each location?",
       "options": [
         "several times a day",
@@ -719,49 +719,49 @@
     {
       "id": "t2-reading-052",
       "subtype": "comprehension",
-      "difficulty": 1,
+      "difficulty": 2,
       "prompt": "The passage about weather forecasting is mainly about",
       "options": [
-        "why satellites are better than weather balloons",
-        "the history of weather forecasting since 1980",
-        "how to tell when it is about to rain",
-        "how forecasts are made"
+        "how weather balloons radio back their readings",
+        "why forecasts are more accurate than in 1980",
+        "what a 70 percent chance of rain means",
+        "how forecasts are made and why they have limits"
       ],
       "correct_index": 3,
-      "explanation": "The passage moves from collecting measurements, to computer calculations, to the meteorologist's final forecast and its limits. That whole process is its main subject."
+      "explanation": "The passage moves from measurements to computers to meteorologists, and it ends with why no forecast \"can see very far ahead.\" The other choices are true details, each from a single paragraph."
     },
     {
       "id": "t2-reading-053",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "As used in the passage, the word 'reliable' most nearly means",
+      "prompt": "As used in the third paragraph, the word 'models' most nearly means",
       "options": [
-        "detailed",
-        "popular",
-        "dependable",
-        "complicated"
+        "small copies of real objects",
+        "people who pose for pictures",
+        "forecasting programs",
+        "the newest computers for sale"
       ],
       "correct_index": 2,
-      "explanation": "The sentence compares how accurate forecasts are now and in 1980, so reliable means dependable, able to be trusted."
+      "explanation": "Meteorologists \"compare several different computer models\" after studying the computer results, so models here are the programs that make predictions. Small copies, as in a model airplane, is the common meaning, but it does not fit forecasting."
     },
     {
       "id": "t2-reading-054",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, a 30 percent chance of rain means that on days with similar conditions, rain falls at a given spot",
+      "prompt": "Why does the author compare today's five-day forecast with a one-day forecast from 1980?",
       "options": [
-        "for about three hours of the day",
-        "about three times out of ten",
-        "on about three days of every week",
-        "only during the first 30 minutes"
+        "to prove that forecasts are now perfect",
+        "to show how much forecasts have improved",
+        "to explain why ten-day forecasts fail",
+        "to show that 1980 forecasters were careless"
       ],
       "correct_index": 1,
-      "explanation": "The passage explains that 70 percent means rain falls \"about seven times out of ten.\" Using the same rule, 30 percent means about three times out of ten."
+      "explanation": "The comparison follows the sentence \"Forecasts have become much more accurate over the years.\" It is evidence of improvement. The very next sentences say no forecast can see far ahead, so the passage does not claim forecasts are perfect."
     },
     {
       "id": "t2-reading-055",
       "subtype": "comprehension",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which conclusion is best supported by the passage about weather forecasting?",
       "options": [
         "More precise starting measurements would likely improve long-range forecasts.",
@@ -775,16 +775,16 @@
     {
       "id": "t2-reading-056",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "Why does the author say the imaginary boxes are \"stacked like building blocks\"?",
+      "difficulty": 2,
+      "prompt": "Which statement would the author of the passage about forecasting most likely agree with?",
       "options": [
-        "to suggest that forecasting is as easy as a game",
-        "to help readers picture how the air is divided up",
-        "to explain why computers sometimes make mistakes",
-        "to show that the boxes are solid and heavy"
+        "Computers will soon make perfect forecasts possible.",
+        "Good forecasts depend on both computers and human judgment.",
+        "Satellites are the only reliable source of weather data.",
+        "Forecasts for two weeks ahead are now dependable."
       ],
       "correct_index": 1,
-      "explanation": "The comparison gives readers a familiar picture: small units piled up \"from the ground to the edge of space.\" It explains how the computer organizes the air, not that the job is easy."
+      "explanation": "The passage says \"Computer predictions are not perfect, so meteorologists study the results\" and use their own experience. The other choices overstate or contradict it: satellites are one of several sources, and forecasts beyond about ten days are \"little better than a guess.\""
     },
     {
       "id": "t2-reading-057",
@@ -817,58 +817,58 @@
     {
       "id": "t2-reading-059",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "In the phrase \"fresh produce,\" the word 'produce' most nearly means",
+      "difficulty": 2,
+      "prompt": "In the sentence \"A parking lot serves cars; a garden serves people,\" the word 'serves' most nearly means",
       "options": [
-        "fruits and vegetables",
-        "to create or make",
-        "products made in a factory",
-        "the cost of something"
+        "is useful to",
+        "brings food to",
+        "works for pay for",
+        "starts play in a game for"
       ],
       "correct_index": 0,
-      "explanation": "Here produce is a noun: it follows the word fresh and names something a grocery store sells. Earlier in the same paragraph, \"can produce a surprising amount\" uses the verb meaning to make, which is the trap."
+      "explanation": "The author is contrasting who benefits from each use of the lot. Brings food to is the trap: in a passage about vegetables it sounds right, but a parking lot does not bring food to cars, so the word must mean is useful to."
     },
     {
       "id": "t2-reading-060",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "How does the author respond to people who say gardens cost too much?",
+      "prompt": "The fourth paragraph of the passage about gardens mainly serves to",
       "options": [
-        "by agreeing that the empty lot should become a parking lot instead",
-        "by noting that grants and volunteers help",
-        "by arguing that store vegetables cost even more",
-        "by claiming that gardens need no money at all"
+        "describe how the garden was built",
+        "answer an objection to the author's position",
+        "explain the benefits of fresh food",
+        "list the costs of soil and lumber"
       ],
       "correct_index": 1,
-      "explanation": "The author admits \"a garden needs money for soil, lumber, and water\" but adds that cities offer grants and \"volunteers provide most of the work for free.\" The author never says gardens need no money."
+      "explanation": "The paragraph begins \"Some people argue that gardens cost too much,\" admits that gardens need money, and then answers with grants and volunteers. The costs of soil and lumber are mentioned, but only as part of answering the objection."
     },
     {
       "id": "t2-reading-061",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "The author mentions knowing \"maybe three people\" on the block in order to",
+      "prompt": "The passage suggests that before the garden existed, the author's block",
       "options": [
-        "complain that the neighbors used to be unfriendly",
-        "show how much the garden has brought neighbors together",
-        "prove that the street was once dangerous",
-        "explain why the garden took a summer to build"
+        "had no grocery stores anywhere nearby",
+        "gave neighbors few chances to meet",
+        "was a dangerous place at night",
+        "was crowded with parking lots"
       ],
       "correct_index": 1,
-      "explanation": "The detail sets up a contrast: before the garden, three names; \"Now I know dozens.\" It supports the point that \"a garden grows more than vegetables.\""
+      "explanation": "The author knew \"maybe three people\" before the garden and \"dozens\" after it, which suggests neighbors had little reason to meet. The passage mentions neighbors who \"live far from a grocery store,\" which is not the same as having none at all."
     },
     {
       "id": "t2-reading-062",
       "subtype": "comprehension",
-      "difficulty": 3,
-      "prompt": "What does the author mean by \"A parking lot serves cars; a garden serves people\"?",
+      "difficulty": 2,
+      "prompt": "Based on the last paragraph, the author would most likely agree that",
       "options": [
-        "Parking lots can be built faster than gardens.",
-        "Gardens and parking lots cost about the same.",
-        "A garden would do more for the community than a parking lot.",
-        "Cars need more space than people do."
+        "gardens should replace every parking lot",
+        "cities should pay for all of a garden's work",
+        "more people will help than you might expect",
+        "only experienced gardeners should start a garden"
       ],
       "correct_index": 2,
-      "explanation": "The sentence comes right after the author answers the cost argument. By contrasting who each one helps, the author argues that a garden is the better use of the lot for the neighborhood."
+      "explanation": "The passage ends, \"You may be surprised at how many people are ready to pick up a shovel.\" The other choices go too far or contradict the passage, which says volunteers, not cities, \"provide most of the work.\""
     }
   ],
   "passages": [
