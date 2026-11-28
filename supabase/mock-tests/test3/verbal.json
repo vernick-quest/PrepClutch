@@ -290,10 +290,10 @@
         "ewe",
         "stallion",
         "mare",
-        "doe"
+        "sow"
       ],
       "correct_index": 1,
-      "explanation": "A ewe, mare and doe are all female animals: a female sheep, horse and deer. A stallion is a male horse."
+      "explanation": "A ewe, mare and sow are all female farm animals: a female sheep, horse and pig. A stallion is a male horse."
     },
     {
       "id": "t3-verbal-022",
