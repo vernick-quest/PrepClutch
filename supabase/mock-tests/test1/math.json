@@ -103,21 +103,21 @@
     {
       "id": "t1-math-008",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the value of 2⁵?",
+      "difficulty": 3,
+      "prompt": "If x = −4, what is the value of −x² + 2x?",
       "options": [
-        "10",
-        "32",
-        "25",
-        "64"
+        "8",
+        "−24",
+        "24",
+        "−8"
       ],
       "correct_index": 1,
-      "explanation": "2⁵ means five 2s multiplied: 2 × 2 × 2 × 2 × 2 = 32. Writing 2 × 5 = 10 is the most common slip."
+      "explanation": "Square first, then apply the negative sign: x² = 16, so −x² = −16. And 2x = −8. Then −16 + (−8) = −24. Treating −x² as (−x)² = 16 gives the trap answer 8."
     },
     {
       "id": "t1-math-009",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which of these numbers is between 8 and 9?",
       "options": [
         "√60",
@@ -131,7 +131,7 @@
     {
       "id": "t1-math-010",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (6 × 10⁵) ÷ (3 × 10⁻²)?",
       "options": [
         "2 × 10³",
@@ -159,7 +159,7 @@
     {
       "id": "t1-math-012",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (−3)³ − (−2)⁴?",
       "options": [
         "−11",
@@ -174,20 +174,20 @@
       "id": "t1-math-013",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "What is the value of |−12| − |5 − 9|?",
+      "prompt": "What is −|−8 + 3| − |−2|?",
       "options": [
-        "16",
-        "−16",
-        "−8",
-        "8"
+        "3",
+        "−3",
+        "7",
+        "−7"
       ],
       "correct_index": 3,
-      "explanation": "Absolute value is distance from zero, so |−12| = 12 and |5 − 9| = |−4| = 4. Then 12 − 4 = 8."
+      "explanation": "Inside the first bars, −8 + 3 = −5, and |−5| = 5, so the first part is −5. |−2| = 2. Then −5 − 2 = −7."
     },
     {
       "id": "t1-math-014",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a class of 30 students, 18 play soccer, 15 play basketball, and 7 play neither sport. How many students play both sports?",
       "options": [
         "10",
@@ -201,7 +201,7 @@
     {
       "id": "t1-math-015",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "How many square inches are in 3 square feet?",
       "options": [
         "432",
@@ -215,7 +215,7 @@
     {
       "id": "t1-math-016",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A leaky faucet drips 15 milliliters of water every minute. How many liters does it drip in one day?",
       "options": [
         "0.9",
@@ -229,16 +229,16 @@
     {
       "id": "t1-math-017",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "Two angles are supplementary. One of them measures 65°. What is the measure of the other?",
+      "difficulty": 2,
+      "prompt": "An angle measures 4 times as much as its complement. What is the measure of the angle?",
       "options": [
-        "25°",
-        "135°",
-        "295°",
-        "115°"
+        "18°",
+        "144°",
+        "36°",
+        "72°"
       ],
       "correct_index": 3,
-      "explanation": "Supplementary angles add to 180°, so 180° − 65° = 115°. 25° would be the answer for complementary angles, which add to 90°."
+      "explanation": "An angle and its complement add to 90°. If the complement is c, then 4c + c = 90, so c = 18 and the angle is 4 × 18 = 72°. 18° is the complement, not the angle."
     },
     {
       "id": "t1-math-018",
@@ -257,35 +257,35 @@
     {
       "id": "t1-math-019",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the name for a chord that passes through the center of a circle?",
+      "difficulty": 2,
+      "prompt": "The circumference of a circle is 10π centimeters. What is the area of the circle?",
       "options": [
-        "radius",
-        "tangent",
-        "arc",
-        "diameter"
+        "100π square centimeters",
+        "10π square centimeters",
+        "5π square centimeters",
+        "25π square centimeters"
       ],
       "correct_index": 3,
-      "explanation": "A chord connects two points on a circle; the longest chord goes through the center and is the diameter. A radius only goes from the center to the edge."
+      "explanation": "Circumference = 2πr, so 2πr = 10π and r = 5. Area = πr² = 25π. Squaring the diameter (10) gives the trap 100π."
     },
     {
       "id": "t1-math-020",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "Which number is divisible by both 3 and 4?",
+      "prompt": "What is the greatest three-digit number that is divisible by 3, 4, and 5?",
       "options": [
-        "138",
-        "148",
-        "156",
-        "162"
+        "990",
+        "999",
+        "960",
+        "900"
       ],
       "correct_index": 2,
-      "explanation": "A number is divisible by 3 if its digits add to a multiple of 3, and by 4 if its last two digits form a multiple of 4. Only 156 passes both (1 + 5 + 6 = 12, and 56 = 4 × 14)."
+      "explanation": "A number divisible by 3, 4, and 5 is a multiple of their least common multiple, 60. The largest multiple of 60 below 1,000 is 16 × 60 = 960. 990 is not divisible by 4."
     },
     {
       "id": "t1-math-021",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is the value of 4⁰ + 2⁻²?",
       "options": [
         "1/4",
@@ -299,16 +299,16 @@
     {
       "id": "t1-math-022",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is the prime factorization of 180?",
+      "difficulty": 3,
+      "prompt": "Two numbers have a greatest common factor of 4 and a least common multiple of 48. One of the numbers is 12. What is the other number?",
       "options": [
-        "2² × 3² × 5",
-        "2 × 3² × 10",
-        "2² × 3 × 15",
-        "2³ × 3² × 5"
+        "16",
+        "4",
+        "36",
+        "192"
       ],
       "correct_index": 0,
-      "explanation": "180 = 2 × 90 = 2 × 2 × 45 = 2 × 2 × 3 × 3 × 5, which is 2² × 3² × 5. Every factor must be prime, so 10 and 15 are not allowed."
+      "explanation": "For two numbers, GCF × LCM = the product of the numbers: 4 × 48 = 192 = 12 × n, so n = 16. Check: 12 and 16 have GCF 4 and LCM 48."
     },
     {
       "id": "t1-math-023",
@@ -328,16 +328,16 @@
       "id": "t1-math-024",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "In the figure, two parallel lines are cut by a line. What is the value of x?",
+      "prompt": "In the figure, two parallel lines are cut by a transversal. What is the value of x?",
       "options": [
-        "72°",
-        "18°",
-        "98°",
-        "108°"
+        "72",
+        "18",
+        "98",
+        "108"
       ],
       "correct_index": 3,
-      "explanation": "The 72° angle and angle x are on the same side of the crossing line and between the parallel lines, so they add to 180°: x = 180° − 72° = 108°.",
-      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"260\" height=\"170\"><line x1=\"10\" y1=\"55\" x2=\"250\" y2=\"55\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"10\" y1=\"125\" x2=\"250\" y2=\"125\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"92.0\" y1=\"165\" x2=\"140.7\" y2=\"15\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"220,50 227,55 220,60\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"220,120 227,125 220,130\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"107\" y=\"75\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">72°</text><text x=\"90\" y=\"109\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x</text></svg>"
+      "explanation": "The 72° angle and angle x are on the same side of the transversal and between the parallel lines, so they add to 180°: x = 180 − 72 = 108.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 170\" width=\"260\" height=\"170\"><line x1=\"10\" y1=\"55\" x2=\"250\" y2=\"55\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"10\" y1=\"125\" x2=\"250\" y2=\"125\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"92.0\" y1=\"165\" x2=\"140.7\" y2=\"15\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"220,50 227,55 220,60\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"220,120 227,125 220,130\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"107\" y=\"75\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">72°</text><text x=\"90\" y=\"109\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text></svg>"
     },
     {
       "id": "t1-math-025",
@@ -370,7 +370,7 @@
     {
       "id": "t1-math-027",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Ana can rake the yard by herself in 3 hours. Ben can rake the same yard by himself in 6 hours. How long will it take them to rake the yard working together?",
       "options": [
         "2 hours",
@@ -398,7 +398,7 @@
     {
       "id": "t1-math-029",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "An $80 jacket is marked 25% off. At the register, a coupon takes another 10% off the sale price. What is the final price?",
       "options": [
         "$52",
@@ -426,21 +426,21 @@
     {
       "id": "t1-math-031",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "In a chess club, the ratio of seventh graders to eighth graders is 4 : 7. The club has 33 members. How many are eighth graders?",
+      "difficulty": 3,
+      "prompt": "The ratio of boys to girls in a club is 3 : 4. After 6 more boys join, the ratio of boys to girls becomes 1 : 1. How many girls are in the club?",
       "options": [
-        "12",
-        "7",
-        "21",
-        "24"
+        "18",
+        "6",
+        "24",
+        "30"
       ],
       "correct_index": 2,
-      "explanation": "The ratio has 4 + 7 = 11 parts, so each part is 33 ÷ 11 = 3 members. Eighth graders are 7 parts: 7 × 3 = 21."
+      "explanation": "Write the club as 3k boys and 4k girls. After 6 boys join, 3k + 6 = 4k, so k = 6. There are 4 × 6 = 24 girls (and 18 boys before the new members came)."
     },
     {
       "id": "t1-math-032",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "On a map, 1 inch represents 40 miles. Two towns are 2 3/4 inches apart on the map. How many miles apart are the towns?",
       "options": [
         "80",
@@ -482,7 +482,7 @@
     {
       "id": "t1-math-035",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Solve for y: 5(y − 2) = 3y + 8",
       "options": [
         "5",
@@ -497,20 +497,20 @@
       "id": "t1-math-036",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "If 3(2x − 5) = 4x + 9, what is x?",
+      "prompt": "Solve for x: x/2 + x/3 = 15",
       "options": [
-        "7",
-        "2",
-        "12",
-        "24"
+        "3",
+        "90",
+        "18",
+        "6"
       ],
       "correct_index": 2,
-      "explanation": "Distribute the 3 to BOTH terms: 6x − 15 = 4x + 9. Then 2x = 24, so x = 12."
+      "explanation": "Half of x plus a third of x is 3/6 + 2/6 = 5/6 of x. So 5/6 of x is 15, which means 1/6 of x is 3 and x = 18. Check: 9 + 6 = 15."
     },
     {
       "id": "t1-math-037",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which describes all solutions of 4 − 3x > 19?",
       "options": [
         "x < −5",
@@ -524,7 +524,7 @@
     {
       "id": "t1-math-038",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Maria's age is 4 more than twice her brother's age. The sum of their ages is 25. How old is Maria?",
       "options": [
         "7",
@@ -538,7 +538,7 @@
     {
       "id": "t1-math-039",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The sum of three consecutive odd numbers is 81. What is the smallest of the three?",
       "options": [
         "25",
@@ -552,35 +552,35 @@
     {
       "id": "t1-math-040",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A rectangular vegetable garden measures 14 feet by 9 feet. How many square feet of ground does it cover?",
+      "difficulty": 3,
+      "prompt": "Nora bikes 12 miles to the lake at 12 miles per hour and returns along the same path at 6 miles per hour. What is her average speed for the whole round trip?",
       "options": [
-        "126 square feet",
-        "46 square feet",
-        "23 square feet",
-        "116 square feet"
+        "8 miles per hour",
+        "9 miles per hour",
+        "18 miles per hour",
+        "6 miles per hour"
       ],
       "correct_index": 0,
-      "explanation": "Area of a rectangle = length × width = 14 × 9 = 126 square feet. 46 is the perimeter, which adds the sides instead."
+      "explanation": "The trip there takes 1 hour and the trip back takes 2 hours, so she rides 24 miles in 3 hours: 24 ÷ 3 = 8 miles per hour. Averaging 12 and 6 (to get 9) ignores that she spends longer at the slow speed."
     },
     {
       "id": "t1-math-041",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A square has an area of 49 square centimeters. What is its perimeter?",
+      "difficulty": 3,
+      "prompt": "A room is 12 feet long, 9 feet wide, and 8 feet high. What is the straight-line distance from a bottom corner of the room to the opposite top corner?",
       "options": [
-        "7 centimeters",
-        "14 centimeters",
-        "28 centimeters",
-        "196 centimeters"
+        "15 feet",
+        "29 feet",
+        "17 feet",
+        "20 feet"
       ],
       "correct_index": 2,
-      "explanation": "Each side is √49 = 7 cm, and a square has 4 equal sides, so the perimeter is 4 × 7 = 28 cm."
+      "explanation": "The floor diagonal is √(12² + 9²) = √225 = 15 feet. That diagonal and the 8-foot height make another right triangle: √(15² + 8²) = √289 = 17 feet. 15 is only the floor diagonal."
     },
     {
       "id": "t1-math-042",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The length of a rectangle is 3 times its width. The perimeter of the rectangle is 48 centimeters. What is its area?",
       "options": [
         "432 square centimeters",
@@ -594,7 +594,7 @@
     {
       "id": "t1-math-043",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "The area of a circle is 49π square inches. What is the diameter of the circle?",
       "options": [
         "7 inches",
@@ -622,35 +622,35 @@
     {
       "id": "t1-math-045",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "One leg of a right triangle is 18 centimeters long, and the hypotenuse is 30 centimeters long. How long is the other leg?",
+      "difficulty": 3,
+      "prompt": "How many ounces of pure orange juice must be added to 20 ounces of a drink that is 10% orange juice to make a drink that is 25% orange juice?",
       "options": [
-        "12 centimeters",
-        "24 centimeters",
-        "48 centimeters",
-        "21 centimeters"
+        "3",
+        "4",
+        "5",
+        "6"
       ],
       "correct_index": 1,
-      "explanation": "Use a² + b² = c²: 18² + b² = 30², so b² = 900 − 324 = 576 and b = 24. Just subtracting 30 − 18 = 12 skips the squares."
+      "explanation": "The drink starts with 10% of 20 = 2 ounces of juice. Adding j ounces of juice gives 2 + j ounces of juice in 20 + j ounces of drink, and 2 + j = 0.25(20 + j) gives 0.75j = 3, so j = 4. Check: 6 out of 24 is 25%."
     },
     {
       "id": "t1-math-046",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A 25-foot ladder leans against a wall. The bottom of the ladder is 7 feet from the wall. How high up the wall does the ladder reach?",
+      "difficulty": 3,
+      "prompt": "Kim has 22 coins, all nickels and dimes. They are worth $1.70 in all. How many dimes does she have?",
       "options": [
-        "18 feet",
-        "26 feet",
-        "32 feet",
-        "24 feet"
+        "10",
+        "11",
+        "17",
+        "12"
       ],
       "correct_index": 3,
-      "explanation": "The ladder is the hypotenuse, so height² = 25² − 7² = 625 − 49 = 576, and √576 = 24 feet."
+      "explanation": "If all 22 coins were nickels they would be worth $1.10, which is $0.60 short. Each dime adds $0.05 more than a nickel, so there are 0.60 ÷ 0.05 = 12 dimes (and 10 nickels)."
     },
     {
       "id": "t1-math-047",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "On a coordinate grid, how far apart are the points (−2, 3) and (4, 11)?",
       "options": [
         "14",
@@ -664,7 +664,7 @@
     {
       "id": "t1-math-048",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the slope of the line that passes through (1, 4) and (5, −4)?",
       "options": [
         "2",
@@ -678,16 +678,16 @@
     {
       "id": "t1-math-049",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "Jordan's quiz scores are 84, 90, 76, 88, and 92. What is his mean score?",
+      "difficulty": 3,
+      "prompt": "In a class, the 12 boys had a mean test score of 80 and the 18 girls had a mean test score of 85. What was the mean score of the whole class?",
       "options": [
-        "88",
-        "16",
+        "82.5",
+        "82",
         "84",
-        "86"
+        "83"
       ],
       "correct_index": 3,
-      "explanation": "The mean is the sum divided by how many: 430 ÷ 5 = 86. 88 is the median and 16 is the range."
+      "explanation": "The boys' scores total 12 × 80 = 960 and the girls' total 18 × 85 = 1,530. All 30 students total 2,490, and 2,490 ÷ 30 = 83. Averaging 80 and 85 (82.5) ignores that there are more girls."
     },
     {
       "id": "t1-math-050",
@@ -720,7 +720,7 @@
     {
       "id": "t1-math-052",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The mean of 6 numbers is 15. If the number 25 is removed, what is the mean of the 5 numbers that are left?",
       "options": [
         "15",
@@ -763,7 +763,7 @@
       "id": "t1-math-055",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "The table shows how many cans each homeroom collected.\nRoom 101: 48\nRoom 102: 35\nRoom 103: 62\nRoom 104: 55\nWhat percent of all the cans did Room 103 collect?",
+      "prompt": "The list shows how many cans each homeroom collected.\nRoom 101: 48\nRoom 102: 35\nRoom 103: 62\nRoom 104: 55\nWhat percent of all the cans did Room 103 collect?",
       "options": [
         "62%",
         "25%",
@@ -804,21 +804,21 @@
     {
       "id": "t1-math-058",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A bus leaves at 9:50 a.m. The trip takes 165 minutes. At what time does the bus arrive?",
+      "difficulty": 3,
+      "prompt": "A school must take 152 students on a field trip. Each bus holds 44 students and costs $175 to rent. What is the total cost of the buses?",
       "options": [
-        "11:35 a.m.",
-        "12:35 p.m.",
-        "12:15 p.m.",
-        "1:05 p.m."
+        "$525",
+        "$700",
+        "$600",
+        "$875"
       ],
       "correct_index": 1,
-      "explanation": "165 minutes is 2 hours 45 minutes. 9:50 + 2 hours = 11:50, and 45 more minutes (10 to reach noon, then 35) makes 12:35 p.m."
+      "explanation": "152 ÷ 44 is 3 with 20 students left over, and those 20 still need a seat, so the school needs 4 buses. 4 × $175 = $700. Rounding down to 3 buses ($525) leaves 20 students behind."
     },
     {
       "id": "t1-math-059",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Sam read 1/4 of a book on Saturday. On Sunday he read 2/3 of the pages that were left. He still has 50 pages to read. How many pages are in the book?",
       "options": [
         "600",
@@ -832,21 +832,21 @@
     {
       "id": "t1-math-060",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "Lena puts $600 in a savings account that pays 5% simple interest per year. How much money will be in the account after 4 years?",
+      "difficulty": 3,
+      "prompt": "Lena puts $1,200 in an account that earns 5% simple interest per year. How much interest does she earn in 9 months?",
       "options": [
-        "$120",
-        "$630",
-        "$750",
-        "$720"
+        "$60",
+        "$540",
+        "$4.50",
+        "$45"
       ],
       "correct_index": 3,
-      "explanation": "Each year earns 5% of $600 = $30, so 4 years earn $120. The account then holds $600 + $120 = $720. $120 is only the interest."
+      "explanation": "One year of interest is 5% of $1,200 = $60. Nine months is 9/12 = 3/4 of a year, so she earns 3/4 × $60 = $45. $540 treats the 9 months as 9 years."
     },
     {
       "id": "t1-math-061",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the triangle shown, what is the measure of the largest angle?",
       "options": [
         "30°",
@@ -861,7 +861,7 @@
     {
       "id": "t1-math-062",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A rectangular garden 20 feet long and 12 feet wide is surrounded by a path 3 feet wide. What is the area of the path?",
       "options": [
         "105 square feet",
@@ -875,21 +875,21 @@
     {
       "id": "t1-math-063",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A sandwich shop offers 3 kinds of bread, 4 kinds of meat, and 2 kinds of cheese. How many different sandwiches can be made using one bread, one meat, and one cheese?",
+      "difficulty": 3,
+      "prompt": "In a league of 7 teams, each team plays every other team exactly twice. How many games are played in all?",
       "options": [
-        "9",
-        "12",
-        "24",
-        "18"
+        "21",
+        "49",
+        "42",
+        "84"
       ],
       "correct_index": 2,
-      "explanation": "Each choice multiplies the possibilities: 3 × 4 × 2 = 24 sandwiches. Adding 3 + 4 + 2 = 9 undercounts badly."
+      "explanation": "Each pair of teams is one matchup: 7 × 6 ÷ 2 = 21 pairs. Each pair plays twice, so there are 2 × 21 = 42 games. 84 counts every game twice (once for each team)."
     },
     {
       "id": "t1-math-064",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The school play sold 120 tickets for a total of $750. Adult tickets cost $8 and student tickets cost $5. How many adult tickets were sold?",
       "options": [
         "50",

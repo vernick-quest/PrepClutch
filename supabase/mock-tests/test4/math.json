@@ -61,16 +61,16 @@
     {
       "id": "t4-math-005",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the value of 6² − 4²?",
+      "difficulty": 3,
+      "prompt": "If a = −1 and b = −2, what is the value of a²b − ab²?",
       "options": [
-        "4",
+        "−6",
+        "6",
         "2",
-        "20",
-        "100"
+        "−2"
       ],
       "correct_index": 2,
-      "explanation": "6² = 36 and 4² = 16, so 36 − 16 = 20. Subtracting first and then squaring, (6 − 4)² = 4, is a different problem."
+      "explanation": "a²b = (1)(−2) = −2, and ab² = (−1)(4) = −4. Then −2 − (−4) = −2 + 4 = 2. Remember that subtracting a negative means adding."
     },
     {
       "id": "t4-math-006",
@@ -117,16 +117,16 @@
     {
       "id": "t4-math-009",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is 84/126 written in simplest form?",
+      "difficulty": 3,
+      "prompt": "A floor is 12 feet by 18 feet. It will be covered exactly by square tiles that are all the same size, with no tiles cut. What is the smallest number of tiles that can be used?",
       "options": [
-        "2/3",
-        "3/4",
-        "7/9",
-        "4/7"
+        "6",
+        "216",
+        "36",
+        "12"
       ],
       "correct_index": 0,
-      "explanation": "The greatest common factor of 84 and 126 is 42. Dividing both by 42 gives 2/3."
+      "explanation": "Fewer tiles means bigger tiles. The largest square that fits evenly along both sides has a side equal to the greatest common factor of 12 and 18, which is 6 feet. That gives 2 rows of 3 tiles, or 6 tiles. 216 uses 1-foot tiles."
     },
     {
       "id": "t4-math-010",
@@ -145,7 +145,7 @@
     {
       "id": "t4-math-011",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "√200 is closest to which whole number?",
       "options": [
         "14",
@@ -187,7 +187,7 @@
     {
       "id": "t4-math-014",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Set A = {2, 4, 6, 8, 10} and set B = {3, 6, 9, 12}. Which set lists the numbers that are in BOTH A and B?",
       "options": [
         "{2, 3, 4, 6, 8, 9, 10, 12}",
@@ -202,15 +202,15 @@
       "id": "t4-math-015",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "How many feet are in 2 1/3 yards?",
+      "prompt": "How many square feet are in 5 square yards?",
       "options": [
-        "7",
-        "28",
-        "6",
-        "84"
+        "45",
+        "15",
+        "25",
+        "135"
       ],
       "correct_index": 0,
-      "explanation": "Each yard is 3 feet: 2 × 3 = 6, and 1/3 of a yard is 1 foot, for 7 feet. 84 is the number of inches."
+      "explanation": "A square yard is 3 feet by 3 feet, which is 9 square feet. So 5 square yards = 5 × 9 = 45 square feet. Multiplying by just 3 (to get 15) treats area like length."
     },
     {
       "id": "t4-math-016",
@@ -229,21 +229,21 @@
     {
       "id": "t4-math-017",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is 120% of 45?",
+      "difficulty": 3,
+      "prompt": "What is 1/2% of 640?",
       "options": [
-        "5.4",
-        "54",
-        "540",
-        "57"
+        "320",
+        "3.2",
+        "32",
+        "0.32"
       ],
       "correct_index": 1,
-      "explanation": "120% is 1.2, and 1.2 × 45 = 54. Another way: 100% of 45 is 45 and 20% is 9, so 120% is 45 + 9 = 54."
+      "explanation": "1/2% means half of ONE percent. 1% of 640 is 6.4, and half of that is 3.2. 320 is half of 640, which forgets the percent sign."
     },
     {
       "id": "t4-math-018",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Light travels about 3 × 10⁵ kilometers per second. About how far does light travel in 2 × 10³ seconds?",
       "options": [
         "6 × 10¹⁵ kilometers",
@@ -257,7 +257,7 @@
     {
       "id": "t4-math-019",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is 3⁻² × 3⁴?",
       "options": [
         "9",
@@ -271,7 +271,7 @@
     {
       "id": "t4-math-020",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Of 120 eighth graders, 70 are in band, 45 are in chorus, and 20 are in both. How many students are in neither band nor chorus?",
       "options": [
         "5",
@@ -285,7 +285,7 @@
     {
       "id": "t4-math-021",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is √0.0081?",
       "options": [
         "0.9",
@@ -299,7 +299,7 @@
     {
       "id": "t4-math-022",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A machine fills 4 bottles every 15 seconds. How many bottles does it fill in 2 hours?",
       "options": [
         "32",
@@ -313,7 +313,7 @@
     {
       "id": "t4-math-023",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A number is increased by 50%, and then the result is decreased by 50%. The final number is what percent of the original number?",
       "options": [
         "100%",
@@ -327,7 +327,7 @@
     {
       "id": "t4-math-024",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In the figure, two parallel lines are cut by a third line. What is the value of y?",
       "options": [
         "85",
@@ -412,16 +412,16 @@
     {
       "id": "t4-math-030",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A rectangle is 15 centimeters long and 4 centimeters wide. What is its perimeter?",
+      "difficulty": 3,
+      "prompt": "Floor tiles are sold in boxes of 12. Each tile covers 1 square foot. How many boxes must be bought to tile a floor that is 9 feet by 14 feet?",
       "options": [
-        "38 centimeters",
-        "60 centimeters",
-        "19 centimeters",
-        "34 centimeters"
+        "11",
+        "10",
+        "126",
+        "12"
       ],
       "correct_index": 0,
-      "explanation": "Perimeter = 2 × (length + width) = 2 × (15 + 4) = 38 centimeters. 60 is the area."
+      "explanation": "The floor is 9 × 14 = 126 square feet, so it needs 126 tiles. 126 ÷ 12 = 10.5, and you cannot buy half a box, so 10 boxes are not enough: buy 11."
     },
     {
       "id": "t4-math-031",
@@ -454,16 +454,16 @@
     {
       "id": "t4-math-033",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "Three packages weigh 4.5 pounds, 6 pounds, and 7.5 pounds. What is their mean weight?",
+      "difficulty": 3,
+      "prompt": "The 10 boys in a class have a mean height of 62 inches, and the 15 girls have a mean height of 60 inches. What is the mean height of all 25 students?",
       "options": [
-        "18 pounds",
-        "6 pounds",
-        "7 pounds",
-        "5.5 pounds"
+        "61 inches",
+        "60.8 inches",
+        "60.5 inches",
+        "61.2 inches"
       ],
       "correct_index": 1,
-      "explanation": "Add the weights (18 pounds) and divide by the number of packages: 18 ÷ 3 = 6 pounds."
+      "explanation": "The boys' heights total 10 × 62 = 620 inches and the girls' total 15 × 60 = 900. Together that is 1,520 inches for 25 students: 1,520 ÷ 25 = 60.8. Averaging 62 and 60 (61) ignores that there are more girls."
     },
     {
       "id": "t4-math-034",
@@ -496,16 +496,16 @@
     {
       "id": "t4-math-036",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "Jo has 5 shirts and 3 pairs of pants. How many different outfits of one shirt and one pair of pants can she make?",
+      "difficulty": 3,
+      "prompt": "A diagonal of a polygon connects two corners that are not next to each other. How many diagonals does a 9-sided polygon have?",
       "options": [
-        "8",
-        "10",
-        "15",
-        "53"
+        "54",
+        "36",
+        "27",
+        "18"
       ],
       "correct_index": 2,
-      "explanation": "Each of the 5 shirts can go with each of the 3 pairs of pants: 5 × 3 = 15 outfits. Adding 5 + 3 = 8 undercounts."
+      "explanation": "From each of the 9 corners you can draw a diagonal to 9 − 3 = 6 others (not itself and not its two neighbors), giving 9 × 6 = 54. But that counts every diagonal twice, once from each end, so there are 27."
     },
     {
       "id": "t4-math-037",
@@ -524,72 +524,72 @@
     {
       "id": "t4-math-038",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A $64 pair of headphones is on sale for 3/8 off. What is the sale price?",
+      "difficulty": 3,
+      "prompt": "A delivery drone flies 30 miles out at 30 miles per hour and comes back the same 30 miles at 15 miles per hour. What is its average speed for the whole trip?",
       "options": [
-        "$24",
-        "$56",
-        "$40",
-        "$61"
+        "22.5 miles per hour",
+        "45 miles per hour",
+        "20 miles per hour",
+        "25 miles per hour"
       ],
       "correct_index": 2,
-      "explanation": "3/8 of $64 is $24, the discount (64 ÷ 8 = 8, and 3 × 8 = 24). The sale price is $64 − $24 = $40."
+      "explanation": "Going out takes 1 hour and coming back takes 2 hours, so the drone flies 60 miles in 3 hours: 60 ÷ 3 = 20 miles per hour. Averaging 30 and 15 (22.5) ignores that it spends twice as long at the slow speed."
     },
     {
       "id": "t4-math-039",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A punch recipe mixes juice and soda in the ratio 3 : 2. How many cups of soda are needed to make 15 cups of punch?",
+      "difficulty": 3,
+      "prompt": "In a jar, the ratio of nickels to dimes is 2 : 5. After 9 nickels are added, the ratio of nickels to dimes is 1 : 1. How many dimes are in the jar?",
       "options": [
-        "9",
         "6",
-        "10",
-        "7 1/2"
+        "15",
+        "9",
+        "21"
       ],
       "correct_index": 1,
-      "explanation": "The ratio has 3 + 2 = 5 parts, so each part is 15 ÷ 5 = 3 cups. Soda is 2 parts: 6 cups. 9 cups is the juice."
+      "explanation": "Call the coins 2k nickels and 5k dimes. After adding 9 nickels, 2k + 9 = 5k, so k = 3. There are 5 × 3 = 15 dimes (and 6 nickels to start)."
     },
     {
       "id": "t4-math-040",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "On a blueprint, 1/4 inch represents 1 foot. A room is 3 1/2 inches long on the blueprint. How long is the actual room?",
+      "difficulty": 3,
+      "prompt": "Maria has 25 coins, all nickels and quarters. They are worth $3.65 in all. How many quarters does she have?",
       "options": [
-        "7/8 foot",
-        "14 feet",
-        "12 feet",
-        "10 1/2 feet"
+        "13",
+        "12",
+        "10",
+        "15"
       ],
       "correct_index": 1,
-      "explanation": "Each inch on the blueprint is 4 quarter-inches, or 4 feet. So 3 1/2 inches stands for 3 1/2 × 4 = 14 feet."
+      "explanation": "If all 25 coins were nickels they would be worth $1.25, which is $2.40 short. Each quarter is worth $0.20 more than a nickel, so there are 2.40 ÷ 0.20 = 12 quarters (and 13 nickels)."
     },
     {
       "id": "t4-math-041",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "Solve for x: 4(x − 3) = 2x + 6",
+      "prompt": "Solve for x: 2(x + 5) − 3(x − 1) = 7",
       "options": [
-        "4 1/2",
-        "3",
-        "6",
-        "9"
+        "−6",
+        "0",
+        "10",
+        "6"
       ],
       "correct_index": 3,
-      "explanation": "Distribute: 4x − 12 = 2x + 6. Subtract 2x (2x − 12 = 6), add 12 (2x = 18), and divide by 2: x = 9. Forgetting to multiply the 3 by 4 leads to 4 1/2."
+      "explanation": "Distribute: 2x + 10 − 3x + 3 = 7. The −3 times −1 makes +3. Combine: −x + 13 = 7, so −x = −6 and x = 6."
     },
     {
       "id": "t4-math-042",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "Which describes all solutions of 3x − 7 < 11?",
+      "prompt": "Which describes all solutions of −4(x − 2) < 20?",
       "options": [
-        "x > 6",
-        "x < 4/3",
-        "x > 4/3",
-        "x < 6"
+        "x < −3",
+        "x > 7",
+        "x < 7",
+        "x > −3"
       ],
       "correct_index": 3,
-      "explanation": "Add 7 to both sides to get 3x < 18, then divide by 3: x < 6. Dividing by a positive number keeps the sign the same."
+      "explanation": "Divide both sides by −4 and flip the sign: x − 2 > −5. Then add 2: x > −3. Forgetting to flip gives x < −3."
     },
     {
       "id": "t4-math-043",
@@ -622,21 +622,21 @@
     {
       "id": "t4-math-045",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A box shaped like a rectangular prism has a volume of 360 cubic inches. It is 10 inches long and 6 inches wide. How tall is it?",
+      "difficulty": 3,
+      "prompt": "Jo deposits $2,400 in an account that earns 3% simple interest per year. How much interest does she earn in 8 months?",
       "options": [
-        "344 inches",
-        "36 inches",
-        "6 inches",
-        "60 inches"
+        "$72",
+        "$576",
+        "$48",
+        "$4.80"
       ],
       "correct_index": 2,
-      "explanation": "Volume = length × width × height, so 360 = 10 × 6 × h = 60h, and h = 360 ÷ 60 = 6 inches."
+      "explanation": "One year of interest is 3% of $2,400 = $72. Eight months is 8/12 = 2/3 of a year, so she earns 2/3 × $72 = $48. $72 is a full year."
     },
     {
       "id": "t4-math-046",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "A ramp is 13 feet long and rises 5 feet from the ground. How far is it along the ground from the bottom of the ramp to the point directly under the top?",
       "options": [
         "8 feet",
@@ -678,8 +678,8 @@
     {
       "id": "t4-math-049",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "The table shows how many students chose each lunch.\nPizza: 45\nTacos: 30\nSalad: 15\nPasta: 30\nWhat fraction of the students chose tacos?",
+      "difficulty": 1,
+      "prompt": "The list shows how many students chose each lunch.\nPizza: 45\nTacos: 30\nSalad: 15\nPasta: 30\nWhat fraction of the students chose tacos?",
       "options": [
         "1/3",
         "1/4",
@@ -720,7 +720,7 @@
     {
       "id": "t4-math-052",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the triangle shown, the two marked sides are equal. What is the value of x?",
       "options": [
         "40",
@@ -749,7 +749,7 @@
     {
       "id": "t4-math-054",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "After a 25% discount, a skateboard costs $72. What was the original price?",
       "options": [
         "$96",
@@ -763,7 +763,7 @@
     {
       "id": "t4-math-055",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A town of 2,000 people grows by 10% one year and by 10% again the next year. What is the population after the two years?",
       "options": [
         "2,400",
@@ -791,7 +791,7 @@
     {
       "id": "t4-math-057",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A farm has only chickens and cows. Altogether the animals have 30 heads and 74 legs. How many cows are on the farm?",
       "options": [
         "7",
@@ -805,7 +805,7 @@
     {
       "id": "t4-math-058",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Two trains leave the same station at the same time and travel in opposite directions. One goes 50 miles per hour and the other goes 70 miles per hour. After how many hours will they be 420 miles apart?",
       "options": [
         "6 hours",
@@ -819,7 +819,7 @@
     {
       "id": "t4-math-059",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A class of 20 students had a mean test score of 75. A new student joins the class and scores 96. What is the new class mean?",
       "options": [
         "76",
@@ -847,7 +847,7 @@
     {
       "id": "t4-math-061",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A 4-by-6 rectangle is cut from one corner of a 10-by-10 square, leaving the L-shaped figure shown. What is the perimeter of the L-shaped figure?",
       "options": [
         "30",
@@ -876,7 +876,7 @@
     {
       "id": "t4-math-063",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A triangle has vertices at (−3, −2), (5, −2), and (1, 4). What is its area?",
       "options": [
         "48",
@@ -890,7 +890,7 @@
     {
       "id": "t4-math-064",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Maya earns $12 per hour. Each week she works 3 hours on each of 5 weekdays and 6 hours on Saturday. She saves 1/4 of what she earns. How much does she save in 4 weeks?",
       "options": [
         "$1,008",

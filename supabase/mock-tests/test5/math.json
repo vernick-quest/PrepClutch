@@ -61,16 +61,16 @@
     {
       "id": "t5-math-005",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the value of 4³?",
+      "difficulty": 3,
+      "prompt": "What is the value of (−3)² − 3² − (−3)³?",
       "options": [
-        "12",
-        "16",
-        "81",
-        "64"
+        "−27",
+        "9",
+        "−9",
+        "27"
       ],
       "correct_index": 3,
-      "explanation": "4³ means 4 × 4 × 4 = 16 × 4 = 64. Multiplying 4 × 3 = 12 is the common slip."
+      "explanation": "(−3)² = 9 and 3² = 9, so the first part is 9 − 9 = 0. (−3)³ = −27, and subtracting −27 means adding 27. The total is 0 + 27 = 27."
     },
     {
       "id": "t5-math-006",
@@ -103,7 +103,7 @@
     {
       "id": "t5-math-008",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the greatest common factor of 54 and 90?",
       "options": [
         "9",
@@ -145,16 +145,16 @@
     {
       "id": "t5-math-011",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is the value of √81 × √4?",
+      "difficulty": 3,
+      "prompt": "Gear A has 24 teeth and gear B has 36 teeth, and their teeth fit together. A mark on gear A starts out touching a mark on gear B. How many full turns must gear A make before the two marks touch again for the first time?",
       "options": [
-        "13",
-        "36",
-        "18",
-        "324"
+        "2",
+        "72",
+        "3",
+        "12"
       ],
       "correct_index": 2,
-      "explanation": "√81 = 9 and √4 = 2, so the product is 9 × 2 = 18. Adding the roots gives 13; multiplying 81 × 4 without the roots gives 324."
+      "explanation": "The marks meet again after a number of teeth that is a multiple of both 24 and 36. The least common multiple is 72 teeth, which is 72 ÷ 24 = 3 turns of gear A (and 2 turns of gear B)."
     },
     {
       "id": "t5-math-012",
@@ -174,20 +174,20 @@
       "id": "t5-math-013",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "What is (−2) × (−3) × (−5)?",
+      "prompt": "What is the value of (−1)⁵⁰ − (−1)⁵¹?",
       "options": [
-        "30",
-        "−10",
-        "10",
-        "−30"
+        "0",
+        "−2",
+        "1",
+        "2"
       ],
       "correct_index": 3,
-      "explanation": "(−2) × (−3) = 6, because two negatives make a positive. Then 6 × (−5) = −30. An odd number of negative factors gives a negative answer."
+      "explanation": "An even power of −1 is 1 and an odd power is −1. So the expression is 1 − (−1) = 1 + 1 = 2."
     },
     {
       "id": "t5-math-014",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which number is farthest from 0 on a number line?",
       "options": [
         "7",
@@ -215,35 +215,35 @@
     {
       "id": "t5-math-016",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "How many cups are in 3 quarts? (1 quart = 2 pints, and 1 pint = 2 cups)",
+      "difficulty": 3,
+      "prompt": "A hose fills a pool at 2 gallons per minute. How many hours will it take to fill the pool with 1,200 quarts of water? (4 quarts = 1 gallon)",
       "options": [
-        "6",
-        "12",
-        "8",
-        "18"
+        "10 hours",
+        "2 1/2 hours",
+        "150 hours",
+        "5 hours"
       ],
       "correct_index": 1,
-      "explanation": "Each quart is 2 pints, and each pint is 2 cups, so 1 quart = 4 cups. Then 3 quarts = 3 × 4 = 12 cups. Stopping at 6 counts pints, not cups."
+      "explanation": "1,200 quarts ÷ 4 = 300 gallons. At 2 gallons per minute that takes 150 minutes, and 150 ÷ 60 = 2 1/2 hours. Forgetting to change quarts to gallons gives 10 hours."
     },
     {
       "id": "t5-math-017",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is 7.06 × 10⁴ written in standard form?",
+      "difficulty": 3,
+      "prompt": "What is 3/5% of 500?",
       "options": [
-        "70,600",
-        "7,060",
-        "706,000",
-        "70,060"
+        "3",
+        "300",
+        "30",
+        "0.3"
       ],
       "correct_index": 0,
-      "explanation": "Multiplying by 10⁴ moves the decimal point 4 places to the right: 7.06 becomes 70,600. Fill the empty places with zeros."
+      "explanation": "3/5% means three-fifths of ONE percent. 1% of 500 is 5, and 3/5 of 5 is 3. 300 is 3/5 of 500, which forgets the percent sign."
     },
     {
       "id": "t5-math-018",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (2.5 × 10⁻⁴) × (4 × 10⁷) written in scientific notation?",
       "options": [
         "1 × 10³",
@@ -257,7 +257,7 @@
     {
       "id": "t5-math-019",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (2³)² ÷ 2⁴?",
       "options": [
         "2",
@@ -271,7 +271,7 @@
     {
       "id": "t5-math-020",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a survey of 60 people, 35 like hiking, 28 like biking, and 10 like neither. How many people like hiking but NOT biking?",
       "options": [
         "13",
@@ -285,8 +285,8 @@
     {
       "id": "t5-math-021",
       "subtype": "concepts",
-      "difficulty": 3,
-      "prompt": "What is the smallest whole number greater than 1 that leaves a remainder of 1 when it is divided by 2, by 3, by 4, or by 5?",
+      "difficulty": 2,
+      "prompt": "What is the smallest whole number greater than 1 that leaves a remainder of 1 when it is divided by 2, by 3, by 4, and by 5?",
       "options": [
         "31",
         "61",
@@ -299,7 +299,7 @@
     {
       "id": "t5-math-022",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is 0.5% of 3,000?",
       "options": [
         "150",
@@ -313,7 +313,7 @@
     {
       "id": "t5-math-023",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A snail crawls 2 feet per minute. How many inches does it crawl in 15 seconds?",
       "options": [
         "6",
@@ -327,7 +327,7 @@
     {
       "id": "t5-math-024",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In the figure, three angles meet at a point on a straight line. What is the measure of the largest of the three angles?",
       "options": [
         "35°",
@@ -370,16 +370,16 @@
     {
       "id": "t5-math-027",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A soccer team won 25% of its 64 games. How many games did the team win?",
+      "difficulty": 3,
+      "prompt": "Tara has 16 coins, all dimes and nickels. They are worth $1.25 in all. How many dimes does she have?",
       "options": [
-        "25",
-        "48",
-        "16",
-        "39"
+        "7",
+        "12",
+        "9",
+        "8"
       ],
       "correct_index": 2,
-      "explanation": "25% is one-fourth, and 64 ÷ 4 = 16 games. 48 is the number of games the team did NOT win."
+      "explanation": "If all 16 coins were nickels they would be worth $0.80, which is $0.45 short. Each dime is worth $0.05 more than a nickel, so there are 0.45 ÷ 0.05 = 9 dimes (and 7 nickels)."
     },
     {
       "id": "t5-math-028",
@@ -412,44 +412,44 @@
     {
       "id": "t5-math-030",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A square garden has a perimeter of 36 feet. How long is each side?",
+      "difficulty": 2,
+      "prompt": "Juice boxes come in packs of 8. A teacher buys the fewest packs she can so that each of her 27 students and 3 adult helpers gets one juice box. How many juice boxes will be left over?",
       "options": [
-        "9 feet",
-        "6 feet",
-        "18 feet",
-        "144 feet"
+        "2",
+        "6",
+        "5",
+        "0"
       ],
       "correct_index": 0,
-      "explanation": "A square has 4 equal sides, so each side is 36 ÷ 4 = 9 feet."
+      "explanation": "She needs 27 + 3 = 30 juice boxes. Three packs hold only 24, so she must buy 4 packs, which hold 32. That leaves 32 − 30 = 2 juice boxes. Forgetting the 3 adults gives 5."
     },
     {
       "id": "t5-math-031",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A rectangular patio is 7 meters wide and 12 meters long. What is its area?",
+      "difficulty": 3,
+      "prompt": "A box is 4 inches wide, 4 inches long, and 7 inches tall. What is the length of the longest straight rod that fits inside the box, from one corner to the opposite corner?",
       "options": [
-        "84 square meters",
-        "38 square meters",
-        "19 square meters",
-        "72 square meters"
+        "9 inches",
+        "15 inches",
+        "8 inches",
+        "81 inches"
       ],
       "correct_index": 0,
-      "explanation": "Area = length × width = 12 × 7 = 84 square meters. 38 is the perimeter."
+      "explanation": "The bottom diagonal satisfies d² = 4² + 4² = 32. Then the long diagonal is √(32 + 7²) = √81 = 9 inches. Adding the edges (15) does not use the right angles."
     },
     {
       "id": "t5-math-032",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "What is the mean of 12, 15, 9, 20, and 14?",
+      "difficulty": 3,
+      "prompt": "A store sold 20 shirts at an average price of $15 and 30 shirts at an average price of $20. What was the average price of all 50 shirts?",
       "options": [
-        "15",
-        "14",
-        "11",
-        "70"
+        "$17.50",
+        "$18",
+        "$17",
+        "$19"
       ],
       "correct_index": 1,
-      "explanation": "The numbers add to 70, and there are 5 of them, so the mean is 70 ÷ 5 = 14."
+      "explanation": "The first group brought in 20 × $15 = $300 and the second 30 × $20 = $600, for $900 from 50 shirts: $900 ÷ 50 = $18. Averaging $15 and $20 ($17.50) ignores that more shirts sold at $20."
     },
     {
       "id": "t5-math-033",
@@ -496,44 +496,44 @@
     {
       "id": "t5-math-036",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A pizza shop offers 3 sizes and 6 toppings. How many different pizzas can be made with one size and one topping?",
+      "difficulty": 3,
+      "prompt": "In a chess tournament with 10 players, each player plays every other player exactly once. How many games are played?",
       "options": [
-        "9",
-        "18",
-        "12",
-        "36"
+        "90",
+        "45",
+        "100",
+        "20"
       ],
       "correct_index": 1,
-      "explanation": "Each of the 3 sizes can go with each of the 6 toppings: 3 × 6 = 18 pizzas."
+      "explanation": "Each player plays 9 games, giving 10 × 9 = 90, but every game involves two players and has been counted twice. 90 ÷ 2 = 45 games."
     },
     {
       "id": "t5-math-037",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "Lena types 270 words in 6 minutes. At that rate, how many words can she type in 15 minutes?",
+      "difficulty": 3,
+      "prompt": "Omar borrows $1,500 at 4% simple interest per year. How much interest does he owe after 18 months?",
       "options": [
-        "45",
-        "405",
-        "1,620",
-        "675"
+        "$60",
+        "$1,080",
+        "$9",
+        "$90"
       ],
       "correct_index": 3,
-      "explanation": "Her rate is 270 ÷ 6 = 45 words per minute, so in 15 minutes she types 45 × 15 = 675 words. 45 is only one minute."
+      "explanation": "One year of interest is 4% of $1,500 = $60. Eighteen months is 1 1/2 years, so the interest is 1 1/2 × $60 = $90. $1,080 treats the 18 months as 18 years."
     },
     {
       "id": "t5-math-038",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A $120 bike is marked down 35%. What is the sale price?",
+      "difficulty": 3,
+      "prompt": "A chemist has 12 liters of a solution that is 25% salt. How many liters of pure water must be added to make a solution that is 15% salt?",
       "options": [
-        "$42",
-        "$78",
-        "$85",
-        "$155"
+        "4",
+        "8",
+        "6",
+        "10"
       ],
       "correct_index": 1,
-      "explanation": "35% of $120 is 0.35 × 120 = $42, the markdown. The sale price is $120 − $42 = $78."
+      "explanation": "The salt stays the same: 25% of 12 = 3 liters. For 3 liters to be 15% of the new total, the total must be 3 ÷ 0.15 = 20 liters, so add 20 − 12 = 8 liters of water."
     },
     {
       "id": "t5-math-039",
@@ -552,16 +552,16 @@
     {
       "id": "t5-math-040",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A 12-ounce bag of trail mix contains 3 ounces of raisins. How many ounces of raisins are in a 20-ounce bag of the same mix?",
+      "difficulty": 3,
+      "prompt": "At a party, the ratio of adults to children is 4 : 7. After 5 adults leave, the ratio of adults to children is 1 : 3. How many children are at the party?",
       "options": [
-        "11",
-        "4",
-        "8",
-        "5"
+        "12",
+        "7",
+        "28",
+        "21"
       ],
       "correct_index": 3,
-      "explanation": "Raisins make up 3/12 = 1/4 of the mix, and 1/4 of 20 is 5 ounces. Adding 8 to 3 (because 20 is 8 more than 12) is the classic mistake."
+      "explanation": "Call the guests 4k adults and 7k children. After 5 adults leave, (4k − 5) : 7k = 1 : 3, so 3(4k − 5) = 7k, 12k − 15 = 7k, and k = 3. There are 7 × 3 = 21 children."
     },
     {
       "id": "t5-math-041",
@@ -636,7 +636,7 @@
     {
       "id": "t5-math-046",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "A TV screen is 24 inches wide and 18 inches tall. How long is the diagonal of the screen?",
       "options": [
         "42 inches",
@@ -650,7 +650,7 @@
     {
       "id": "t5-math-047",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Point P is at (3, −2). It moves 5 units to the left and 4 units up. What are its new coordinates?",
       "options": [
         "(8, 2)",
@@ -678,8 +678,8 @@
     {
       "id": "t5-math-049",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "The table shows monthly rainfall.\nApril: 3.2 inches\nMay: 4.5 inches\nJune: 2.1 inches\nJuly: 1.8 inches\nHow much more rain fell in April and May combined than in June and July combined?",
+      "difficulty": 1,
+      "prompt": "The list shows monthly rainfall.\nApril: 3.2 inches\nMay: 4.5 inches\nJune: 2.1 inches\nJuly: 1.8 inches\nHow much more rain fell in April and May combined than in June and July combined?",
       "options": [
         "2.7 inches",
         "11.6 inches",
@@ -735,7 +735,7 @@
     {
       "id": "t5-math-053",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Including 8% sales tax, Jamal paid $27 for a book. What was the price of the book before tax?",
       "options": [
         "$25",
@@ -749,7 +749,7 @@
     {
       "id": "t5-math-054",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A $200 TV is discounted 30%. Then the sale price is discounted another 20%. What is the final price?",
       "options": [
         "$100",
@@ -777,7 +777,7 @@
     {
       "id": "t5-math-056",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Adult tickets cost $12 and child tickets cost $7. A group buys 10 tickets for $100. How many child tickets did they buy?",
       "options": [
         "6",
@@ -791,7 +791,7 @@
     {
       "id": "t5-math-057",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In 6 years, Leo will be twice as old as he was 4 years ago. How old is Leo now?",
       "options": [
         "10",
@@ -819,7 +819,7 @@
     {
       "id": "t5-math-059",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The mean of 5 numbers is 20. Each of the 5 numbers is increased by 4, and then a sixth number, 12, is added to the list. What is the mean of the 6 numbers?",
       "options": [
         "24",
@@ -847,7 +847,7 @@
     {
       "id": "t5-math-061",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The figure shows a 12-by-8 rectangle. A triangle is drawn from the two bottom corners to a point on the top edge. What is the area of the shaded region?",
       "options": [
         "96 square units",
@@ -862,7 +862,7 @@
     {
       "id": "t5-math-062",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "An isosceles triangle has two sides that are each 13 centimeters long and a base that is 10 centimeters long. What is its area?",
       "options": [
         "65 square centimeters",
@@ -876,7 +876,7 @@
     {
       "id": "t5-math-063",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A line passes through (0, 4) and (6, 0). What is the area of the triangle formed by the line, the x-axis, and the y-axis?",
       "options": [
         "24",
@@ -890,7 +890,7 @@
     {
       "id": "t5-math-064",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A school orders 8 boxes of pencils with 24 pencils in each box. The pencils are shared equally among 6 classes. Each class keeps 2 pencils for the teacher and splits the rest equally among 5 groups. How many pencils does each group get?",
       "options": [
         "32",

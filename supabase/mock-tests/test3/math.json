@@ -47,30 +47,30 @@
     {
       "id": "t3-math-004",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is 7/20 written as a percent?",
+      "difficulty": 3,
+      "prompt": "What is 2/5% of 2,000?",
       "options": [
-        "7%",
-        "3.5%",
-        "70%",
-        "35%"
+        "800",
+        "80",
+        "0.8",
+        "8"
       ],
       "correct_index": 3,
-      "explanation": "Multiply the top and bottom by 5 to get 35/100, and \"out of 100\" means percent: 35%."
+      "explanation": "2/5% means two-fifths of ONE percent. 1% of 2,000 is 20, and 2/5 of 20 is 8. 800 is 2/5 of 2,000, which forgets the percent sign."
     },
     {
       "id": "t3-math-005",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the value of 5² × 2³?",
+      "difficulty": 3,
+      "prompt": "What is the value of −4² ÷ (−2)³?",
       "options": [
-        "60",
-        "100",
-        "200",
-        "1,000"
+        "−2",
+        "8",
+        "2",
+        "−4"
       ],
       "correct_index": 2,
-      "explanation": "5² = 25 and 2³ = 8, and 25 × 8 = 200. Multiplying each base by its exponent (10 × 6 = 60) is the common mistake."
+      "explanation": "In −4² only the 4 is squared, so −4² = −16. (−2)³ = −8, because an odd power of a negative stays negative. Then −16 ÷ (−8) = 2. Reading −4² as 16 gives the trap −2."
     },
     {
       "id": "t3-math-006",
@@ -131,7 +131,7 @@
     {
       "id": "t3-math-010",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which fraction is equal to 0.875?",
       "options": [
         "5/8",
@@ -174,15 +174,15 @@
       "id": "t3-math-013",
       "subtype": "concepts",
       "difficulty": 2,
-      "prompt": "On a number line, how far apart are −14 and 9?",
+      "prompt": "At 6 a.m. the temperature was −7°F. By noon it was 15 degrees warmer, and by midnight it was 30 degrees colder than at noon. What was the temperature at midnight?",
       "options": [
-        "5",
-        "−5",
-        "−23",
-        "23"
+        "−8°F",
+        "22°F",
+        "8°F",
+        "−22°F"
       ],
       "correct_index": 3,
-      "explanation": "From −14 up to 0 is 14 units, and from 0 up to 9 is 9 more, so the distance is 14 + 9 = 23. A distance is never negative."
+      "explanation": "At noon it was −7 + 15 = 8°F. At midnight it was 8 − 30 = −22°F. 8°F is only the noon temperature."
     },
     {
       "id": "t3-math-014",
@@ -215,16 +215,16 @@
     {
       "id": "t3-math-016",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "Which equation shows the associative property of multiplication?",
+      "difficulty": 3,
+      "prompt": "The least common multiple of 8 and a number n is 40, and their greatest common factor is 2. What is n?",
       "options": [
-        "2 × 5 = 5 × 2",
-        "2 × (5 + 7) = 2 × 5 + 2 × 7",
-        "(2 × 5) × 7 = 2 × (5 × 7)",
-        "2 × 1 = 2"
+        "5",
+        "20",
+        "10",
+        "80"
       ],
       "correct_index": 2,
-      "explanation": "The associative property says you can change the GROUPING (the parentheses) without changing the product. Switching the order, as in 2 × 5 = 5 × 2, is the commutative property."
+      "explanation": "For any two numbers, GCF × LCM = the product of the numbers, so 2 × 40 = 8 × n and n = 10. Check: 8 and 10 have GCF 2 and LCM 40."
     },
     {
       "id": "t3-math-017",
@@ -243,7 +243,7 @@
     {
       "id": "t3-math-018",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (4.8 × 10⁶) ÷ (1.2 × 10⁻³)?",
       "options": [
         "4 × 10³",
@@ -271,7 +271,7 @@
     {
       "id": "t3-math-020",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In a group of 50 students, 32 take Spanish, 25 take art, and 6 take neither. How many students take both Spanish and art?",
       "options": [
         "7",
@@ -285,7 +285,7 @@
     {
       "id": "t3-math-021",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "If 2ᵃ × 3ᵇ = 72, where a and b are whole numbers, what is a + b?",
       "options": [
         "5",
@@ -299,7 +299,7 @@
     {
       "id": "t3-math-022",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "30% of 60 is the same as 45% of what number?",
       "options": [
         "27",
@@ -313,7 +313,7 @@
     {
       "id": "t3-math-023",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A rectangular rug is 2 yards wide and 3 yards long. What is its area in square feet?",
       "options": [
         "18",
@@ -327,7 +327,7 @@
     {
       "id": "t3-math-024",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In the figure, one side of the triangle is extended. What is the value of x?",
       "options": [
         "35",
@@ -412,16 +412,16 @@
     {
       "id": "t3-math-030",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A square tile measures 9 inches on each side. What is the area of the tile?",
+      "difficulty": 3,
+      "prompt": "A box is 2 inches wide, 3 inches long, and 6 inches tall. What is the length of the longest straight stick that fits inside the box, from one corner to the opposite corner?",
       "options": [
-        "36 square inches",
-        "18 square inches",
-        "81 square inches",
-        "72 square inches"
+        "11 inches",
+        "√13 inches",
+        "7 inches",
+        "49 inches"
       ],
       "correct_index": 2,
-      "explanation": "Area of a square = side × side = 9 × 9 = 81 square inches. 36 is the perimeter."
+      "explanation": "The bottom diagonal is √(2² + 3²) = √13. That diagonal and the 6-inch height form another right triangle: √(13 + 6²) = √49 = 7 inches. √13 is only the bottom diagonal."
     },
     {
       "id": "t3-math-031",
@@ -440,16 +440,16 @@
     {
       "id": "t3-math-032",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A basketball player scored 18, 24, 15, and 23 points in four games. What was her mean score?",
+      "difficulty": 3,
+      "prompt": "A basketball team's 4 starters averaged 15 points each in a game, and the 6 bench players averaged 5 points each. What was the average number of points scored per player for all 10 players?",
       "options": [
-        "20.5",
-        "80",
-        "9",
-        "20"
+        "10",
+        "7.5",
+        "6",
+        "9"
       ],
       "correct_index": 3,
-      "explanation": "The four scores add to 80, and 80 ÷ 4 = 20. 20.5 is the median and 9 is the range."
+      "explanation": "The starters scored 4 × 15 = 60 points and the bench scored 6 × 5 = 30, for 90 points by 10 players: 90 ÷ 10 = 9. Averaging 15 and 5 (10) ignores that there are more bench players."
     },
     {
       "id": "t3-math-033",
@@ -496,30 +496,30 @@
     {
       "id": "t3-math-036",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A cafe offers 4 kinds of drinks and 5 kinds of snacks. How many different drink-and-snack pairs can a customer choose?",
+      "difficulty": 3,
+      "prompt": "Mo walks 2 miles to school at 4 miles per hour and jogs home along the same route at 6 miles per hour. What is his average speed for the round trip?",
       "options": [
-        "9",
-        "20",
-        "10",
-        "25"
+        "5 miles per hour",
+        "4.8 miles per hour",
+        "10 miles per hour",
+        "4.5 miles per hour"
       ],
       "correct_index": 1,
-      "explanation": "Each of the 4 drinks can be paired with each of the 5 snacks: 4 × 5 = 20 pairs."
+      "explanation": "Walking takes 2 ÷ 4 = 1/2 hour and jogging takes 2 ÷ 6 = 1/3 hour, for 5/6 of an hour in all. He covers 4 miles, so his average speed is 4 ÷ 5/6 = 4.8 miles per hour. Averaging 4 and 6 (5) ignores that he spends longer at the slower speed."
     },
     {
       "id": "t3-math-037",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A car uses 3 gallons of gas to drive 84 miles. At that rate, how many gallons does it need to drive 252 miles?",
+      "difficulty": 3,
+      "prompt": "A school's enrollment grew by 25% this year to 450 students. How many students were enrolled last year?",
       "options": [
-        "28",
-        "12",
-        "9",
-        "7"
+        "337.5",
+        "425",
+        "360",
+        "90"
       ],
       "correct_index": 2,
-      "explanation": "The car gets 84 ÷ 3 = 28 miles per gallon, so 252 miles needs 252 ÷ 28 = 9 gallons. (Or notice 252 is 3 times 84.)"
+      "explanation": "This year's 450 is 125% of last year's number, so last year = 450 ÷ 1.25 = 360. Taking 25% off 450 (337.5) is the trap, since the 25% was figured on LAST year's number."
     },
     {
       "id": "t3-math-038",
@@ -539,20 +539,20 @@
       "id": "t3-math-039",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "If (x + 4) ÷ 3 = 7, what is x?",
+      "prompt": "Solve for x: (2x − 1) ÷ 5 = (x + 4) ÷ 3",
       "options": [
-        "25",
+        "7",
+        "23",
         "17",
-        "5 2/3",
         "3"
       ],
       "correct_index": 1,
-      "explanation": "Multiply both sides by 3 to get x + 4 = 21, then subtract 4: x = 17. Adding 4 instead of subtracting gives 25."
+      "explanation": "Cross-multiply: 3(2x − 1) = 5(x + 4), so 6x − 3 = 5x + 20 and x = 23. Check: 45 ÷ 5 = 9 and 27 ÷ 3 = 9."
     },
     {
       "id": "t3-math-040",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Jen has $40. She buys a book for $14 and wants to spend the rest on bookmarks that cost $3 each. What is the greatest number of bookmarks she can buy?",
       "options": [
         "9",
@@ -594,7 +594,7 @@
     {
       "id": "t3-math-043",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "A cube has a volume of 125 cubic centimeters. How long is each edge of the cube?",
       "options": [
         "25 centimeters",
@@ -637,7 +637,7 @@
       "id": "t3-math-046",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "The table shows how many pens a school store sold each day.\nMonday: 14\nTuesday: 9\nWednesday: 16\nThursday: 11\nFriday: 15\nPens cost $1.50 each. How much money did the store collect for pens on the days it sold more than 12 pens?",
+      "prompt": "The list shows how many pens a school store sold each day.\nMonday: 14\nTuesday: 9\nWednesday: 16\nThursday: 11\nFriday: 15\nPens cost $1.50 each. How much money did the store collect for pens on the days it sold more than 12 pens?",
       "options": [
         "$67.50",
         "$97.50",
@@ -664,7 +664,7 @@
     {
       "id": "t3-math-048",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Mia's alarm goes off at 6:25 a.m. She needs 1 hour 50 minutes to get ready and travel to school. What is the earliest time she can arrive at school?",
       "options": [
         "8:25 a.m.",
@@ -678,16 +678,16 @@
     {
       "id": "t3-math-049",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A new car costs $30,000. It loses 15% of its value in the first year. What is the car worth after one year?",
+      "difficulty": 3,
+      "prompt": "A box holds 4 chocolate cookies and 6 vanilla cookies. Ali takes 2 cookies without looking. What is the probability that both cookies are chocolate?",
       "options": [
-        "$4,500",
-        "$25,500",
-        "$34,500",
-        "$15,000"
+        "4/25",
+        "2/15",
+        "1/5",
+        "2/5"
       ],
       "correct_index": 1,
-      "explanation": "15% of $30,000 is $4,500, the amount of value lost. $30,000 − $4,500 = $25,500."
+      "explanation": "The first cookie is chocolate with probability 4/10. Then 3 chocolate remain out of 9, so the second is chocolate with probability 3/9. Multiply: 4/10 × 3/9 = 12/90 = 2/15. 4/25 would be right only if the first cookie went back in the box."
     },
     {
       "id": "t3-math-050",
@@ -707,7 +707,7 @@
     {
       "id": "t3-math-051",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 3,
       "prompt": "At a party, each of 6 friends shakes hands exactly once with every other friend. How many handshakes are there?",
       "options": [
         "30",
@@ -749,7 +749,7 @@
     {
       "id": "t3-math-054",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A $50 sweater is on sale for 20% off. A 6% sales tax is then added to the sale price. What is the final cost?",
       "options": [
         "$43.00",
@@ -763,7 +763,7 @@
     {
       "id": "t3-math-055",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A bike's price of $200 is raised by 10%. Later, the new price is lowered by 10%. What is the final price?",
       "options": [
         "$200",
@@ -791,7 +791,7 @@
     {
       "id": "t3-math-057",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "When a number is doubled and then increased by 7, the result is 3 less than four times the number. What is the number?",
       "options": [
         "2",
@@ -805,7 +805,7 @@
     {
       "id": "t3-math-058",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Two hikers start at the same spot. One walks 16 miles due north, and the other walks 12 miles due west. How far apart are they?",
       "options": [
         "28 miles",
@@ -819,7 +819,7 @@
     {
       "id": "t3-math-059",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is the distance between the points (−4, −1) and (8, 4)?",
       "options": [
         "17",
@@ -833,7 +833,7 @@
     {
       "id": "t3-math-060",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "The mean of 6 numbers is 11. When one of the numbers is removed, the mean of the remaining 5 numbers is 10. What number was removed?",
       "options": [
         "1",
@@ -847,7 +847,7 @@
     {
       "id": "t3-math-061",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Two number cubes, each numbered 1 to 6, are rolled. What is the probability that the two numbers add up to 7?",
       "options": [
         "1/6",
@@ -875,7 +875,7 @@
     {
       "id": "t3-math-063",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A circle fits exactly inside a square whose sides are 10 centimeters long, touching all four sides. Using 3.14 for π, what is the area of the shaded region inside the square but outside the circle?",
       "options": [
         "21.5 square centimeters",

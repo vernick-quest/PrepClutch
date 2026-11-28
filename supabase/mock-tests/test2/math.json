@@ -47,7 +47,7 @@
     {
       "id": "t2-math-004",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is the greatest common factor of 42, 56, and 70?",
       "options": [
         "7",
@@ -61,7 +61,7 @@
     {
       "id": "t2-math-005",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "One light blinks every 6 seconds and another blinks every 15 seconds. They just blinked at the same time. In how many seconds will they next blink together?",
       "options": [
         "30",
@@ -103,16 +103,16 @@
     {
       "id": "t2-math-008",
       "subtype": "concepts",
-      "difficulty": 1,
-      "prompt": "What is the value of 3³ + 2⁴?",
+      "difficulty": 3,
+      "prompt": "If n = −2, what is the value of n³ − n²?",
       "options": [
-        "17",
-        "25",
-        "43",
-        "35"
+        "−4",
+        "4",
+        "−12",
+        "12"
       ],
       "correct_index": 2,
-      "explanation": "3³ = 3 × 3 × 3 = 27 and 2⁴ = 2 × 2 × 2 × 2 = 16, so the sum is 43. Multiplying base by exponent (9 + 8 = 17) is the common error."
+      "explanation": "n³ = (−2)³ = −8, because an odd power of a negative is negative. n² = (−2)² = 4. Then −8 − 4 = −12. Thinking n² is −4 leads to the trap −4."
     },
     {
       "id": "t2-math-009",
@@ -131,7 +131,7 @@
     {
       "id": "t2-math-010",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "What is (8 × 10⁻³) × (5 × 10⁶)?",
       "options": [
         "4 × 10³",
@@ -159,7 +159,7 @@
     {
       "id": "t2-math-012",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "What is (−6) × (−4) − 30?",
       "options": [
         "−6",
@@ -187,7 +187,7 @@
     {
       "id": "t2-math-014",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Of 40 students surveyed, 22 have a dog, 17 have a cat, and 9 have both a dog and a cat. How many students have neither a dog nor a cat?",
       "options": [
         "1",
@@ -215,16 +215,16 @@
     {
       "id": "t2-math-016",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "A 2-liter bottle of juice is poured equally into 8 glasses. How many milliliters of juice are in each glass?",
+      "difficulty": 3,
+      "prompt": "A leaky faucet drips 1 drop every 3 seconds, and 20 drops make 1 milliliter. How many milliliters does the faucet drip in one day?",
       "options": [
-        "25",
-        "250",
-        "0.25",
-        "4"
+        "28,800",
+        "1,440",
+        "60",
+        "4,320"
       ],
       "correct_index": 1,
-      "explanation": "2 liters = 2,000 milliliters, and 2,000 ÷ 8 = 250 milliliters per glass. 0.25 is the right amount in LITERS, but the question asks for milliliters."
+      "explanation": "A day has 24 × 60 × 60 = 86,400 seconds, so the faucet drips 86,400 ÷ 3 = 28,800 drops. At 20 drops per milliliter that is 28,800 ÷ 20 = 1,440 milliliters. 28,800 is the number of drops, not milliliters."
     },
     {
       "id": "t2-math-017",
@@ -271,7 +271,7 @@
     {
       "id": "t2-math-020",
       "subtype": "concepts",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Which number is divisible by 9?",
       "options": [
         "3,456",
@@ -285,16 +285,16 @@
     {
       "id": "t2-math-021",
       "subtype": "concepts",
-      "difficulty": 2,
-      "prompt": "What is the reciprocal of 2 1/3?",
+      "difficulty": 3,
+      "prompt": "What is 3/4% of 1,200?",
       "options": [
-        "7/3",
-        "3/7",
-        "−7/3",
-        "1/3"
+        "900",
+        "9",
+        "90",
+        "0.9"
       ],
       "correct_index": 1,
-      "explanation": "Write 2 1/3 as the improper fraction 7/3, then flip it: the reciprocal is 3/7. A number times its reciprocal is 1."
+      "explanation": "3/4% means three-fourths of ONE percent. 1% of 1,200 is 12, and 3/4 of 12 is 9. 900 is 3/4 of 1,200, which forgets the percent sign."
     },
     {
       "id": "t2-math-022",
@@ -313,7 +313,7 @@
     {
       "id": "t2-math-023",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which of the following has the greatest value?",
       "options": [
         "(1/2)⁻¹",
@@ -327,7 +327,7 @@
     {
       "id": "t2-math-024",
       "subtype": "concepts",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "In the figure, two straight lines cross. What is the value of y?",
       "options": [
         "80",
@@ -356,16 +356,16 @@
     {
       "id": "t2-math-026",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A train travels 270 miles in 4 1/2 hours. What is its average speed?",
+      "difficulty": 3,
+      "prompt": "A jar holds 30 coins, all dimes and quarters, worth $4.80 in all. How many quarters are in the jar?",
       "options": [
-        "54 miles per hour",
-        "67.5 miles per hour",
-        "60 miles per hour",
-        "1,215 miles per hour"
+        "18",
+        "15",
+        "12",
+        "19"
       ],
       "correct_index": 2,
-      "explanation": "Speed = distance ÷ time = 270 ÷ 4.5 = 60 miles per hour. Ignoring the half hour (270 ÷ 4) gives 67.5."
+      "explanation": "If all 30 coins were dimes they would be worth $3.00, which is $1.80 short. Each quarter is worth $0.15 more than a dime, so there are 1.80 ÷ 0.15 = 12 quarters (and 18 dimes)."
     },
     {
       "id": "t2-math-027",
@@ -398,21 +398,21 @@
     {
       "id": "t2-math-029",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A dinner bill is $40. Ana adds 5% sales tax and a 15% tip, both figured on the $40. What is the total she pays?",
+      "difficulty": 3,
+      "prompt": "A jacket is on sale for $63 after a 30% discount. What was the original price?",
       "options": [
-        "$46",
-        "$48",
-        "$41.20",
-        "$60"
+        "$81.90",
+        "$90",
+        "$93",
+        "$44.10"
       ],
       "correct_index": 1,
-      "explanation": "Tax is 5% of $40 = $2 and the tip is 15% of $40 = $6. The total is $40 + $2 + $6 = $48."
+      "explanation": "The sale price is 70% of the original, so the original is $63 ÷ 0.7 = $90. Adding 30% of $63 (to get $81.90) is the trap, because the discount was figured on the ORIGINAL price."
     },
     {
       "id": "t2-math-030",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A store raises the $50 price of a game by 20%. Later, the new price is put on sale for 20% off. What is the sale price?",
       "options": [
         "$50",
@@ -426,30 +426,30 @@
     {
       "id": "t2-math-031",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A recipe uses 3 cups of flour for every 2 cups of sugar. How many cups of flour are needed with 5 cups of sugar?",
+      "difficulty": 3,
+      "prompt": "A bowl holds red and green apples in the ratio 5 : 3. After 8 red apples are eaten, the ratio of red to green is 1 : 1. How many green apples are in the bowl?",
       "options": [
-        "6",
-        "10",
-        "3 1/3",
-        "7 1/2"
+        "20",
+        "8",
+        "4",
+        "12"
       ],
       "correct_index": 3,
-      "explanation": "Each cup of sugar needs 3/2 cups of flour, so 5 cups of sugar need 5 × 3/2 = 15/2 = 7 1/2 cups of flour."
+      "explanation": "Call the apples 5k red and 3k green. After 8 red are eaten, 5k − 8 = 3k, so k = 4. That makes 20 red and 12 green, and 20 − 8 = 12 matches the green."
     },
     {
       "id": "t2-math-032",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "If 5 pounds of apples cost $8.50, how much do 8 pounds cost at the same price per pound?",
+      "difficulty": 3,
+      "prompt": "A 10-liter bucket of paint is 20% blue paint. How many liters of blue paint must be added to make the mixture 50% blue?",
       "options": [
-        "$11.50",
-        "$13.60",
-        "$13.50",
-        "$12.80"
+        "3",
+        "6",
+        "5",
+        "4"
       ],
       "correct_index": 1,
-      "explanation": "One pound costs $8.50 ÷ 5 = $1.70, so 8 pounds cost 8 × $1.70 = $13.60."
+      "explanation": "The bucket has 20% of 10 = 2 liters of blue. Adding b liters gives 2 + b liters of blue in 10 + b liters, and 2 + b = 0.5(10 + b) gives 0.5b = 3, so b = 6. Check: 8 out of 16 is 50%."
     },
     {
       "id": "t2-math-033",
@@ -496,7 +496,7 @@
     {
       "id": "t2-math-036",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "Solve for x: 5(x + 2) − 3x = 24",
       "options": [
         "11",
@@ -510,7 +510,7 @@
     {
       "id": "t2-math-037",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Which describes all solutions of 7 − 2x ≥ 15?",
       "options": [
         "x ≥ −4",
@@ -538,7 +538,7 @@
     {
       "id": "t2-math-039",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Kara is 3 times as old as her brother. In 4 years, she will be twice as old as he will be. How old is Kara now?",
       "options": [
         "4",
@@ -552,30 +552,30 @@
     {
       "id": "t2-math-040",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A rectangular rug is 6 feet wide and 8 feet long. What is its area?",
+      "difficulty": 3,
+      "prompt": "Each of the 8 students in a club gives a photo to every other student in the club. How many photos are given in all?",
       "options": [
-        "28 square feet",
-        "48 square feet",
-        "14 square feet",
-        "96 square feet"
+        "28",
+        "56",
+        "64",
+        "16"
       ],
       "correct_index": 1,
-      "explanation": "Area = length × width = 8 × 6 = 48 square feet. 28 feet is the perimeter, the distance around the edge."
+      "explanation": "Each student gives 7 photos (one to each of the others), so 8 × 7 = 56 photos change hands. 28 counts each PAIR of students once, but each pair trades two photos."
     },
     {
       "id": "t2-math-041",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A triangle has sides of 7 centimeters, 10 centimeters, and 12 centimeters. What is its perimeter?",
+      "difficulty": 3,
+      "prompt": "A shipping box is 6 inches wide, 8 inches long, and 24 inches tall. What is the length of the longest straight rod that fits inside the box, from one corner to the opposite corner?",
       "options": [
-        "19 centimeters",
-        "29 centimeters",
-        "22 centimeters",
-        "840 centimeters"
+        "10 inches",
+        "26 inches",
+        "38 inches",
+        "676 inches"
       ],
       "correct_index": 1,
-      "explanation": "Perimeter is the total length of all the sides: 7 + 10 + 12 = 29 centimeters."
+      "explanation": "The diagonal of the bottom is √(6² + 8²) = √100 = 10 inches. That diagonal and the 24-inch height form another right triangle: √(10² + 24²) = √676 = 26 inches."
     },
     {
       "id": "t2-math-042",
@@ -636,8 +636,8 @@
     {
       "id": "t2-math-046",
       "subtype": "problem_solving",
-      "difficulty": 3,
-      "prompt": "A rectangular park is 60 meters long and 80 meters wide. How many meters shorter is it to walk straight across the park diagonally than to walk along two sides?",
+      "difficulty": 2,
+      "prompt": "A rectangular park is 80 meters long and 60 meters wide. How many meters shorter is it to walk straight across the park diagonally than to walk along two sides?",
       "options": [
         "100",
         "140",
@@ -645,12 +645,12 @@
         "20"
       ],
       "correct_index": 2,
-      "explanation": "Walking two sides is 60 + 80 = 140 meters. The diagonal is √(60² + 80²) = √10,000 = 100 meters. The shortcut saves 140 − 100 = 40 meters."
+      "explanation": "Walking two sides is 80 + 60 = 140 meters. The diagonal is √(80² + 60²) = √10,000 = 100 meters. The shortcut saves 140 − 100 = 40 meters."
     },
     {
       "id": "t2-math-047",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Point M(1, 3) is the midpoint of segment AB. Point A is at (−3, 8). What are the coordinates of point B?",
       "options": [
         "(5, −2)",
@@ -664,7 +664,7 @@
     {
       "id": "t2-math-048",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A line passes through the points (2, 1) and (6, 9). At what point does the line cross the y-axis?",
       "options": [
         "(0, 3)",
@@ -678,16 +678,16 @@
     {
       "id": "t2-math-049",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "Five friends have $4, $7, $9, $3, and $12. If they put the money together and share it equally, how much does each friend get?",
+      "difficulty": 3,
+      "prompt": "On a quiz, the 15 students in Room A had a mean score of 88 and the 25 students in Room B had a mean score of 80. What was the mean score of all 40 students?",
       "options": [
-        "$9",
-        "$5",
-        "$7",
-        "$35"
+        "84",
+        "82",
+        "83",
+        "85"
       ],
       "correct_index": 2,
-      "explanation": "The total is $35, and 35 ÷ 5 = $7 each. Sharing equally is the same as finding the mean."
+      "explanation": "Room A scored 15 × 88 = 1,320 points in all and Room B scored 25 × 80 = 2,000. Together that is 3,320 points for 40 students, and 3,320 ÷ 40 = 83. Averaging 88 and 80 (84) ignores that Room B has more students."
     },
     {
       "id": "t2-math-050",
@@ -720,7 +720,7 @@
     {
       "id": "t2-math-052",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "Leo's mean score on 4 tests is 82. His teacher drops his lowest score, which is 70. What is the mean of his other 3 scores?",
       "options": [
         "86",
@@ -734,21 +734,21 @@
     {
       "id": "t2-math-053",
       "subtype": "problem_solving",
-      "difficulty": 1,
-      "prompt": "A spinner has 8 equal sections numbered 1 through 8. What is the probability of spinning a number less than 4?",
+      "difficulty": 3,
+      "prompt": "Ann, Ben, Cal, and Dee each write their name on a card. One card is drawn to choose the president, and then a second card is drawn from the remaining cards to choose the vice president. What is the probability that Ann is president and Ben is vice president?",
       "options": [
-        "1/2",
+        "1/16",
         "1/8",
-        "3/8",
-        "5/8"
+        "1/12",
+        "1/6"
       ],
       "correct_index": 2,
-      "explanation": "Only 1, 2, and 3 are less than 4, so 3 of the 8 equal sections work: 3/8. Be careful: 4 itself is not less than 4."
+      "explanation": "Ann is drawn first with probability 1/4. Then 3 cards remain, so Ben is drawn next with probability 1/3. Multiply: 1/4 × 1/3 = 1/12. 1/16 would be right only if Ann's card were put back."
     },
     {
       "id": "t2-math-054",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A box has 3 red pens and 2 blue pens. Two pens are taken out, one at a time, without putting the first one back. What is the probability that both pens are red?",
       "options": [
         "9/25",
@@ -763,7 +763,7 @@
       "id": "t2-math-055",
       "subtype": "problem_solving",
       "difficulty": 2,
-      "prompt": "The table shows the price of a movie ticket in different years.\n2019: $10\n2021: $12\n2023: $13\n2025: $15\nBy what percent did the price increase from 2019 to 2025?",
+      "prompt": "The list shows the price of a movie ticket in different years.\n2019: $10\n2021: $12\n2023: $13\n2025: $15\nBy what percent did the price increase from 2019 to 2025?",
       "options": [
         "5%",
         "33 1/3%",
@@ -804,21 +804,21 @@
     {
       "id": "t2-math-058",
       "subtype": "problem_solving",
-      "difficulty": 2,
-      "prompt": "A bus leaves at 10:40 a.m. and arrives at 1:15 p.m. the same day. How long is the trip?",
+      "difficulty": 3,
+      "prompt": "A boat travels 24 miles upstream at 8 miles per hour and then returns the same 24 miles downstream at 12 miles per hour. What is its average speed for the whole round trip?",
       "options": [
-        "2 hours 35 minutes",
-        "3 hours 35 minutes",
-        "2 hours 25 minutes",
-        "3 hours 15 minutes"
+        "9.6 miles per hour",
+        "10 miles per hour",
+        "9 miles per hour",
+        "20 miles per hour"
       ],
       "correct_index": 0,
-      "explanation": "From 10:40 to 12:40 is 2 hours, and from 12:40 to 1:15 is 35 more minutes, for 2 hours 35 minutes."
+      "explanation": "Upstream takes 24 ÷ 8 = 3 hours and downstream takes 24 ÷ 12 = 2 hours, so the boat goes 48 miles in 5 hours: 48 ÷ 5 = 9.6 miles per hour. Averaging 8 and 12 (10) ignores that more time is spent going slowly."
     },
     {
       "id": "t2-math-059",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A water tank is 3/8 full. After 30 gallons are added, it is 7/8 full. How many gallons does the tank hold when it is completely full?",
       "options": [
         "60",
@@ -832,7 +832,7 @@
     {
       "id": "t2-math-060",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "A salesperson earns $200 a week plus a 6% commission on her sales. One week she sold $2,500 worth of goods. How much did she earn that week?",
       "options": [
         "$150",
@@ -846,22 +846,22 @@
     {
       "id": "t2-math-061",
       "subtype": "problem_solving",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": "In the triangle shown, the two marked sides are equal in length. What is the value of x?",
       "options": [
-        "140°",
-        "40°",
-        "70°",
-        "50°"
+        "140",
+        "40",
+        "70",
+        "50"
       ],
       "correct_index": 2,
-      "explanation": "Equal sides mean the two base angles are equal. They share 180° − 40° = 140°, so each is 140° ÷ 2 = 70°.",
-      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 266\" width=\"210\" height=\"266\"><polygon points=\"30.0,236.1 180.0,236.1 105.0,30.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"52\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x</text><text x=\"158\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x</text><text x=\"105\" y=\"82\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">40°</text><line x1=\"60.9\" y1=\"130.6\" x2=\"74.1\" y2=\"135.4\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"135.9\" y1=\"135.4\" x2=\"149.1\" y2=\"130.6\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/></svg>"
+      "explanation": "Equal sides mean the two base angles are equal. They share 180° − 40° = 140°, so each is 140 ÷ 2 = 70.",
+      "figure_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 266\" width=\"210\" height=\"266\"><polygon points=\"30.0,236.1 180.0,236.1 105.0,30.0\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><text x=\"52\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text><text x=\"158\" y=\"221\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">x°</text><text x=\"105\" y=\"82\" fill=\"#e4e4e7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\">40°</text><line x1=\"60.9\" y1=\"130.6\" x2=\"74.1\" y2=\"135.4\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/><line x1=\"135.9\" y1=\"135.4\" x2=\"149.1\" y2=\"130.6\" stroke=\"#e4e4e7\" stroke-width=\"2\" fill=\"none\"/></svg>"
     },
     {
       "id": "t2-math-062",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A model car is built at a scale of 1 : 24. The model is 7.5 inches long. How long is the real car, in feet?",
       "options": [
         "180 feet",
@@ -889,7 +889,7 @@
     {
       "id": "t2-math-064",
       "subtype": "problem_solving",
-      "difficulty": 3,
+      "difficulty": 2,
       "prompt": "A phone plan costs $25 per month plus $0.10 for each text over 200 texts. A 10% tax is then added to the whole bill. In March, Dana sent 340 texts. What was her total bill for March?",
       "options": [
         "$39.00",
