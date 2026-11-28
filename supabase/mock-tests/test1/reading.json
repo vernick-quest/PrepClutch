@@ -11,7 +11,7 @@
         "careful",
         "hurried",
         "final",
-        "wise"
+        "difficult"
       ],
       "correct_index": 1,
       "explanation": "Hasty means done too quickly, often without enough thought, so hurried is the match. Careful is the opposite trap."
@@ -81,10 +81,10 @@
         "colorful",
         "warm",
         "dull",
-        "new"
+        "worn"
       ],
       "correct_index": 2,
-      "explanation": "Drab means dull and lacking color or brightness. Colorful is the opposite; warm and new describe a coat but are not the meaning of drab."
+      "explanation": "Drab means dull and lacking color or brightness. Colorful is the opposite. A drab coat may also be worn out, but worn is not what drab means."
     },
     {
       "id": "t1-reading-007",
@@ -106,13 +106,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na TEDIOUS chore",
       "options": [
-        "exciting",
-        "quick",
+        "difficult",
+        "messy",
         "boring",
-        "messy"
+        "urgent"
       ],
       "correct_index": 2,
-      "explanation": "Tedious means long, dull, and tiring, so boring is closest. Exciting is the opposite."
+      "explanation": "Tedious means long, dull, and tiresome. Difficult is the near miss: a tedious chore can be very easy, just dull, so boring is the match."
     },
     {
       "id": "t1-reading-009",
@@ -120,13 +120,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na JOVIAL host",
       "options": [
-        "grumpy",
-        "wealthy",
-        "tall",
+        "generous",
+        "talkative",
+        "formal",
         "cheerful"
       ],
       "correct_index": 3,
-      "explanation": "Jovial means full of good humor and fun, so cheerful is the match. Grumpy is the opposite."
+      "explanation": "Jovial means full of good humor and fun, so cheerful is the match. A host can be generous or talkative without being jovial; those words fit the noun, not the meaning."
     },
     {
       "id": "t1-reading-010",
@@ -134,13 +134,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na FUTILE attempt",
       "options": [
-        "successful",
+        "desperate",
         "useless",
-        "brave",
-        "first"
+        "careless",
+        "final"
       ],
       "correct_index": 1,
-      "explanation": "A futile attempt has no chance of working, so it is useless. Successful is the opposite."
+      "explanation": "A futile attempt has no chance of succeeding, so it is useless. Desperate is the near miss: people make desperate attempts when things look hopeless, but desperate describes the person's feeling, not the attempt's result."
     },
     {
       "id": "t1-reading-011",
@@ -148,13 +148,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nOMINOUS clouds",
       "options": [
-        "fluffy",
-        "harmless",
+        "enormous",
+        "dark",
         "threatening",
-        "distant"
+        "drifting"
       ],
       "correct_index": 2,
-      "explanation": "Ominous means seeming to warn that something bad is coming, so threatening is closest. Harmless is the opposite trap."
+      "explanation": "Ominous means seeming to warn that something bad is coming, so threatening is the match. Dark is the trap: ominous clouds are often dark, but dark describes color, not a warning."
     },
     {
       "id": "t1-reading-012",
@@ -162,13 +162,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\na GRUELING workout",
       "options": [
-        "relaxing",
-        "brief",
+        "lengthy",
+        "strict",
         "exhausting",
-        "indoor"
+        "outdoor"
       ],
       "correct_index": 2,
-      "explanation": "Grueling means extremely tiring and demanding, so exhausting is the match. Relaxing is the opposite; brief and indoor describe a workout but are not the meaning of grueling."
+      "explanation": "Grueling means extremely tiring and demanding, so exhausting is the match. Lengthy is the near miss: a grueling workout can be short if it is hard enough."
     },
     {
       "id": "t1-reading-013",
@@ -176,13 +176,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nto HOARD food",
       "options": [
-        "share",
+        "steal",
         "stockpile",
-        "cook",
+        "devour",
         "waste"
       ],
       "correct_index": 1,
-      "explanation": "To hoard is to collect and store away a large supply, often secretly, so stockpile is the match. Share is close to the opposite."
+      "explanation": "To hoard is to collect and store away a large supply, often secretly, so stockpile is the match. Steal is the trap: hoarding is about keeping, not taking."
     },
     {
       "id": "t1-reading-014",
@@ -190,13 +190,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan IMPARTIAL judge",
       "options": [
-        "biased",
         "strict",
-        "famous",
+        "experienced",
+        "calm",
         "fair"
       ],
       "correct_index": 3,
-      "explanation": "Impartial means not favoring one side over another, which is what fair means. Biased is the opposite."
+      "explanation": "Impartial means not favoring one side over another, which is what fair means. A judge can be strict or experienced and still play favorites."
     },
     {
       "id": "t1-reading-015",
@@ -204,13 +204,13 @@
       "difficulty": 2,
       "prompt": "Choose the word that means the same as the capitalized word.\nan INQUISITIVE child",
       "options": [
-        "uninterested",
-        "sleepy",
+        "intelligent",
+        "talkative",
         "curious",
-        "polite"
+        "restless"
       ],
       "correct_index": 2,
-      "explanation": "An inquisitive person is eager to ask questions and learn, so curious is the match. Uninterested is the opposite."
+      "explanation": "An inquisitive person is eager to ask questions and learn, so curious is the match. Intelligent is the near miss: being eager to know is not the same as being smart."
     },
     {
       "id": "t1-reading-016",
@@ -218,13 +218,13 @@
       "difficulty": 3,
       "prompt": "Choose the word that means the same as the capitalized word.\nto CAJOLE a friend",
       "options": [
-        "scold",
-        "ignore",
-        "thank",
+        "trick",
+        "bribe",
+        "warn",
         "coax"
       ],
       "correct_index": 3,
-      "explanation": "To cajole is to persuade someone gently with flattery or sweet talk, which is what coax means. Scold is a harsh way of dealing with someone, the opposite approach."
+      "explanation": "To cajole is to persuade someone gently with flattery or sweet talk, which is what coax means. Trick and bribe are near misses: cajoling uses charm, not lies or payment."
     },
     {
       "id": "t1-reading-017",
@@ -232,13 +232,13 @@
       "difficulty": 3,
       "prompt": "Choose the word that means the same as the capitalized word.\na DEARTH of rain",
       "options": [
-        "abundance",
-        "season",
+        "excess",
+        "pattern",
         "shortage",
-        "storm"
+        "delay"
       ],
       "correct_index": 2,
-      "explanation": "A dearth is a lack or scarcity of something, so shortage is the match. Abundance means a large amount, the opposite."
+      "explanation": "A dearth is a lack or scarcity of something, so shortage is the match. Delay is the near miss: rain that is delayed may still come, while a dearth means there is too little of it."
     },
     {
       "id": "t1-reading-018",
@@ -247,12 +247,12 @@
       "prompt": "Choose the word that means the same as the capitalized word.\nto PLACATE an upset customer",
       "options": [
         "soothe",
-        "provoke",
-        "question",
-        "ignore"
+        "persuade",
+        "serve",
+        "refund"
       ],
       "correct_index": 0,
-      "explanation": "To placate is to calm someone down by making them less angry, so soothe is closest. Provoke means to stir up anger, the opposite."
+      "explanation": "To placate is to calm someone down by making them less angry, so soothe is closest. A store might refund a customer in order to placate them, but refund is the action, not the meaning."
     },
     {
       "id": "t1-reading-019",
@@ -260,13 +260,13 @@
       "difficulty": 3,
       "prompt": "Choose the word that means the same as the capitalized word.\na BRUSQUE reply",
       "options": [
-        "gracious",
+        "witty",
         "curt",
-        "lengthy",
-        "clever"
+        "honest",
+        "vague"
       ],
       "correct_index": 1,
-      "explanation": "Brusque means short and blunt in a way that seems rude, which is what curt means. Gracious is the opposite; lengthy is wrong because a brusque reply is short."
+      "explanation": "Brusque means short and blunt in a way that seems rude, which is what curt means. Honest is the near miss: a blunt reply may be honest, but brusque describes the abrupt manner, not the truthfulness."
     },
     {
       "id": "t1-reading-020",
@@ -275,46 +275,46 @@
       "prompt": "Choose the word that means the same as the capitalized word.\na CALLOUS remark",
       "options": [
         "unfeeling",
-        "sympathetic",
-        "clever",
-        "loud"
+        "sarcastic",
+        "clumsy",
+        "boastful"
       ],
       "correct_index": 0,
-      "explanation": "Callous means showing no concern for other people's feelings, so unfeeling is the match. Sympathetic is the opposite."
+      "explanation": "Callous means showing no concern for other people's feelings, so unfeeling is the match. A sarcastic remark mocks, and a clumsy one is awkward, but neither word means lacking sympathy."
     },
     {
       "id": "t1-reading-021",
       "subtype": "vocabulary",
       "difficulty": 3,
-      "prompt": "Choose the word that means the same as the capitalized word.\nto QUELL their fears",
+      "prompt": "Choose the word that means the same as the capitalized word.\na RETICENT witness",
       "options": [
-        "calm",
-        "arouse",
-        "explain",
-        "share"
+        "reserved",
+        "nervous",
+        "dishonest",
+        "forgetful"
       ],
       "correct_index": 0,
-      "explanation": "To quell is to put an end to something or quiet it down, so to quell fears is to calm them. Arouse means to stir them up, the opposite."
+      "explanation": "Reticent means unwilling to say much or to share one's thoughts, so reserved is the match. A reticent witness might be nervous, but nervous names a feeling, not a reluctance to speak."
     },
     {
       "id": "t1-reading-022",
       "subtype": "vocabulary",
       "difficulty": 3,
-      "prompt": "Choose the word that means the same as the capitalized word.\na FERVENT fan",
+      "prompt": "Choose the word that means the same as the capitalized word.\na CAPRICIOUS ruler",
       "options": [
-        "indifferent",
-        "new",
-        "loud",
-        "passionate"
+        "cruel",
+        "greedy",
+        "powerful",
+        "unpredictable"
       ],
       "correct_index": 3,
-      "explanation": "Fervent means showing very strong, warm feeling, so passionate is the match. Indifferent means not caring at all, the opposite."
+      "explanation": "Capricious means changing one's mind suddenly and without reason, so unpredictable is the match. Cruel, greedy, and powerful can all describe rulers, but none means changeable."
     },
     {
       "id": "t1-reading-023",
       "subtype": "comprehension",
       "difficulty": 1,
-      "prompt": "Which title best fits the passage about tardigrades?",
+      "prompt": "Which of the following would also make a good title for the passage about tardigrades?",
       "options": [
         "How Tardigrades Survive Almost Anything",
         "The Pastor Who Discovered a New Kind of Bear",
@@ -344,27 +344,27 @@
       "difficulty": 2,
       "prompt": "In the first paragraph, the word 'lumbering' most nearly means",
       "options": [
-        "running swiftly",
+        "creeping silently",
         "moving slowly and heavily",
-        "swimming gracefully",
+        "searching carefully",
         "cutting down trees"
       ],
       "correct_index": 1,
-      "explanation": "The creature is moving on \"eight stubby legs,\" and its name means slow steppers, so lumbering describes slow, heavy, awkward movement. Cutting down trees is a different meaning of lumber that does not fit here."
+      "explanation": "The creature walks on \"eight stubby legs,\" and its name means slow steppers, so lumbering describes slow, heavy, awkward movement. Creeping silently is slow but not heavy, and cutting down trees is a different meaning of lumber."
     },
     {
       "id": "t1-reading-026",
       "subtype": "comprehension",
       "difficulty": 2,
-      "prompt": "According to the passage, what does a tardigrade do just before it loses nearly all the water in its body?",
+      "prompt": "According to the passage, what is the FIRST thing a tardigrade does when the water around it dries up?",
       "options": [
-        "It swells back to its normal shape.",
-        "It walks away to look for more water.",
+        "It curls into a ball called a tun.",
+        "It loses nearly all its water.",
         "It pulls in its legs and head.",
-        "It is carried into orbit by scientists."
+        "Its metabolism slows almost to a stop."
       ],
       "correct_index": 2,
-      "explanation": "The passage gives the order: a tardigrade \"pulls in its legs and head, curls into a dry little ball called a tun, and loses nearly all the water in its body.\" Swelling back to normal happens later, when water returns."
+      "explanation": "The passage lists the steps in order: a tardigrade \"pulls in its legs and head, curls into a dry little ball called a tun, and loses nearly all the water in its body.\" Curling into a tun is the second step, not the first."
     },
     {
       "id": "t1-reading-027",
@@ -386,13 +386,13 @@
       "difficulty": 3,
       "prompt": "Based on the passage, a tardigrade living in the moss on a rooftop would most likely curl into a tun when",
       "options": [
-        "the moss is wet with morning dew",
-        "the tardigrade finds plenty of food",
-        "a scientist studies it",
+        "the temperature drops below freezing",
+        "the moss is soaked by a heavy storm",
+        "strong sunlight shines on the roof",
         "the moss dries out after weeks without rain"
       ],
       "correct_index": 3,
-      "explanation": "Tardigrades \"need a thin film of water\" to move and eat, and they form a tun \"when that water dries up.\" Dry moss would take away that water. Morning dew would supply water, which is the opposite situation."
+      "explanation": "Tardigrades \"need a thin film of water\" to move and eat, and they form a tun when \"that water dries up.\" Freezing is the trap: the passage says a tun can survive freezing cold, but drying out is what causes a tardigrade to form one."
     },
     {
       "id": "t1-reading-029",
@@ -400,13 +400,13 @@
       "difficulty": 3,
       "prompt": "Which statement would the author of the passage about tardigrades most likely agree with?",
       "options": [
-        "Tardigrades can move and eat normally even when completely dry.",
-        "Tardigrades are far too small to be worth studying.",
-        "Tardigrade research may someday help people.",
-        "Tardigrades survive only in cold places like mountaintops."
+        "Tardigrades are the only animals that can survive in outer space.",
+        "Tardigrades stay active and keep eating while in the tun state.",
+        "Learning how tardigrades survive drying out could benefit people.",
+        "Tardigrades were unknown to science until the 2007 experiment."
       ],
       "correct_index": 2,
-      "explanation": "The last sentence says researchers study tardigrade proteins \"hoping to learn how to preserve medicines that normally must be kept cold.\" The other choices contradict the passage: tardigrades need water to move and eat, and they live almost everywhere."
+      "explanation": "The last sentence says researchers study tardigrade proteins \"hoping to learn how to preserve medicines that normally must be kept cold.\" The space choice goes too far: the passage says many tardigrades survived, not that no other animal could."
     },
     {
       "id": "t1-reading-030",
@@ -414,13 +414,13 @@
       "difficulty": 2,
       "prompt": "Which sentence best states the main idea of the passage about the Pony Express?",
       "options": [
-        "Telegraph workers had a harder and lonelier job than mail riders.",
+        "Pony Express riders did exhausting and lonely work.",
         "Stagecoaches were the most reliable way to send mail in 1860.",
         "The Pony Express was fast, but it did not last long.",
         "Most Pony Express riders were teenagers from Missouri."
       ],
       "correct_index": 2,
-      "explanation": "The passage describes how the Pony Express sped up the mail and then explains that it \"lasted only about eighteen months.\" The other choices are either never stated or too narrow."
+      "explanation": "The passage describes how the Pony Express sped up the mail and then explains that it \"lasted only about eighteen months.\" The riders' hard work is a true detail from one paragraph, but it is too narrow to be the main idea."
     },
     {
       "id": "t1-reading-031",
@@ -496,15 +496,15 @@
       "id": "t1-reading-036",
       "subtype": "comprehension",
       "difficulty": 3,
-      "prompt": "The author's attitude toward the Pony Express riders can best be described as",
+      "prompt": "Which statement best expresses the author's view of the Pony Express?",
       "options": [
-        "mocking",
-        "admiring",
-        "disappointed",
-        "indifferent"
+        "It was a foolish plan that wasted a great deal of money.",
+        "Although it failed as a business, it left a lasting mark on history.",
+        "It failed mainly because its riders were too young.",
+        "It carried messages faster than the telegraph did."
       ],
       "correct_index": 1,
-      "explanation": "The author calls the riders \"daring\" and describes their exhausting, lonely work with respect, ending by calling them an enduring symbol of the West. The company lost money, but the author is not disappointed in the riders."
+      "explanation": "The last sentence balances two ideas: \"Although the company lost money, its daring riders became an enduring symbol of the American West.\" The foolish-plan choice uses the detail about money but ignores the admiring second half of that sentence."
     },
     {
       "id": "t1-reading-037",
@@ -512,13 +512,13 @@
       "difficulty": 2,
       "prompt": "What is the passage about Mary Anning mainly about?",
       "options": [
+        "the ancient sea reptiles found at Lyme Regis",
         "the history of the English town of Lyme Regis",
-        "how winter storms wear away the cliffs of England",
         "why the Geological Society would not buy fossils",
         "a fossil hunter who was not always given credit"
       ],
       "correct_index": 3,
-      "explanation": "The passage follows Mary Anning's life and discoveries and points out that scientists wrote about her fossils \"often without mentioning her name.\" Lyme Regis and the storms are only the setting."
+      "explanation": "The passage follows Mary Anning's life and discoveries and points out that scientists wrote about her fossils \"often without mentioning her name.\" The sea reptiles are important details, but the passage is about her, not them."
     },
     {
       "id": "t1-reading-038",
@@ -580,29 +580,29 @@
       "id": "t1-reading-042",
       "subtype": "comprehension",
       "difficulty": 3,
-      "prompt": "The author most likely includes the final sentence of the passage in order to",
+      "prompt": "The author most likely includes the final sentence of the passage about Mary Anning in order to",
       "options": [
-        "argue that the Geological Society should apologize to her",
-        "describe the animals Mary found in more detail",
-        "show that Mary became richer than her father",
-        "explain why Mary Anning's work still matters to scientists today"
+        "explain how ichthyosaurs and plesiosaurs became extinct",
+        "point out that other scientists took credit for her fossils",
+        "describe the dangers she faced on the cliffs",
+        "show that her work is now valued for its importance to science"
       ],
       "correct_index": 3,
-      "explanation": "The final sentence moves from the past to the present: \"Today, however, she is recognized\" and her finds helped scientists understand that kinds of animals had disappeared. Its job is to show her lasting importance."
+      "explanation": "The final sentence moves to the present: \"Today, however, she is recognized as one of the most important early fossil hunters.\" The credit choice describes the sentence before it, and the passage never explains how the reptiles died out."
     },
     {
       "id": "t1-reading-043",
       "subtype": "comprehension",
       "difficulty": 3,
-      "prompt": "Which phrase best describes Mary Anning as she is presented in the passage?",
+      "prompt": "The passage suggests that Mary Anning received little credit during her lifetime mainly because",
       "options": [
-        "determined in spite of many obstacles",
-        "wealthy and famous during her lifetime",
-        "careless and unconcerned about danger",
-        "shy and unwilling to share her discoveries"
+        "the scientific world of her time did not treat women as equals",
+        "she sold her fossils, so they no longer belonged to her",
+        "she made most of her discoveries with her brother",
+        "she did not understand what her fossils were"
       ],
       "correct_index": 0,
-      "explanation": "Mary faced poverty, dangerous winter cliffs, and being shut out of the Geological Society, yet kept making major discoveries. The passage says she was not credited in her lifetime, so wealthy and famous is wrong."
+      "explanation": "The passage connects the two facts: she \"was not allowed to join the Geological Society of London, because it did not accept women,\" and scientists wrote about her finds without naming her. Selling a fossil does not change who discovered it."
     },
     {
       "id": "t1-reading-044",
@@ -611,7 +611,7 @@
       "prompt": "Which sentence best expresses the main idea of the story about Nora and Theo?",
       "options": [
         "Nora learns that time with her brother matters more than a perfect flight.",
-        "Building a kite from tissue paper is too difficult for most young children.",
+        "Nora learns that homemade kites cannot fly as high as other kites.",
         "Theo learns that he should never touch his older sister's belongings.",
         "Nora decides that she will build a stronger kite next spring."
       ],
@@ -638,13 +638,13 @@
       "difficulty": 2,
       "prompt": "As used in the story, the word 'plunged' most nearly means",
       "options": [
-        "floated gently",
-        "circled slowly",
-        "rose quickly",
+        "drifted downward",
+        "spun in circles",
+        "dipped and rose",
         "dropped suddenly"
       ],
       "correct_index": 3,
-      "explanation": "A gust twisted the kite and it plunged \"into the grass,\" breaking a stick. Something that falls hard enough to snap a stick dropped suddenly, not gently."
+      "explanation": "A gust twisted the kite and it plunged \"into the grass,\" snapping a stick. A fall hard enough to break a stick is sudden, not a gentle drift. Dipped and rose describes the repaired kite later in the story."
     },
     {
       "id": "t1-reading-047",
@@ -652,13 +652,13 @@
       "difficulty": 2,
       "prompt": "When Nora answers Theo \"more sharply than she meant to,\" the reader can tell that she",
       "options": [
+        "is certain her kite will fly the highest",
         "wants him to go home right away",
-        "has hurt her hand on the string",
         "is angry with her grandmother",
         "is tense and impatient"
       ],
       "correct_index": 3,
-      "explanation": "Theo has just asked a string of questions, including \"What if it falls?\" Nora's sharp reply, which she did not intend, shows she is tense about her new kite and impatient with the questions."
+      "explanation": "Theo has just asked a string of questions, including \"What if it falls?\" Nora's sharp reply, which she did not intend, shows she is tense about her new kite and impatient with the questions. Her words sound confident, but the sharp tone shows nerves."
     },
     {
       "id": "t1-reading-048",
@@ -680,13 +680,13 @@
       "difficulty": 3,
       "prompt": "Why does the author compare the taped stick to \"a cast on a broken arm\"?",
       "options": [
-        "to suggest that Theo had broken his arm at some point in the past",
-        "to show that the repaired kite would never be able to fly again",
+        "to show that the repair made the kite as good as new",
+        "to suggest that Theo had broken his arm in the past",
         "to explain why Nora's throat felt so tight after the fall",
         "to help the reader picture how thickly the stick was wrapped"
       ],
       "correct_index": 3,
-      "explanation": "The comparison follows the words \"so much tape,\" helping the reader see a bulky, heavily wrapped repair, the way a cast covers a hurt arm. The kite still flew, so the choice saying it could not fly is wrong."
+      "explanation": "The comparison follows the words \"so much tape,\" helping the reader see a bulky, heavily wrapped repair. The as-good-as-new choice is wrong because the kite was now \"heavier\" and \"lopsided\" and would not climb as high."
     },
     {
       "id": "t1-reading-050",
@@ -694,22 +694,22 @@
       "difficulty": 3,
       "prompt": "How does Nora change from the beginning of the story to the end?",
       "options": [
-        "She stops liking kites and decides to give her kite to Theo.",
+        "She goes from being proud of her kite to being embarrassed by it.",
         "She starts out trusting Theo but ends up blaming him.",
         "She cares less about her kite and more about her brother.",
         "She starts out patient with Theo but grows impatient."
       ],
       "correct_index": 2,
-      "explanation": "At first Nora is focused on her kite and snaps at Theo. By the end she has spent the afternoon \"watching her brother's face instead of the sky.\" The choice about growing impatient reverses the real change: she becomes more patient, not less."
+      "explanation": "At first Nora is focused on her kite and snaps at Theo. By the end she has spent the afternoon \"watching her brother's face instead of the sky.\" She is not embarrassed by the lopsided kite; she simply stops caring how high it flies."
     },
     {
       "id": "t1-reading-051",
       "subtype": "comprehension",
       "difficulty": 1,
-      "prompt": "Which title best fits the passage about the recycling plant?",
+      "prompt": "Which of the following would be another good title for the passage about the recycling plant?",
       "options": [
         "Why Plastic Bags Are Harmful to Ocean Animals",
-        "How a Recycling Plant Sorts Your Trash",
+        "Sorting Recyclables, Step by Step",
         "The Surprising History of the Aluminum Can",
         "How to Start a Recycling Club at Your School"
       ],
@@ -750,13 +750,13 @@
       "difficulty": 2,
       "prompt": "As used in the first paragraph, the word 'jumble' most nearly means",
       "options": [
-        "a heavy load",
-        "a neat pile",
-        "a loud noise",
+        "a large amount",
+        "a sorted pile",
+        "a sudden shake",
         "a messy mixture"
       ],
       "correct_index": 3,
-      "explanation": "The plant receives paper, plastic, metal, and glass all thrown together in one bin, so a jumble is a messy mixture of things. A neat pile is the opposite."
+      "explanation": "The plant receives paper, plastic, metal, and glass all thrown together in one bin, so a jumble is a messy mixture of things. A large amount is the near miss: the point is that the items are mixed together, not how many there are."
     },
     {
       "id": "t1-reading-055",
@@ -764,13 +764,13 @@
       "difficulty": 3,
       "prompt": "Which conclusion is best supported by the passage about the recycling plant?",
       "options": [
-        "Machines have completely replaced human workers at recycling plants.",
+        "Plastic bags are the biggest problem that recycling plants face.",
         "Recycling plants depend on both human workers and machines.",
-        "Most recyclables cannot be sorted by machines.",
-        "Only metal cans are worth recycling."
+        "Aluminum cans are harder to recycle than steel cans.",
+        "Most of the sorting at a plant is done by hand."
       ],
       "correct_index": 1,
-      "explanation": "The passage says \"The first step is done by hand,\" and then describes screens, magnets, and light sensors. Both people and machines are needed, so the choice saying machines have completely replaced workers is contradicted."
+      "explanation": "The passage says \"The first step is done by hand,\" and then describes screens, magnets, and light sensors. The other choices stretch single details: bags are \"an especially big problem,\" not the biggest, and aluminum just needs a different method, not a harder one."
     },
     {
       "id": "t1-reading-056",
@@ -779,12 +779,12 @@
       "prompt": "The author's main purpose in the final sentence of the passage about recycling is to",
       "options": [
         "encourage readers to follow their town's recycling rules",
-        "warn readers that recycling plants are dangerous places to work",
-        "explain how factories make new products from bales",
-        "complain that recycling plants work too slowly"
+        "show how much material a plant can sort each hour",
+        "warn readers that recycling plants are dangerous places",
+        "explain how factories make new products from bales"
       ],
       "correct_index": 0,
-      "explanation": "The sentence says a plant \"works best when people recycle only the items their town accepts.\" After describing problems like plastic bags, the author turns to what the reader can do."
+      "explanation": "The sentence mentions how many tons a plant sorts, but its point comes after the word but: a plant \"works best when people recycle only the items their town accepts.\" The author is turning to what readers can do."
     },
     {
       "id": "t1-reading-057",
@@ -834,13 +834,13 @@
       "difficulty": 2,
       "prompt": "According to the passage, why was Yoshizawa's system of symbols important?",
       "options": [
-        "It made paper much cheaper to produce.",
+        "It showed the folds more clearly than any book before it.",
         "It could be understood in any language.",
         "It allowed folders to use scissors and glue.",
         "It was the first time origami was taught in schools."
       ],
       "correct_index": 1,
-      "explanation": "The passage says, \"Because his symbols could be understood by anyone, people around the world could follow the same instructions, no matter what language they spoke.\""
+      "explanation": "The passage says, \"Because his symbols could be understood by anyone, people around the world could follow the same instructions, no matter what language they spoke.\" The passage never compares his symbols with earlier books, so that choice goes beyond the text."
     },
     {
       "id": "t1-reading-061",
