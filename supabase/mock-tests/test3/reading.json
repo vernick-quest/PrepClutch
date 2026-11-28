@@ -1,0 +1,958 @@
+{
+  "test": 3,
+  "section": "reading",
+  "questions": [
+    {
+      "id": "t3-reading-001",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nSLUGGISH traffic",
+      "options": [
+        "speedy",
+        "slow",
+        "noisy",
+        "crowded"
+      ],
+      "correct_index": 1,
+      "explanation": "Sluggish means moving slowly and without energy. Crowded is the near miss: traffic is often crowded when it is sluggish, but crowded is not the meaning."
+    },
+    {
+      "id": "t3-reading-002",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na VAGUE answer",
+      "options": [
+        "precise",
+        "rude",
+        "quick",
+        "unclear"
+      ],
+      "correct_index": 3,
+      "explanation": "A vague answer is not clear or definite, so unclear is the match. Precise is the opposite."
+    },
+    {
+      "id": "t3-reading-003",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na STERN teacher",
+      "options": [
+        "gentle",
+        "strict",
+        "young",
+        "tall"
+      ],
+      "correct_index": 1,
+      "explanation": "Stern means serious and strict. Gentle is the opposite."
+    },
+    {
+      "id": "t3-reading-004",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na FRAIL kitten",
+      "options": [
+        "healthy",
+        "hungry",
+        "playful",
+        "weak"
+      ],
+      "correct_index": 3,
+      "explanation": "Frail means weak and easily hurt, so weak is the match. Healthy is the opposite."
+    },
+    {
+      "id": "t3-reading-005",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto MIMIC a bird call",
+      "options": [
+        "ignore",
+        "imitate",
+        "record",
+        "answer"
+      ],
+      "correct_index": 1,
+      "explanation": "To mimic is to copy the way something sounds or acts, which is what imitate means. Record is the near miss: recording captures a sound, while mimicking means making it yourself."
+    },
+    {
+      "id": "t3-reading-006",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\nADJACENT rooms",
+      "options": [
+        "separate",
+        "empty",
+        "neighboring",
+        "spacious"
+      ],
+      "correct_index": 2,
+      "explanation": "Adjacent means next to each other, so neighboring is the match. Separate is close to the opposite."
+    },
+    {
+      "id": "t3-reading-007",
+      "subtype": "vocabulary",
+      "difficulty": 1,
+      "prompt": "Choose the word that means the same as the capitalized word.\na HUMID afternoon",
+      "options": [
+        "damp",
+        "dry",
+        "windy",
+        "quiet"
+      ],
+      "correct_index": 0,
+      "explanation": "Humid air holds a lot of moisture, so damp is the match. Dry is the opposite."
+    },
+    {
+      "id": "t3-reading-008",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto DETER thieves",
+      "options": [
+        "discourage",
+        "catch",
+        "punish",
+        "fool"
+      ],
+      "correct_index": 0,
+      "explanation": "To deter is to discourage someone from doing something, usually by making it seem risky. Catch is the near miss: a lock deters thieves before they act, while catching them happens after."
+    },
+    {
+      "id": "t3-reading-009",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na NONCHALANT shrug",
+      "options": [
+        "rude",
+        "tired",
+        "confused",
+        "casual"
+      ],
+      "correct_index": 3,
+      "explanation": "Nonchalant means calm and relaxed, as if not worried or very interested, so casual is the match. A shrug can seem rude, but rude is not what nonchalant means."
+    },
+    {
+      "id": "t3-reading-010",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na PREVALENT belief",
+      "options": [
+        "mistaken",
+        "widespread",
+        "ancient",
+        "harmful"
+      ],
+      "correct_index": 1,
+      "explanation": "Prevalent means common or widespread. Mistaken is the near miss: many prevalent beliefs are wrong, but prevalent describes how many people hold a belief, not whether it is true."
+    },
+    {
+      "id": "t3-reading-011",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto REPLENISH supplies",
+      "options": [
+        "inspect",
+        "refill",
+        "deliver",
+        "pack"
+      ],
+      "correct_index": 1,
+      "explanation": "To replenish is to fill up again what has been used. Deliver is the near miss: supplies may be delivered in order to replenish them, but the word means restoring the amount."
+    },
+    {
+      "id": "t3-reading-012",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nSPORADIC showers",
+      "options": [
+        "heavy",
+        "brief",
+        "occasional",
+        "steady"
+      ],
+      "correct_index": 2,
+      "explanation": "Sporadic means happening now and then, at irregular times, so occasional is the match. Brief is the near miss: sporadic showers may be short, but the word describes how often they come, not how long they last."
+    },
+    {
+      "id": "t3-reading-013",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan OBSOLETE machine",
+      "options": [
+        "outdated",
+        "broken",
+        "expensive",
+        "noisy"
+      ],
+      "correct_index": 0,
+      "explanation": "Obsolete means no longer used because something newer has replaced it. Broken is the near miss: an obsolete machine may still work perfectly well."
+    },
+    {
+      "id": "t3-reading-014",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto EMBELLISH a plain dress",
+      "options": [
+        "decorate",
+        "repair",
+        "shorten",
+        "wash"
+      ],
+      "correct_index": 0,
+      "explanation": "To embellish is to make something more attractive by adding details or decorations, so decorate is the match."
+    },
+    {
+      "id": "t3-reading-015",
+      "subtype": "vocabulary",
+      "difficulty": 2,
+      "prompt": "Choose the word that means the same as the capitalized word.\na CONSPICUOUS sign",
+      "options": [
+        "confusing",
+        "official",
+        "noticeable",
+        "temporary"
+      ],
+      "correct_index": 2,
+      "explanation": "Conspicuous means easy to see or notice. A sign can be official or temporary without standing out."
+    },
+    {
+      "id": "t3-reading-016",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na VORACIOUS reader",
+      "options": [
+        "fast",
+        "careful",
+        "skilled",
+        "eager"
+      ],
+      "correct_index": 3,
+      "explanation": "Voracious means having a huge appetite, so a voracious reader is eager to read as much as possible. Fast is the near miss: a voracious reader reads a lot, not necessarily quickly."
+    },
+    {
+      "id": "t3-reading-017",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nto wait with TREPIDATION",
+      "options": [
+        "excitement",
+        "patience",
+        "confusion",
+        "dread"
+      ],
+      "correct_index": 3,
+      "explanation": "Trepidation is a feeling of fear or worry about what is going to happen, so dread is the match. Excitement is the near miss: both involve a racing heart, but trepidation is fearful."
+    },
+    {
+      "id": "t3-reading-018",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan ERUDITE professor",
+      "options": [
+        "elderly",
+        "scholarly",
+        "strict",
+        "popular"
+      ],
+      "correct_index": 1,
+      "explanation": "Erudite means having or showing great knowledge from much study, so scholarly is the match. Elderly, strict, and popular can describe professors but none means learned."
+    },
+    {
+      "id": "t3-reading-019",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\nan IRASCIBLE uncle",
+      "options": [
+        "forgetful",
+        "short-tempered",
+        "stingy",
+        "talkative"
+      ],
+      "correct_index": 1,
+      "explanation": "Irascible means easily made angry, so short-tempered is the match."
+    },
+    {
+      "id": "t3-reading-020",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na PERFUNCTORY nod",
+      "options": [
+        "respectful",
+        "eager",
+        "halfhearted",
+        "secret"
+      ],
+      "correct_index": 2,
+      "explanation": "Perfunctory means done only out of duty, with little care or interest, so halfhearted is the match. Respectful is the trap: a perfunctory nod only goes through the motions of respect."
+    },
+    {
+      "id": "t3-reading-021",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na PROLIFIC author",
+      "options": [
+        "famous",
+        "talented",
+        "productive",
+        "wealthy"
+      ],
+      "correct_index": 2,
+      "explanation": "Prolific means producing a great many works, so productive is the match. Famous is the near miss: a prolific author writes a lot, whether or not anyone has heard of them."
+    },
+    {
+      "id": "t3-reading-022",
+      "subtype": "vocabulary",
+      "difficulty": 3,
+      "prompt": "Choose the word that means the same as the capitalized word.\na TENUOUS connection",
+      "options": [
+        "secret",
+        "recent",
+        "surprising",
+        "weak"
+      ],
+      "correct_index": 3,
+      "explanation": "Tenuous means very thin or slight, so a tenuous connection is a weak one that could easily break."
+    },
+    {
+      "id": "t3-reading-023",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what is a camel's hump made of?",
+      "options": [
+        "fat",
+        "stored water",
+        "muscle",
+        "bone"
+      ],
+      "correct_index": 0,
+      "explanation": "The first sentence corrects a common belief: \"the hump is actually a mound of fat.\" Stored water is the myth the passage is correcting."
+    },
+    {
+      "id": "t3-reading-024",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about camels?",
+      "options": [
+        "A camel's hump is a mound of fat, not a water tank.",
+        "Camels can drink more water at once than any other animal.",
+        "A camel's body is built to save water in the desert.",
+        "Camels sweat more often than most other mammals."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage covers the hump, temperature, droppings, drinking, blood cells, eyelashes, and feet, all ways the camel survives. The hump fact is true but covers only the first paragraph, so it is too narrow."
+    },
+    {
+      "id": "t3-reading-025",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the last paragraph, the word 'suited' most nearly means",
+      "options": [
+        "adapted",
+        "dressed",
+        "attracted",
+        "limited"
+      ],
+      "correct_index": 0,
+      "explanation": "A body that is \"well suited to its home\" is adapted to it, as the eyelashes, nostrils, and feet show. Dressed is the trap based on the clothing meaning of suit."
+    },
+    {
+      "id": "t3-reading-026",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, how does a camel avoid losing water by sweating during the day?",
+      "options": [
+        "It rests in the shade of other camels.",
+        "It drinks a little water every few hours.",
+        "It sheds its thick fur in the summer.",
+        "It lets its body heat up before sweating."
+      ],
+      "correct_index": 3,
+      "explanation": "The passage says a camel lets \"its body temperature rise by several degrees during the hot day before it begins to sweat.\""
+    },
+    {
+      "id": "t3-reading-027",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The author compares a camel's feet to snowshoes to show that the feet",
+      "options": [
+        "keep it from sinking into soft sand",
+        "are covered with thick, warm fur",
+        "help it walk through deep snow",
+        "are shaped like a narrow oval"
+      ],
+      "correct_index": 0,
+      "explanation": "The feet \"spread out on soft sand instead of sinking in, the way snowshoes keep a hiker on top of deep snow.\" Camels are not walking on snow; the comparison explains how the feet work on sand."
+    },
+    {
+      "id": "t3-reading-028",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, a camel whose hump is leaning to one side has most likely",
+      "options": [
+        "gone a long time without drinking water",
+        "just finished drinking a large amount of water",
+        "gone a long time without enough food",
+        "been injured by blowing sand"
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says a camel \"that has gone a long time without eating may have a hump that sags or leans.\" The water choice is the trap: it matches the popular myth that the passage corrects."
+    },
+    {
+      "id": "t3-reading-029",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Why does the author mention that a camel's droppings are dry enough to burn?",
+      "options": [
+        "to explain how desert travelers cook their food",
+        "to suggest that camels are useful to people in many ways",
+        "to show that camels eat mostly dry desert plants",
+        "to show how little water a camel's body wastes"
+      ],
+      "correct_index": 3,
+      "explanation": "The detail appears in a paragraph about how camels survive \"by wasting very little\" water. Dry droppings prove how much water the body keeps. The burning detail may suggest fuel for travelers, but that is not the paragraph's point."
+    },
+    {
+      "id": "t3-reading-030",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The passage about the Silk Road is mainly concerned with",
+      "options": [
+        "why silk was so expensive in ancient Rome",
+        "the dangers travelers faced in deserts and mountains",
+        "how a German geographer mapped the routes in 1877",
+        "how many routes carried goods and ideas"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage explains what the Silk Road really was, how goods traveled, and why the ideas it carried mattered most. The price of silk in Rome is a true detail, but it belongs to only one paragraph."
+    },
+    {
+      "id": "t3-reading-031",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what were caravanserais?",
+      "options": [
+        "groups of camels carrying goods",
+        "market towns where silk was sold",
+        "inns where travelers could rest",
+        "high passes through the mountains"
+      ],
+      "correct_index": 2,
+      "explanation": "The passage says \"Inns called caravanserais\" offered \"shelter, water, and a safe place for their animals.\" Caravans of camels is the trap, since the two words look alike."
+    },
+    {
+      "id": "t3-reading-032",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "As used in the first paragraph, the word 'forbidding' most nearly means",
+      "options": [
+        "not allowed",
+        "enormous",
+        "unexplored",
+        "threatening"
+      ],
+      "correct_index": 3,
+      "explanation": "The deserts are described alongside mountain passes \"so high that travelers struggled to breathe,\" so forbidding means harsh and threatening. Not allowed is the trap: it is the everyday meaning of forbid, but no one is forbidding anything here."
+    },
+    {
+      "id": "t3-reading-033",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "According to the passage, why was silk so expensive by the time it reached Rome?",
+      "options": [
+        "Roman law limited how much silk could be sold.",
+        "Each trader who handled it raised the price.",
+        "Much of the silk was damaged on the long journey.",
+        "Only one merchant carried silk the whole way."
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says a bolt of silk \"might pass through a dozen traders before reaching Rome, and each one raised the price.\" It also says few merchants traveled the entire distance, so silk did not travel with a single merchant."
+    },
+    {
+      "id": "t3-reading-034",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "The detail that many Romans had \"only a hazy idea\" of where silk came from suggests that",
+      "options": [
+        "buyers were far removed from the makers",
+        "Romans had no interest in faraway lands",
+        "silk was actually made somewhere near Rome",
+        "Chinese merchants kept their maps secret"
+      ],
+      "correct_index": 0,
+      "explanation": "Because silk \"changing hands many times\" passed through a dozen traders, buyers in Rome were separated from its makers by many steps. The passage never mentions secret maps or a lack of interest."
+    },
+    {
+      "id": "t3-reading-035",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The author mentions papermaking as an example of",
+      "options": [
+        "a product that camel caravans carried",
+        "the most valuable trade good of all",
+        "an invention that ended the Silk Road",
+        "knowledge that spread along the routes"
+      ],
+      "correct_index": 3,
+      "explanation": "Papermaking appears in the paragraph about cargo that \"could not be weighed or counted\": languages, inventions, and ideas. Paper itself was carried by caravans, which is the trap, but papermaking is the skill of making it, and that knowledge is what spread."
+    },
+    {
+      "id": "t3-reading-036",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, why did the Silk Road routes decline?",
+      "options": [
+        "Bandits made the desert routes far too dangerous for most caravans.",
+        "Sea voyages became a faster and cheaper way to move goods.",
+        "China stopped producing silk for trade.",
+        "The caravanserais were closed one by one."
+      ],
+      "correct_index": 1,
+      "explanation": "The last paragraph says \"The routes declined after sea voyages became a faster and cheaper way to move goods.\""
+    },
+    {
+      "id": "t3-reading-037",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what made Elizabeth Cochran write to the Pittsburgh newspaper?",
+      "options": [
+        "an article about women working in factories",
+        "a job offer from the newspaper's editor",
+        "a column that looked down on women",
+        "a popular novel by Jules Verne"
+      ],
+      "correct_index": 2,
+      "explanation": "The first paragraph says the paper printed a column \"claiming that women were good for little besides housework,\" and she was angered enough to reply. The job offer came after her letter."
+    },
+    {
+      "id": "t3-reading-038",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'steer' most nearly means",
+      "options": [
+        "drive",
+        "warn",
+        "guide",
+        "trick"
+      ],
+      "correct_index": 2,
+      "explanation": "Her editors tried to steer her \"back to lighter topics,\" meaning they tried to guide or direct her toward them. Drive is the trap: it is how you steer a car, not a reporter."
+    },
+    {
+      "id": "t3-reading-039",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which of these events in Nellie Bly's career happened first?",
+      "options": [
+        "She went undercover in a New York hospital.",
+        "She met Jules Verne in France.",
+        "She set a world record for circling the globe.",
+        "She wrote about women working in factories."
+      ],
+      "correct_index": 3,
+      "explanation": "She wrote about factory workers in Pittsburgh, then left for New York, where she went undercover. The trip around the world, including the stop in France, began later, in 1889."
+    },
+    {
+      "id": "t3-reading-040",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, how long did Bly's trip around the world take?",
+      "options": [
+        "eighty days",
+        "ten days",
+        "seventy-two days",
+        "eighteen months"
+      ],
+      "correct_index": 2,
+      "explanation": "She \"returned to New York in just seventy-two days.\" Eighty days was the time of the fictional traveler in Verne's novel, the record she set out to beat."
+    },
+    {
+      "id": "t3-reading-041",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Why did Bly most likely leave Pittsburgh for New York?",
+      "options": [
+        "She had been fired by the Pittsburgh paper for her undercover reporting.",
+        "She wanted to write about serious topics.",
+        "She hoped to meet Jules Verne there.",
+        "She had won a newspaper's travel contest."
+      ],
+      "correct_index": 1,
+      "explanation": "She \"wanted stories that mattered,\" and she left \"when her editors tried to steer her back to lighter topics.\" Her undercover work happened after she arrived in New York, so it could not have caused her to leave."
+    },
+    {
+      "id": "t3-reading-042",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Which sentence best expresses the main idea of the passage about Nellie Bly?",
+      "options": [
+        "Bly became famous mainly for circling the globe faster than anyone before her.",
+        "Bly proved that Jules Verne's famous novel was unrealistic.",
+        "Bly was a bold reporter who used daring to bring attention to important issues.",
+        "Bly began her career by writing about fashion and gardening."
+      ],
+      "correct_index": 2,
+      "explanation": "The trip around the world is the passage's most exciting event, which makes it tempting, but the author concludes that her adventures \"were never just stunts\" and that she drew \"attention to the lives of ordinary people.\""
+    },
+    {
+      "id": "t3-reading-043",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "What does the author suggest by saying that Bly's adventures \"were never just stunts\"?",
+      "options": [
+        "Her daring acts had serious purposes.",
+        "Her adventures were safer than they looked.",
+        "Her famous trip was faked to sell newspapers.",
+        "She disliked being famous."
+      ],
+      "correct_index": 0,
+      "explanation": "A stunt is something done only to attract attention. The next sentence explains the serious purpose: she used her daring \"to draw attention to the lives of ordinary people.\""
+    },
+    {
+      "id": "t3-reading-044",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the story, what was Lena doing when Biscuit got out of the yard?",
+      "options": [
+        "walking Biscuit in the afternoon",
+        "buying ice cream from the truck",
+        "mowing the lawn",
+        "carrying the trash bins to the curb"
+      ],
+      "correct_index": 3,
+      "explanation": "The story says, \"On Saturday morning, Lena carried the trash bins out to the curb,\" and when she came back the gate was open and the yard was empty."
+    },
+    {
+      "id": "t3-reading-045",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "When Mrs. Okafor calls Biscuit \"an escape artist,\" she means that he",
+      "options": [
+        "likes to perform tricks for people",
+        "is afraid of being left alone",
+        "is good at getting out and running off",
+        "enjoys hiding in the backyard"
+      ],
+      "correct_index": 2,
+      "explanation": "She explains right away: \"Give him an inch and he's three blocks away.\" The phrase is not about art or tricks; it describes a dog who escapes easily."
+    },
+    {
+      "id": "t3-reading-046",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Why did Lena stand still instead of continuing to run up and down the street?",
+      "options": [
+        "She was too tired to keep running.",
+        "She had decided to wait for Mrs. Okafor.",
+        "She was thinking about where he would go.",
+        "She heard Biscuit barking nearby."
+      ],
+      "correct_index": 2,
+      "explanation": "Right after she stops, she notices the lawn mower and the ice cream truck and remembers what Biscuit likes. Mrs. Okafor later says, \"You stopped and thought about where he would go.\""
+    },
+    {
+      "id": "t3-reading-047",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "What did Lena do right after she found Biscuit by the ice cream truck?",
+      "options": [
+        "She tied the gate shut with rope.",
+        "She picked him up and thanked the boy.",
+        "She called Mrs. Okafor right away.",
+        "She bought him his own ice cream cone."
+      ],
+      "correct_index": 1,
+      "explanation": "The story says \"Lena scooped Biscuit up, thanked the boy, and carried the dog home.\" Tying the gate came later, after they got home."
+    },
+    {
+      "id": "t3-reading-048",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which detail most directly led Lena to the place where Biscuit was?",
+      "options": [
+        "what Mrs. Okafor said about the ice cream truck",
+        "the way the gate was swinging gently in the breeze",
+        "the boy in line who was sharing his cone",
+        "the sound of a lawn mower somewhere nearby"
+      ],
+      "correct_index": 0,
+      "explanation": "Lena remembered that Biscuit \"would follow that ice cream truck to the moon,\" so she \"ran toward the music.\" The lawn mower only told her where he probably was not, and the boy sharing his cone is something she saw after she arrived."
+    },
+    {
+      "id": "t3-reading-049",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Lena ties the gate shut with rope \"for good measure\" most likely because she",
+      "options": [
+        "knows that the latch on the gate is broken",
+        "is angry with Biscuit for running away",
+        "wants Mrs. Okafor to see how careful she is",
+        "wants to be extra sure Biscuit cannot get out again"
+      ],
+      "correct_index": 3,
+      "explanation": "She has already latched the gate, so the rope is an extra step, which is what for good measure means. The story never says the latch is broken; Biscuit got out while she was at the curb."
+    },
+    {
+      "id": "t3-reading-050",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "What does Mrs. Okafor's response at the end of the story suggest?",
+      "options": [
+        "She values Lena's clear thinking.",
+        "She does not believe that Biscuit was ever really lost.",
+        "She plans to fix the gate before she travels again.",
+        "She is too relieved to think about what went wrong."
+      ],
+      "correct_index": 0,
+      "explanation": "Lena expects to be scolded, but Mrs. Okafor praises her for stopping to think and says she will call her \"the next time I travel.\" Trusting Lena again shows she values the clear thinking more than the slip."
+    },
+    {
+      "id": "t3-reading-051",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, how did many libraries arrange books before the Dewey system?",
+      "options": [
+        "by subject",
+        "by size or by the date they arrived",
+        "by the author's last name",
+        "by the color of their covers"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage says \"many libraries arranged books by size or by the date they arrived.\" Arranging by subject is what Dewey's system introduced."
+    },
+    {
+      "id": "t3-reading-052",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "In the Dewey system, books about history and geography are found in the",
+      "options": [
+        "500s",
+        "700s",
+        "550s",
+        "900s"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage lists the classes: science and mathematics in the 500s, arts in the 700s, and \"the 900s hold history and geography.\""
+    },
+    {
+      "id": "t3-reading-053",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'narrower' most nearly means",
+      "options": [
+        "more specific",
+        "thinner",
+        "less important",
+        "shorter"
+      ],
+      "correct_index": 0,
+      "explanation": "Each class is divided into narrower divisions, and the example shows the subject shrinking from science to earth science to weather. Narrower means covering a smaller, more specific subject. Thinner is the everyday meaning, which does not fit a subject."
+    },
+    {
+      "id": "t3-reading-054",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which sentence best states the main idea of the passage about the Dewey Decimal Classification?",
+      "options": [
+        "The decimal point lets librarians add new numbers.",
+        "Libraries once arranged books by size and by date.",
+        "Dewey's system keeps books on the same subject together.",
+        "Melvil Dewey was the most important librarian in history."
+      ],
+      "correct_index": 2,
+      "explanation": "The passage explains the problem Dewey solved, how his numbers work, and the result: \"books on related subjects sit side by side.\" The decimal point is an important detail, but it is one part of that larger idea."
+    },
+    {
+      "id": "t3-reading-055",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Based on the passage, a book about a newly discovered kind of cloud would most likely receive",
+      "options": [
+        "a brand-new main class",
+        "551.5 followed by more digits",
+        "a number in the 700s",
+        "the next empty spot on the shelf"
+      ],
+      "correct_index": 1,
+      "explanation": "Clouds are part of weather, which is shelved at 551.5, and the passage says digits \"can always be added\" after the decimal point to make a more specific number. A new subject does not need a new main class."
+    },
+    {
+      "id": "t3-reading-056",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "Why does the author describe how libraries arranged books before Dewey's system?",
+      "options": [
+        "to show the problem that Dewey's system solved",
+        "to explain how to find books about volcanoes",
+        "to argue that older libraries were easier to use",
+        "to show that Dewey copied an older system"
+      ],
+      "correct_index": 0,
+      "explanation": "The older method meant that finding books on one subject \"could mean searching the entire collection.\" Describing that problem sets up Dewey's solution. Volcanoes are just an example of the problem, not the reason for the paragraph."
+    },
+    {
+      "id": "t3-reading-057",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, what was the main limitation of the harpsichord?",
+      "options": [
+        "It could not play soft and loud.",
+        "Its strings broke easily.",
+        "It was too large for most homes.",
+        "It could not produce a clear sound."
+      ],
+      "correct_index": 0,
+      "explanation": "The passage says that \"every note came out at nearly the same volume\" no matter how the keys were struck. It also says the harpsichord's sound was \"bright, clear,\" so the choice about an unclear sound is wrong."
+    },
+    {
+      "id": "t3-reading-058",
+      "subtype": "comprehension",
+      "difficulty": 1,
+      "prompt": "According to the passage, where did the piano get its name?",
+      "options": [
+        "from the name of its inventor",
+        "from the Italian words for soft and loud",
+        "from the city where it was invented",
+        "from the sound of hammers on strings"
+      ],
+      "correct_index": 1,
+      "explanation": "The passage explains that \"In Italian, soft is piano and loud is forte,\" so the instrument became the pianoforte, shortened to piano."
+    },
+    {
+      "id": "t3-reading-059",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "Which of these events in the history of the piano happened most recently?",
+      "options": [
+        "Cristofori built the piano now kept in New York.",
+        "Cristofori replaced the quills with hammers.",
+        "Few people paid attention to the new instrument.",
+        "The piano became central to musical life."
+      ],
+      "correct_index": 3,
+      "explanation": "Cristofori's invention came around 1700 and his oldest surviving piano in 1720, when few people noticed it. Only \"By the 1800s\" did the piano become the center of musical life."
+    },
+    {
+      "id": "t3-reading-060",
+      "subtype": "comprehension",
+      "difficulty": 2,
+      "prompt": "As used in the passage, the word 'struck' most nearly means",
+      "options": [
+        "hit",
+        "impressed",
+        "removed",
+        "tuned"
+      ],
+      "correct_index": 0,
+      "explanation": "A hammer \"struck the string and then instantly fell back,\" so struck means hit. Impressed is the trap, from the phrase struck by something, meaning amazed by it."
+    },
+    {
+      "id": "t3-reading-061",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "According to the passage, why did music by composers such as Mozart and Beethoven help make the piano popular?",
+      "options": [
+        "They built pianos of their own design in Vienna.",
+        "Their music needed sudden changes in volume.",
+        "Their music was too loud for any harpsichord to play.",
+        "They lived in Florence, where the piano began."
+      ],
+      "correct_index": 1,
+      "explanation": "Their music \"depended on sudden changes from soft to loud, effects that a harpsichord simply could not produce.\" The loudness choice is the trap: builders made pianos louder, but the key was changing volume, not sheer loudness."
+    },
+    {
+      "id": "t3-reading-062",
+      "subtype": "comprehension",
+      "difficulty": 3,
+      "prompt": "The author's main purpose in the passage about the piano is to",
+      "options": [
+        "explain how the piano solved a harpsichord problem and caught on",
+        "describe the life and career of Bartolomeo Cristofori",
+        "argue that the harpsichord is a finer instrument than the piano",
+        "teach readers how to play soft and loud notes"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage begins with the harpsichord's limitation, shows how Cristofori's hammers solved it, and ends with the piano at \"the center of musical life.\" Cristofori is an important figure, but the passage tells us almost nothing about his life."
+    }
+  ],
+  "passages": [
+    {
+      "id": "t3-p1",
+      "title": "Built for the Desert",
+      "text": "Many people believe that a camel stores water in its hump, but the hump is actually a mound of fat. When food is hard to find, the camel's body breaks down this fat for energy. A camel that has gone a long time without eating may have a hump that sags or leans to one side.\n\nCamels survive in the desert not by carrying water but by wasting very little of it. Most mammals sweat to stay cool, and in the desert, sweating can drain the body of water quickly. A camel avoids this by letting its body temperature rise by several degrees during the hot day before it begins to sweat. At night, it cools off again. Its body also holds on to water so well that its droppings come out dry enough to burn as fuel.\n\nWhen a camel does find water, it can make up for lost time. A very thirsty camel can drink about thirty gallons in less than a quarter of an hour, an amount that would be dangerous for most animals. Its unusual oval-shaped blood cells can swell with water without bursting.\n\nThe rest of a camel's body is just as well suited to its home. Two rows of long eyelashes and nostrils that can close keep out blowing sand. Wide, padded feet spread out on soft sand instead of sinking in, the way snowshoes keep a hiker on top of deep snow. Thick fur on its back even shields it from the burning sun. A camel is not a walking water tank; it is a carefully balanced survival machine.",
+      "question_ids": [
+        "t3-reading-023",
+        "t3-reading-024",
+        "t3-reading-025",
+        "t3-reading-026",
+        "t3-reading-027",
+        "t3-reading-028",
+        "t3-reading-029"
+      ]
+    },
+    {
+      "id": "t3-p2",
+      "title": "The Roads That Were Not Roads",
+      "text": "The name \"Silk Road\" suggests a single highway stretching across Asia, but no such road ever existed. The term, coined by a German geographer in 1877, describes a vast and shifting network of overland routes that, beginning around the second century BCE, linked China with Central Asia, Persia, and the lands bordering the Mediterranean Sea. Some routes skirted the edges of forbidding deserts; others climbed through mountain passes so high that travelers struggled to breathe.\n\nRemarkably few merchants traveled the entire distance. Instead, goods typically moved in stages, changing hands many times at bustling market towns along the way. A bolt of Chinese silk might pass through a dozen traders before reaching Rome, and each one raised the price. By the time the silk arrived, it was so costly that only the wealthiest Romans could afford it, and many of them had only a hazy idea of where it came from.\n\nSilk was the most famous product, but hardly the only one. Caravans of camels carried spices, gems, glassware, horses, and paper. Inns called caravanserais, spaced roughly a day's journey apart, offered travelers shelter, water, and a safe place for their animals.\n\nPerhaps the most significant cargo, however, could not be weighed or counted. Along with goods, travelers carried languages, inventions, artistic styles, and new ideas about medicine and mathematics. Papermaking, for example, spread westward from China over several centuries. The routes declined after sea voyages became a faster and cheaper way to move goods, but the exchange of knowledge they made possible shaped civilizations across Asia and Europe.",
+      "question_ids": [
+        "t3-reading-030",
+        "t3-reading-031",
+        "t3-reading-032",
+        "t3-reading-033",
+        "t3-reading-034",
+        "t3-reading-035",
+        "t3-reading-036"
+      ]
+    },
+    {
+      "id": "t3-p3",
+      "title": "Nellie Bly Gets the Story",
+      "text": "In 1885, a Pittsburgh newspaper printed a column claiming that women were good for little besides housework. A young reader named Elizabeth Cochran was so angered that she wrote the editor a sharp reply. The editor was impressed enough to offer her a job, and Cochran began writing under the pen name Nellie Bly.\n\nAt a time when most female reporters were assigned to cover fashion and gardening, Bly wanted stories that mattered. She wrote about the hard lives of women working in factories, and when her editors tried to steer her back to lighter topics, she left for New York. There, at the New York World, she earned fame by going undercover. Pretending to be a patient, she spent ten days inside a hospital on Blackwell's Island and then reported on the cold food, filthy rooms, and cruel treatment she had seen. Her articles led the city to spend more money improving care.\n\nBly's most famous adventure began in 1889. A popular novel by Jules Verne told of a fictional traveler who circled the globe in eighty days. Bly announced that she would beat him. Carrying a single small bag, she set off by steamship and train. Newspapers printed updates on her progress, and readers entered contests to guess her finishing time. Along the way, she even stopped in France to meet Verne himself.\n\nShe returned to New York in just seventy-two days, setting a world record. Crowds cheered her arrival. Yet Bly's adventures were never just stunts. Again and again, she used her daring to draw attention to the lives of ordinary people.",
+      "question_ids": [
+        "t3-reading-037",
+        "t3-reading-038",
+        "t3-reading-039",
+        "t3-reading-040",
+        "t3-reading-041",
+        "t3-reading-042",
+        "t3-reading-043"
+      ]
+    },
+    {
+      "id": "t3-p4",
+      "title": "The Open Gate",
+      "text": "Lena had promised Mrs. Okafor that she would take care of Biscuit for the whole weekend: feed him twice a day, walk him in the afternoon, and, above all, keep the back gate latched. \"He's an escape artist,\" Mrs. Okafor had warned, scratching the little brown dog behind the ears. \"Give him an inch and he's three blocks away.\"\n\nOn Saturday morning, Lena carried the trash bins out to the curb. She was gone less than a minute. When she came back, the gate was swinging gently in the breeze, and the yard was empty.\n\nHer heart pounded. She ran up and down the sidewalk calling his name, but the street was quiet except for a lawn mower somewhere and the jingle of the ice cream truck two streets over. Lena stood still. Biscuit hated lawn mowers. But Mrs. Okafor had once laughed that he would follow that ice cream truck to the moon.\n\nLena ran toward the music. She found the truck parked by the playground with a line of children in front of it, and there, sitting politely beside the back tire with his tail sweeping the pavement, was Biscuit. A boy in line was sharing the end of his cone with him.\n\nLena scooped Biscuit up, thanked the boy, and carried the dog home, holding him so tightly that he squirmed. She latched the gate and then, for good measure, tied it shut with a piece of rope.\n\nWhen Mrs. Okafor returned on Sunday evening, Lena told her everything. She expected to be scolded. Instead, Mrs. Okafor smiled. \"Most people would have just kept running,\" she said. \"You stopped and thought about where he would go. I'll call you the next time I travel.\"",
+      "question_ids": [
+        "t3-reading-044",
+        "t3-reading-045",
+        "t3-reading-046",
+        "t3-reading-047",
+        "t3-reading-048",
+        "t3-reading-049",
+        "t3-reading-050"
+      ]
+    },
+    {
+      "id": "t3-p5",
+      "title": "A Number for Every Subject",
+      "text": "Walk into almost any school or public library, and you will find books labeled with numbers such as 551.5 or 973.7 on their spines. These numbers come from the Dewey Decimal Classification, a system created in 1876 by a young librarian named Melvil Dewey.\n\nBefore Dewey's system, many libraries arranged books by size or by the date they arrived. A book's place on the shelf had nothing to do with its subject, so finding every book about volcanoes, for instance, could mean searching the entire collection.\n\nDewey's solution was to sort all knowledge into ten main classes, each with its own block of numbers. The 500s, for example, hold the natural sciences and mathematics, the 700s hold the arts and recreation, and the 900s hold history and geography. Each class is divided into ten narrower divisions, and each of those into ten even narrower sections. A book about weather is shelved at 551.5: the 500s for science, the 550s for earth sciences, 551 for the study of the earth and its weather, and the digit after the decimal point for weather in particular.\n\nThat decimal point is the key to the system. Because digits can always be added after it, a librarian can create a new, more specific number whenever a new subject appears, without renumbering the books already on the shelves.\n\nThe result is that books on related subjects sit side by side. A reader who finds one useful book about weather has only to glance at its neighbors to discover several more.",
+      "question_ids": [
+        "t3-reading-051",
+        "t3-reading-052",
+        "t3-reading-053",
+        "t3-reading-054",
+        "t3-reading-055",
+        "t3-reading-056"
+      ]
+    },
+    {
+      "id": "t3-p6",
+      "title": "Soft and Loud",
+      "text": "For centuries, the most important keyboard instrument in Europe was the harpsichord. When a player pressed a key, a small quill plucked a string inside, producing a bright, clear sound. The harpsichord had one serious limitation, though: no matter how hard or softly a musician struck the keys, every note came out at nearly the same volume.\n\nAround the year 1700, an instrument maker in Florence, Italy, named Bartolomeo Cristofori found a way around this problem. Instead of plucking the strings, his new instrument used small hammers covered in leather. When a player pressed a key, a hammer struck the string and then instantly fell back, letting the string ring. A gentle touch produced a soft note, and a firm touch produced a loud one.\n\nCristofori called his invention a \"harpsichord with soft and loud.\" In Italian, soft is piano and loud is forte, and before long the instrument became known as the pianoforte. Today we usually shorten the name to piano.\n\nAt first, few people paid much attention. Over the next hundred years, however, other builders improved Cristofori's design, making it sturdier and louder. Composers such as Mozart and Beethoven wrote music that depended on sudden changes from soft to loud, effects that a harpsichord simply could not produce. By the 1800s, the piano had become the center of musical life in homes and concert halls. Only three of Cristofori's own pianos survive, and the oldest, built in 1720, can still be seen in a museum in New York.",
+      "question_ids": [
+        "t3-reading-057",
+        "t3-reading-058",
+        "t3-reading-059",
+        "t3-reading-060",
+        "t3-reading-061",
+        "t3-reading-062"
+      ]
+    }
+  ]
+}
