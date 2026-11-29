@@ -398,7 +398,7 @@ function Runner(props: MockRunnerProps) {
               </div>
 
               <p className="text-lg sm:text-xl font-semibold text-white leading-relaxed whitespace-pre-line break-words">{q.prompt}</p>
-              {q.figure_svg && <MockFigure key={q.id} svg={q.figure_svg} />}
+              {q.figure_svg && <MockFigure key={q.id} svg={q.figure_svg} shadedKey={/shaded/i.test(q.prompt)} />}
 
               <div className="space-y-2.5 mt-5">
                 {q.options.map((opt, i) => {

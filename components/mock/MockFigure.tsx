@@ -13,10 +13,17 @@ import { svgDataUri } from '@/lib/mock-tests'
 // Full content width (up to 560 px), never a thumbnail: the comparison
 // figures are ~500 units wide with ~17 px labels, which are unreadable shrunk
 // further on a phone. Tap to see it fit to the whole screen.
-export default function MockFigure({ svg }: { svg: string }) {
+//
+// shadedKey: for "what fraction is shaded" figures, a key that says which
+// colour is shaded. On paper, shaded means dark, but here the unshaded parts
+// are the dark ones, and a student counted the dark squares as shaded (9 of
+// 12, so 3/4 instead of 1/4).
+export default function MockFigure({ svg, shadedKey = false }: { svg: string; shadedKey?: boolean }) {
   const [big, setBig] = useState(false)
   const [zoom, setZoom] = useState(false)
   const src = svgDataUri(svg)
+  // Only where blue really is the shading (two math figures say "shaded" but shade another way).
+  const key = shadedKey && svg.includes('#38bdf8')
   return (
     <>
       <button
@@ -27,6 +34,7 @@ export default function MockFigure({ svg }: { svg: string }) {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} alt="Figure for this question" className="block w-full h-auto" />
+        {key && <ShadedKey />}
         {/* Under the figure, not over it: a badge on top hid a label. */}
         <span className="block text-right text-[11px] text-zinc-500 mt-1 group-hover:text-zinc-200">🔍 Tap to enlarge</span>
       </button>
@@ -50,8 +58,25 @@ export default function MockFigure({ svg }: { svg: string }) {
               className={zoom ? 'block w-[220%] max-w-none h-auto cursor-zoom-out' : 'w-full h-full object-contain cursor-zoom-in'}
             />
           </div>
+          {key && <div className="mx-3 mb-3"><ShadedKey /></div>}
         </div>
       )}
     </>
+  )
+}
+
+// The figures fill shaded parts with #38bdf8 and outline every part in #e4e4e7.
+function ShadedKey() {
+  return (
+    <span className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 mt-2 text-sm font-semibold text-zinc-200">
+      <span className="flex items-center gap-1.5">
+        <span aria-hidden className="inline-block w-4 h-4 rounded-sm bg-[#38bdf8] border-2 border-[#e4e4e7]" />
+        Blue = shaded
+      </span>
+      <span className="flex items-center gap-1.5">
+        <span aria-hidden className="inline-block w-4 h-4 rounded-sm bg-zinc-900 border-2 border-[#e4e4e7]" />
+        Dark = not shaded
+      </span>
+    </span>
   )
 }

@@ -272,7 +272,7 @@ export default function MockResults({ test, section, attempt, attempts, testSect
                     <a href="#map" className="text-zinc-500 hover:text-white" aria-label="Back to the question map">↑ map</a>
                   </div>
                   <p className="text-[15px] font-semibold text-white leading-relaxed whitespace-pre-line break-words">{q.prompt}</p>
-                  {q.figure_svg && <MockFigure svg={q.figure_svg} />}
+                  {q.figure_svg && <MockFigure svg={q.figure_svg} shadedKey={/shaded/i.test(q.prompt)} />}
                   <div className="space-y-1.5 mt-3">
                     {q.options.map((o, j) => {
                       const isKey = j === q.correct_index, isMine = j === mine
