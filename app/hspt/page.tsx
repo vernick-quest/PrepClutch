@@ -101,6 +101,10 @@ export default async function DashboardPage() {
   const myEntry = leaderboard?.find(e => e.user_id === user.id) ?? ownRow ?? undefined
   const myRank = leaderboard?.findIndex(e => e.user_id === user.id) ?? -1
   const myGlobalRank = globalLeaderboard?.findIndex(e => e.user_id === user.id) ?? -1
+  // Every HSPT student is on the board now, 0 points included (migration 086).
+  // A rank means something only once there are points behind it, so a
+  // 0-point student alone in a class is not told they are #1.
+  const hasPoints = Number(myEntry?.aggregate_score ?? 0) > 0
   const isAdmin = (profile as Record<string, unknown>).is_admin === true
 
   return (
@@ -115,14 +119,14 @@ export default async function DashboardPage() {
           </h1>
           <p className="text-zinc-400 mt-1">
             {!hasClass
-              ? myGlobalRank === 0
+              ? hasPoints && myGlobalRank === 0
                 ? '👑 You\'re #1 globally!'
-                : myGlobalRank > 0
+                : hasPoints && myGlobalRank > 0
                 ? `Ranked #${myGlobalRank + 1} globally`
                 : 'Not in a class · join one from your profile'
-              : myRank === 0
+              : hasPoints && myRank === 0
               ? '👑 You\'re #1 in your class!'
-              : myRank > 0
+              : hasPoints && myRank > 0
               ? `Ranked #${myRank + 1} in ${className}`
               : `Class: ${className}`}
           </p>
