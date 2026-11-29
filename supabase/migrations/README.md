@@ -125,13 +125,14 @@ passage into two in the quiz UI. 035-038 are independent of the others.
 | 084 | HSPT leaderboard: `hspt_leaderboard_view` = `leaderboard_view` limited to students with HSPT points OR a finished quiz OR a handed-in practice test section (class code plays no part). Signed-in only. The app falls back to points-only before it | migration | ✅ 2026-11-28 |
 | 085 | Student data signed-in only: anon (the public key in every page) loses all access to `profiles`, `classes`, `leaderboard_view`, `math_leaderboard_view`. Signed-in access unchanged. Learning content stays readable | migration | ✅ applied 2026-11-28 |
 | 086 | HSPT leaderboard lists every HSPT student (home_track = 'hspt'), 0 points included. Math Facts students appear only if they took an HSPT quiz or practice test. Nothing 084 listed is dropped | migration | ✅ applied 2026-11-28 |
+| 087 | Practice tests earn Clutch Points: 25 per correct answer, best on-the-clock sitting of each section (max 37,250), added to aggregate_score (new practice_score + practice_parts columns, quiz points unchanged). Badges: Practice Tests category, one per test (all 5 sections handed in) + all five tests, awarded by a hand-in trigger that can never block a hand-in, backfilled | migration | ⏳ pending |
 
 **Apply 076 first.** 077-081 are independent of each other: each test goes
 live in /hspt/tests the moment its own migration is applied ("Coming soon"
 until then). 077-081 are generated: run `node supabase/mock-tests/build.mts`
 after the content lands, never edit them by hand.
 
-Next free number: **087**
+Next free number: **088**
 
 **Why 039-043 failed:** they matched rows with `AND options = '[...]'::JSONB`, but
 migration 019 shuffled every question's options in production. The snapshot's

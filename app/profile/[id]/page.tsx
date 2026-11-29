@@ -6,7 +6,7 @@ import HistoryMore, { historyShown } from '@/components/profile/HistoryMore'
 import Image from 'next/image'
 import Footer from '@/components/ui/Footer'
 import AttemptReview from '@/components/quiz/AttemptReview'
-import { SECTION_MASTERY_CATEGORY, MATH_FACTS_CATEGORY, GEOGRAPHY_CATEGORY, badgeEmojiStyle, sectionMasteryTier, compareBadges, isSectionComplete } from '@/lib/badges'
+import { SECTION_MASTERY_CATEGORY, PRACTICE_TESTS_CATEGORY, MATH_FACTS_CATEGORY, GEOGRAPHY_CATEGORY, badgeEmojiStyle, sectionMasteryTier, compareBadges, isSectionComplete } from '@/lib/badges'
 import type { Section, QuizAnswer } from '@/types/database'
 import { loginUrl, TRACK_HOME } from '@/lib/tracks'
 import type { Track } from '@/lib/tracks'
@@ -51,7 +51,7 @@ function Stat({ value, label, accent = false }: { value: number; label: string; 
 }
 
 const TRACK_NAME: Record<Track, string> = { hspt: 'HSPT', math: 'Math Facts', geo: 'Geography' }
-const HSPT_CATEGORIES = ['First Completion', 'Perfect Score', 'Speed', 'Combo', 'Milestone', SECTION_MASTERY_CATEGORY]
+const HSPT_CATEGORIES = ['First Completion', 'Perfect Score', 'Speed', 'Combo', 'Milestone', SECTION_MASTERY_CATEGORY, PRACTICE_TESTS_CATEGORY]
 
 // One track at a time, like your own profile: the one the link came from
 // (a Math Facts leaderboard links ?t=math), else the student's home track.

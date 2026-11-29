@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import { SECTION_CONFIG, formatAttemptTime } from '@/lib/constants'
 import {
-  SUBTYPE_LABEL, attemptLabel, attemptSeconds, clock, extraTime, factorLabel, subtypeBreakdown, weakestSubtype,
+  MOCK_POINTS_PER_CORRECT, MOCK_SECTIONS, MOCK_TEST_BADGES, SUBTYPE_LABEL, attemptLabel, attemptSeconds, clock, extraTime, factorLabel,
+  subtypeBreakdown, weakestSubtype,
 } from '@/lib/mock-tests'
 import type { MockAttempt, MockKeyedQuestion, MockPassage } from '@/lib/mock-tests'
 import type { Section } from '@/types/database'
@@ -20,12 +21,14 @@ const LETTERS = ['A', 'B', 'C', 'D']
 // each cell jumps to that question in the review. Rendered on the server from
 // get_mock_review, the only way to read the key, and only once the section is
 // submitted.
-export default function MockResults({ test, section, attempt, attempts, questions, passages, filter, baseHref, introHref, owner }: {
+export default function MockResults({ test, section, attempt, attempts, testSectionsDone, questions, passages, filter, baseHref, introHref, owner }: {
   test:      number
   section:   Section
   attempt:   MockAttempt
   /** Every sitting of this test section by the same student, oldest first. */
   attempts:  MockAttempt[]
+  /** Sections of this test the student has handed in (any sitting). Five = the test's badge. */
+  testSectionsDone: number
   questions: MockKeyedQuestion[]
   passages:  MockPassage[]
   filter:    ReviewFilter
@@ -51,6 +54,15 @@ export default function MockResults({ test, section, attempt, attempts, question
   const pct = total > 0 ? Math.round((score / total) * 100) : 0
   const rows = subtypeBreakdown(section, questions, answers)
   const weakest = weakestSubtype(rows)
+
+  // Clutch Points (087): 25 per correct answer on the clock, best sitting of
+  // this section counts. Measured against the sittings BEFORE this one, so an
+  // old sitting still says what it earned at the time.
+  const earlier = attempts.filter(a => a.submitted_at && a.attempt_no < attempt.attempt_no)
+  const priorBest = earlier.length ? Math.max(...earlier.map(a => a.score ?? 0)) : null
+  const gained = priorBest === null ? score : Math.max(score - priorBest, 0)
+  const badge = MOCK_TEST_BADGES[test]
+  const sectionsLeft = MOCK_SECTIONS.length - testSectionsDone
 
   const isWrong = (q: MockKeyedQuestion) => answers[q.id] !== undefined && answers[q.id] !== q.correct_index
   const isBlank = (q: MockKeyedQuestion) => answers[q.id] === undefined
@@ -108,6 +120,22 @@ export default function MockResults({ test, section, attempt, attempts, question
             </div>
           )}
         </div>
+        {attempt.submitted_at && (
+          <div className="flex flex-wrap gap-2 mt-4 text-xs">
+            <span className="font-bold px-3 py-1.5 rounded-full border border-amber-400/40 bg-amber-500/10 text-amber-200">
+              {gained > 0
+                ? `🪙 +${(gained * MOCK_POINTS_PER_CORRECT).toLocaleString()} Clutch Points${priorBest !== null ? ` · beat your best (${priorBest})` : ''}`
+                : priorBest !== null
+                  ? `🪙 No new points: your best try (${priorBest}/${total}) already counts ${(priorBest * MOCK_POINTS_PER_CORRECT).toLocaleString()}`
+                  : `🪙 0 Clutch Points this time: each correct answer is worth ${MOCK_POINTS_PER_CORRECT}`}
+            </span>
+            <span className="px-3 py-1.5 rounded-full border border-white/10 bg-white/5 text-zinc-300">
+              {sectionsLeft <= 0
+                ? `${badge.emoji} ${badge.label}: badge earned!`
+                : `${badge.emoji} Test ${test} badge: ${testSectionsDone} of 5 sections handed in`}
+            </span>
+          </div>
+        )}
         {extra && (
           <p className="text-xs text-zinc-300 bg-white/5 border border-white/10 rounded-xl px-3 py-2 mt-4">
             On test day the clock stops you at {allowed}{ext ? ` (your ${ext} time)` : ''}, so your <span className="font-bold text-white">test-day score</span> is the one to watch.

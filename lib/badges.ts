@@ -69,6 +69,7 @@ export function evaluateBadges(stats: BadgeStats): string[] {
 export const SECTION_MASTERY_CATEGORY = 'Section Mastery'
 export const MATH_FACTS_CATEGORY = 'Math Facts'
 export const GEOGRAPHY_CATEGORY = 'Geography'
+export const PRACTICE_TESTS_CATEGORY = 'Practice Tests'
 
 /**
  * True when every question in a section has been answered correctly at least
@@ -236,6 +237,11 @@ const SECTION_RANK: Record<string, number> = {
  * "Completed 10 challenges" before "Completed 3 challenges".
  */
 function difficultyRank(key: string): number {
+  // Practice Tests (087): Test 1..5 in order, then all five.
+  if (key === 'mock_all_tests') return 100
+  const mockTest = /^mock_test_(\d)$/.exec(key)
+  if (mockTest) return Number(mockTest[1])
+
   if (key === 'combo_all_five')        return 5     // every section at once
   if (key === 'milestone_all_sections') return 100
   if (key === 'milestone_all_perfect')  return 1000

@@ -8,6 +8,7 @@ import { isSectionComplete } from '@/lib/badges'
 import TopBar from '@/components/ui/TopBar'
 import { loginUrl } from '@/lib/tracks'
 import type { Section } from '@/types/database'
+import { MOCK_PRACTICE_MAX } from '@/lib/mock-tests'
 
 export const dynamic = 'force-dynamic'
 
@@ -105,6 +106,8 @@ export default async function DashboardPage() {
   // A rank means something only once there are points behind it, so a
   // 0-point student alone in a class is not told they are #1.
   const hasPoints = Number(myEntry?.aggregate_score ?? 0) > 0
+  const myPractice = myEntry ? practicePoints(myEntry) : 0
+  const myPracticeParts = Number((myEntry as Record<string, unknown> | undefined)?.practice_parts ?? 0)
   const isAdmin = (profile as Record<string, unknown>).is_admin === true
 
   return (
@@ -335,10 +338,11 @@ export default async function DashboardPage() {
                               </div>
                             )
                           })}
+                          <PracticeBar points={practicePoints(entry)} />
                         </div>
                       </div>
                       <div className="text-right shrink-0">
-                        <div className="text-xl font-black text-white">{entry.aggregate_score} <span className="text-sm font-normal text-zinc-500">pts</span></div>
+                        <div className="text-xl font-black text-white">{Number(entry.aggregate_score).toLocaleString()} <span className="text-sm font-normal text-zinc-500">pts</span></div>
                       </div>
                     </div>
                   </div>
@@ -421,10 +425,11 @@ export default async function DashboardPage() {
                                 </div>
                               )
                             })}
+                            <PracticeBar points={practicePoints(entry)} />
                           </div>
                         </div>
                         <div className="text-right shrink-0">
-                          <div className="text-xl font-black text-white">{entry.aggregate_score} <span className="text-sm font-normal text-zinc-500">pts</span></div>
+                          <div className="text-xl font-black text-white">{Number(entry.aggregate_score).toLocaleString()} <span className="text-sm font-normal text-zinc-500">pts</span></div>
                         </div>
                       </div>
                     </div>
@@ -449,15 +454,19 @@ export default async function DashboardPage() {
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-xs text-zinc-400">Overall Clutch Points</span>
                     <span className="text-2xl font-black text-amber-400 tabular-nums">
-                      {myEntry.aggregate_score}
-                      <span className="text-sm font-normal text-zinc-500 ml-1">/ {totalMaxScore} pts</span>
+                      {Number(myEntry.aggregate_score).toLocaleString()}
+                      <span className="text-sm font-normal text-zinc-500 ml-1">/ {(totalMaxScore + MOCK_PRACTICE_MAX).toLocaleString()} pts</span>
                     </span>
                   </div>
                   <div className="h-2.5 bg-white/10 rounded-full overflow-hidden">
                     <div
                       className="h-full rounded-full bg-amber-500"
-                      style={{ width: `${totalMaxScore > 0 ? Math.min(myEntry.aggregate_score / totalMaxScore * 100, 100) : 0}%` }}
+                      style={{ width: `${Math.min(Number(myEntry.aggregate_score) / (totalMaxScore + MOCK_PRACTICE_MAX) * 100, 100)}%` }}
                     />
+                  </div>
+                  <div className="flex justify-between text-[11px] text-zinc-500 mt-2 tabular-nums">
+                    <span>Quizzes {(Number(myEntry.aggregate_score) - myPractice).toLocaleString()}</span>
+                    <span>📝 Practice tests {myPractice.toLocaleString()}</span>
                   </div>
                 </div>
 
@@ -503,6 +512,27 @@ export default async function DashboardPage() {
                     </div>
                   )
                 })}
+
+                {/* Practice tests (087): 25 per correct answer, best sitting of each section */}
+                <div className="bg-violet-500/10 border border-violet-500/20 rounded-2xl p-4">
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="flex items-center gap-2">
+                      <span className="text-xl">📝</span>
+                      <span className="text-xs font-semibold text-violet-300">Practice tests</span>
+                    </div>
+                    <span className="text-sm font-black text-white tabular-nums">
+                      {myPractice.toLocaleString()}
+                      <span className="text-xs font-normal text-zinc-500"> / {MOCK_PRACTICE_MAX.toLocaleString()} pts</span>
+                    </span>
+                  </div>
+                  <div className="h-3 bg-white/10 rounded-full overflow-hidden mb-3">
+                    <div className="h-full rounded-full transition-all duration-500" style={{ width: `${Math.min(myPractice / MOCK_PRACTICE_MAX * 100, 100)}%`, backgroundColor: PRACTICE_HEX }} />
+                  </div>
+                  <div className="flex justify-between items-center">
+                    <span className="text-[10px] text-zinc-500 tabular-nums">{myPracticeParts} of 25 sections handed in</span>
+                    <Link href="/hspt/tests" className="text-[10px] text-violet-300 hover:underline">Take a practice test →</Link>
+                  </div>
+                </div>
               </>
             ) : (
               <div className="text-center py-12 bg-white/2 border border-white/5 rounded-2xl">
@@ -514,6 +544,30 @@ export default async function DashboardPage() {
         </div>
       </div>
       <Footer />
+    </div>
+  )
+}
+
+// Practice test Clutch Points (migration 087). Before 087 the column is not
+// there, so it reads as 0 and the page looks as it did.
+const PRACTICE_HEX = '#a78bfa'
+
+function practicePoints(entry: object): number {
+  return Number((entry as Record<string, unknown>).practice_score ?? 0)
+}
+
+function PracticeBar({ points }: { points: number }) {
+  return (
+    <div className="flex-1" title={`Practice tests: ${points.toLocaleString()} / ${MOCK_PRACTICE_MAX.toLocaleString()} pts`}>
+      <div className="h-1.5 bg-white/10 rounded-full overflow-hidden">
+        <div
+          className="h-full rounded-full"
+          style={{
+            width: `${Math.min(points / MOCK_PRACTICE_MAX * 100, 100)}%`,
+            backgroundColor: points > 0 ? PRACTICE_HEX : 'transparent',
+          }}
+        />
+      </div>
     </div>
   )
 }

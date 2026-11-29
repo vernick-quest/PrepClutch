@@ -4,7 +4,7 @@ import TopBar from '@/components/ui/TopBar'
 import Footer from '@/components/ui/Footer'
 import MockResults from '@/components/mock/MockResults'
 import type { ReviewFilter } from '@/components/mock/MockResults'
-import { isMockSection, isMockTest, loadMockAttempts } from '@/lib/mock-tests'
+import { isMockSection, isMockTest, loadMockAttempts, sectionsHandedIn } from '@/lib/mock-tests'
 import type { MockAttempt, MockKeyedQuestion, MockPassage } from '@/lib/mock-tests'
 import { loginUrl } from '@/lib/tracks'
 
@@ -44,7 +44,8 @@ export default async function MockResultsPage({ params, searchParams }: {
   if (attempt.test !== test || attempt.section !== section) redirect(`/hspt/tests/${attempt.test}/${attempt.section}/results?a=${attempt.id}`)
 
   const owner = attempt.user_id === user.id
-  const sittings = ((await loadMockAttempts(supabase, attempt.user_id)) ?? []).filter(x => x.test === test && x.section === section)
+  const everySitting = (await loadMockAttempts(supabase, attempt.user_id)) ?? []
+  const sittings = everySitting.filter(x => x.test === test && x.section === section)
   const { data: student } = owner ? { data: null } : await supabase.from('profiles').select('display_name').eq('id', attempt.user_id).maybeSingle()
 
   return (
@@ -61,6 +62,7 @@ export default async function MockResultsPage({ params, searchParams }: {
           section={section}
           attempt={attempt}
           attempts={sittings}
+          testSectionsDone={sectionsHandedIn(everySitting, test)}
           questions={questions}
           passages={passages}
           filter={filter}

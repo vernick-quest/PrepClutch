@@ -33,6 +33,30 @@ export const MOCK_SECTION_SPEC: Record<Section, { questions: number; minutes: nu
   language:     { questions: 60, minutes: 25 },
 }
 
+/** Clutch Points for each correct answer on a practice test (migration 087).
+ *  Each section of each test counts its BEST on-the-clock score, so a retake
+ *  can add points but never take any away. 087's leaderboard_view must agree. */
+export const MOCK_POINTS_PER_CORRECT = 25
+
+/** Every section of every test answered perfectly: 298 x 5 x 25 = 37,250. */
+export const MOCK_PRACTICE_MAX = MOCK_TESTS.length * MOCK_POINTS_PER_CORRECT *
+  Object.values(MOCK_SECTION_SPEC).reduce((s, x) => s + x.questions, 0)
+
+/** The badge for handing in all five sections of a test (087). Keys and
+ *  emoji match achievement_definitions. */
+export const MOCK_TEST_BADGES: Record<number, { key: string; emoji: string; label: string }> = {
+  1: { key: 'mock_test_1', emoji: '\u{1F4DD}', label: 'Test 1 Conquered' },
+  2: { key: 'mock_test_2', emoji: '\u{1F525}', label: 'Test 2 Conquered' },
+  3: { key: 'mock_test_3', emoji: '\u{26A1}',  label: 'Test 3 Conquered' },
+  4: { key: 'mock_test_4', emoji: '\u{1F3C3}', label: 'Test 4 Conquered' },
+  5: { key: 'mock_test_5', emoji: '\u{1F3AF}', label: 'Test 5 Conquered' },
+}
+
+/** Sections of one test the student has handed in (any sitting). Five = the badge. */
+export function sectionsHandedIn(attempts: MockAttempt[], test: number): number {
+  return new Set(attempts.filter(a => a.test === test && a.submitted_at).map(a => a.section)).size
+}
+
 /** Answers that reach the server up to this long after the clock hits 0
  *  still count toward the TEST-DAY score: it covers the page's own save at
  *  0:00 and a slow network. 076's mock_grace() must agree. */

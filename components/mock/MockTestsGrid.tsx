@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { SECTION_CONFIG } from '@/lib/constants'
-import { MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, cellKey, clock, factorLabel, minutesLabel, officialAttempts, sectionSeconds } from '@/lib/mock-tests'
+import { MOCK_POINTS_PER_CORRECT, MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, MOCK_TEST_BADGES, cellKey, sectionsHandedIn, clock, factorLabel, minutesLabel, officialAttempts, sectionSeconds } from '@/lib/mock-tests'
 import type { MockAttempt, MockCatalog } from '@/lib/mock-tests'
 
 // Test 1-5 x the five sections. Each cell: not started, in progress (time
@@ -31,6 +31,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
           <li>When time runs out, your answers so far are your <span className="text-zinc-200 font-semibold">test-day score</span>. You can keep going to finish, and you&rsquo;ll see a second score with the extra time.</li>
           <li>Once you start, the clock keeps running even if you leave the page.</li>
           <li>Your first try at a section is your official score. Retakes are for practice.</li>
+          <li><span className="text-amber-300 font-semibold">🪙 {MOCK_POINTS_PER_CORRECT} Clutch Points for every correct answer.</span> Your best try at each section counts, so a retake can only add points. Hand in all five sections of a test to earn its badge.</li>
           {factor !== 1 ? (
             <li><span className="text-amber-300 font-semibold">⏱ Extended time is on ({factorLabel(factor)})</span>: every section you start gets {factorLabel(factor)} the time. <Link href="/profile" className="text-amber-400 hover:underline">Change it in your profile</Link>.</li>
           ) : canSetFactor && (
@@ -42,11 +43,18 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
       {MOCK_TESTS.map(t => {
         const ready = MOCK_SECTIONS.some(s => (catalog.get(cellKey(t, s)) ?? 0) > 0)
         const done = MOCK_SECTIONS.filter(s => official.has(cellKey(t, s))).length
+        const badge = MOCK_TEST_BADGES[t]
+        const earned = sectionsHandedIn(attempts, t) === MOCK_SECTIONS.length
         return (
           <div key={t} className={`border rounded-2xl p-4 ${ready ? 'bg-white/[0.03] border-white/10' : 'bg-white/[0.015] border-white/5'}`}>
             <div className={`flex items-center justify-between gap-2 ${ready ? 'mb-3' : ''}`}>
-              <h2 className={`text-lg font-black ${ready ? 'text-white' : 'text-zinc-600'}`}>Practice Test {t}</h2>
-              <span className="text-xs text-zinc-500 shrink-0">{ready ? `${done} of 5 sections done` : 'Coming soon'}</span>
+              <h2 className={`text-lg font-black whitespace-nowrap ${ready ? 'text-white' : 'text-zinc-600'}`}>Practice Test {t}</h2>
+              {ready && earned
+                ? <span className="text-xs font-bold px-2.5 py-1 rounded-full border border-amber-400/40 bg-amber-500/10 text-amber-200 shrink-0" title="Badge earned: every section handed in">{badge.emoji} {badge.label}</span>
+                : <span className="text-xs text-zinc-500 shrink-0">
+                    {ready ? `${done} of 5 sections done` : 'Coming soon'}
+                    {ready && <span className="ml-1.5 opacity-40 grayscale" title={`Hand in all 5 sections for the ${badge.label} badge`}>{badge.emoji}</span>}
+                  </span>}
             </div>
             {/* A test with no content yet is one line, not five empty cells. */}
             {ready && <div className="grid grid-cols-1 sm:grid-cols-5 gap-2">
