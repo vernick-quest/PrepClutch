@@ -514,11 +514,11 @@ export default async function DashboardPage() {
                 })}
 
                 {/* Practice tests (087): 25 per correct answer, best sitting of each section */}
-                <div className="bg-violet-500/10 border border-violet-500/20 rounded-2xl p-4">
+                <div className="bg-lime-500/10 border border-lime-500/20 rounded-2xl p-4">
                   <div className="flex items-center justify-between mb-3">
                     <div className="flex items-center gap-2">
                       <span className="text-xl">📝</span>
-                      <span className="text-xs font-semibold text-violet-300">Practice tests</span>
+                      <span className="text-xs font-semibold text-lime-300">Practice tests</span>
                     </div>
                     <span className="text-sm font-black text-white tabular-nums">
                       {myPractice.toLocaleString()}
@@ -530,7 +530,7 @@ export default async function DashboardPage() {
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-[10px] text-zinc-500 tabular-nums">{myPracticeParts} of 25 sections handed in</span>
-                    <Link href="/hspt/tests" className="text-[10px] text-violet-300 hover:underline">Take a practice test →</Link>
+                    <Link href="/hspt/tests" className="text-[10px] text-lime-300 hover:underline">Take a practice test →</Link>
                   </div>
                 </div>
               </>
@@ -550,7 +550,9 @@ export default async function DashboardPage() {
 
 // Practice test Clutch Points (migration 087). Before 087 the column is not
 // there, so it reads as 0 and the page looks as it did.
-const PRACTICE_HEX = '#a78bfa'
+// Lime: the one hue far from all five section colors (amber, cyan, emerald,
+// rose, violet), so the practice-test bar never reads as a section.
+const PRACTICE_HEX = '#a3e635'
 
 function practicePoints(entry: object): number {
   return Number((entry as Record<string, unknown>).practice_score ?? 0)
