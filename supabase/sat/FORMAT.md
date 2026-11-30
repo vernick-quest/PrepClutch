@@ -34,7 +34,7 @@ Domains and skills come from `lib/sat.ts` (`SAT_DOMAINS`, `SAT_SKILLS`). Plan:
 | `skill` | A key from `SAT_SKILLS` whose domain matches the file. |
 | `difficulty` | 1 easy, 2 medium, 3 hard. |
 | `passage` | 25-150 words. Plain text, `\n` for line breaks. **Cross-Text Connections:** two texts, starting `Text 1\n` and `\nText 2\n`, 250 words total at most. **Rhetorical Synthesis:** starts `While researching a topic, a student has taken the following notes:` then one note per line, each starting `- `. |
-| blanks | Words in Context, Transitions, Boundaries and Form, Structure, and Sense questions have **exactly one** blank in the passage, written `______` (six underscores). Other skills have none. |
+| blanks | A blank is written `______` (six underscores), and a passage has **at most one**. **Required** for Words in Context, Transitions, Boundaries, and Form, Structure, and Sense. **Allowed** for Inferences and Command of Evidence: Quantitative and Textual (a passage that ends in a blank, with "Which choice most logically completes the text?" or "...most effectively uses data from the table to complete the statement?"). **Not allowed** for Central Ideas and Details, Text Structure and Purpose, Cross-Text Connections, and Rhetorical Synthesis. |
 | `prompt` | The question, in the SAT's usual wording for that skill. |
 | `options` | Exactly 4, all different. No "A)" letters: the app adds them. |
 | `correct_index` | 0-3. Across each file, every position should be the answer 20-30% of the time. |
