@@ -50,7 +50,8 @@ export const HSPT_PERCENTILE_CUTS: Record<Section, [number, number, number, numb
 export type ScoreTone = 'superior' | 'green' | 'yellow' | 'red'
 export interface ScoreBand { tone: ScoreTone; label: string; percentile: string }
 
-/** The chart's own bands and words. Dark green = 90th+ (Superior), green =
+/** The chart's own bands and words. Superior (90th+) = a solid green pill
+ *  with dark text (dark green text did not read on the dark page), green =
  *  80th-90th, yellow = 70th-80th, red = below the 70th. */
 export function scoreBand(section: Section, score: number): ScoreBand {
   const [p50, p70, p80, p90] = HSPT_PERCENTILE_CUTS[section]
@@ -61,7 +62,7 @@ export function scoreBand(section: Section, score: number): ScoreBand {
   return { tone: 'red', label: 'Below average', percentile: 'under the 50th' }
 }
 
-export const TONE_TEXT:   Record<ScoreTone, string> = { superior: 'text-green-500', green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
+export const TONE_TEXT:   Record<ScoreTone, string> = { superior: 'bg-emerald-400 text-zinc-950 rounded-md px-1.5', green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
 export const TONE_BORDER: Record<ScoreTone, string> = { superior: 'border-green-600/40', green: 'border-emerald-500/30', yellow: 'border-amber-500/30', red: 'border-rose-500/30' }
 
 /** Clutch Points for each correct answer on a practice test (migration 087).
