@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { SECTION_CONFIG, formatAttemptTime } from '@/lib/constants'
 import {
   MOCK_POINTS_PER_CORRECT, MOCK_SECTIONS, MOCK_TEST_BADGES, SUBTYPE_LABEL, attemptLabel, attemptSeconds, clock, extraTime, factorLabel,
-  subtypeBreakdown, weakestSubtype, scoreBand, TONE_TEXT,
+  subtypeBreakdown, weakestSubtype, scoreTone, TONE_TEXT,
 } from '@/lib/mock-tests'
 import type { MockAttempt, MockKeyedQuestion, MockPassage } from '@/lib/mock-tests'
 import type { Section } from '@/types/database'
@@ -52,7 +52,7 @@ export default function MockResults({ test, section, attempt, attempts, testSect
   const score = attempt.score ?? 0
   const total = attempt.total ?? questions.length
   const pct = total > 0 ? Math.round((score / total) * 100) : 0
-  const band = scoreBand(section, score)
+  const tone = scoreTone(score, total)
   const rows = subtypeBreakdown(section, questions, answers)
   const weakest = weakestSubtype(rows)
 
@@ -105,10 +105,7 @@ export default function MockResults({ test, section, attempt, attempts, testSect
           <div>
             {extra && <div className="text-[11px] font-bold uppercase tracking-wide text-zinc-400 mb-1">Test-day score</div>}
             <div className="text-5xl font-black text-white tabular-nums leading-none">{score}<span className="text-2xl text-zinc-500">/{total}</span></div>
-            <div className="text-sm text-zinc-400 mt-1">{pct}% correct</div>
-            <div className="text-sm mt-0.5" title="Percentile = the share of HSPT test-takers you scored higher than. An estimate from a published prep-company chart, not official HSPT scoring">
-              ≈ <span className={`font-bold ${TONE_TEXT[band.tone]}`}>{band.label}</span><span className="text-zinc-400">: {band.percentile} percentile</span> <span className="text-xs text-zinc-600">(estimate)</span>
-            </div>
+            <div className="text-sm mt-1.5"><span className={`font-bold ${TONE_TEXT[tone]}`}>{pct}% correct</span></div>
           </div>
           <div className="text-sm text-zinc-400">
             <div>⏱ {clock(attempt.time_used_s ?? 0)} <span className="text-zinc-600">of {allowed}</span></div>

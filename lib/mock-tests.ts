@@ -33,33 +33,16 @@ export const MOCK_SECTION_SPEC: Record<Section, { questions: number; minutes: nu
   language:     { questions: 60, minutes: 25 },
 }
 
-// Estimated HSPT percentile for a raw section score. NOT official: the real
-// HSPT converts raw scores with Scholastic Testing Service's private tables.
-// These cut-offs come from SASO High School Prep's published "HSPT Diagnostic
-// Assessment Score Sheet", which uses the same section lengths as our tests
-// (60 / 52 / 62 / 64 / 60). Each entry is the lowest raw score for roughly
-// the 50th, 70th, 80th and 90th percentile.
-export const HSPT_PERCENTILE_CUTS: Record<Section, [number, number, number, number]> = {
-  verbal:       [26, 39, 47, 53],
-  quantitative: [18, 31, 39, 45],
-  reading:      [24, 37, 46, 54],
-  math:         [28, 41, 50, 56],
-  language:     [21, 32, 43, 50],
-}
-
+// Score color by percent correct. We have no real HSPT percentiles for our
+// own tests (the official conversion tables are private, and a prep
+// company's chart was built for ITS test), so the color says only how much
+// of THIS section the student got right: 90%+ a solid green pill, 80%+
+// green, 60%+ yellow, under 60% red.
 export type ScoreTone = 'superior' | 'green' | 'yellow' | 'red'
-export interface ScoreBand { tone: ScoreTone; label: string; percentile: string }
 
-/** The chart's own bands and words. Superior (90th+) = a solid green pill
- *  with dark text (dark green text did not read on the dark page), green =
- *  80th-90th, yellow = 70th-80th, red = below the 70th. */
-export function scoreBand(section: Section, score: number): ScoreBand {
-  const [p50, p70, p80, p90] = HSPT_PERCENTILE_CUTS[section]
-  if (score >= p90) return { tone: 'superior', label: 'Superior',      percentile: '90th–99th' }
-  if (score >= p80) return { tone: 'green',    label: 'Above average', percentile: '80th–90th' }
-  if (score >= p70) return { tone: 'yellow',   label: 'Average',       percentile: '70th–80th' }
-  if (score >= p50) return { tone: 'red',      label: 'Below average', percentile: '50th–70th' }
-  return { tone: 'red', label: 'Below average', percentile: 'under the 50th' }
+export function scoreTone(score: number, total: number): ScoreTone {
+  const pct = total > 0 ? score / total : 0
+  return pct >= 0.9 ? 'superior' : pct >= 0.8 ? 'green' : pct >= 0.6 ? 'yellow' : 'red'
 }
 
 export const TONE_TEXT:   Record<ScoreTone, string> = { superior: 'bg-emerald-400 text-zinc-950 rounded-md px-1.5', green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
