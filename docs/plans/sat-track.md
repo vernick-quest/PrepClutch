@@ -1,0 +1,156 @@
+# PrepClutch SAT track: plan
+
+**Status:** proposal, written 2026-11-29. Nothing is built yet.
+**Goal:** an SAT track inside PrepClutch, with full adaptive practice tests as the end state.
+
+---
+
+## 0. Decide these first (blockers)
+
+| # | Decision | Why it blocks |
+|---|---|---|
+| 1 | **The privacy promise.** `/privacy` publicly says all accounts and all data will be removed by **December 31, 2026**. | An SAT track launched under that promise has about a month to live. Either the promise is revised (update the privacy page and tell current users) or SAT waits for a new policy. |
+| 2 | **Audience and brand.** Is this "PrepClutch SAT" for current students as they get older, or for a new group of high schoolers? | Decides whether SAT is one more track in this app (recommended) or needs its own front page and sign-up flow. |
+| 3 | **Calculator.** The real test has Desmos built in. | Embedding Desmos needs an API key from Desmos; their terms are not checked yet. The fallback is "use your own calculator", which the real SAT also allows. |
+| 4 | **Math notation.** SAT Math needs exponents, fractions, radicals and function notation. | HSPT prompts are plain text. Pick a renderer (KaTeX is the usual choice) before writing any content, because it decides how questions are typed. |
+
+---
+
+## 1. The test we are modelling
+
+Digital SAT, the only version since 2024. **Check every number here against the College Board's current test specifications before writing content**; these are from memory.
+
+| Section | Modules | Questions per module | Time per module | Total |
+|---|---|---|---|---|
+| Reading and Writing (R&W) | 2 | 27 | 32 min | 54 questions, 64 min |
+| Math | 2 | 22 | 35 min | 44 questions, 70 min |
+
+- A 10-minute break between the sections. Total time is about 2 h 14 min.
+- **Adaptive by module.** Module 1 is a mixed-difficulty set. Module 2 is an easier or a harder set, depending on how the student did on module 1. Only the hard route can reach the top scores.
+- Each section is scored 200 to 800; the total is 400 to 1600.
+- R&W: every question has its **own short passage** (about 25 to 150 words). Some have two short texts, or a table or graph. This is unlike the HSPT, where many questions share one long passage.
+- Math: about a quarter of the questions are **typed-in answers** (student-produced responses), not multiple choice. A calculator is allowed throughout.
+- The real test includes a few unscored trial questions per module. We score every question, which is simpler and fairer for practice.
+
+---
+
+## 2. Domains and skills (how the content is organised)
+
+The College Board groups every question into a **domain** (4 per section) and a **skill** inside it. We use the same tags. They drive the quiz menus, the badges and the per-skill report.
+
+### Reading and Writing (54 questions)
+
+| Domain | Share | Skills |
+|---|---|---|
+| Information and Ideas | ~26% (12-14 q) | Central Ideas and Details · Command of Evidence: Textual · Command of Evidence: Quantitative · Inferences |
+| Craft and Structure | ~28% (13-15 q) | Words in Context · Text Structure and Purpose · Cross-Text Connections |
+| Expression of Ideas | ~20% (8-12 q) | Rhetorical Synthesis · Transitions |
+| Standard English Conventions | ~26% (11-15 q) | Boundaries · Form, Structure, and Sense |
+
+### Math (44 questions)
+
+| Domain | Share | Skills |
+|---|---|---|
+| Algebra | ~35% (13-15 q) | Linear equations in one variable · Linear equations in two variables · Linear functions · Systems of two linear equations · Linear inequalities |
+| Advanced Math | ~35% (13-15 q) | Equivalent expressions · Nonlinear equations and systems · Nonlinear functions |
+| Problem-Solving and Data Analysis | ~15% (5-7 q) | Ratios, rates, proportions, units · Percentages · One-variable data (center and spread) · Two-variable data and scatterplots · Probability and conditional probability · Inference from samples and margin of error · Evaluating statistical claims |
+| Geometry and Trigonometry | ~15% (5-7 q) | Area and volume · Lines, angles, and triangles · Right triangles and trigonometry · Circles |
+
+That makes 8 domains and 29 skills.
+
+---
+
+## 3. Architecture
+
+### 3.1 Track
+- Add `'sat'` to `profiles.home_track` (migration 065 made it `'hspt' | 'math'`; drop and re-add the CHECK).
+- Onboarding offers three tracks. The home page routes by track, as it does now.
+
+### 3.2 Keep SAT data in its own tables (recommended)
+The HSPT bank, its scoring and its leaderboard views are live, and students' points depend on them. Several views filter on the five HSPT sections, but not every query does (for example `get_section_mastery` groups by every section it finds). Putting SAT questions into `questions` would put SAT sections into HSPT screens and risk HSPT points.
+
+So SAT gets its own tables, and the HSPT ones stay untouched:
+
+| Table | Holds |
+|---|---|
+| `sat_questions` | id, section (`rw` / `math`), domain, skill, difficulty (1-3), stimulus (passage, table or graph), prompt, answer_type (`mc` / `spr`), options, correct_index, accepted_answers, explanation, figure_svg |
+| `sat_question_history` | per user per question: times seen, times correct (same idea as `user_question_history`) |
+| `sat_tests` | one row per practice test, plus the module 1 cut-offs that pick the module 2 route |
+| `sat_module_questions` | test, section, module (1 or 2), route (`base` / `easy` / `hard`), position, question |
+| `sat_module_attempts` | user, test, section, module, route, answers, timing, started_at, submitted_at, raw score |
+| `sat_score_tables` | test, section, route, raw score, estimated scaled score |
+
+Row-level security follows 085: signed-in users only, each student sees only their own attempts, and no anon access.
+
+### 3.3 Typed-in answers (the one new answer model)
+- `answer_type = 'spr'` questions store `accepted_answers` (for example `{'3/4', '.75', '0.75'}`).
+- One checker normalises the input: trims spaces, compares fractions and decimals by value, rejects mixed numbers (the SAT does too), and enforces the SAT's length limits (5 characters for a positive answer, 6 for a negative one).
+- The checker runs **in two places**: in TypeScript for instant feedback in quizzes, and in SQL for the authoritative score on practice tests. **Both run against one shared list of test cases**, so the two can never disagree about whether `0.750` is right.
+
+### 3.4 Adaptive practice tests
+1. The student starts a section and gets module 1 (route `base`).
+2. On hand-in, the **server** scores module 1 and picks the route using the cut-off stored on `sat_tests`. The client never chooses the route, so a student cannot pick the hard module.
+3. Module 2 (easy or hard) runs with its own timer.
+4. Between sections: an optional 10-minute break screen.
+5. Extra time reuses the existing `mock_settings.time_factor`.
+
+### 3.5 Score estimate
+- `sat_score_tables` maps raw score plus route to an estimated 200-800 per section. The easy route is capped below 800.
+- **It is labelled "estimated" everywhere it appears.** The College Board's real scoring method is not public, and a student who sees an inflated number here and a lower one on test day will stop trusting the app.
+- Write the tables when the first test is written, and keep them conservative.
+
+### 3.6 Points, badges and leaderboard (same rules as HSPT)
+- **Quizzes:** each question counts once, the first time it is answered correctly, at 10 / 20 / 35 points by difficulty.
+- **Practice tests:** 25 points per correct answer, with only the best try at each module counting (the 087 rule).
+- **Points are never taken away.** Any later change to these numbers may only add points.
+- **Badges:** an "SAT" category with one badge per domain mastered, one per practice test completed, and one for all tests.
+- **Leaderboard:** `sat_leaderboard_view`, which only shows SAT-track students (the 086 pattern) and is readable only when signed in.
+
+### 3.7 Content pipeline
+Copy the HSPT practice-test pipeline (`supabase/mock-tests/build.mts` + `validate.mts`):
+- `supabase/sat/test<N>/{rw,math}.json` plus a quiz-bank folder.
+- The validator refuses to build unless:
+  - each module's domain counts are within spec;
+  - the difficulty mix is right for its route (easy module 2 easier than base, hard module 2 harder);
+  - the answer key is balanced;
+  - every typed-in question has accepted answers that pass the shared checker;
+  - there are no duplicate questions across tests;
+  - the generated SQL is pure ASCII with no `;`, `$` or `--` inside string literals.
+- Like the existing pipeline, the generator writes migrations that Robert applies by hand, each ending in a verification row.
+
+**All questions are written from scratch.** College Board questions, including its free Bluebook practice tests, are copyrighted. The app can point students to Bluebook for official practice, but it never copies from it.
+
+---
+
+## 4. Build order
+
+| Phase | Ships | Done when |
+|---|---|---|
+| **1. Track and quizzes** | `'sat'` track, `sat_questions` and history, multiple-choice quizzes by domain and skill, points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn points and see the board; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
+| **2. Math realism** | Typed-in answers, math notation, calculator (Desmos or bring-your-own) | Every typed-in test case passes in TypeScript and SQL; notation renders at 375 px with no sideways scroll |
+| **3. Practice tests** | Adaptive runner, server-side routing, score tables, review page, practice points and badges | A full test runs both routes end to end in the PGlite harness, a student cannot force the hard route, and every score shows as "estimated" |
+| **4. Skill report** | Accuracy per skill across quizzes and tests, with "practise this next" links | It points at a student's weakest skills using only their own data |
+
+Each phase is its own migration set. Each one gets a PGlite harness with mutation tests before Robert applies it.
+
+---
+
+## 5. Content volume
+
+| Item | Questions |
+|---|---|
+| One practice test: R&W (27 base + 27 easy + 27 hard) | 81 |
+| One practice test: Math (22 + 22 + 22) | 66 |
+| **One full practice test** | **147** |
+| Five practice tests | ~735 |
+| Quiz bank (suggested start: 20 per skill × 29 skills) | ~580 |
+
+---
+
+## 6. Risks
+
+- **HSPT regressions.** Separate tables are the main safeguard. Still, grep every query on `questions`, `leaderboard_view` and `home_track` before shipping phase 1.
+- **Migration 058 must never be applied as written.** It drops `leaderboard_view` and predates 084-087.
+- **Score credibility.** Covered in 3.5.
+- **Content quality at this volume.** Every question needs an explanation. Review the content per domain, not all at the end.
+- **Older students.** High schoolers are mostly 13 or older, so the under-13 parent-consent path matters less. The privacy page and data retention still apply (decision 1).
