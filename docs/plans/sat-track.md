@@ -5,6 +5,8 @@
 
 **Decided (Robert, 2026-11-29):** SAT is **its own section** of PrepClutch, like HSPT and Math Facts. It has **its own scoring and its own leaderboard**. Users are PrepClutch users with one account: HSPT students will eventually become SAT students and keep the same login.
 
+**Design pillars (Robert, 2026-11-29): repetition, timing, and knowing your weak areas.** Every feature below has to serve at least one of them, and each one ships in phase 1, not as a later add-on. See 3.2b.
+
 ---
 
 ## 0. Decide these first (blockers)
@@ -93,8 +95,8 @@ The SAT version of the HSPT 10-question section quizzes (`QUESTIONS_PER_SESSION 
 - **The same selection rules as HSPT:** 3 easy, 4 medium and 3 hard per session; within each difficulty, unseen first, then previously wrong, then already mastered. Points work the same way: a question counts the first time it is answered correctly.
 - **Spread across skills.** A domain session draws from several of the domain's skills, not ten of one skill, so an Algebra session mixes linear equations, systems and inequalities. When picking, prefer the skill the student has seen least.
 - **Plus one "Mixed" session per section:** 10 questions across all 4 domains, weighted like the real test. It is a small taste of a module.
-- **Later (phase 4):** single-skill drills, launched from the skill report ("Practise Boundaries").
-- **Optional timer.** The real test allows about 71 seconds per R&W question and about 95 per Math question. Show the pace without enforcing it, as practice.
+- **Plus "Review" and "Work on my weak spots"** sessions (3.2b), and single-skill drills launched from the skill report ("Practise Boundaries").
+- **Timing:** every answer is timed, with an optional "Test pace" countdown (3.2b).
 
 **Bank sizes at launch, weighted like the test:**
 
@@ -121,6 +123,29 @@ Each domain needs at least 30 per difficulty level in the end, but a domain can 
 | Full, matching HSPT freshness | ~2,400 | 300 (30 sessions) |
 
 Grow by usage, not evenly: the domains students run out of first get new questions first. Practice-test questions (~735 for 5 tests) are separate and come on top. Badges: "<Domain> Mastered" when every question in a domain has been answered correctly at least once, mirroring HSPT Section Mastery.
+
+### 3.2b The three pillars
+
+All three run on one new table, **`sat_answers`**: one row for every answer ever given, holding user, question, domain, skill, difficulty, correct (true or false), seconds taken, answered_at, and source (`session`, `review`, `mixed` or `practice_test`). `sat_question_history` only says *whether* a question was ever answered correctly; this log also says *when* and *how fast*, which all three pillars need. Write it in the same call that scores the answer, never as a separate fire-and-forget request.
+
+**1. Repetition: missed questions come back until they stick**
+- Every missed question goes into the student's **review queue**. It comes back after about 1 day, then 3 days, then 7. One correct answer moves it to the next gap; a miss sends it back to the start. After a correct answer at 7 days it leaves the queue.
+- **"Review" session:** 10 questions from the queue that are due today. It is on the SAT home page with a count ("6 questions due").
+- Domain sessions keep the HSPT order (unseen, then wrong, then mastered), so new material and repetition both happen.
+- Points: a question still pays out only the first time it is answered correctly. Review earns **streak badges** (for example "Reviewed 5 days in a row") rather than repeat points, so it is rewarded without points becoming farmable.
+
+**2. Timing: practise at test pace**
+- Each answer records its seconds. The results screen shows the student's average per question next to the real test's pace (about 71 s for Reading and Writing, about 95 s for Math).
+- **A "Test pace" toggle** on every session: a countdown for the whole session at real pace (about 12 minutes for 10 R&W questions, about 16 for Math). Off by default at first, and recommended once a domain is mostly right. Questions answered after time runs out still count for practice, but are marked "over time", as on the HSPT tests.
+- Practice tests are always timed (3.4).
+
+**3. Weak areas: the app tells you what to work on**
+- **Skill report** on the SAT home page: for each of the 29 skills, accuracy over the student's last 20 answers in that skill, and their average time. A skill is **weak** if accuracy is below 70%, or if it is right but slow (more than 1.5× test pace). Being slow counts, because on test day slow costs as much as wrong.
+- **"Work on my weak spots" button:** a 10-question session from the 2 or 3 weakest skills, which includes their due review questions.
+- Practice-test results end with "your 3 weakest skills on this test", each linking to a session.
+- Until a skill has at least 5 answers, show it as "not enough practice yet", never as weak or strong.
+
+The 70% and 1.5× cut-offs are starting guesses. Check them against real data once students have used it for a few weeks.
 
 ### 3.3 Typed-in answers (the one new answer model)
 - `answer_type = 'spr'` questions store `accepted_answers` (for example `{'3/4', '.75', '0.75'}`).
@@ -168,10 +193,10 @@ Copy the HSPT practice-test pipeline (`supabase/mock-tests/build.mts` + `validat
 
 | Phase | Ships | Done when |
 |---|---|---|
-| **1. Section and quizzes** | `/sat` section, "Start SAT prep" for HSPT students, `sat_questions` and history, 10-question domain sessions plus a Mixed session per section (3.2a), points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn SAT points and see the SAT board; an HSPT student who moves up keeps every HSPT point and badge; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
+| **1. Section and quizzes** | `/sat` section, "Start SAT prep" for HSPT students, `sat_questions` and history, 10-question domain sessions plus a Mixed session per section (3.2a), **the answer log, review queue, pace timing and skill report (3.2b)**, points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn SAT points and see the SAT board; an HSPT student who moves up keeps every HSPT point and badge; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
 | **2. Math realism** | Typed-in answers, math notation, calculator (Desmos or bring-your-own) | Every typed-in test case passes in TypeScript and SQL; notation renders at 375 px with no sideways scroll |
 | **3. Practice tests** | Adaptive runner, server-side routing, score tables, review page, practice points and badges | A full test runs both routes end to end in the PGlite harness, a student cannot force the hard route, and every score shows as "estimated" |
-| **4. Skill report** | Accuracy per skill across quizzes and tests, with "practise this next" links | It points at a student's weakest skills using only their own data |
+| **4. Smarter weak areas** | Tune the 70% and 1.5× cut-offs on real data, add trends over time ("Boundaries: 55% → 80% this month"), and a parent/teacher view | The cut-offs are checked against at least a few weeks of real answers |
 
 Each phase is its own migration set. Each one gets a PGlite harness with mutation tests before Robert applies it.
 
