@@ -86,6 +86,32 @@ So SAT gets its own tables, and the HSPT ones stay untouched:
 
 Row-level security follows 085: signed-in users only, each student sees only their own attempts, and no anon access.
 
+### 3.2a Training sessions: 10 questions per domain (decided 2026-11-29)
+The SAT version of the HSPT 10-question section quizzes (`QUESTIONS_PER_SESSION = 10`, `app/quiz/[section]/page.tsx`).
+
+- **One session type per domain:** 8 in all, 4 under Reading and Writing and 4 under Math.
+- **The same selection rules as HSPT:** 3 easy, 4 medium and 3 hard per session; within each difficulty, unseen first, then previously wrong, then already mastered. Points work the same way: a question counts the first time it is answered correctly.
+- **Spread across skills.** A domain session draws from several of the domain's skills, not ten of one skill, so an Algebra session mixes linear equations, systems and inequalities. When picking, prefer the skill the student has seen least.
+- **Plus one "Mixed" session per section:** 10 questions across all 4 domains, weighted like the real test. It is a small taste of a module.
+- **Later (phase 4):** single-skill drills, launched from the skill report ("Practise Boundaries").
+- **Optional timer.** The real test allows about 71 seconds per R&W question and about 95 per Math question. Show the pace without enforcing it, as practice.
+
+**Bank sizes at launch, weighted like the test:**
+
+| Domain | Questions | About how many fresh sessions |
+|---|---|---|
+| Algebra | 100 | 10 |
+| Advanced Math | 100 | 10 |
+| Problem-Solving and Data Analysis | 50 | 5 |
+| Geometry and Trigonometry | 50 | 5 |
+| Information and Ideas | 75 | 7 |
+| Craft and Structure | 75 | 7 |
+| Expression of Ideas | 50 | 5 |
+| Standard English Conventions | 75 | 7 |
+| **Total** | **575** | |
+
+Each domain needs at least 30 per difficulty level in the end, but a domain can open with fewer and grow. Badges: "<Domain> Mastered" when every question in a domain has been answered correctly at least once, mirroring HSPT Section Mastery.
+
 ### 3.3 Typed-in answers (the one new answer model)
 - `answer_type = 'spr'` questions store `accepted_answers` (for example `{'3/4', '.75', '0.75'}`).
 - One checker normalises the input: trims spaces, compares fractions and decimals by value, rejects mixed numbers (the SAT does too), and enforces the SAT's length limits (5 characters for a positive answer, 6 for a negative one).
@@ -132,7 +158,7 @@ Copy the HSPT practice-test pipeline (`supabase/mock-tests/build.mts` + `validat
 
 | Phase | Ships | Done when |
 |---|---|---|
-| **1. Section and quizzes** | `/sat` section, "Start SAT prep" for HSPT students, `sat_questions` and history, multiple-choice quizzes by domain and skill, points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn SAT points and see the SAT board; an HSPT student who moves up keeps every HSPT point and badge; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
+| **1. Section and quizzes** | `/sat` section, "Start SAT prep" for HSPT students, `sat_questions` and history, 10-question domain sessions plus a Mixed session per section (3.2a), points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn SAT points and see the SAT board; an HSPT student who moves up keeps every HSPT point and badge; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
 | **2. Math realism** | Typed-in answers, math notation, calculator (Desmos or bring-your-own) | Every typed-in test case passes in TypeScript and SQL; notation renders at 375 px with no sideways scroll |
 | **3. Practice tests** | Adaptive runner, server-side routing, score tables, review page, practice points and badges | A full test runs both routes end to end in the PGlite harness, a student cannot force the hard route, and every score shows as "estimated" |
 | **4. Skill report** | Accuracy per skill across quizzes and tests, with "practise this next" links | It points at a student's weakest skills using only their own data |
@@ -149,7 +175,7 @@ Each phase is its own migration set. Each one gets a PGlite harness with mutatio
 | One practice test: Math (22 + 22 + 22) | 66 |
 | **One full practice test** | **147** |
 | Five practice tests | ~735 |
-| Quiz bank (suggested start: 20 per skill × 29 skills) | ~580 |
+| Quiz bank for domain sessions (see 3.2a) | ~575 |
 
 ---
 
