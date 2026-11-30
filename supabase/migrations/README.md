@@ -126,13 +126,14 @@ passage into two in the quiz UI. 035-038 are independent of the others.
 | 085 | Student data signed-in only: anon (the public key in every page) loses all access to `profiles`, `classes`, `leaderboard_view`, `math_leaderboard_view`. Signed-in access unchanged. Learning content stays readable | migration | ✅ applied 2026-11-28 |
 | 086 | HSPT leaderboard lists every HSPT student (home_track = 'hspt'), 0 points included. Math Facts students appear only if they took an HSPT quiz or practice test. Nothing 084 listed is dropped | migration | ✅ applied 2026-11-28 |
 | 087 | Practice tests earn Clutch Points: 25 per correct answer, best on-the-clock sitting of each section (max 37,250), added to aggregate_score (new practice_score + practice_parts columns, quiz points unchanged). Badges: Practice Tests category, one per test (all 5 sections handed in) + all five tests, awarded by a hand-in trigger that can never block a hand-in, backfilled | migration | ✅ applied 2026-11-29 |
+| 088 | SAT section foundation (Reading and Writing): own tables (sat_skills, sat_questions, sat_players, sat_history, sat_answers, sat_sessions), server-graded record_sat_answer (answer key not readable by students), review queue (1/3/7 days), SAT Points + sat_leaderboard_view (signed-in only), 8 SAT badges. Touches no HSPT, Math Facts or Geography table | migration | ⏳ pending |
 
 **Apply 076 first.** 077-081 are independent of each other: each test goes
 live in /hspt/tests the moment its own migration is applied ("Coming soon"
 until then). 077-081 are generated: run `node supabase/mock-tests/build.mts`
 after the content lands, never edit them by hand.
 
-Next free number: **088**
+Next free number: **089**
 
 **Why 039-043 failed:** they matched rows with `AND options = '[...]'::JSONB`, but
 migration 019 shuffled every question's options in production. The snapshot's
