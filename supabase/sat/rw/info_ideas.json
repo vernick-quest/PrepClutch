@@ -1,0 +1,1638 @@
+{
+  "domain": "info_ideas",
+  "questions": [
+    {
+      "id": "rw-info-001",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "Beavers build dams across streams, and the ponds that form behind the dams flood the surrounding land. Ecologist Marisol Tavares compared stream valleys with and without beavers. Valleys with beaver dams held wide wetlands and many more kinds of frogs, insects, and birds than valleys without them. Tavares concludes that by building dams, beavers create habitats that support a wide variety of other animals.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Beavers build their dams mainly to protect themselves from frogs and insects.",
+        "Tavares found that fewer kinds of birds live in valleys where beavers build dams.",
+        "Stream valleys without beavers flood more often than valleys with beaver dams.",
+        "By building dams, beavers create wetlands that many other animals depend on."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: Tavares found that valleys with beaver dams held wetlands and many more kinds of animals, and she concludes that beavers create habitats for other species. Choice B reverses the finding, since valleys with dams had more kinds of birds. Choice A gives a reason for dam building that the text never mentions, and choice C is not discussed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-002",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "After gold was discovered in California in 1848, tens of thousands of people rushed there hoping to get rich. Historian Clara Whitfield studied account books from mining towns of the period. She found that few miners earned much from the gold they found, but that many merchants who sold the miners food, tools, and clothing made steady profits.",
+      "prompt": "According to the text, what did Whitfield find?",
+      "options": [
+        "Most miners grew rich within a year or two of arriving in California.",
+        "Merchants in mining towns refused to sell goods to the miners.",
+        "Merchants who supplied the miners often did better than the miners.",
+        "Mining towns were abandoned within a few years of 1848."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because Whitfield found that 'few miners earned much' while many merchants who supplied them 'made steady profits.' Choice A reverses what the text says about the miners. Choice B contradicts the statement that merchants sold the miners food, tools, and clothing, and choice D is never discussed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-003",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "Because the painter Teodora Lisle (1871–1934) used only four pigments for most of her career, early critics assumed she could not afford more. Art historian Felix Amar disagrees. He points out that Lisle's account books show she earned enough from portrait commissions to buy any paint she wanted. In her letters, moreover, she described her narrow palette as a discipline: it forced her to find variety in how she mixed her colors rather than in how many colors she owned.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Amar argues that painters who use only a few pigments produce more varied work than other painters.",
+        "Amar argues that Lisle's limited palette was an artistic choice, not a result of lacking money.",
+        "Amar agrees with early critics that Lisle could not afford to buy a wider range of pigments.",
+        "Amar shows that Lisle earned more from her portraits than from any other kind of painting."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: Amar uses Lisle's account books and letters to show that she could afford more paint and chose four pigments on purpose. Choice A turns a claim about Lisle into a claim about all painters, which the text never makes. Choice C reverses Amar's view, and choice D compares kinds of paintings, which the text does not do.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-004",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "Many people feel that the trip home from a new place takes less time than the trip there. Psychologist Priya Natarajan asked participants to drive an unfamiliar route to a park and then return along the same roads, and to estimate how long each leg had taken. Most judged the return trip to be noticeably shorter, even though GPS records showed that the two legs took almost exactly the same time. Natarajan argues that the return trip feels shorter because people, having just seen the route, pay less attention to it.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Natarajan suggests return trips feel shorter because of how people attend to them, not their length.",
+        "Natarajan found that most participants actually drove back from the park faster than they drove there.",
+        "Natarajan found that people judge travel time more accurately on a route they have just traveled.",
+        "Natarajan suggests that drivers tend to choose quicker roads on the way home than on the way out."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: GPS records show the two legs took the same time, and Natarajan explains the feeling of a shorter return as a result of paying less attention to a route just traveled. Choice B contradicts the GPS records. Choice C reverses the finding, since estimates of the return trip were the less accurate ones, and choice D contradicts the statement that participants returned along the same roads.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-005",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "The following text is from Hollis Grey's 1908 novel The Lantern Year. Agnes has come back to the house where she grew up.\nNothing in the parlor had been moved. The clock still stood between the windows, the blue rug still lay a little crooked before the hearth, and the chair her father had favored still faced the garden. Yet the room seemed to Agnes a narrower place than the one she had carried in her memory, as if the walls had leaned inward while she was gone. She stood a long while in the doorway before she understood that the parlor had kept perfectly still; it was she who had traveled, and she had brought back a wider eye than the one she had taken away.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Agnes discovers that the parlor's walls were moved inward while she was away.",
+        "Agnes is troubled to find that the furniture in the parlor has been rearranged.",
+        "Agnes realizes the parlor seems smaller because she, not the room, has changed.",
+        "Agnes regrets leaving home and wishes to return to the life she had as a child."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: although the room seems 'narrower,' Agnes understands that 'the parlor had kept perfectly still' and that she is the one who has changed. Choice A takes the image of the walls leaning inward literally, but the text says it only seemed that way. Choice B contradicts the first sentence, and choice D describes feelings the text never mentions.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-006",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "A large church bell does not ring a single note but a blend of several tones. After a bell is cast, founders tune it by shaving thin layers of metal from its inside, which changes those tones. Music historian Ingrid Aasen studied the records of a bell foundry from the early 1800s. She found that its founders tuned only each bell's main tone and left the other tones as they came out of the mold. Bells made at the same foundry a century later, by contrast, had all of their tones tuned to fit together.",
+      "prompt": "According to the text, how did the foundry's early-1800s bells differ from its later bells?",
+      "options": [
+        "They were cast to ring a single tone rather than a blend.",
+        "Metal was added to them instead of being removed.",
+        "All of their tones were tuned to fit together.",
+        "Only one of their tones was adjusted after casting."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct: Aasen found that the early-1800s founders 'tuned only each bell's main tone,' while bells made a century later had several tones tuned to fit together. Choice C describes the later bells, not the early ones. Choice A contradicts the statement that a bell rings a blend of tones, and choice B contradicts the description of tuning as shaving metal away.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-007",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "Many medieval manuscripts include small, odd images in their margins: snails, monkeys playing instruments, rabbits holding tiny shields. Because these images rarely seem connected to the text beside them, scholars once treated them as afterthoughts, doodles added by bored copyists once the real work was done. Art historian Nadia Okonjo examined over two hundred such pages and found that, on many of them, the faint lines scribes drew to guide their writing stop short exactly where the images appear, leaving gaps that the text never enters. To Okonjo, these gaps indicate that the space for the images was set aside before a single word was copied.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Okonjo's findings suggest the images were planned before copying, not added afterward.",
+        "Okonjo's findings suggest the images were meant to comment on the text beside them.",
+        "Okonjo's findings suggest copyists added the images to pages they had already finished.",
+        "Okonjo's findings suggest animals appear in margins more often than any other subject."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best because Okonjo argues that the gaps left in the guide lines show the space for the images 'was set aside before a single word was copied.' Choice B is tempting, but the text says the images rarely seem connected to the text and never claims Okonjo found a link. Choice C is the older view that Okonjo's evidence challenges, and choice D is not discussed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-008",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "A stalagmite grows in thin layers of calcite, and the chemistry of each layer reflects how much rain fell above the cave when the layer formed. Geochemist Tomás Ibarra analyzed a stalagmite from a cave in a farming region and found a forty-year stretch of unusually dry layers dating to about 1,100 years ago. Archaeologists had linked the abandonment of nearby villages during that period to a shift in trade routes that drew people toward the coast. Ibarra does not reject that explanation, but he suggests that drought may have made inland farming hard enough that the new coastal trade became far more attractive.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Ibarra argues that drought, rather than changing trade, explains why villagers left.",
+        "Ibarra proposes that drought and changing trade may together explain why villagers left.",
+        "Ibarra shows the villages were abandoned far earlier than archaeologists believed.",
+        "Ibarra claims that stalagmites are better evidence of ancient trade than village sites are."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: Ibarra 'does not reject' the trade explanation but adds drought as a reason the coast became more attractive, so the two causes work together. Choice A is the closest trap, but it says drought replaces the trade explanation, which he explicitly does not claim. Choice C is unsupported, and choice D confuses evidence about rainfall with evidence about trade.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-009",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "Composer Ruth Adebayo wrote most of her choral music for small-town church and school choirs rather than for professional singers. She kept her melodies within a comfortable range and avoided sudden jumps between high and low notes that untrained singers might find difficult. As a result, her pieces were performed by hundreds of community choirs during her lifetime.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Adebayo preferred writing difficult music that only professional singers could perform.",
+        "Adebayo wrote music that amateur singers could perform, which helped it spread widely.",
+        "Adebayo's music was seldom performed during her lifetime because it was too simple.",
+        "Adebayo traveled to hundreds of small towns to train church and school choirs."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best because the text says Adebayo wrote for untrained singers and that, as a result, hundreds of community choirs performed her work. Choice D misreads 'hundreds of community choirs': the text says the choirs performed her pieces, not that she trained them. Choices A and C both contradict the text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-010",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "Sociologist Marcus Feld studied a public library that began lending tools, such as drills, ladders, and sewing machines, along with books. Over the next two years, the number of people holding library cards rose by about a third. When Feld surveyed the new cardholders, many said they had first come to the library to borrow a tool and had later started borrowing books as well.",
+      "prompt": "According to the text, why did many new cardholders first visit the library?",
+      "options": [
+        "They wanted to borrow a tool.",
+        "They wanted to take a home-repair class.",
+        "They had heard about the new books.",
+        "Their schools required a library card."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is correct because many new cardholders told Feld they 'had first come to the library to borrow a tool.' Choice C is tempting since they later borrowed books, but the text says the books came after that first visit. Choices B and D are never mentioned.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-011",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "City planners often plant trees to cool hot neighborhoods, and the shade from trees does lower temperatures. Climate scientist Leah Moreno found, however, that the kind of tree matters a great deal. In a desert city, afternoon sidewalk temperatures on streets lined with broad, leafy trees were as much as 10°C lower than on unshaded streets. On streets lined with narrow palms, the difference was less than 2°C. Moreno suggests that cities hoping to fight heat should choose trees for the shade they cast, not just for their appearance.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Moreno's work shows that planting trees does little to cool city streets in desert climates.",
+        "Moreno's work shows that palms suit desert cities better because they need less water.",
+        "Moreno's work shows that sidewalks in desert cities are heating up faster each year.",
+        "Moreno's work shows that broad trees cool streets far more than palms, so tree type matters."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: Moreno found that broad trees lowered sidewalk temperatures by up to 10°C while palms lowered them by less than 2°C, and she concludes that cities should choose trees for their shade. Choice A ignores the large cooling from broad trees. Choice B sounds reasonable, but the text never mentions water use, and choice C is not discussed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-012",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "In the late 1930s, the Federal Writers' Project, part of a U.S. government relief program, hired writers who were out of work to interview ordinary Americans about their lives. Historian Owen Batiste studied the project's interviews from fishing towns on the Gulf Coast. He notes that many of the interviewers had grown up in those same towns and often wrote down local expressions word for word instead of translating them into standard English. For that reason, Batiste argues, the interviews are a valuable record of how people in the region actually spoke.",
+      "prompt": "According to the text, why does Batiste consider the interviews valuable?",
+      "options": [
+        "They were written by interviewers who were unfamiliar with the region.",
+        "They describe how fishing methods changed during the 1930s.",
+        "They preserve the exact words and expressions local people used.",
+        "They were translated into standard English so more readers could follow them."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because Batiste calls the interviews 'a valuable record of how people in the region actually spoke,' since interviewers wrote local expressions down word for word. Choice D reverses this: the interviewers avoided translating into standard English. Choice A contradicts the text, and choice B raises a topic the text never mentions.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-013",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "The following text is from Wendell Ashcroft's 1919 poem \"The Mender.\"\nMy grandmother's hands were never still—\nthey darned the socks, they turned the soil,\nthey braided bread on winter nights.\nIdle hands grow cold, she used to say.\nNow I sit with her basket in my lap,\nthe needles crossed like a question,\nand find my own hands moving\nas though they had been taught a language\nI did not know I spoke.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "The speaker regrets never having asked the grandmother to teach the skill of sewing.",
+        "The speaker describes household chores that the grandmother found tiring and dull.",
+        "The speaker struggles to understand a language that the grandmother spoke.",
+        "The speaker finds the grandmother's skills have quietly become the speaker's own."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: the speaker's hands move on their own 'as though they had been taught a language / I did not know I spoke,' showing that the grandmother's skills were absorbed without the speaker knowing. Choice C reads the language image literally; the 'language' is the grandmother's handwork, not speech. Choice A is unsupported, since the poem expresses no regret and the speaker's hands already know the work, and choice B is contradicted by the grandmother's praise of busy hands.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-014",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "Standard economic models predict that vendors selling identical goods side by side will compete by lowering their prices. Anthropologist Inés Valcárcel spent a year in a large produce market where dozens of stalls sell nearly identical oranges, yet prices rarely differ from stall to stall. Rather than undercutting one another, vendors compete for regular customers by offering small extras: a free bunch of herbs, a box of the ripest fruit set aside, credit until payday. Valcárcel argues that these relationships, not prices, are what vendors are really selling, and that a model focused only on price misses how the market actually works.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Valcárcel argues that vendors compete through customer relationships, which price-based models miss.",
+        "Valcárcel argues that vendors secretly agree to keep their prices higher than those of other markets.",
+        "Valcárcel argues that standard economic models fail only when applied to markets that sell produce.",
+        "Valcárcel argues that customers choose among stalls mainly by comparing the ripeness of the oranges."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: Valcárcel finds that vendors compete with extras and credit rather than prices, and argues that 'a model focused only on price misses how the market actually works.' Choice B offers an explanation for the similar prices that the text never suggests. Choice C turns her point about one market into a sweeping rule about produce markets, and choice D makes one detail, the ripest fruit, into the whole story.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-015",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "Reef-building corals depend on algae that live inside their tissues and supply them with food. When water grows too warm, corals expel these algae and turn white, a process called bleaching; if the heat lasts, the corals may starve. Marine biologist Kofi Boateng studied a reef where some colonies of a single coral species bleached during a heat wave while neighboring colonies of the same species did not. He found that the colonies that stayed healthy hosted a different type of alga, one that kept functioning at higher temperatures. Boateng cautions, however, that this alga supplies less food than the usual type, so corals hosting it grow more slowly.",
+      "prompt": "Based on the text, what is true about the coral colonies that did not bleach?",
+      "options": [
+        "They belonged to a different species from the colonies that bleached.",
+        "They grew faster than neighboring colonies because their algae tolerated the heat.",
+        "They hosted a heat-tolerant alga that supplies less food than the usual type.",
+        "They expelled their algae during the heat wave and later recovered."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: the healthy colonies hosted an alga that 'kept functioning at higher temperatures,' and Boateng notes that this alga 'supplies less food.' Choice B is the trap: the text says corals hosting this alga grow more slowly, not faster. Choice A contradicts the statement that all the colonies were the same species, and choice D describes bleaching, which these colonies avoided.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-016",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "The following text is from Ivy Tremaine's 1932 novel The Glass Orchard. Mr. Pell runs a small bookbinding shop.\nCustomers who brought Mr. Pell a falling-apart book often asked whether it would not be cheaper simply to buy a new copy. He always agreed that it would. Then he would turn the loose pages gently, as a doctor might take a patient's pulse, and tell them how long the rebinding would take. Few of them argued. They had come in, they discovered, not for the cheapest answer but to hear someone say that the old thing was still worth the trouble, and Mr. Pell, who believed it was, never charged them for saying so.",
+      "prompt": "Based on the text, what is true about Mr. Pell's customers?",
+      "options": [
+        "They are usually persuaded by Mr. Pell to buy new copies instead.",
+        "They want to be told that their old books are worth repairing.",
+        "They often complain that Mr. Pell charges too much for repairs.",
+        "They expect Mr. Pell to finish repairs more quickly than he does."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best because the text says the customers came 'to hear someone say that the old thing was still worth the trouble.' Choice A is tempting because Mr. Pell agrees that a new copy would be cheaper, but he then explains how long the rebinding will take, and few customers argue. Choices C and D are not supported by anything in the text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-017",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "Prairie dogs live in large underground colonies on grasslands. When a prairie dog spots a hawk, coyote, or other predator, it gives a sharp, repeated call, and nearby prairie dogs quickly run into their burrows. Biologist Sun-hee Park recorded these calls in one colony for a full summer and found that they were given almost only when a predator was in view.",
+      "prompt": "According to the text, what is the purpose of the prairie dogs' sharp, repeated call?",
+      "options": [
+        "It tells other prairie dogs where to find food.",
+        "It helps young prairie dogs find their burrows at night.",
+        "It warns other prairie dogs that a predator is near.",
+        "It marks the edges of the colony's territory."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because the call is given when a prairie dog spots a predator, and other prairie dogs respond by running into their burrows. Choice B is tempting because the prairie dogs do run to their burrows, but the text links the call to predators, not to finding burrows at night. Choices A and D are never mentioned.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-018",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "In the 1800s, a farm family in the American Midwest that needed a new barn rarely built it alone. Historian Gail Moreau studied diaries kept by farm families of the period. She found that dozens of neighbors would often gather to raise the frame of a barn in a single day, and that the family who received the help was expected to help other families in turn.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Moreau found that most farm families hired professional builders to put up their barns.",
+        "Moreau found that a barn in the Midwest usually took many months for a family to build.",
+        "Moreau found that families who received help were never asked to help others in return.",
+        "Moreau found that neighbors often built barns together and expected help in return."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: Moreau found that dozens of neighbors helped raise a barn in a single day and that the family helped was 'expected to help other families in turn.' Choice C contradicts that expectation. Choice A contradicts the account of neighbors doing the building, and choice B contradicts the statement that a barn's frame went up in a single day.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-019",
+      "skill": "central_ideas",
+      "difficulty": 2,
+      "passage": "Choreographer Amara Osei often had her dancers perform the same short sequence of steps many times in a row, changing it slightly with each repetition. Some critics called the repetition tiresome. Dance scholar Henry Lowell argues that the repetition is the point. By watching a phrase shift gradually, he says, audiences learn to notice small differences in timing and weight that they would overlook if they saw the phrase only once.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Lowell agrees with critics that the repetition in Osei's dances becomes tiresome.",
+        "Lowell argues that Osei's repetition teaches audiences to notice subtle changes.",
+        "Lowell argues that Osei's dancers found repeating the steps physically exhausting.",
+        "Lowell suggests that Osei repeated steps because inventing new ones was difficult."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best because Lowell says that watching a phrase change gradually helps audiences 'notice small differences in timing and weight.' Choice A gives the critics' view, which Lowell argues against. Choices C and D are not supported by the text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-020",
+      "skill": "central_ideas",
+      "difficulty": 3,
+      "passage": "Lake mud builds up in layers, and pollen that falls into a lake is preserved in each layer, so scientists can use it to reconstruct the plants that grew nearby long ago. Palynologist Elena Kovac notes, however, that plants differ greatly in how much pollen they release. Wind-pollinated trees such as pines release enormous amounts, which can drift for many kilometers, while many insect-pollinated plants release very little. Kovac argues that the pollen record therefore exaggerates the share of wind-pollinated plants, and that past landscapes reconstructed from pollen alone should be interpreted with caution.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "Kovac argues that pollen records may misrepresent which plants were common in the past.",
+        "Kovac argues that wind-pollinated trees such as pines were the most common plants in the past.",
+        "Kovac argues that lake mud preserves pollen less reliably than other kinds of sediment do.",
+        "Kovac argues that scientists should stop using pollen to learn about past landscapes."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: Kovac explains that wind-pollinated plants release far more pollen than others, so the record 'exaggerates' their share and reconstructions need caution. Choice B is the trap: it takes the pollen record at face value, which is exactly what Kovac warns against. Choice C is never claimed, and choice D goes much further than her call for caution.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-021",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "Garden snails lose water quickly through their skin. Biologist Aaron Holt hypothesizes that the snails in a city park are most active after rain because damp conditions keep them from drying out.",
+      "prompt": "Which finding, if true, would most directly support Holt's hypothesis?",
+      "options": [
+        "Snails in the park ate some kinds of plants much more often than they ate other kinds of plants.",
+        "Rain fell in the park more often during the spring than it did during the fall.",
+        "Far more snails were active in the park on damp mornings after rain than on dry mornings.",
+        "Snails in the park were larger, on average, in some years than they were in others."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because it shows the exact pattern Holt predicts: more active snails when conditions are damp. Choice B is about rain, but it says nothing about the snails' activity. Choices A and D describe the snails but not how their activity changes with moisture.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-022",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "A company claims that its new fertilizer, GrowMax, makes strawberry plants produce more fruit. Agronomist Lucy Nakamura tested the claim by growing two groups of strawberry plants in the same soil and sunlight, giving GrowMax to only one group, and counting the strawberries each plant produced.",
+      "prompt": "Which finding from Nakamura's test, if true, would most directly weaken the company's claim?",
+      "options": [
+        "Plants given GrowMax had darker green leaves than the other plants did.",
+        "Plants given GrowMax produced about as many strawberries as plants not given it.",
+        "Both groups of plants produced more strawberries in their second month.",
+        "Plants given GrowMax produced noticeably larger strawberries than the other plants did."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct: if plants given GrowMax produced no more strawberries than the others, the fertilizer did not increase the amount of fruit, as the company claims. Choice D is tempting, but larger strawberries would, if anything, make GrowMax look helpful, so it does not weaken the claim. Choices A and C say nothing about whether GrowMax increased the number of strawberries.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-023",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "\"Harbor Song\" is a 1921 poem by Elsie Varnum. The speaker of the poem grew up in a fishing village but now lives in a city far inland. Throughout the poem, the speaker expresses a longing to return to the sea.",
+      "prompt": "Which quotation from \"Harbor Song\" most effectively illustrates the claim?",
+      "options": [
+        "\"The city streets are quiet now / that the shops have closed their heavy doors.\"",
+        "\"My mother kept a garden by the wall / where roses climbed in June.\"",
+        "\"The gulls were loud above the square / on market days when I was young.\"",
+        "\"Each night I hear the tide call out, / and my heart turns toward the shore.\""
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best because the speaker hears the tide 'call out' and says 'my heart turns toward the shore,' a clear longing for the sea. Choice C is tempting since gulls suggest the seaside village, but it only describes a memory and expresses no wish to return. Choices A and B do not mention the sea at all.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-024",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "The Weaver's Ledger is a 1904 novel by Harriet Cole. In the novel, the narrator describes Mrs. Dunmore, a wealthy widow, as someone who is generous to her neighbors but who prefers that her kindness go unnoticed.",
+      "prompt": "Which quotation from The Weaver's Ledger most effectively illustrates the claim?",
+      "options": [
+        "\"She left coal at the Hales' door before dawn and, when thanked, said she knew nothing of it.\"",
+        "\"She was generous with her opinions and shared them freely with anyone who stopped long enough to listen.\"",
+        "\"She gave a large sum to the church fund and made certain that her name was read aloud the next Sunday.\"",
+        "\"She rarely spoke to her neighbors, and few of them could have told you her first name if asked.\""
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: leaving coal in secret and then denying it shows both generosity and a wish not to be noticed. Choice C shows generosity, but having her name read aloud shows she wants credit, the opposite of the claim. Choice B uses 'generous' in a different sense, and choice D shows privacy but no kindness.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-025",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "Psychologist Dana Whitcomb hypothesizes that people judge a task to be easier when they are told that other people completed it quickly. To test this, she gave participants the same puzzle. Before they began, some participants were told that earlier participants had finished in about five minutes, and others were told nothing. Afterward, all participants rated how difficult the puzzle was.",
+      "prompt": "Which finding from Whitcomb's study, if true, would most directly support her hypothesis?",
+      "options": [
+        "Participants who finished quickly rated the puzzle easier than participants who finished slowly.",
+        "Participants told about the five-minute finish completed the puzzle faster than the other participants did.",
+        "Most participants said that they had never before tried a puzzle of this particular kind.",
+        "Participants told about the five-minute finish rated the puzzle easier than participants told nothing."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct: the only difference between the groups was what they were told, so if the informed group rated the puzzle easier, that supports the idea that hearing about others' speed changes people's judgments. Choice A is tempting, but it links ratings to participants' own speed, not to what they were told. Choice B is about how fast participants worked, not how difficult they judged the task, and choice C is unrelated to the hypothesis.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-026",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "Some desert lizards are dark in the cool early morning and gradually turn lighter as the day warms. Ecologist Rafael Ortiz hypothesizes that the dark color helps the lizards absorb sunlight and warm up quickly after cold desert nights, so that they can become active sooner.",
+      "prompt": "Which finding, if true, would most directly weaken Ortiz's hypothesis?",
+      "options": [
+        "On most days, the lizards are noticeably darker in the early morning than they are at midday.",
+        "Lizards that were kept from darkening warmed up just as quickly as lizards that had darkened.",
+        "Dark rocks in the desert heat up faster in sunlight than light-colored rocks do.",
+        "The lizards spend more time in the shade in the afternoon than in the morning."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct: if lizards that stayed light warmed just as fast as dark ones, the dark color is not what speeds up warming, as Ortiz proposes. Choice C is tempting, but it supports the idea that dark surfaces absorb more heat. Choice A only restates the color pattern, and choice D says nothing about how quickly the lizards warm up.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-027",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "The diary of Jacob Verhulst, a Dutch merchant, describes his voyages between 1652 and 1660 in what appear to be daily entries. Historian Lotte Brandsma claims, however, that Verhulst did not write the diary as the events happened. Instead, she argues, he composed the entire diary years later, presenting his memories as though they had been recorded at the time.",
+      "prompt": "Which finding, if true, would most directly support Brandsma's claim?",
+      "options": [
+        "Verhulst's descriptions of ports match descriptions written by local officials at the time.",
+        "The diary is written on a type of paper that was widely available in the 1650s.",
+        "Several entries dated 1653 mention events that other records show did not occur until 1658.",
+        "Other merchants of the period also kept diaries that described their voyages day by day."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: an entry dated 1653 could mention a 1658 event only if it was written later, which is exactly what Brandsma claims. Choice B is tempting, but paper available in the 1650s could also have been used later, and it fits a diary written at the time just as well. Choice A shows the diary is accurate, which does not reveal when it was written, and choice D is about other merchants.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-028",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "The Saltmarsh House is an 1897 novel by Edmund Thorne. In the novel, Lydia Fairlie takes charge of her family's estate after her father's death. Thorne portrays Lydia as a woman who appears completely sure of herself to others while privately doubting her own decisions.",
+      "prompt": "Which quotation from The Saltmarsh House most effectively illustrates the claim?",
+      "options": [
+        "\"She gave the servants their orders in a clear, unhurried voice, then sat alone in the study, doubting every one of them.\"",
+        "\"She doubted everything, and the whole household could see it in the way she paused at every door before entering a room.\"",
+        "\"She spoke with such confidence that, in time, she came to believe whatever she said, and so did everyone around her.\"",
+        "\"She asked the housekeeper's advice on every matter, however small, and would not decide anything until she had it.\""
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best because it shows both halves of the claim: Lydia sounds sure of herself ('a clear, unhurried voice') in front of others, then doubts herself in private. Choice B shows doubt, but the household can see it, so she does not appear sure of herself. Choice C shows confidence with no private doubt, and choice D shows her uncertainty openly.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-029",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "Botanist Hana Morita studies a moss that grows on the trunks of trees in a temperate forest. She has noticed that the moss seems to be thickest on the shady sides of the trunks. Morita hypothesizes that the moss grows faster in shade than in direct sunlight.",
+      "prompt": "Which finding, if true, would most directly support Morita's hypothesis?",
+      "options": [
+        "Patches of the moss grew noticeably faster in the spring than they did during the late summer.",
+        "Patches of the moss kept in shade grew faster than identical patches kept in direct sunlight.",
+        "Several other kinds of moss also grow on the trunks of trees in the same forest.",
+        "Trees in the forest with thick moss tend to be taller than trees with little moss."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct because it directly compares the moss's growth in shade and in sunlight and finds faster growth in shade, as Morita predicts. Choice A compares seasons, not amounts of light. Choices C and D do not address how light affects the moss's growth.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-030",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "The Iron Bridge is a 1911 novel by Celia Harrow, set in a small river town. In the novel, the narrator suggests that the town's residents resisted change even when that change would clearly have benefited them.",
+      "prompt": "Which quotation from The Iron Bridge most effectively illustrates the claim?",
+      "options": [
+        "\"Every spring the river rose over the lower fields, and every spring the farmers patiently planted their crops again.\"",
+        "\"The new bridge brought visitors from three counties, and the shopkeepers soon learned every one of their names.\"",
+        "\"The mayor promised the town a new schoolhouse, but the money to build it was never found, and the plan was dropped.\"",
+        "\"Offered free paving for Market Street, the shopkeepers voted no; mud had served their fathers well enough.\""
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: the shopkeepers turn down free paving, a plain benefit, simply because things have always been that way. Choice A shows the farmers' persistence, not resistance to a helpful change. Choice B shows residents welcoming change, and in choice C the schoolhouse fails for lack of money, not because residents opposed it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-031",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "Economist Teresa Lam claims that food trucks that accept card payments attract younger customers than food trucks that accept only cash. She surveyed customers at twelve food trucks in one city. Six of the trucks had recently begun accepting cards, and six still accepted only cash.",
+      "prompt": "Which finding from Lam's survey, if true, would most directly support her claim?",
+      "options": [
+        "Younger customers spent less per visit than older customers did at all twelve of the trucks.",
+        "Trucks that accepted cards offered more menu items on average than trucks that took only cash.",
+        "The average age of customers was lower at trucks that accepted cards than at cash-only trucks.",
+        "Most customers at cash-only trucks said they would keep eating there if cards were accepted."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because a lower average age at the trucks that accept cards is exactly the difference Lam's claim predicts. Choice A is about how much younger customers spend, not where they eat. Choice B compares menus, and choice D says nothing about customers' ages.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-032",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "An unsigned portrait of a merchant's daughter has long been credited to the Italian painter Margherita Sala (1702–1761). Art historian Paolo Renzi supports this view, noting that the portrait uses Sala's distinctive technique of painting shadows with thin layers of green beneath the skin tones.",
+      "prompt": "Which finding, if true, would most directly weaken Renzi's view about the portrait?",
+      "options": [
+        "The canvas was woven by a method that was not invented until the 1790s.",
+        "Sala is known to have painted several portraits that she never signed.",
+        "The portrait shows a style of dress that was fashionable in the 1740s.",
+        "The portrait's original frame was replaced during the nineteenth century."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: if the canvas could not have been made until the 1790s, the portrait was painted after Sala died in 1761, so she cannot have painted it. Choice D is tempting because it shows the portrait was altered, but a frame can be replaced at any time without changing who painted the picture. Choices B and C support Renzi's view rather than weaken it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-033",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "Over the past twenty years, the population of a small fish in Corran Bay has declined sharply. Marine ecologist Felipe Saldana hypothesizes that warming water in the bay has reduced the amount of plankton, the fish's main food, and that this shortage of food has caused the fish population to decline.",
+      "prompt": "Which finding, if true, would most directly weaken Saldana's hypothesis?",
+      "options": [
+        "The amount of plankton in the bay has stayed about the same while the fish population declined.",
+        "Water temperatures in the bay have risen steadily during the period in which the fish declined.",
+        "Populations of the same fish have stayed stable in a nearby bay where the water has not warmed.",
+        "The fish eat several kinds of plankton, some of which are more sensitive to warming than others."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: Saldana's explanation depends on plankton becoming scarce, so if plankton levels stayed the same, a food shortage cannot explain the decline. Choice C is tempting, but a stable population where the water has not warmed fits Saldana's hypothesis rather than weakening it. Choice B also fits the hypothesis, and choice D does not show whether the plankton supply actually changed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-034",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "\"Solstice\" is a 1926 poem by Agnes Thornbury. In the poem, the speaker's attitude toward winter changes: at first the speaker dreads the long, dark season, but by the end the speaker has come to appreciate it.",
+      "prompt": "Which quotation from \"Solstice\" most effectively illustrates the claim?",
+      "options": [
+        "\"I dread the dark that comes at four, / the cold that creeps beneath the door.\"",
+        "\"How sweet the first green shoots of spring, / when birds return and all the rivers sing.\"",
+        "\"The snow lies deep on every road, / and the wind cuts sharp across the field.\"",
+        "\"I used to count the days till spring; / now I count the stars the long nights bring.\""
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best because it captures the change itself: the speaker once waited for winter to end but now finds something to value in its long nights. Choice A expresses only the early dread, not the later appreciation. Choice B praises spring, not winter, and choice C describes winter without revealing any attitude toward it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-035",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "The Orchard Gate is an 1899 novel by Matilda Fenn. In the novel, the narrator describes the main character, a boy named Tom Avery, as unusually curious about the world around him.",
+      "prompt": "Which quotation from The Orchard Gate most effectively illustrates the claim?",
+      "options": [
+        "\"Tom was the tallest boy in the village and the fastest runner too.\"",
+        "\"Tom liked to sleep late on Saturday mornings, when there was no school to go to.\"",
+        "\"Tom could not see a closed box without wanting to know what was inside it.\"",
+        "\"Tom's mother often worried that he did not eat enough at supper.\""
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct because wanting to know what is inside every closed box shows Tom's curiosity. Choice A describes Tom's size and speed, not his curiosity. Choices B and D describe his habits and his mother's worries, which also say nothing about curiosity.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-036",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "Archaeologist Nils Haugen has excavated a site along a northern river where people lived about 4,000 years ago. Haugen hypothesizes that the site was not a year-round village but a camp that people used only in the summer, when they came to the river to fish.",
+      "prompt": "Which finding, if true, would most directly support Haugen's hypothesis?",
+      "options": [
+        "The site contains the remains of stone houses with hearths built to keep out the winter cold.",
+        "Nearly all the fish bones at the site come from species that enter the river only in summer.",
+        "Stone tools found at the site resemble tools found at farming villages in the region.",
+        "Fish bones at the site come from many different species of fish that live in the river."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: if the fish were caught only in summer, people were fishing at the site in that season, which fits a summer camp. Choice A would suggest that people lived there in winter, which weakens the hypothesis. Choice D shows that people fished there but not when, and choice C says nothing about the season.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-037",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "Last spring, the Harbor Street Bakery lowered its prices and, in the same week, began opening at 6 a.m. instead of 8 a.m. Sales rose by 25 percent over the following months. The bakery's owner, Marta Selby, claims that the earlier opening time, rather than the lower prices, was mainly responsible for the increase.",
+      "prompt": "Which finding, if true, would most directly support Selby's claim?",
+      "options": [
+        "Customers surveyed after the change said they were pleased with the bakery's lower prices.",
+        "Sales also rose at other bakeries in the city that lowered prices but kept their old hours.",
+        "Most of the added sales came between 6 and 8 a.m., while sales after 8 a.m. barely changed.",
+        "The bakery lowered its prices about three days before it began opening at the earlier time."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: if the extra sales came almost entirely in the new early hours while later sales stayed flat, the earlier opening, not the lower prices, explains the increase. Choice B points the other way, since it suggests that lower prices alone can raise sales. Choice A also credits the prices, and choice D only gives the timing, which does not separate the two causes.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-038",
+      "skill": "evidence_textual",
+      "difficulty": 1,
+      "passage": "A company claims that students who use its app, QuickRead, for one semester will read faster than students who do not. To test the claim, a school had half of its seventh graders use QuickRead and measured every seventh grader's reading speed at the start and end of the semester.",
+      "prompt": "Which finding, if true, would most directly weaken the company's claim?",
+      "options": [
+        "Most students who used QuickRead said that they enjoyed using the app and opened it every day.",
+        "Students who used QuickRead improved their reading speed no more than students who did not.",
+        "QuickRead is available in several other languages in addition to English.",
+        "Students who read more books outside school tended to read faster than others."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct: if QuickRead users gained no more speed than other students, the app did not make them read faster. Choice A is tempting, but enjoying the app says nothing about reading speed. Choices C and D do not compare students who used the app with students who did not.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-039",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "\"River Hymn\" is a 1915 poem by Josiah Whitlock. In the poem, the speaker portrays the river as patient, achieving great things slowly over a very long time.",
+      "prompt": "Which quotation from \"River Hymn\" most effectively illustrates the claim?",
+      "options": [
+        "\"The river roars down from the mountain, / racing to meet the waiting sea.\"",
+        "\"Children swim in the river on summer days, / laughing as the cold water splashes.\"",
+        "\"Each spring the river floods its muddy banks / and sweeps the farmers' fences far away.\"",
+        "\"The river never hurries; in a thousand years / it carved the canyon, stone by stone.\""
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best because the river 'never hurries' yet carves a canyon over 'a thousand years,' showing patience that achieves something great. Choice C shows the river's power, but a sudden flood is the opposite of slow, patient work. Choice A shows the river rushing, and choice B is about children, not the river's character.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-040",
+      "skill": "evidence_textual",
+      "difficulty": 3,
+      "passage": "In one mountain region, a species of frog has disappeared from many of the ponds where it once lived. Herpetologist Yara Mendes claims that a fungal disease, rather than the loss of habitat, has been the main cause of the frog's decline in the region.",
+      "prompt": "Which finding, if true, would most directly weaken Mendes's claim?",
+      "options": [
+        "The frogs declined as sharply in ponds where the fungus was never found as in ponds where it was common.",
+        "The frogs began to decline in the same decade that the fungus was first detected in the region.",
+        "In laboratory studies, frogs of this species that were infected with the fungus often died within weeks.",
+        "The fungus has also been detected in populations of other frog species on several continents."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: if the frogs declined just as sharply where the fungus never appeared, the fungus cannot be the main cause, and something else must be driving the decline. Choices B and C both support Mendes's claim by linking the fungus to the decline. Choice D shows that the fungus is widespread but says nothing about this region's frogs.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-041",
+      "skill": "evidence_quant",
+      "difficulty": 1,
+      "passage": "Lena Ruiz manages the Harlow Nature Center and is planning the center's staff schedule for next year. She claims that the center needs the most staff in summer, because that is when it is busiest.",
+      "prompt": "Which choice most effectively uses data from the table to support Ruiz's claim?",
+      "options": [
+        "The center averaged 410 visitors per day in fall, more than it did in spring.",
+        "The center averaged 520 visitors per day in summer, more than in any other season.",
+        "The center averaged 150 visitors per day in winter, fewer than in any other season.",
+        "The center averaged more visitors per day in spring than it did in summer."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct because 520 is the highest average in the table, which shows that summer is the busiest season. Choice C is a true reading of the table, but it shows when the center is least busy, not that summer is busiest. Choice A is also true but does not involve summer, and choice D misreads the table, since 340 is less than 520.",
+      "data_table": {
+        "title": "Average Daily Visitors to the Harlow Nature Center, by Season",
+        "columns": [
+          "Season",
+          "Average daily visitors"
+        ],
+        "rows": [
+          [
+            "Spring",
+            "340"
+          ],
+          [
+            "Summer",
+            "520"
+          ],
+          [
+            "Fall",
+            "410"
+          ],
+          [
+            "Winter",
+            "150"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-042",
+      "skill": "evidence_quant",
+      "difficulty": 1,
+      "passage": "Botanist Grace Liu tested how soil temperature affects the sprouting of seeds from a wildflower native to her region. She planted 200 seeds at each of five soil temperatures and recorded the percentage of seeds that sprouted. Liu found that the seeds sprouted most successfully at ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "25°C, at which 79% of the seeds sprouted.",
+        "30°C, at which 40% of the seeds sprouted.",
+        "20°C, at which 81% of the seeds sprouted.",
+        "15°C, at which 81% of the seeds sprouted."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: 81% is the highest sprouting rate in the table, and it occurred at 20°C. Choice A is a true reading of the table and close, but 79% is slightly lower than 81%. Choice B is true but is one of the lower rates, and choice D pairs 81% with the wrong temperature.",
+      "data_table": {
+        "title": "Percentage of Wildflower Seeds That Sprouted, by Soil Temperature",
+        "columns": [
+          "Soil temperature (°C)",
+          "Seeds sprouted (%)"
+        ],
+        "rows": [
+          [
+            "10",
+            "22"
+          ],
+          [
+            "15",
+            "48"
+          ],
+          [
+            "20",
+            "81"
+          ],
+          [
+            "25",
+            "79"
+          ],
+          [
+            "30",
+            "40"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-043",
+      "skill": "evidence_quant",
+      "difficulty": 1,
+      "passage": "Two years ago, the city of Brookfield opened a new commuter train line. In a recent survey of residents, city planner Jonah Whitaker found that, despite the new line, commuting by train is still less common in Brookfield than commuting by bicycle.",
+      "prompt": "Which choice most effectively uses data from the table to support Whitaker's finding?",
+      "options": [
+        "6% of residents commute by train, while 9% commute by bicycle.",
+        "52% of residents commute by car, more than by any other way.",
+        "21% of residents commute by bus, while 6% commute by train.",
+        "9% of residents commute by train, while 6% commute by bicycle."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is correct because it compares the train (6%) with the bicycle (9%) and shows that the train is less common. Choice C is accurate but compares the train with the bus, not with the bicycle. Choice B is accurate but mentions neither the train nor the bicycle, and choice D switches the two percentages.",
+      "data_table": {
+        "title": "Main Way Surveyed Brookfield Residents Commute to Work",
+        "columns": [
+          "Way of commuting",
+          "Residents (%)"
+        ],
+        "rows": [
+          [
+            "Car",
+            "52"
+          ],
+          [
+            "Bus",
+            "21"
+          ],
+          [
+            "Walking",
+            "12"
+          ],
+          [
+            "Bicycle",
+            "9"
+          ],
+          [
+            "Train",
+            "6"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-044",
+      "skill": "evidence_quant",
+      "difficulty": 1,
+      "passage": "The Millbrook Community Theater has staged plays of four types over the past five seasons. Its director, Paula Danvers, argues that the theater should stage more musicals, pointing out that musicals have drawn larger audiences than comedies.",
+      "prompt": "Which choice most effectively uses data from the table to support Danvers's argument?",
+      "options": [
+        "Comedies averaged 312 people per performance, compared with 248 for dramas.",
+        "Mysteries averaged 290 people per performance, fewer than comedies did.",
+        "Comedies averaged 405 people per performance, compared with 312 for musicals.",
+        "Musicals averaged 405 people per performance, compared with 312 for comedies."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct because it compares musicals with comedies, as Danvers does, and shows that musicals drew more people (405 versus 312). Choice A is accurate but compares comedies with dramas, so it says nothing about musicals. Choice B is also accurate but irrelevant, and choice C reverses the two figures.",
+      "data_table": {
+        "title": "Average Attendance per Performance at Millbrook Community Theater, by Type of Play",
+        "columns": [
+          "Type of play",
+          "Average attendance"
+        ],
+        "rows": [
+          [
+            "Comedy",
+            "312"
+          ],
+          [
+            "Drama",
+            "248"
+          ],
+          [
+            "Musical",
+            "405"
+          ],
+          [
+            "Mystery",
+            "290"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-045",
+      "skill": "evidence_quant",
+      "difficulty": 1,
+      "passage": "To learn which foods attract the widest variety of birds, a student named Owen Fisk set up three feeders in his backyard, each offering a different food. For one month, he recorded every bird species that visited each feeder. He concluded that sunflower seed attracted the widest variety of birds: ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "the suet feeder drew 9 species, more than the thistle seed feeder did.",
+        "the sunflower seed feeder drew 14 species, more than either other feeder.",
+        "the thistle seed feeder drew 6 species, fewer than either of the other feeders.",
+        "the sunflower seed feeder drew 9 species, more than the thistle feeder."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct: the sunflower seed feeder drew 14 species, the highest number in the table, which supports Fisk's conclusion. Choice C is accurate but describes the feeder with the fewest species, not the one with the most. Choice A is accurate but does not involve sunflower seed, and choice D gives the suet feeder's number for the sunflower seed feeder.",
+      "data_table": {
+        "title": "Number of Bird Species Observed at Each Feeder",
+        "columns": [
+          "Feeder",
+          "Food offered",
+          "Species observed"
+        ],
+        "rows": [
+          [
+            "A",
+            "Sunflower seed",
+            "14"
+          ],
+          [
+            "B",
+            "Thistle seed",
+            "6"
+          ],
+          [
+            "C",
+            "Suet",
+            "9"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-046",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "A high school offered free math tutoring for one semester, and students could attend as many sessions as they wished. Education researcher Kayla Pemberton compared students' scores on math tests given at the start and end of the semester. Pemberton claims that students who attended more tutoring sessions tended to improve more.",
+      "prompt": "Which choice most effectively uses data from the table to support Pemberton's claim?",
+      "options": [
+        "Students with 16–20 sessions improved 12 points on average, versus 2 points for those with 0–5.",
+        "Students with 6–10 sessions improved 5 points on average, the second-smallest gain of any group.",
+        "More students attended 0–5 sessions than attended any other number of tutoring sessions.",
+        "Students with 11–15 sessions improved 9 points on average, versus 12 points for those with 6–10."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best because it contrasts the group that attended the most sessions (12 points) with the group that attended the fewest (2 points), showing that more sessions went with more improvement. Choice B gives a true figure for only one group, so it cannot show how improvement changed with attendance. Choice C is true but is about how many students were in each group, and choice D misreads the table.",
+      "data_table": {
+        "title": "Average Improvement in Math Test Score, by Number of Tutoring Sessions Attended",
+        "columns": [
+          "Sessions attended",
+          "Number of students",
+          "Average improvement (points)"
+        ],
+        "rows": [
+          [
+            "0–5",
+            "48",
+            "2"
+          ],
+          [
+            "6–10",
+            "35",
+            "5"
+          ],
+          [
+            "11–15",
+            "22",
+            "9"
+          ],
+          [
+            "16–20",
+            "15",
+            "12"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-047",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "Each spring, the ice covering Lake Arlen melts and breaks up, and local residents have recorded the date of this \"ice-out\" every year since 1970. Limnologist Sofia Lindahl averaged the dates for each decade. Her results show that from the 1970s to the 2010s, the average ice-out date ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "moved 12 days earlier.",
+        "moved later in each decade.",
+        "moved 16 days earlier.",
+        "moved 5 days earlier."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: the average ice-out date moved from April 28 in the 1970s to April 12 in the 2010s, which is 16 days earlier. Choice D is the change between only the 2000s and the 2010s, not across the whole period. Choice A takes the 12 from 'April 12' instead of computing the difference, and choice B reverses the trend.",
+      "data_table": {
+        "title": "Average Ice-Out Date on Lake Arlen, by Decade",
+        "columns": [
+          "Decade",
+          "Average ice-out date"
+        ],
+        "rows": [
+          [
+            "1970s",
+            "April 28"
+          ],
+          [
+            "1980s",
+            "April 25"
+          ],
+          [
+            "1990s",
+            "April 21"
+          ],
+          [
+            "2000s",
+            "April 17"
+          ],
+          [
+            "2010s",
+            "April 12"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-048",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "Media researcher Daniel Okafor surveyed adults in one city about how they get news each day; respondents could name more than one format. Okafor notes that print newspapers were most popular among the oldest respondents, but that for respondents aged 50 to 64, the most commonly used format was ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "print newspapers, used daily by 47% of that group.",
+        "social media, used daily by 30% of that group.",
+        "news websites, used daily by 45% of that group.",
+        "news websites, used daily by 41% of that group."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct: in the 50–64 row, websites (41%) are higher than print (29%) and social media (30%). Choice A takes 47% from the 65 and older row, and choice C takes 45% from the 30–49 row. Choice B gives a true figure for the 50–64 group, but 30% is lower than the figure for websites.",
+      "data_table": {
+        "title": "Percentage of Respondents Who Use Each News Format Daily, by Age",
+        "columns": [
+          "Age group",
+          "Print (%)",
+          "Websites (%)",
+          "Social media (%)"
+        ],
+        "rows": [
+          [
+            "18–29",
+            "8",
+            "34",
+            "61"
+          ],
+          [
+            "30–49",
+            "15",
+            "45",
+            "48"
+          ],
+          [
+            "50–64",
+            "29",
+            "41",
+            "30"
+          ],
+          [
+            "65 and older",
+            "47",
+            "32",
+            "18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-049",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "Librarian Rosa Medina compared the number of books checked out from the Ashton Public Library in 2015 and in 2020. She claims that, of the genres she tracked, graphic novels showed by far the greatest growth in popularity over that period.",
+      "prompt": "Which choice most effectively uses data from the table to support Medina's claim?",
+      "options": [
+        "Graphic novel checkouts tripled, from 1,100 in 2015 to 3,300 in 2020.",
+        "Science fiction checkouts rose from 2,600 in 2015 to 2,700 in 2020, a gain of 100.",
+        "Mystery was the most checked-out genre at the library in both 2015 and 2020.",
+        "Biography checkouts rose from 1,800 in 2015 to 2,000 in 2020, an increase of 200."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: graphic novels went from 1,100 to 3,300 checkouts, three times as many, while no other genre grew by more than 100. Choice B is accurate, but science fiction grew only slightly, so it does not show that graphic novels grew most. Choice C is accurate but is about total checkouts, not growth, and choice D reverses the biography figures, which actually fell.",
+      "data_table": {
+        "title": "Books Checked Out from Ashton Public Library, by Genre",
+        "columns": [
+          "Genre",
+          "2015",
+          "2020"
+        ],
+        "rows": [
+          [
+            "Mystery",
+            "4,200",
+            "3,900"
+          ],
+          [
+            "Graphic novel",
+            "1,100",
+            "3,300"
+          ],
+          [
+            "Biography",
+            "2,000",
+            "1,800"
+          ],
+          [
+            "Science fiction",
+            "2,600",
+            "2,700"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-050",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "Artificial light at night can disturb bats. Ecologist Maya Fontaine wanted to know whether the brightness of a light matters, or only whether any light is present at all. She counted bat passes per night at sites with different kinds of lighting. Her data suggest that brightness does matter: ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "sites with no lighting averaged 48 bat passes per night, more than any of the lit sites did.",
+        "sites with bright LEDs averaged 12 bat passes per night, while dim-LED sites averaged 31.",
+        "sites with sodium lamps averaged 27 bat passes per night, while sites with dim LEDs averaged 31.",
+        "sites with dim LEDs averaged 12 bat passes per night, while sites with bright LEDs averaged 31."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best because it compares two lights of the same kind that differ only in brightness, and the brighter one had far fewer bat passes (12 versus 31). Choice A is accurate, but it compares light with no light, which cannot show whether brightness matters. Choice C compares two different kinds of lamp rather than two brightness levels, and choice D switches the LED figures.",
+      "data_table": {
+        "title": "Average Bat Passes per Night, by Type of Lighting",
+        "columns": [
+          "Type of lighting",
+          "Average bat passes per night"
+        ],
+        "rows": [
+          [
+            "No lighting",
+            "48"
+          ],
+          [
+            "Dim LED",
+            "31"
+          ],
+          [
+            "Sodium lamp",
+            "27"
+          ],
+          [
+            "Bright LED",
+            "12"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-051",
+      "skill": "evidence_quant",
+      "difficulty": 3,
+      "passage": "Historian Martin Oyelaran studies three towns in a farming region during the late 1800s. He argues that the arrival of a railroad, rather than general growth across the region, drove each town's population growth.",
+      "prompt": "Which choice most effectively uses data from the table to support Oyelaran's argument?",
+      "options": [
+        "Granton's population grew by less between 1870 and 1880 than it did between 1860 and 1870.",
+        "Hollis had a larger population in 1850 than either Granton or Pike Creek had in that year.",
+        "Pike Creek grew little until 1870, then nearly tripled by 1880, after its railroad came in 1872.",
+        "Hollis's population grew steadily from 1850 to 1880, even though a railroad never reached it."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: Pike Creek stayed near 1,000 people until its railroad arrived in 1872, then grew to 2,700, so its growth began only with the railroad. Choice A is accurate, but a slowdown in Granton's growth does not show that the railroad caused growth. Choice B is accurate but describes populations before any railroad arrived, and choice D misreads the table, since Hollis's population fell slightly.",
+      "data_table": {
+        "title": "Population of Three Towns, 1850–1880",
+        "columns": [
+          "Town",
+          "Railroad arrived",
+          "1850",
+          "1860",
+          "1870",
+          "1880"
+        ],
+        "rows": [
+          [
+            "Granton",
+            "1858",
+            "1,200",
+            "2,900",
+            "4,800",
+            "6,100"
+          ],
+          [
+            "Hollis",
+            "never",
+            "1,500",
+            "1,600",
+            "1,550",
+            "1,400"
+          ],
+          [
+            "Pike Creek",
+            "1872",
+            "900",
+            "950",
+            "1,000",
+            "2,700"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-052",
+      "skill": "evidence_quant",
+      "difficulty": 3,
+      "passage": "Ecologist Joon Ahn notes that the insect that visits a flower most often is not always the one that pollinates it most. In a meadow, Ahn recorded how often four kinds of insects visited a wildflower and what percentage of their visits moved pollen to the flower. To estimate each insect's total contribution, Ahn multiplied visits per hour by the share of visits that moved pollen. By this measure, ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "honeybees contributed the most, since they visited more often than any other insect.",
+        "hoverflies contributed more than bumblebees did, even though they visited less often.",
+        "bumblebees and honeybees contributed equal amounts, since each led on one measure.",
+        "bumblebees contributed the most, even though honeybees visited more often."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct: bumblebees score 12 × 0.60 = 7.2, the highest, while honeybees score 20 × 0.30 = 6.0, even though honeybees made the most visits. Choice A is the trap the text warns about, judging by visits alone. Choice B is wrong because hoverflies score only 8 × 0.25 = 2.0, and choice C is wrong because 7.2 and 6.0 are not equal.",
+      "data_table": {
+        "title": "Visits to a Meadow Wildflower by Four Kinds of Insects",
+        "columns": [
+          "Insect",
+          "Visits per hour",
+          "Visits that moved pollen (%)"
+        ],
+        "rows": [
+          [
+            "Bumblebee",
+            "12",
+            "60"
+          ],
+          [
+            "Honeybee",
+            "20",
+            "30"
+          ],
+          [
+            "Hoverfly",
+            "8",
+            "25"
+          ],
+          [
+            "Butterfly",
+            "5",
+            "10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-053",
+      "skill": "evidence_quant",
+      "difficulty": 3,
+      "passage": "Transportation planner Ruth Oduya studied four elementary schools to learn why some have many more students who walk or bike to school than others. She claims that distance from home to school cannot fully explain the differences, and that safety measures such as crossing guards also play a role.",
+      "prompt": "Which choice most effectively uses data from the table to support Oduya's claim?",
+      "options": [
+        "Dogwood has the shortest average distance from home, 0.8 km, and the largest share of students who walk or bike, 55%.",
+        "Alder and Birch are about equally far from homes, yet 48% walk or bike at Alder, which has guards, and 19% at Birch.",
+        "Cedar has the longest average distance from home, 2.5 km, and the smallest share of students who walk or bike, 12%.",
+        "Birch has crossing guards and an average distance of 1.3 km from home, yet only 19% of its students walk or bike."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: Alder and Birch have nearly the same average distance (1.2 and 1.3 km), so distance cannot explain why Alder's rate is so much higher, while the crossing guards at Alder and not at Birch can. Choices A and C are accurate, but both show distance and walking rates moving together, which suggests distance does explain the differences. Choice D misreads the table, since Birch has no crossing guards.",
+      "data_table": {
+        "title": "Walking and Biking to Four Elementary Schools",
+        "columns": [
+          "School",
+          "Average distance from home (km)",
+          "Students who walk or bike (%)",
+          "Crossing guards"
+        ],
+        "rows": [
+          [
+            "Alder",
+            "1.2",
+            "48",
+            "Yes"
+          ],
+          [
+            "Birch",
+            "1.3",
+            "19",
+            "No"
+          ],
+          [
+            "Cedar",
+            "2.5",
+            "12",
+            "Yes"
+          ],
+          [
+            "Dogwood",
+            "0.8",
+            "55",
+            "Yes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-054",
+      "skill": "evidence_quant",
+      "difficulty": 3,
+      "passage": "Air is generally cooler at higher elevations. Glaciologist Astrid Holm therefore hypothesized that glaciers whose lowest point sits at a higher elevation would have lost a smaller share of their area in recent decades. Her measurements of four mountain glaciers support this hypothesis: ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "Ostra, whose lowest point is at 2,400 m, was the largest of the four glaciers in both 1990 and 2020.",
+        "Varn lost 2.7 square kilometers of its area, which is less than the 3.0 square kilometers that Ostra lost.",
+        "Kessel, whose lowest point is at 1,200 m, lost a smaller share of its area than Varn, at 1,800 m, did.",
+        "Lind, whose lowest point is highest, lost 10% of its area, while Kessel, whose lowest point is lowest, lost 50%."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: Lind (lowest point 2,900 m) went from 5.0 to 4.5 km², a 10% loss, while Kessel (1,200 m) went from 14.0 to 7.0 km², a 50% loss, so the higher glacier lost a smaller share. Choice B is accurate, but it compares the amount of area lost rather than the share, which is what the hypothesis is about. Choice A is accurate but says nothing about change, and choice C is false, since Kessel lost 50% and Varn lost 30%.",
+      "data_table": {
+        "title": "Area of Four Glaciers, 1990 and 2020",
+        "columns": [
+          "Glacier",
+          "Elevation of lowest point (m)",
+          "Area in 1990 (km²)",
+          "Area in 2020 (km²)"
+        ],
+        "rows": [
+          [
+            "Kessel",
+            "1,200",
+            "14.0",
+            "7.0"
+          ],
+          [
+            "Varn",
+            "1,800",
+            "9.0",
+            "6.3"
+          ],
+          [
+            "Ostra",
+            "2,400",
+            "20.0",
+            "17.0"
+          ],
+          [
+            "Lind",
+            "2,900",
+            "5.0",
+            "4.5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-055",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "The Lakeview Film Festival shows films at five times each day. Festival director Nadia Pruitt claims that the 7 p.m. screenings are so popular that they sell more tickets than the 10 a.m. and 1 p.m. screenings combined.",
+      "prompt": "Which choice most effectively uses data from the table to support Pruitt's claim?",
+      "options": [
+        "The 4 p.m. screenings averaged 190 tickets, which is 50 more than the 1 p.m. screenings averaged.",
+        "The 10 p.m. screenings averaged 120 tickets, far fewer than the 7 p.m. screenings' average of 310.",
+        "The 7 p.m. screenings averaged 310 tickets, more than the 225 sold at 10 a.m. and 1 p.m. together.",
+        "The 7 p.m. screenings averaged 310 tickets, more than the 1 p.m. and 4 p.m. screenings together."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: 85 + 140 = 225, and the 7 p.m. average of 310 is greater than that, which is exactly Pruitt's claim. Choice D is the trap: 140 + 190 = 330, which is more than 310, so that statement is false, and it compares the wrong screenings anyway. Choices A and B are accurate but do not compare 7 p.m. with the 10 a.m. and 1 p.m. screenings combined.",
+      "data_table": {
+        "title": "Average Tickets Sold per Screening at the Lakeview Film Festival",
+        "columns": [
+          "Screening time",
+          "Average tickets sold"
+        ],
+        "rows": [
+          [
+            "10 a.m.",
+            "85"
+          ],
+          [
+            "1 p.m.",
+            "140"
+          ],
+          [
+            "4 p.m.",
+            "190"
+          ],
+          [
+            "7 p.m.",
+            "310"
+          ],
+          [
+            "10 p.m.",
+            "120"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-056",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "Most plants need plenty of sunlight, but some are adapted to dim conditions. Botanist Rina Haldane studied a fern species and found that its leaves are easily damaged by direct sunlight and that it grows only beneath thick forest canopies. Haldane's findings suggest that this fern is unlikely to be found ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "in open, sunny meadows.",
+        "beneath thick forest canopies.",
+        "on the shaded floors of old forests.",
+        "in places with little direct sunlight."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is correct: the fern is damaged by direct sunlight and grows only under thick canopies, so it is unlikely to grow in open, sunny places. Choices B, C, and D all describe shady places, which is where the text says the fern does grow.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-057",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "Before electric refrigerators were common, people in cold regions cut large blocks of ice from frozen lakes and ponds during the winter. They stored the blocks in icehouses, buildings with thick walls, and packed the ice in sawdust to slow its melting. Stored this way, ice could last for months. This practice allowed people to ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "cross frozen lakes safely during the winter months.",
+        "build their houses out of large blocks of ice.",
+        "grow fresh vegetables all through the winter.",
+        "keep food cold during the warmer months."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is correct: ice cut in winter that lasts for months would still be available in warmer months, when it could keep food cold. Choice A mentions frozen lakes, but the text is about storing ice, not traveling on it. Choices B and C have no support in the text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-058",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "When the city of Dunmore made its buses free to ride, the number of bus riders rose by 30 percent. However, a survey by economist Leo Fischer found that most of the new riders had previously walked to their destinations; very few had previously driven. This suggests that the free-bus program did little to ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "increase the number of people riding the city's buses.",
+        "reduce the number of cars on the city's roads.",
+        "lower the cost of bus travel for the city's riders.",
+        "change how former walkers got around the city."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is correct: because very few new riders had been drivers, making buses free did not take many cars off the road. Choice A contradicts the 30 percent rise in riders. Choice C contradicts the fact that the buses became free, and choice D contradicts the finding that former walkers switched to buses.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-059",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "Ceramic glazes melt in the kiln, and if a piece is fired at too high a temperature, the glaze can run, blurring any design painted with it. Ceramic artist Lucia Ferro wanted the patterns she painted in glaze on her bowls to keep sharp, crisp edges. To get that result, Ferro most likely ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "fired the bowls at the very highest temperature that her kiln was able to reach.",
+        "chose glazes that were known to run and blend together easily when heated.",
+        "fired the bowls at temperatures low enough to keep the glaze from running.",
+        "painted her patterns with extra-thick glaze so that it would flow more freely."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: the text says glaze runs when fired too hot, so keeping the temperature lower would keep Ferro's painted edges sharp. Choice A would make the glaze more likely to run. Choices B and D would blur the patterns, the opposite of what Ferro wanted.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-060",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "Snowshoe hares grow white fur each autumn and brown fur each spring, a change triggered by the length of the day rather than by snow. In most years, this timing matches the arrival and melting of the snow. Ecologist Dev Raman notes, however, that in years when snow arrives late, the hares turn white while the ground is still brown. In those years, the hares are likely ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "easier for predators to spot.",
+        "harder for predators to see.",
+        "to keep their brown fur longer.",
+        "to grow white fur later than usual."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is correct: a white hare on brown ground stands out, so predators can spot it more easily. Choice B reverses this, since white fur hides a hare only against snow. Choices C and D contradict the text, which says the change is triggered by day length, not by snow, so the hares turn white on schedule.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-061",
+      "skill": "inferences",
+      "difficulty": 1,
+      "passage": "Theaters built before electric amplification had to carry performers' voices to every seat. Architectural historian Paul Ingersoll studied an opera house built in the 1870s and found that its curved ceiling reflects sound from the stage toward the back rows. Because of this design, audience members in the back rows of this opera house can most likely ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "see the stage better than people in the front rows can.",
+        "hear singers only when microphones are in use.",
+        "hear singers clearly without microphones.",
+        "hear less than they would in a hall with a flat ceiling."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is correct: the ceiling directs sound toward the back rows, so people there can hear well even without amplification. Choice D reverses the effect of the curved ceiling. Choice A is about seeing, which the text does not discuss, and choice B contradicts the point that the building carries voices on its own.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-062",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "Bird eggs vary widely in shape, from nearly round to sharply pointed at one end. Ornithologist Callum Reid compared dozens of seabird species and found that those that lay their eggs directly on narrow, open cliff ledges tend to lay strongly pointed eggs, while related species that nest in burrows tend to lay rounder eggs. A pointed egg, when pushed, tends to roll in a tight circle rather than in a straight line. Reid's findings suggest that a pointed shape in cliff-nesting birds ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "may help keep eggs from rolling off the ledges.",
+        "is determined mainly by the size of the adult birds.",
+        "makes the eggs harder for predators to spot on cliffs.",
+        "has no real connection to where the birds build nests."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: cliff nesters lay pointed eggs, and pointed eggs roll in a tight circle, which would keep them from rolling off a narrow ledge. Choice D contradicts Reid's finding that egg shape differs with nesting site. Choices B and C raise factors the text never discusses.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-063",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "In fourteenth-century England, books were copied by hand, and producing a single volume could take a scribe months. Historian Edmund Rowe studied wills from the period and found that a single book was often listed alongside land, livestock, and silver as one of a family's most valued possessions, and that wills frequently named the specific relative who was to inherit it. This suggests that during that period, ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "most families owned large collections of handwritten books of many kinds.",
+        "a book was valuable enough to be passed down as important property.",
+        "livestock was generally considered less valuable than either land or silver.",
+        "books had become cheap because so many scribes were at work copying them."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: wills listed books beside land and silver and named who would inherit them, which shows that a book was treated as valuable property. Choice A contradicts the text, which describes a single book as a prized possession. Choice C compares items the text treats as equally valued, and choice D contradicts the point that books took months to produce.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-064",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "Psychologist Mira Solano asked participants to write down, each evening for two weeks, either three good things that had happened that day or three events of any kind. Those who listed good things reported better moods at the end of the study. A third group was asked to list ten good things each evening. This group showed no improvement in mood, and many of its members said the task had come to feel like a chore. These results suggest that ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "listing more good things each evening leads to steadily greater improvements in mood.",
+        "listing events of any kind each evening improves mood as much as listing good things.",
+        "people asked to list good things each evening eventually run out of things to write.",
+        "the benefit of listing good things may disappear when the task becomes a burden."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: three good things a day helped, but ten did not, and those participants found the task a chore, which suggests the burden cancelled the benefit. Choice A is contradicted by the ten-item group, which did not improve. Choice B is contradicted because only the good-things group improved, and choice C goes beyond the text, which never says participants ran out of things to list.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-065",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "Many of Europe's great medieval cathedrals took more than a century to build. Architectural historian Clare Ashdown examined one such cathedral and found that its lower windows have rounded tops, a style common when construction began, while its upper windows have pointed tops, a style that became fashionable decades later. Ashdown's observation suggests that ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "the upper windows were built before the lower windows were finished.",
+        "the cathedral's builders adopted new styles as construction went on.",
+        "rounded and pointed windows were both popular in the very same years.",
+        "the cathedral was completed within a few years of when it was begun."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: the lower windows follow the style from when building began and the upper ones follow a later style, so the builders took up the new fashion as the work rose. Choice A reverses the likely order, since the lower windows use the older style. Choice C contradicts the text, which says pointed windows became fashionable decades later, and choice D contradicts the point that such cathedrals took more than a century to build.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-066",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "In a forest, young trees compete for the light that reaches the ground. Ecologist Rhea Sorensen found that seedlings of one maple species can survive for many years in deep shade, growing only a few centimeters a year, and then grow rapidly when a large tree falls and opens a gap in the canopy. Seedlings of a birch species in the same forest, by contrast, die within a year or two in deep shade. Sorensen's findings suggest that when a large tree falls, ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "birch seedlings that had grown up beneath it in the shade will quickly fill the gap.",
+        "neither species will grow in the gap, because it lets in far too much light for them.",
+        "maple seedlings already growing beneath it are well placed to fill the gap.",
+        "the maple seedlings beneath it will die, since they are suited only to deep shade."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: maple seedlings can wait for years in the shade and then grow quickly once a gap opens, so they will already be in place to use the new light. Choice A is tempting, but birch seedlings die within a year or two in deep shade, so few would be waiting beneath the canopy. Choices B and D contradict the statement that maple seedlings grow rapidly once a gap opens.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-067",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "In many unrelated languages, the word for \"mother\" begins with an m sound, as in \"mama.\" Some have taken this as a sign that these languages share a common ancestor. Linguist Hanna Lucero notes, however, that m is one of the first sounds babies can make, since it requires only closing and opening the lips while making a sound. Lucero's point suggests that the similarity across languages ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "proves that all human languages developed from one single ancient language.",
+        "shows that babies learn the word for \"mother\" before they learn any other word.",
+        "arises because the m sound is unusually hard for babies to learn to produce.",
+        "may come from how babies first make sounds, not from a shared origin."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: if m is one of the first sounds babies can make, words like 'mama' could arise on their own in many languages, without a shared ancestor. Choice A is the view Lucero's point argues against. Choice B goes beyond the text, and choice C reverses its claim that m is easy for babies.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-068",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "Ancient Roman coins have been found at several sites in southern India, far from the borders of the Roman Empire. At one coastal site, archaeologist Meera Pillai found Roman coins alongside pieces of pottery jars made in the Mediterranean region, of a kind used to ship wine and olive oil. Since there is no evidence that Rome ever controlled any part of southern India, Pillai concludes that these objects most likely arrived through ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "trade between local people and merchants from the Mediterranean.",
+        "a Roman army that conquered the region and then settled there.",
+        "local potters who copied Mediterranean jars from memory alone.",
+        "a Roman road that was built across Asia to reach the region."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: coins and shipping jars found where Rome never ruled point to trade with Mediterranean merchants. Choice B contradicts the statement that Rome never controlled the region. Choice C conflicts with the fact that the jars were made in the Mediterranean, and choice D is not suggested anywhere in the text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-069",
+      "skill": "inferences",
+      "difficulty": 2,
+      "passage": "Crickets cannot control their own body temperature, so their muscles work faster when the air is warm. Entomologist Kwame Mensah recorded one cricket species at many temperatures and found that its chirp rate rose steadily as the air warmed, from about 60 chirps per minute at 13°C to about 180 at 27°C. Mensah's findings suggest that a recording of this species with very slow chirping was most likely made ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "on a hot afternoon.",
+        "near many other crickets.",
+        "on a cool night.",
+        "of a very young cricket."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: the species chirps more slowly as the air cools, so very slow chirping points to a cool temperature. Choice A reverses the pattern, since warm air speeds up chirping. Choices B and D raise factors that Mensah's findings do not address.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-070",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "When the city of Halbrook raised the price of its downtown parking meters, economist Adaeze Obi expected far fewer people to drive downtown. Instead, the number of cars parking downtown each day barely changed. What changed was how long each car stayed: the average stay fell from about three hours to about ninety minutes, and drivers reported finding open spaces much more easily. These findings suggest that the higher prices mainly ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "changed how long people parked, not whether they drove downtown.",
+        "led a large number of people to stop driving downtown altogether.",
+        "had no real effect on how drivers used the city's downtown parking.",
+        "made it much harder for drivers to find an open space downtown."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: the number of cars barely changed, but each car stayed about half as long, so the prices affected the length of stays rather than the decision to drive. Choice C is tempting because the number of cars barely changed, but the shorter stays and easier parking are real effects. Choice B contradicts the steady number of cars, and choice D contradicts drivers' reports that spaces became easier to find.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-071",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "Most light produced by deep-sea animals is blue, and the eyes of most deep-sea animals detect only blue light. Red light, which does not travel far in seawater, is essentially invisible to them. Marine biologist Tomasz Nowicki studies a deep-sea fish that produces red light from organs beneath its eyes and whose own eyes, unusually, can detect red light. Nowicki proposes that the red light works like a hidden searchlight, allowing the fish to ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "send signals to other deep-sea animals across great distances.",
+        "see nearby prey that cannot see the light and so do not flee.",
+        "attract prey animals that swim toward any source of red light.",
+        "detect the blue light that most other deep-sea animals produce."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: the fish can see red light but most other animals cannot, so its red light could light up prey without the prey noticing, like a searchlight no one else can see. Choice C is tempting, but prey that cannot see red light would not be drawn toward it. Choice A conflicts with the facts that red light does not travel far and that other animals cannot see it, and choice D does not describe a use of red light at all.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-072",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "In ancient Mesopotamia, scribes wrote on tablets of soft clay that were usually left to harden in the sun. Sun-dried clay crumbles when it gets wet, but clay baked in a fire becomes nearly as hard as stone. Archaeologist Nour Saliba notes that many of the largest collections of tablets that survive today were found in buildings that burned down, baking the tablets by accident. Saliba's observation suggests that ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "scribes deliberately baked their most important tablets in fires.",
+        "tablets were written only in buildings that later burned down.",
+        "sun-dried tablets usually lasted longer than baked tablets did.",
+        "the surviving tablets may overrepresent places that happened to burn."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D is best: if baking by fire is what preserved many tablets, the tablets that survive come disproportionately from buildings that burned, not necessarily from the places where most writing happened. Choice A is tempting, but the text says the tablets were baked 'by accident.' Choice B is far too extreme, and choice C reverses the text's point that baked clay is the more durable.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-073",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "Novelist Margaret Dunleavy (1832–1901) is often called a realist because her novels describe everyday village life in exact detail, from the price of flour to the gossip at the well. Literary scholar Thomas Wardell points out, however, that the villages in her novels, all set in the region where she lived, contain no railways, factories, or newspapers, even though all three had reached that region well before she began writing. These omissions suggest that Dunleavy's novels ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "offer a selective picture of village life, not a complete record of it.",
+        "were all written before railways and factories had reached the region.",
+        "were meant mainly to criticize the effects of factories on village life.",
+        "describe villages in a region far from the one in which she actually lived."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A is best: Dunleavy records many small details yet leaves out railways, factories, and newspapers that were already present, so her picture of village life is selective, not complete. Choice C is tempting, but leaving factories out entirely is not the same as criticizing them, and the text gives no evidence of criticism. Choice B contradicts the statement that these things arrived before she began writing, and choice D contradicts the statement that the novels are set in her own region.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-074",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "Antarctica today is almost entirely covered by ice, and no trees grow there. Yet geologist Hugo Bellamy has found, in Antarctic rock about 260 million years old, fossilized tree stumps with their roots still in place in the ancient soil where the trees grew. Trees like these need a season each year that is warm enough for growth. Bellamy's find suggests that about 260 million years ago, ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "the trees grew far away and were later carried to Antarctica by ocean currents.",
+        "the land where the rock formed had a much milder climate than it has now.",
+        "the land where the rock formed was covered by ice much as Antarctica is today.",
+        "trees were able to grow there through a year that had no warm season at all."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B is best: trees that need a warm growing season grew where this rock formed, so that land must have been far milder then than Antarctica is now. Choice A is tempting, but roots 'still in place in the ancient soil' show that the trees grew right there. Choice C contradicts the presence of a forest, and choice D contradicts the statement that such trees need a warm season.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-075",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "Young children learning English often say \"went\" correctly at first, then start saying \"goed\" for a while, and later return to \"went.\" To many parents this looks like a step backward. Linguist Sara Holloway argues that it is the opposite. At first, she suggests, children simply memorize \"went\" as a separate word. \"Goed\" appears once they have figured out that most English verbs form the past tense by adding \"-ed\" and begin applying that rule to every verb. If Holloway is correct, a child who says \"goed\" has most likely ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "forgotten a rule the child had learned earlier.",
+        "never once heard an adult say the word \"went.\"",
+        "learned a general rule but not yet its exceptions.",
+        "learned \"went\" before any other past-tense verb."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C is best: according to Holloway, 'goed' shows that a child has learned the '-ed' rule and is applying it even to verbs like 'go' that do not follow it. Choice A reflects the parents' 'step backward' view, which Holloway rejects. Choice B contradicts the fact that the child said 'went' earlier, and choice D is not supported by the text.",
+      "data_table": null
+    }
+  ]
+}

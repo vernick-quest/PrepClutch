@@ -45,11 +45,10 @@ import os from 'node:os'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-// @ts-ignore TS5097: Node's type stripping needs the .mts extension here.
+// @ts-expect-error TS5097: Node's type stripping needs the .mts extension here.
 import { ROOT, DOMAINS, FIXTURE_DIR, SQL_088, NOTES_INTRO, loadBank, validate, printIssues, summary, cliDir } from './validate.mts'
-// @ts-ignore TS5097: as above.
 import type { Bank, DataTable, Domain, Issue, RawQuestion } from './validate.mts'
-// @ts-ignore TS5097: Node's type stripping needs the .ts extension here.
+// @ts-expect-error TS5097: Node's type stripping needs the .ts extension here.
 import { SAT_SKILLS, SAT_DOMAINS } from '../../lib/sat.ts'
 
 const SELF = fileURLToPath(import.meta.url)
@@ -183,7 +182,6 @@ export function generate(bank: Bank, o: GenOpts): string {
 /** Every reason this file must not be pasted into the Supabase SQL editor. */
 export function sqlProblems(sql: string): string[] {
   const out: string[] = []
-  // eslint-disable-next-line no-control-regex
   const bad = sql.match(/[^\x09\x0a\x20-\x7e]/)
   if (bad) out.push(`non-ASCII character U+${bad[0].codePointAt(0)!.toString(16).padStart(4, '0')} at offset ${sql.indexOf(bad[0])}`)
   const lines = sql.split('\n')

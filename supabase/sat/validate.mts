@@ -27,7 +27,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-// @ts-ignore TS5097: Node's type stripping needs the .ts extension here.
+// @ts-expect-error TS5097: Node's type stripping needs the .ts extension here.
 import { SAT_DOMAINS, SAT_DOMAIN_ORDER, SAT_SKILLS, SAT_BLANK } from '../../lib/sat.ts'
 
 export type Domain = 'info_ideas' | 'craft_structure' | 'expression' | 'conventions'
@@ -108,7 +108,6 @@ const normOption = (s: string) => s.normalize('NFKC').toLowerCase().replace(/\s+
 
 const HTML_TAG = /<\/?[a-zA-Z][a-zA-Z0-9-]*(\s[^<>]*)?\/?>|&(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);/
 const LONE_SURROGATE = /[\ud800-\udbff](?![\udc00-\udfff])|(?<![\ud800-\udbff])[\udc00-\udfff]/
-// eslint-disable-next-line no-control-regex
 const CONTROL = /[\u0000-\u0009\u000b-\u001f\u007f-\u009f]/
 const INVISIBLE = new RegExp('[' + String.fromCharCode(0xa0, 0x200b, 0x200c, 0x200d, 0x200e, 0x200f, 0x2028, 0x2029, 0x2060, 0xfeff) + ']')
 const CURLY = new RegExp('[' + String.fromCharCode(0x2018, 0x2019, 0x201c, 0x201d) + ']')
@@ -139,7 +138,7 @@ export function lettersNamed(s: string): Set<string> {
   }
   for (const m of s.matchAll(/(?:^|\s)([A-D])\)/g)) out.add(m[1])
   for (const m of s.matchAll(/\b([B-D])\b/g)) out.add(m[1])
-  for (const m of s.matchAll(/(?:^|[^\w])A(?=[,.;:]|\s+(?:and|or|is|was|would|does|says|suggests|claims|uses|fits|states|describes|misreads|confuses|reverses|overstates|ignores|adds|creates|offers)\b)/g)) out.add('A')
+  if (/(?:^|[^\w])A(?=[,.;:]|\s+(?:and|or|is|was|would|does|says|suggests|claims|uses|fits|states|describes|misreads|confuses|reverses|overstates|ignores|adds|creates|offers)\b)/.test(s)) out.add('A')
   return out
 }
 
