@@ -107,7 +107,7 @@ export default function MockResults({ test, section, attempt, attempts, testSect
             <div className="text-5xl font-black text-white tabular-nums leading-none">{score}<span className="text-2xl text-zinc-500">/{total}</span></div>
             <div className="text-sm text-zinc-400 mt-1">{pct}% correct</div>
             <div className="text-sm mt-0.5" title="Percentile = the share of HSPT test-takers you scored higher than. An estimate from a published prep-company chart, not official HSPT scoring">
-              <span className={`font-bold ${TONE_TEXT[band.tone]}`}>≈ {band.percentile} percentile</span> <span className="text-zinc-400">· {band.label}</span> <span className="text-xs text-zinc-600">(estimate)</span>
+              ≈ <span className={`font-bold ${TONE_TEXT[band.tone]}`}>{band.label}</span><span className="text-zinc-400">: {band.percentile} percentile</span> <span className="text-xs text-zinc-600">(estimate)</span>
             </div>
           </div>
           <div className="text-sm text-zinc-400">

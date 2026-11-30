@@ -47,25 +47,22 @@ export const HSPT_PERCENTILE_CUTS: Record<Section, [number, number, number, numb
   language:     [21, 32, 43, 50],
 }
 
-export type ScoreTone = 'green' | 'yellow' | 'red'
+export type ScoreTone = 'superior' | 'green' | 'yellow' | 'red'
 export interface ScoreBand { tone: ScoreTone; label: string; percentile: string }
 
-/** Green = about the 80th percentile or higher, yellow = 70th-80th,
- *  red = below the 70th. */
+/** The chart's own bands and words. Dark green = 90th+ (Superior), green =
+ *  80th-90th, yellow = 70th-80th, red = below the 70th. */
 export function scoreBand(section: Section, score: number): ScoreBand {
   const [p50, p70, p80, p90] = HSPT_PERCENTILE_CUTS[section]
-  // Labels say where the score sits against the 80th-percentile goal. The
-  // chart's own words ("Average" for the 70th-80th) read as a mediocre
-  // score next to a percent correct, which is why they are not used.
-  if (score >= p90) return { tone: 'green',  label: 'top 10%',       percentile: '90th–99th' }
-  if (score >= p80) return { tone: 'green',  label: 'on target',     percentile: '80th–90th' }
-  if (score >= p70) return { tone: 'yellow', label: 'getting close', percentile: '70th–80th' }
-  if (score >= p50) return { tone: 'red',    label: 'below target',  percentile: '50th–70th' }
-  return { tone: 'red', label: 'below target', percentile: 'under the 50th' }
+  if (score >= p90) return { tone: 'superior', label: 'Superior',      percentile: '90th–99th' }
+  if (score >= p80) return { tone: 'green',    label: 'Above average', percentile: '80th–90th' }
+  if (score >= p70) return { tone: 'yellow',   label: 'Average',       percentile: '70th–80th' }
+  if (score >= p50) return { tone: 'red',      label: 'Below average', percentile: '50th–70th' }
+  return { tone: 'red', label: 'Below average', percentile: 'under the 50th' }
 }
 
-export const TONE_TEXT:   Record<ScoreTone, string> = { green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
-export const TONE_BORDER: Record<ScoreTone, string> = { green: 'border-emerald-500/30', yellow: 'border-amber-500/30', red: 'border-rose-500/30' }
+export const TONE_TEXT:   Record<ScoreTone, string> = { superior: 'text-green-500', green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
+export const TONE_BORDER: Record<ScoreTone, string> = { superior: 'border-green-600/40', green: 'border-emerald-500/30', yellow: 'border-amber-500/30', red: 'border-rose-500/30' }
 
 /** Clutch Points for each correct answer on a practice test (migration 087).
  *  Each section of each test counts its BEST on-the-clock score, so a retake
