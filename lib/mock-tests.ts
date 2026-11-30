@@ -33,6 +33,37 @@ export const MOCK_SECTION_SPEC: Record<Section, { questions: number; minutes: nu
   language:     { questions: 60, minutes: 25 },
 }
 
+// Estimated HSPT percentile for a raw section score. NOT official: the real
+// HSPT converts raw scores with Scholastic Testing Service's private tables.
+// These cut-offs come from SASO High School Prep's published "HSPT Diagnostic
+// Assessment Score Sheet", which uses the same section lengths as our tests
+// (60 / 52 / 62 / 64 / 60). Each entry is the lowest raw score for roughly
+// the 50th, 70th, 80th and 90th percentile.
+export const HSPT_PERCENTILE_CUTS: Record<Section, [number, number, number, number]> = {
+  verbal:       [26, 39, 47, 53],
+  quantitative: [18, 31, 39, 45],
+  reading:      [24, 37, 46, 54],
+  math:         [28, 41, 50, 56],
+  language:     [21, 32, 43, 50],
+}
+
+export type ScoreTone = 'green' | 'yellow' | 'red'
+export interface ScoreBand { tone: ScoreTone; label: string; percentile: string }
+
+/** Green = about the 80th percentile or higher, yellow = 70th-80th,
+ *  red = below the 70th. */
+export function scoreBand(section: Section, score: number): ScoreBand {
+  const [p50, p70, p80, p90] = HSPT_PERCENTILE_CUTS[section]
+  if (score >= p90) return { tone: 'green',  label: 'Superior',      percentile: '90th–99th' }
+  if (score >= p80) return { tone: 'green',  label: 'Above average', percentile: '80th–90th' }
+  if (score >= p70) return { tone: 'yellow', label: 'Average',       percentile: '70th–80th' }
+  if (score >= p50) return { tone: 'red',    label: 'Below average', percentile: '50th–70th' }
+  return { tone: 'red', label: 'Below average', percentile: 'under the 50th' }
+}
+
+export const TONE_TEXT:   Record<ScoreTone, string> = { green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
+export const TONE_BORDER: Record<ScoreTone, string> = { green: 'border-emerald-500/30', yellow: 'border-amber-500/30', red: 'border-rose-500/30' }
+
 /** Clutch Points for each correct answer on a practice test (migration 087).
  *  Each section of each test counts its BEST on-the-clock score, so a retake
  *  can add points but never take any away. 087's leaderboard_view must agree. */

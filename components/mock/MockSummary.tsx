@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { SECTION_CONFIG } from '@/lib/constants'
-import { MOCK_SECTIONS, MOCK_TESTS, cellKey, officialAttempts } from '@/lib/mock-tests'
+import { MOCK_SECTIONS, MOCK_TESTS, cellKey, officialAttempts, scoreBand, TONE_TEXT, TONE_BORDER } from '@/lib/mock-tests'
 import type { MockAttempt } from '@/lib/mock-tests'
 
 // A compact "Practice tests" card for a profile: the OFFICIAL (first) score of
@@ -48,10 +48,11 @@ function Row({ t, official }: { t: number; official: Map<string, MockAttempt> })
       {MOCK_SECTIONS.map(s => {
         const a = official.get(cellKey(t, s))
         if (!a) return <span key={s} className="text-xs text-zinc-700 self-center">—</span>
-        const pct = a.total ? (a.score ?? 0) / a.total : 0
+        const band = scoreBand(s, a.score ?? 0)
         return (
           <Link key={s} href={`/hspt/tests/${t}/${s}/results?a=${a.id}`}
-            className={`rounded-lg py-1.5 text-[11px] font-bold tabular-nums border ${pct >= 0.8 ? 'border-emerald-500/30 text-emerald-300' : pct >= 0.6 ? 'border-amber-500/30 text-amber-300' : 'border-rose-500/30 text-rose-300'} hover:bg-white/5`}>
+            title={`Estimated: ${band.label}, ${band.percentile} percentile`}
+            className={`rounded-lg py-1.5 text-[11px] font-bold tabular-nums border ${TONE_BORDER[band.tone]} ${TONE_TEXT[band.tone]} hover:bg-white/5`}>
             {a.score}/{a.total}
           </Link>
         )
