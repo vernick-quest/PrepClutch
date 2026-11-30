@@ -47,8 +47,8 @@ export async function loadSatAnswerRows(supabase: any, userId: string, limit = 2
   if (!answers?.length) return []
   const ids = [...new Set((answers as { question_id: string }[]).map(a => a.question_id))]
   const skillOf = new Map<string, string>()
-  for (let i = 0; i < ids.length; i += 200) {
-    const { data: qs, error: qe } = await supabase.from('sat_questions').select('id, skill').in('id', ids.slice(i, i + 200))
+  for (let i = 0; i < ids.length; i += 100) {  // 100 ids keeps the GET URL well under server limits
+    const { data: qs, error: qe } = await supabase.from('sat_questions').select('id, skill').in('id', ids.slice(i, i + 100))
     if (qe) throw new Error(`loading SAT question skills failed: ${qe.message}`)
     for (const q of qs ?? []) skillOf.set(q.id, q.skill)
   }
