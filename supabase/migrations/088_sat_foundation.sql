@@ -7,7 +7,8 @@
 --
 --   sat_skills            the 10 Reading and Writing skills, grouped into
 --                         4 domains (Math comes in a later migration)
---   sat_questions         the question bank. Students can read every column
+--   sat_questions         the question bank (data_table: an optional table for
+--                         data questions, as {title, columns, rows}). Students can read every column
 --                         EXCEPT correct_index and explanation: the answer is
 --                         only revealed by record_sat_answer, after answering.
 --                         Questions are never deleted (set active = false),
@@ -84,6 +85,7 @@ CREATE TABLE IF NOT EXISTS sat_questions (
   correct_index INT         NOT NULL CHECK (correct_index BETWEEN 0 AND 3),
   explanation   TEXT        NOT NULL,
   figure_svg    TEXT,
+  data_table    JSONB       CHECK (data_table IS NULL OR jsonb_typeof(data_table) = 'object'),
   active        BOOLEAN     NOT NULL DEFAULT TRUE,
   updated_at    TIMESTAMPTZ NOT NULL DEFAULT now()
 );
@@ -97,7 +99,7 @@ CREATE POLICY "sat_questions_readable" ON sat_questions FOR SELECT TO authentica
 -- Column grants: the answer and explanation are not readable directly.
 -- A client select must list its columns: select('*') is refused.
 REVOKE ALL ON sat_questions FROM anon, authenticated;
-GRANT SELECT (id, content_id, skill, difficulty, passage, prompt, options, figure_svg, active)
+GRANT SELECT (id, content_id, skill, difficulty, passage, prompt, options, figure_svg, data_table, active)
   ON sat_questions TO authenticated;
 
 
