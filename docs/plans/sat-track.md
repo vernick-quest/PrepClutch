@@ -1,7 +1,9 @@
-# PrepClutch SAT track: plan
+# PrepClutch SAT section: plan
 
 **Status:** proposal, written 2026-11-29. Nothing is built yet.
-**Goal:** an SAT track inside PrepClutch, with full adaptive practice tests as the end state.
+**Goal:** an SAT section inside PrepClutch, with full adaptive practice tests as the end state.
+
+**Decided (Robert, 2026-11-29):** SAT is **its own section** of PrepClutch, like HSPT and Math Facts. It has **its own scoring and its own leaderboard**. Users are PrepClutch users with one account: HSPT students will eventually become SAT students and keep the same login.
 
 ---
 
@@ -9,8 +11,8 @@
 
 | # | Decision | Why it blocks |
 |---|---|---|
-| 1 | **The privacy promise.** `/privacy` publicly says all accounts and all data will be removed by **December 31, 2026**. | An SAT track launched under that promise has about a month to live. Either the promise is revised (update the privacy page and tell current users) or SAT waits for a new policy. |
-| 2 | **Audience and brand.** Is this "PrepClutch SAT" for current students as they get older, or for a new group of high schoolers? | Decides whether SAT is one more track in this app (recommended) or needs its own front page and sign-up flow. |
+| 1 | **The privacy promise.** `/privacy` publicly says all accounts and all data will be removed by **December 31, 2026**. | An SAT section launched under that promise has about a month to live. Either the promise is revised (update the privacy page and tell current users) or SAT waits for a new policy. |
+| 2 | ~~Audience and brand~~ | ✅ **Decided:** its own section in this app, the same accounts, and HSPT students move up into it. See 3.1. |
 | 3 | **Calculator.** The real test has Desmos built in. | Embedding Desmos needs an API key from Desmos; their terms are not checked yet. The fallback is "use your own calculator", which the real SAT also allows. |
 | 4 | **Math notation.** SAT Math needs exponents, fractions, radicals and function notation. | HSPT prompts are plain text. Pick a renderer (KaTeX is the usual choice) before writing any content, because it decides how questions are typed. |
 
@@ -62,9 +64,11 @@ That makes 8 domains and 29 skills.
 
 ## 3. Architecture
 
-### 3.1 Track
-- Add `'sat'` to `profiles.home_track` (migration 065 made it `'hspt' | 'math'`; drop and re-add the CHECK).
-- Onboarding offers three tracks. The home page routes by track, as it does now.
+### 3.1 A section of its own, one account
+- SAT lives at `/sat`, next to `/hspt` and Math Facts, with the same login and the same profile (name, avatar, class).
+- **Moving up from HSPT:** an HSPT student taps "Start SAT prep". That records `profiles.sat_started_at` and adds `'sat'` to the allowed `home_track` values (migration 065 made them `'hspt' | 'math'`; drop and re-add the CHECK), so the app opens on SAT from then on. Their HSPT points, badges and leaderboard place **stay exactly where they are**: nothing is moved, reset or taken away, and they can still open `/hspt`.
+- **New students** who come straight to SAT pick it at onboarding, which sets the same two fields.
+- **Who counts as an SAT student** is `sat_started_at IS NOT NULL`, not `home_track`. `home_track` only decides which page the app opens on, and a student may switch it back and forth, so it must never decide who is on a leaderboard.
 
 ### 3.2 Keep SAT data in its own tables (recommended)
 The HSPT bank, its scoring and its leaderboard views are live, and students' points depend on them. Several views filter on the five HSPT sections, but not every query does (for example `get_section_mastery` groups by every section it finds). Putting SAT questions into `questions` would put SAT sections into HSPT screens and risk HSPT points.
@@ -104,7 +108,9 @@ Row-level security follows 085: signed-in users only, each student sees only the
 - **Practice tests:** 25 points per correct answer, with only the best try at each module counting (the 087 rule).
 - **Points are never taken away.** Any later change to these numbers may only add points.
 - **Badges:** an "SAT" category with one badge per domain mastered, one per practice test completed, and one for all tests.
-- **Leaderboard:** `sat_leaderboard_view`, which only shows SAT-track students (the 086 pattern) and is readable only when signed in.
+- **Scoring is completely separate.** SAT points come only from SAT tables. They are never added to HSPT Clutch Points, and HSPT points never count on the SAT board. An HSPT student who moves up starts the SAT board at 0, while keeping their HSPT total.
+- **Leaderboard:** `sat_leaderboard_view`. It lists everyone with `sat_started_at` set, including those with 0 points (the 086 pattern), and is readable only when signed in (the 085 pattern). It has class and global views, like the HSPT board.
+- **Profile page:** shows HSPT and SAT side by side, each with its own total and badge shelf.
 
 ### 3.7 Content pipeline
 Copy the HSPT practice-test pipeline (`supabase/mock-tests/build.mts` + `validate.mts`):
@@ -126,7 +132,7 @@ Copy the HSPT practice-test pipeline (`supabase/mock-tests/build.mts` + `validat
 
 | Phase | Ships | Done when |
 |---|---|---|
-| **1. Track and quizzes** | `'sat'` track, `sat_questions` and history, multiple-choice quizzes by domain and skill, points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn points and see the board; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
+| **1. Section and quizzes** | `/sat` section, "Start SAT prep" for HSPT students, `sat_questions` and history, multiple-choice quizzes by domain and skill, points, badges, SAT leaderboard | A signed-in SAT student can practise any skill, earn SAT points and see the SAT board; an HSPT student who moves up keeps every HSPT point and badge; HSPT points are unchanged (proven by the 087-style before/after snapshot) |
 | **2. Math realism** | Typed-in answers, math notation, calculator (Desmos or bring-your-own) | Every typed-in test case passes in TypeScript and SQL; notation renders at 375 px with no sideways scroll |
 | **3. Practice tests** | Adaptive runner, server-side routing, score tables, review page, practice points and badges | A full test runs both routes end to end in the PGlite harness, a student cannot force the hard route, and every score shows as "estimated" |
 | **4. Skill report** | Accuracy per skill across quizzes and tests, with "practise this next" links | It points at a student's weakest skills using only their own data |
@@ -149,7 +155,7 @@ Each phase is its own migration set. Each one gets a PGlite harness with mutatio
 
 ## 6. Risks
 
-- **HSPT regressions.** Separate tables are the main safeguard. Still, grep every query on `questions`, `leaderboard_view` and `home_track` before shipping phase 1.
+- **HSPT regressions.** Separate tables are the main safeguard. Still, grep every query on `questions`, `leaderboard_view` and `home_track` before shipping phase 1. In particular, the HSPT board (086) includes everyone with `home_track = 'hspt'`, so a student who moves up and switches to `'sat'` would vanish from it unless they have HSPT points. 086's other condition (any HSPT activity, from 084) keeps every mover who ever practised HSPT, so their place and points stay. Only a student with no HSPT activity at all would drop off, and they have nothing there to lose. Prove this with a mover fixture in the phase 1 PGlite harness.
 - **Migration 058 must never be applied as written.** It drops `leaderboard_view` and predates 084-087.
 - **Score credibility.** Covered in 3.5.
 - **Content quality at this volume.** Every question needs an explanation. Review the content per domain, not all at the end.
