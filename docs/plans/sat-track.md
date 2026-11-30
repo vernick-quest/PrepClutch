@@ -110,7 +110,17 @@ The SAT version of the HSPT 10-question section quizzes (`QUESTIONS_PER_SESSION 
 | Standard English Conventions | 75 | 7 |
 | **Total** | **575** | |
 
-Each domain needs at least 30 per difficulty level in the end, but a domain can open with fewer and grow. Badges: "<Domain> Mastered" when every question in a domain has been answered correctly at least once, mirroring HSPT Section Mastery.
+Each domain needs at least 30 per difficulty level in the end, but a domain can open with fewer and grow.
+
+**Long-term growth target (2026-11-29):** "5× the real exam" (the HSPT ratio: 1,500 vs 298) would be only ~490 for the SAT, because the SAT is 98 questions split into 8 domains. Measure freshness instead: HSPT gives **30 fresh sessions per section** (300 / 10). The SAT equivalent is 300 per domain:
+
+| Stage | Questions | Per domain |
+|---|---|---|
+| Launch | ~575 | 50-100 (5-10 sessions) |
+| Growth | ~1,500 | at least 150 |
+| Full, matching HSPT freshness | ~2,400 | 300 (30 sessions) |
+
+Grow by usage, not evenly: the domains students run out of first get new questions first. Practice-test questions (~735 for 5 tests) are separate and come on top. Badges: "<Domain> Mastered" when every question in a domain has been answered correctly at least once, mirroring HSPT Section Mastery.
 
 ### 3.3 Typed-in answers (the one new answer model)
 - `answer_type = 'spr'` questions store `accepted_answers` (for example `{'3/4', '.75', '0.75'}`).
