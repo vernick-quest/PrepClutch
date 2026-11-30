@@ -3,7 +3,11 @@
 **Status:** proposal, written 2026-11-29. Nothing is built yet.
 **Goal:** an SAT section inside PrepClutch, with full adaptive practice tests as the end state.
 
-**Decided (Robert, 2026-11-29):** SAT is **its own section** of PrepClutch, like HSPT and Math Facts. It has **its own scoring and its own leaderboard**. Users are PrepClutch users with one account: HSPT students will eventually become SAT students and keep the same login.
+**Decided (Robert, 2026-11-29):** SAT is **its own section** of PrepClutch, like HSPT and Math Facts. It has **its own scoring and its own leaderboard**. Users are PrepClutch users.
+
+**Facts from Robert (2026-11-29):**
+- **School emails stop working after graduation.** An 8th grader's HSPT account (Google sign-in with a school email) will not be usable years later for the SAT. A student who "moves up" will in practice **sign up again with a new email**, so SAT must work well for a brand-new account and must not depend on HSPT history.
+- **All the 8th graders doing HSPT are 13.** SAT students (high schoolers) are older still. No PrepClutch student is under 13, so the under-13 parent-consent path does not apply to SAT.
 
 **Design pillars (Robert, 2026-11-29): repetition, timing, and knowing your weak areas.** Every feature below has to serve at least one of them, and each one ships in phase 1, not as a later add-on. See 3.2b.
 
@@ -13,7 +17,7 @@
 
 | # | Decision | Why it blocks |
 |---|---|---|
-| 1 | **The privacy promise.** `/privacy` publicly says all accounts and all data will be removed by **December 31, 2026**. | An SAT section launched under that promise has about a month to live. Either the promise is revised (update the privacy page and tell current users) or SAT waits for a new policy. |
+| 1 | **The privacy promise.** `/privacy` publicly says all accounts and all data will be removed by **December 31, 2026**. | That promise fits the HSPT class, whose school emails stop working after graduation anyway. But as written it covers every account, so an SAT account made now would be deleted too. Simplest fix: keep the promise for accounts that exist today, and give accounts created after a set date (or SAT accounts) their own retention period in a revised privacy page. |
 | 2 | ~~Audience and brand~~ | ✅ **Decided:** its own section in this app, the same accounts, and HSPT students move up into it. See 3.1. |
 | 3 | **Calculator.** The real test has Desmos built in. | Embedding Desmos needs an API key from Desmos; their terms are not checked yet. The fallback is "use your own calculator", which the real SAT also allows. |
 | 4 | **Math notation.** SAT Math needs exponents, fractions, radicals and function notation. | HSPT prompts are plain text. Pick a renderer (KaTeX is the usual choice) before writing any content, because it decides how questions are typed. |
@@ -68,7 +72,7 @@ That makes 8 domains and 29 skills.
 
 ### 3.1 A section of its own, one account
 - SAT lives at `/sat`, next to `/hspt` and Math Facts, with the same login and the same profile (name, avatar, class).
-- **Moving up from HSPT:** an HSPT student taps "Start SAT prep". That records `profiles.sat_started_at` and adds `'sat'` to the allowed `home_track` values (migration 065 made them `'hspt' | 'math'`; drop and re-add the CHECK), so the app opens on SAT from then on. Their HSPT points, badges and leaderboard place **stay exactly where they are**: nothing is moved, reset or taken away, and they can still open `/hspt`.
+- **Moving up from HSPT** (only while a student still has the same account, for example a student who takes both in the same year; most will sign up fresh, see above): an HSPT student taps "Start SAT prep". That records `profiles.sat_started_at` and adds `'sat'` to the allowed `home_track` values (migration 065 made them `'hspt' | 'math'`; drop and re-add the CHECK), so the app opens on SAT from then on. Their HSPT points, badges and leaderboard place **stay exactly where they are**: nothing is moved, reset or taken away, and they can still open `/hspt`.
 - **New students** who come straight to SAT pick it at onboarding, which sets the same two fields.
 - **Who counts as an SAT student** is `sat_started_at IS NOT NULL`, not `home_track`. `home_track` only decides which page the app opens on, and a student may switch it back and forth, so it must never decide who is on a leaderboard.
 
@@ -220,4 +224,4 @@ Each phase is its own migration set. Each one gets a PGlite harness with mutatio
 - **Migration 058 must never be applied as written.** It drops `leaderboard_view` and predates 084-087.
 - **Score credibility.** Covered in 3.5.
 - **Content quality at this volume.** Every question needs an explanation. Review the content per domain, not all at the end.
-- **Older students.** High schoolers are mostly 13 or older, so the under-13 parent-consent path matters less. The privacy page and data retention still apply (decision 1).
+- **Older students.** No student is under 13 (all HSPT 8th graders are 13; SAT students are older), so the under-13 parent-consent path does not apply. They are still minors: keep student data readable only when signed in (the 085 pattern), and settle data retention (decision 1).
