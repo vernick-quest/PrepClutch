@@ -45,6 +45,10 @@ export function scoreTone(score: number, total: number): ScoreTone {
   return pct >= 0.9 ? 'superior' : pct >= 0.8 ? 'green' : pct >= 0.6 ? 'yellow' : 'red'
 }
 
+/** The word for each color. About percent correct only, never a claim
+ *  about where the student stands against other test-takers. */
+export const TONE_LABEL: Record<ScoreTone, string> = { superior: 'Superior', green: 'Strong', yellow: 'Fair', red: 'Needs work' }
+
 export const TONE_TEXT:   Record<ScoreTone, string> = { superior: 'bg-emerald-400 text-zinc-950 rounded-md px-1.5', green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
 export const TONE_BORDER: Record<ScoreTone, string> = { superior: 'border-green-600/40', green: 'border-emerald-500/30', yellow: 'border-amber-500/30', red: 'border-rose-500/30' }
 

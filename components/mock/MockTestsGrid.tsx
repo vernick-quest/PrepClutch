@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { SECTION_CONFIG } from '@/lib/constants'
-import { MOCK_POINTS_PER_CORRECT, MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, MOCK_TEST_BADGES, cellKey, sectionsHandedIn, clock, factorLabel, minutesLabel, officialAttempts, sectionSeconds, scoreTone, TONE_TEXT } from '@/lib/mock-tests'
+import { MOCK_POINTS_PER_CORRECT, MOCK_SECTIONS, MOCK_SECTION_SPEC, MOCK_TESTS, MOCK_TEST_BADGES, cellKey, sectionsHandedIn, clock, factorLabel, minutesLabel, officialAttempts, sectionSeconds, scoreTone, TONE_TEXT, TONE_LABEL } from '@/lib/mock-tests'
 import type { MockAttempt, MockCatalog } from '@/lib/mock-tests'
 
 // Test 1-5 x the five sections. Each cell: not started, in progress (time
@@ -31,7 +31,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
           <li>When time runs out, your answers so far are your <span className="text-zinc-200 font-semibold">test-day score</span>. You can keep going to finish, and you&rsquo;ll see a second score with the extra time.</li>
           <li>Once you start, the clock keeps running even if you leave the page.</li>
           <li>Your first try at a section is your official score. Retakes are for practice.</li>
-          <li><span className="text-zinc-200 font-semibold">Score colors show your percent correct:</span> <span className="bg-emerald-400 text-zinc-950 rounded-md px-1.5 font-semibold">90%+</span>, <span className="text-emerald-300 font-semibold">80%+</span>, <span className="text-amber-300 font-semibold">60%+</span>, <span className="text-rose-300 font-semibold">under 60%</span>.</li>
+          <li><span className="text-zinc-200 font-semibold">Score colors show your percent correct:</span> <span className="bg-emerald-400 text-zinc-950 rounded-md px-1.5 font-semibold">90%+ Superior</span>, <span className="text-emerald-300 font-semibold">80%+ Strong</span>, <span className="text-amber-300 font-semibold">60%+ Fair</span>, <span className="text-rose-300 font-semibold">under 60% Needs work</span>.</li>
           <li><span className="text-amber-300 font-semibold">🪙 {MOCK_POINTS_PER_CORRECT} Clutch Points for every correct answer.</span> Your best try at each section counts, so a retake can only add points. Hand in all five sections of a test to earn its badge.</li>
           {factor !== 1 ? (
             <li><span className="text-amber-300 font-semibold">⏱ Extended time is on ({factorLabel(factor)})</span>: every section you start gets {factorLabel(factor)} the time. <Link href="/profile" className="text-amber-400 hover:underline">Change it in your profile</Link>.</li>
@@ -83,7 +83,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
                   const r = retakes(t, s)
                   status = (
                     <span>
-                      <span className={`font-black tabular-nums ${TONE_TEXT[tone]}`}>{off.score}/{off.total}</span>
+                      <span className={`font-black tabular-nums ${TONE_TEXT[tone]}`} title={TONE_LABEL[tone]}>{off.score}/{off.total}</span>
                       {off.final_score != null && off.final_score !== off.score && (
                         <span className="text-zinc-500" title="With extra time"> · ⏰{off.final_score}</span>
                       )}
