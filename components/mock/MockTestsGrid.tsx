@@ -31,7 +31,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
           <li>When time runs out, your answers so far are your <span className="text-zinc-200 font-semibold">test-day score</span>. You can keep going to finish, and you&rsquo;ll see a second score with the extra time.</li>
           <li>Once you start, the clock keeps running even if you leave the page.</li>
           <li>Your first try at a section is your official score. Retakes are for practice.</li>
-          <li><span className="text-zinc-200 font-semibold">Score colors estimate your HSPT percentile:</span> <span className="text-emerald-300 font-semibold">green</span> is about the 80th or higher, <span className="text-amber-300 font-semibold">yellow</span> the 70th to 80th, <span className="text-rose-300 font-semibold">red</span> below the 70th. An estimate from a published prep-company chart, not official HSPT scoring.</li>
+          <li><span className="text-zinc-200 font-semibold">Score colors estimate your HSPT percentile</span> (the share of test-takers you beat). The HSPT is hard, so a percentile can be much higher than your percent correct: <span className="text-emerald-300 font-semibold">green</span> is about the 80th or higher, <span className="text-amber-300 font-semibold">yellow</span> the 70th to 80th, <span className="text-rose-300 font-semibold">red</span> below the 70th. An estimate from a published prep-company chart, not official HSPT scoring.</li>
           <li><span className="text-amber-300 font-semibold">🪙 {MOCK_POINTS_PER_CORRECT} Clutch Points for every correct answer.</span> Your best try at each section counts, so a retake can only add points. Hand in all five sections of a test to earn its badge.</li>
           {factor !== 1 ? (
             <li><span className="text-amber-300 font-semibold">⏱ Extended time is on ({factorLabel(factor)})</span>: every section you start gets {factorLabel(factor)} the time. <Link href="/profile" className="text-amber-400 hover:underline">Change it in your profile</Link>.</li>
@@ -83,7 +83,7 @@ export default function MockTestsGrid({ catalog, attempts, nowMs, factor, canSet
                   const r = retakes(t, s)
                   status = (
                     <span>
-                      <span className={`font-black tabular-nums ${TONE_TEXT[band.tone]}`} title={`Estimated: ${band.label}, ${band.percentile} percentile`}>{off.score}/{off.total}</span>
+                      <span className={`font-black tabular-nums ${TONE_TEXT[band.tone]}`} title={`About the ${band.percentile} percentile (${band.label}), estimated`}>{off.score}/{off.total}</span>
                       {off.final_score != null && off.final_score !== off.score && (
                         <span className="text-zinc-500" title="With extra time"> · ⏰{off.final_score}</span>
                       )}

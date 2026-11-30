@@ -54,11 +54,14 @@ export interface ScoreBand { tone: ScoreTone; label: string; percentile: string 
  *  red = below the 70th. */
 export function scoreBand(section: Section, score: number): ScoreBand {
   const [p50, p70, p80, p90] = HSPT_PERCENTILE_CUTS[section]
-  if (score >= p90) return { tone: 'green',  label: 'Superior',      percentile: '90th–99th' }
-  if (score >= p80) return { tone: 'green',  label: 'Above average', percentile: '80th–90th' }
-  if (score >= p70) return { tone: 'yellow', label: 'Average',       percentile: '70th–80th' }
-  if (score >= p50) return { tone: 'red',    label: 'Below average', percentile: '50th–70th' }
-  return { tone: 'red', label: 'Below average', percentile: 'under the 50th' }
+  // Labels say where the score sits against the 80th-percentile goal. The
+  // chart's own words ("Average" for the 70th-80th) read as a mediocre
+  // score next to a percent correct, which is why they are not used.
+  if (score >= p90) return { tone: 'green',  label: 'top 10%',       percentile: '90th–99th' }
+  if (score >= p80) return { tone: 'green',  label: 'on target',     percentile: '80th–90th' }
+  if (score >= p70) return { tone: 'yellow', label: 'getting close', percentile: '70th–80th' }
+  if (score >= p50) return { tone: 'red',    label: 'below target',  percentile: '50th–70th' }
+  return { tone: 'red', label: 'below target', percentile: 'under the 50th' }
 }
 
 export const TONE_TEXT:   Record<ScoreTone, string> = { green: 'text-emerald-300', yellow: 'text-amber-300', red: 'text-rose-300' }
