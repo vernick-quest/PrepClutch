@@ -1,0 +1,53 @@
+{
+  "domain": "craft_structure",
+  "questions": [
+    {
+      "id": "rw-craft-901",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Unlike her brother, who rushed through every chore, the young carpenter Ana Ruiz was ______ about her work: she measured each board twice and sanded every edge until it was perfectly smooth. Customers in the fictional town of Bellreach soon learned that a chair from her shop would last for decades.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "careless",
+        "reluctant",
+        "boastful",
+        "meticulous"
+      ],
+      "correct_index": 3,
+      "explanation": "The colon introduces examples of great care, measuring every board twice and sanding every edge, so meticulous (D) fits. Careless (A) is tempting because the text mentions rushing, but that describes her brother, not Ruiz.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-902",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "For decades, scientists assumed that the fictional Larkspur Lake froze from the shore inward each winter, as many small lakes do. Then the hydrologist Femi Adeyemi placed temperature sensors across the lake. Her readings showed that a band of ice formed first over a shallow ridge in the middle of the lake and spread outward toward the shores. Adeyemi now argues that the shape of a lake bed can matter as much as distance from shore.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It describes a lake, explains why scientists study ice, and calls for more sensors.",
+        "It compares two lakes and explains why one of them freezes faster than the other.",
+        "It presents an assumption, describes a study that challenged it, and states a new view.",
+        "It states a hypothesis and then lists reasons that the hypothesis was never tested."
+      ],
+      "correct_index": 2,
+      "explanation": "The text opens with what scientists assumed, describes Adeyemi's sensor readings that contradicted it, and ends with her new argument, which matches C. D is tempting because the text begins with an idea, but the idea was tested, by Adeyemi.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-903",
+      "skill": "cross_text",
+      "difficulty": 3,
+      "passage": "Text 1\nArt historian Celia Brandt argues that the painters of the fictional Verrin school worked alone. She points out that each surviving canvas bears a single signature and that no studio records mention assistants.\nText 2\nConservator Rafael Ito examined the Verrin canvases with infrared light and found two distinct styles of underdrawing on many of them, often on the same canvas. He suggests that a signature tells us who sold a painting, not necessarily who painted all of it.",
+      "prompt": "Based on the texts, how would Ito (Text 2) most likely respond to Brandt's argument (Text 1)?",
+      "options": [
+        "He would agree, since the infrared images confirm that each canvas has one signature.",
+        "He would argue that one signature does not show that only one person did the painting.",
+        "He would claim that the studio records Brandt cites were forged by later collectors.",
+        "He would say that infrared light cannot reveal anything about how a painting was made."
+      ],
+      "correct_index": 1,
+      "explanation": "Ito found two styles of underdrawing on single canvases and says a signature shows who sold a painting, so he would reply that one signature does not prove one painter, as B says. A is tempting because Ito discusses signatures, but he uses them to question Brandt, not to agree with her.",
+      "data_table": null
+    }
+  ]
+}

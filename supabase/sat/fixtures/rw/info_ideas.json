@@ -1,0 +1,77 @@
+{
+  "domain": "info_ideas",
+  "questions": [
+    {
+      "id": "rw-info-901",
+      "skill": "central_ideas",
+      "difficulty": 1,
+      "passage": "In the fictional town of Harlow Creek, the librarian Odette Vance began lending seeds along with books. Residents could borrow packets of tomato, bean and squash seeds in the spring, grow the plants at home, and return seeds saved from their own harvest in the fall. Within three years the seed collection had tripled in size, and many of its varieties came from gardens in the town itself.",
+      "prompt": "Which choice best states the main idea of the text?",
+      "options": [
+        "A seed-lending program grew mainly through the seeds that residents returned.",
+        "Residents of Harlow Creek came to prefer gardening over reading library books.",
+        "Tomato, bean and squash seeds are the easiest kinds of seeds for beginners to save.",
+        "Odette Vance stopped lending books so that the library could focus only on seeds."
+      ],
+      "correct_index": 0,
+      "explanation": "The text says residents borrowed seeds, grew them, and returned saved seeds, and that the collection tripled with many varieties from local gardens, so A states the main idea. B is tempting because the program involves gardening, but the text never compares gardening with reading.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-902",
+      "skill": "evidence_textual",
+      "difficulty": 2,
+      "passage": "Ecologist Priya Halvorsen studies how city lights affect moths. Moths are drawn toward bright lamps at night, and Halvorsen suspects that this pull costs them time they would otherwise spend visiting flowers. She claims that flowers on streets lit with bright white lamps receive fewer nighttime visits from moths than flowers on similar streets that are kept dark.",
+      "prompt": "Which finding, if true, would most directly support Halvorsen's claim?",
+      "options": [
+        "Moths caught on brightly lit streets were larger, on average, than moths caught on dark streets.",
+        "Flowers on dark streets were visited by moths more often at night than flowers on lit streets were.",
+        "Many moth species rest during the day on the bark of trees growing near both kinds of streets.",
+        "The bright white lamps used far more electricity each night than the older lamps they replaced."
+      ],
+      "correct_index": 1,
+      "explanation": "Halvorsen claims that flowers on bright streets get fewer nighttime moth visits than flowers on dark streets, and B reports exactly that difference. A is tempting because it compares moths on the two kinds of streets, but moth size says nothing about how often flowers are visited.",
+      "data_table": null
+    },
+    {
+      "id": "rw-info-903",
+      "skill": "evidence_quant",
+      "difficulty": 2,
+      "passage": "Volunteers at a community garden in the fictional city of Montclare kept count of weekend visitors—every Saturday and every Sunday—during the garden's first spring. The garden's director, Inès Dubois, noticed that Sunday drew more visitors than Saturday in only one of the three months. That month was ______",
+      "prompt": "Which choice most effectively uses data from the table to complete the statement?",
+      "options": [
+        "April.",
+        "May.",
+        "June.",
+        "the month with the most Saturday visitors."
+      ],
+      "correct_index": 1,
+      "explanation": "The table shows that Sunday visitors outnumbered Saturday visitors only in May (455 compared with 420), so B completes the statement. D is tempting because June had the most Saturday visitors, but in June it was Saturday, not Sunday, that drew the larger crowd.",
+      "data_table": {
+        "title": "Weekend visitors to the Café Rosé garden — first spring",
+        "columns": ["Month", "Saturday", "Sunday", "Entry fee"],
+        "rows": [
+          ["April", "310", "280", "$2"],
+          ["May", "420", "455", "$2"],
+          ["June", "515", "490", "$3"]
+        ]
+      }
+    },
+    {
+      "id": "rw-info-904",
+      "skill": "inferences",
+      "difficulty": 3,
+      "passage": "Glassmakers in the fictional village of Torvik once took all of their sand from a single riverbank. When a flood buried that bank in 1890, the village's records show that its glass suddenly took on a faint green tint, even though the furnaces, the recipes and the workers all stayed the same. Historian Lena Marsh concludes that the green tint most likely ______",
+      "prompt": "Which choice most logically completes the text?",
+      "options": [
+        "was added on purpose to make the village's glass easier to sell abroad.",
+        "resulted from the glassmakers adopting a new furnace design in 1890.",
+        "came from a change in the sand that the glassmakers used after the flood.",
+        "appeared because the workers who had made clear glass left the village."
+      ],
+      "correct_index": 2,
+      "explanation": "The furnaces, recipes and workers stayed the same, and the only change mentioned is the loss of the usual riverbank, so the tint most likely came from different sand, as C says. B is tempting because the change happened in 1890, but the text says the furnaces stayed the same, which rules out a new furnace design.",
+      "data_table": null
+    }
+  ]
+}

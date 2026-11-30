@@ -1,0 +1,805 @@
+{
+  "domain": "expression",
+  "questions": [
+    {
+      "id": "rw-expr-001",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Tardigrades are microscopic animals, most less than 1 millimeter long.\n- They live in moist places such as moss and lichen.\n- When their surroundings dry out, many tardigrades curl into a dried-out state called a tun.\n- In 2021, biologist Mira Castell collected tardigrades from moss in a city park.\n- Castell found that tardigrades from rooftop moss revived faster after drying than those from moss on the ground.",
+      "prompt": "The student wants to introduce tardigrades to an audience unfamiliar with them. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Tardigrades are microscopic animals, most less than 1 millimeter long, that live in moist places.",
+        "In 2021, biologist Mira Castell collected tardigrades from moss growing in a city park.",
+        "Castell found that tardigrades from rooftop moss revived faster after drying than other tardigrades.",
+        "Tardigrades from both rooftop moss and ground moss were studied by biologist Mira Castell."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A tells an unfamiliar reader what tardigrades are (microscopic animals) and where they live, which is what an introduction needs. Choice C reports one of Castell's findings, but it assumes the reader already knows what a tardigrade is.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-002",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Ana Ferreira was a Portuguese printmaker who worked in the 1950s.\n- Ferreira made woodcut prints of fishing villages.\n- Jonah Welles was an American printmaker who worked in the 1960s.\n- Welles made woodcut prints of factory towns.\n- Both artists printed their woodcuts using only black ink.",
+      "prompt": "The student wants to emphasize a similarity between Ferreira's and Welles's prints. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Ferreira made prints of fishing villages, while Welles made prints of factory towns.",
+        "Ferreira worked in the 1950s, and Welles worked in the decade that followed.",
+        "Both Ferreira and Welles made woodcut prints, and both used only black ink.",
+        "Ferreira was a Portuguese printmaker, whereas Welles was an American printmaker."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C points to two things the prints have in common: both artists made woodcuts, and both used only black ink. Choice A is accurate, but it contrasts the artists' subjects rather than showing a similarity.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-003",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Many public libraries charge small fines when borrowed books are returned late.\n- Some libraries have stopped charging fines, arguing that fines discourage people from borrowing.\n- Economist Talia Brennan wanted to find out whether removing fines changes how often books are returned late.\n- Brennan compared return records from 12 libraries before and after they removed fines.\n- She found that late returns rose by less than 2 percent.",
+      "prompt": "The student wants to explain the purpose of Brennan's study. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Brennan compared return records from 12 libraries before and after the libraries removed fines.",
+        "Brennan's study sought to determine whether ending library fines affects how often books are late.",
+        "After 12 libraries stopped charging fines, late returns rose by less than 2 percent, Brennan found.",
+        "Some libraries have ended fines, arguing that the charges discourage people from borrowing books."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B states what Brennan wanted to find out, which is the purpose of the study. Choice A describes the study's method and Choice C reports its result; neither explains why the study was done.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-004",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- In a suspension bridge, the roadway hangs from vertical cables attached to large main cables.\n- The main cables are anchored in the ground at each end of the bridge.\n- In an arch bridge, the roadway is held up by a curved arch.\n- The arch carries the roadway's weight outward and down into supports called abutments.\n- Engineer Rosa Keteku has designed both kinds of bridges in Ghana.",
+      "prompt": "The student wants to contrast how the two types of bridges hold up a roadway. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Engineer Rosa Keteku has designed both suspension bridges and arch bridges in the country of Ghana.",
+        "The main cables of a suspension bridge are anchored in the ground at each end of the bridge.",
+        "In an arch bridge, a curved arch carries the roadway's weight into supports called abutments.",
+        "A suspension bridge's roadway hangs from cables, while an arch bridge's roadway rests on an arch."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D contrasts the two bridge types on the point the student cares about: one roadway hangs from cables, and the other is held up by an arch. Choice C explains how an arch bridge carries weight, but it says nothing about suspension bridges, so it makes no contrast.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-005",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Bumblebees visit flowers to collect nectar and pollen.\n- Biologist Odile Mensah studied which flower colors bumblebees visited in a meadow in France.\n- Mensah recorded more than 3,000 bumblebee visits over two summers.\n- She found that bumblebees visited purple and blue flowers more often than yellow or white ones.\n- Mensah plans to repeat the study in a mountain meadow.",
+      "prompt": "The student wants to present Mensah's findings. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Mensah, who studied bumblebees in a French meadow, plans to repeat her study in the mountains.",
+        "Bumblebees, which visit flowers to collect nectar and pollen, were the subject of a study by Mensah.",
+        "Over two summers in a French meadow, Mensah recorded more than 3,000 visits by bumblebees.",
+        "Mensah found that bumblebees visited purple and blue flowers more often than yellow or white ones."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D gives the result of Mensah's study: which flower colors the bees visited most. Choice C is tempting because it includes a number, but it describes how much data Mensah collected, not what she found.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-006",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Cuneiform is one of the earliest known writing systems.\n- It developed in ancient Mesopotamia, largely in what is now Iraq.\n- Scribes wrote cuneiform by pressing a reed stylus into wet clay tablets.\n- Egyptian hieroglyphs were often carved into stone or painted on walls.\n- Historian Imre Varga studies how writing materials shaped early scripts.",
+      "prompt": "The student wants to explain how cuneiform was written to an audience unfamiliar with the script. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Cuneiform, one of the earliest known writing systems, developed in ancient Mesopotamia.",
+        "Historian Imre Varga studies the ways in which the materials used for writing shaped early scripts.",
+        "Cuneiform, an early Mesopotamian script, was written by pressing a reed stylus into wet clay.",
+        "Unlike cuneiform, Egyptian hieroglyphs were often carved into stone or painted on walls."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C identifies cuneiform for a new reader and explains how it was written: with a reed stylus pressed into wet clay. Choice A introduces cuneiform but says nothing about how scribes wrote it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-007",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Oral history is the collection of people's memories through recorded interviews.\n- Historian Celia Marsh interviewed 40 people who had worked in a Massachusetts textile mill in the 1950s.\n- The mill's written records list each worker's wages and hours.\n- The records do not show how workers felt about their jobs.\n- In the interviews, former workers described close friendships, constant noise and pride in their skill.",
+      "prompt": "The student wants to emphasize what Marsh's interviews revealed that the mill's written records did not. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Unlike the mill's records of wages and hours, Marsh's interviews showed how workers felt about their jobs.",
+        "Marsh interviewed 40 former mill workers, whose wages and hours are listed in the mill's written records.",
+        "Oral history, the method Marsh used to study a textile mill, collects memories through recorded interviews.",
+        "Former mill workers told Marsh about close friendships and constant noise as well as pride in their skill."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A sets the interviews against the written records and names what only the interviews captured: how workers felt about their jobs. Choice D lists what the workers described, but it never mentions the written records, so it does not show what the interviews added.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-008",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- The Silk Road was a network of trade routes linking East Asia with the Mediterranean world.\n- Merchants carried silk, spices, paper and other goods along these routes.\n- Historian Bao Lin Tran studied letters written by a merchant who traveled between towns in Central Asia.\n- The letters record the prices of goods in each town.\n- Tran concluded that silk prices varied greatly from one town to the next.",
+      "prompt": "The student wants to present Tran's research to an audience already familiar with the Silk Road. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "The Silk Road, a network of trade routes, linked East Asia with the Mediterranean world.",
+        "Merchants carried silk, spices and paper along the Silk Road between East Asia and the Mediterranean.",
+        "Using a merchant's letters about local prices, Tran concluded that silk prices varied greatly by town.",
+        "The Silk Road, a set of routes linking East Asia and the Mediterranean, was the subject of Tran's study."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C presents Tran's source and conclusion without explaining what the Silk Road was, which suits readers who already know. Choice D mentions Tran, but it spends its words defining the Silk Road for an unfamiliar reader and never says what Tran found.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-009",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Ilse Vandermeer was a Dutch composer born in 1889.\n- As a young woman, she traveled to farming villages to write down songs that farmers sang while working.\n- She feared these songs would be forgotten as more people moved to cities.\n- Vandermeer later used melodies from the songs in her orchestral music.\n- Her Harvest Suite (1931) is based on four of these melodies.",
+      "prompt": "The student wants to explain why Vandermeer wrote down the farmers' songs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Vandermeer wrote down farmers' work songs because she feared they would be lost as people left for cities.",
+        "Vandermeer wrote down songs that farmers sang and later based her Harvest Suite on four of the melodies.",
+        "After traveling to farming villages to collect songs, Vandermeer used the melodies in her orchestral music.",
+        "Vandermeer, a Dutch composer born in 1889, traveled to farming villages as a young woman to hear songs."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A gives the reason stated in the notes: Vandermeer feared the songs would be forgotten. Choice B describes what she later did with some of the melodies, but it does not say why she wrote the songs down in the first place.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-010",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Kelp forests are underwater forests made of large brown algae.\n- Sea urchins feed on kelp.\n- Sea otters eat sea urchins.\n- Ecologist Marisol Duarte compared sites with and without sea otters along a stretch of coast.\n- Kelp covered 70 percent of the seafloor at sites with otters but only 15 percent at sites without them.\n- Duarte concluded that the otters protected the kelp by keeping urchin numbers low.",
+      "prompt": "The student wants to emphasize that sea otters benefit kelp indirectly. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Sea otters, which eat sea urchins, live along some of the coasts where kelp forests grow.",
+        "By eating the sea urchins that feed on kelp, sea otters protect kelp forests, Duarte concluded.",
+        "Duarte found that kelp covered 70 percent of the seafloor at the coastal sites with sea otters.",
+        "Kelp forests, which are made of large brown algae, are eaten by sea urchins along the coast."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B shows the indirect link: otters eat urchins, and urchins eat kelp, so the otters protect kelp without acting on it directly. Choice C shows that otter sites had a lot of kelp, but it does not explain how the otters help, so it does not show that the benefit is indirect.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-011",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "Honeybees share the location of food with one another through a movement called the waggle dance. The angle of the dance shows the direction of the food relative to the sun. ______ how long the dance lasts indicates how far away the food is.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "However,",
+        "For example,",
+        "As a result,",
+        "In addition,"
+      ],
+      "correct_index": 3,
+      "explanation": "The angle gives one piece of information and the length of the dance gives a second one, so the last sentence adds to the one before it, and In addition (Choice D) fits. However (Choice A) signals a contrast, but the length of the dance does not contradict what its angle shows.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-012",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "The novelist Rhea Calloway is best known today for her long, detailed novels about city life. ______ she began her career writing short poems about the countryside, publishing three small collections before she turned twenty-five.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "However,",
+        "Therefore,",
+        "Similarly,",
+        "For instance,"
+      ],
+      "correct_index": 0,
+      "explanation": "Short poems about the countryside are the opposite of the long city novels she is known for, so a contrast word is needed: However (Choice A). Similarly (Choice C) would suggest that her early poems resembled her novels, which is the reverse of the point.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-013",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "Cacti store water in their thick stems, and many have spines instead of broad leaves, which reduces the amount of water they lose. ______ many cacti can survive long periods without rain in the desert.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Nevertheless,",
+        "As a result,",
+        "For example,",
+        "In contrast,"
+      ],
+      "correct_index": 1,
+      "explanation": "Storing water and losing little of it are the reasons cacti can survive long dry periods, so the last sentence is a result of the first: As a result (Choice B). Nevertheless (Choice A) would signal that surviving without rain is surprising given the first sentence, when it is exactly what the first sentence leads us to expect.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-014",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "Some animals change color with the seasons, which helps them blend in with their surroundings. ______ the arctic fox has a brown or gray coat in summer and a white coat in winter, when snow covers the ground.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "However,",
+        "Consequently,",
+        "For example,",
+        "Meanwhile,"
+      ],
+      "correct_index": 2,
+      "explanation": "The arctic fox is one specific animal that changes color with the seasons, so it is an example of the general statement before it: For example (Choice C). Consequently (Choice B) is wrong because the fox's coat is not caused by the fact that other animals change color.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-015",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "Economist Farida Osei found that shoppers in her study bought more fruit when it was placed near a store's entrance than when the same fruit was placed at the back. ______ where a product was displayed affected how much of it people bought, even though the product itself had not changed.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "In other words,",
+        "Nevertheless,",
+        "For instance,",
+        "Previously,"
+      ],
+      "correct_index": 0,
+      "explanation": "The second sentence restates Osei's finding in more general terms, so In other words (Choice A) fits. For instance (Choice C) is tempting, but the second sentence is a general statement, not a specific example of the first.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-016",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "When the architect Henrik Dahl designed the Larsen Public Library in 1962, he chose not to place its reading rooms on the upper floors. ______ he put them at ground level, with tall windows facing a public garden.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Similarly,",
+        "Instead,",
+        "Thus,",
+        "For example,"
+      ],
+      "correct_index": 1,
+      "explanation": "Dahl rejected one plan (upper floors) and chose another (ground level), so Instead (Choice B) is the logical link. Thus (Choice C) signals a conclusion drawn from the previous sentence, but placing the rooms at ground level is a replacement for the rejected plan, not a conclusion from it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-017",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "Some crows have been observed using sticks as tools to pull insects out of holes in tree bark. ______ sea otters use rocks as tools, cracking open shellfish by striking them against a stone balanced on their chests.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "In contrast,",
+        "Therefore,",
+        "In other words,",
+        "Similarly,"
+      ],
+      "correct_index": 3,
+      "explanation": "Both sentences describe an animal using an object as a tool to get food, so Similarly (Choice D) fits. In contrast (Choice A) is tempting because crows and otters are very different animals, but the text is pointing out what they have in common.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-018",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "On July 20, 1969, Neil Armstrong and Buzz Aldrin of the Apollo 11 mission landed on the Moon in the lunar module and later stepped out onto its surface. ______ their crewmate Michael Collins stayed in the command module, orbiting the Moon alone.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Consequently,",
+        "Likewise,",
+        "Meanwhile,",
+        "For example,"
+      ],
+      "correct_index": 2,
+      "explanation": "Collins was orbiting the Moon at the same time that the others were on its surface, so Meanwhile (Choice C), which signals events happening at the same time, fits. Likewise (Choice B) would mean Collins did the same thing as Armstrong and Aldrin, but he did something different.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-019",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Historian Joaquin Ferrer argues that the printing press did not immediately change how most Europeans got information. Printed books were costly in the late 1400s, and most people could not read. ______ Ferrer acknowledges that the press quickly transformed the work of scholars, who could now compare identical copies of the same text.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Indeed,",
+        "Even so,",
+        "Specifically,",
+        "Accordingly,"
+      ],
+      "correct_index": 1,
+      "explanation": "The last sentence admits an exception to Ferrer's main argument: for scholars, the press did bring quick change. Even so (Choice B) signals that kind of concession. Indeed (Choice A) would present the last sentence as further support for the claim that the press changed little, which is the opposite of what it says.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-020",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Painter Odalys Reyes often left parts of her canvases bare, a choice some critics took as a sign that her works were unfinished. Reyes herself rejected that reading. ______ she described the bare areas as rests, like the silences in a piece of music, that give a viewer's eye somewhere to pause.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Similarly,",
+        "Admittedly,",
+        "Consequently,",
+        "Rather,"
+      ],
+      "correct_index": 3,
+      "explanation": "After saying Reyes rejected the critics' reading, the text gives her own reading in its place, and Rather (Choice D) introduces such a correction. Consequently (Choice C) is tempting, but her description of the bare areas is an alternative explanation, not a result of her rejecting the critics.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-021",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- A loanword is a word that one language borrows from another.\n- English borrowed the word \"kindergarten\" from German.\n- English borrowed the word \"ballet\" from French.\n- English borrowed the word \"tsunami\" from Japanese.\n- Linguist Dev Raman studies how loanwords change in pronunciation over time.",
+      "prompt": "The student wants to define the term \"loanword\" and give an example of one. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "\"Kindergarten,\" \"ballet\" and \"tsunami\" are all English words that first came from other languages.",
+        "A loanword is a word borrowed from another language, as English borrowed \"tsunami\" from Japanese.",
+        "Linguist Dev Raman studies loanwords, which are words that one language borrows from another.",
+        "English borrowed \"kindergarten\" from German, \"ballet\" from French and \"tsunami\" from Japanese."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B does both things the student wants: it defines a loanword and then gives one example. Choice C defines the term but gives no example, and Choices A and D give examples without ever explaining what a loanword is.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-022",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- An exoplanet is a planet that orbits a star other than the Sun.\n- One way astronomers detect exoplanets is called the transit method.\n- In this method, astronomers watch for a small, regular dip in a star's brightness as a planet passes in front of it.\n- Astronomer Kenji Arroyo used the transit method to study a distant star he nicknamed Lantern.\n- Arroyo saw Lantern's brightness dip every 9 days, revealing a planet that orbits the star once every 9 days.",
+      "prompt": "The student wants to explain how Arroyo detected the planet orbiting Lantern. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "An exoplanet, such as the one Arroyo found orbiting Lantern, is a planet that orbits a star other than the Sun.",
+        "In the transit method, astronomers look for small, regular dips in a star's brightness as a planet passes.",
+        "The planet that Arroyo discovered orbits its star, which he nicknamed Lantern, once every 9 days.",
+        "Arroyo noticed that Lantern's brightness dipped slightly every 9 days, a sign of a planet passing in front."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D explains what Arroyo actually observed (a regular dip in Lantern's brightness) and why it revealed a planet. Choice B describes the transit method in general, but it never mentions Arroyo or Lantern, so it does not explain how this planet was detected.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-023",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- The Erie Canal opened in 1825.\n- It connected the Hudson River to Lake Erie, linking New York City by water to the Great Lakes.\n- Historian Grace Penrose studied account books kept by farmers in western New York from 1815 to 1835.\n- Before 1825, the farmers sold most of their wheat locally.\n- After 1825, the farmers shipped most of their wheat east along the canal to New York City.",
+      "prompt": "The student wants to emphasize how the opening of the canal changed where the farmers sold their wheat. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "After the canal opened, the farmers shipped most of their wheat to New York City instead of selling it locally.",
+        "Penrose studied account books that farmers in western New York kept during the years from 1815 to 1835.",
+        "The Erie Canal, which opened in 1825, linked New York City by water to the Great Lakes for the first time.",
+        "Penrose found that after 1825, farmers in western New York shipped most of their wheat east along the Erie Canal."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A shows a change by giving both where the farmers sold wheat before the canal (locally) and where they sent it after (New York City). Choice D is tempting, but it describes only what happened after 1825, so it does not show that anything changed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-024",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Choreographer Mae Okada created dances for the Riverside Dance Company in the 1970s.\n- Okada finished each dance first and then asked a composer to write music to fit it.\n- Choreographer Luis Brandt also worked with the company in the 1970s.\n- Brandt chose existing pieces of music and built each dance around the music's rhythms.\n- The company still performs dances by both choreographers.",
+      "prompt": "The student wants to contrast the two choreographers' approaches to music. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Okada and Brandt both made dances for the Riverside Dance Company, which still performs their work.",
+        "In the 1970s, both Mae Okada and Luis Brandt created dances for the Riverside Dance Company.",
+        "Okada had music written for her finished dances, while Brandt built his dances on existing music.",
+        "Brandt chose existing pieces of music and then built each of his dances around the music's rhythms."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C sets Okada's method (music written after the dance) against Brandt's (the dance built on existing music). Choice D accurately describes Brandt's approach, but without Okada's it offers nothing to contrast.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-025",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- A shield volcano is a volcano with broad, gently sloping sides.\n- Shield volcanoes form when runny lava flows long distances before it cools and hardens.\n- Mauna Loa, in Hawaii, is a shield volcano.\n- Geologist Petra Lindqvist studies how temperature affects the speed of lava flows.",
+      "prompt": "The student wants to explain why shield volcanoes have gently sloping sides. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Mauna Loa, a large volcano on the island of Hawaii, is one example of a shield volcano.",
+        "Shield volcanoes have gentle slopes because their runny lava flows far before it cools.",
+        "Geologist Petra Lindqvist studies how temperature affects the speed of lava flows.",
+        "A shield volcano, such as Mauna Loa in Hawaii, has broad sides that slope gently downward."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B gives the cause of the gentle slopes: the lava is runny and spreads far before hardening. Choice D describes the gentle slopes, but it does not explain why they form.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-026",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- A green roof is a roof partly or completely covered with plants.\n- Engineer Hana Yilmaz measured roof temperatures on two neighboring buildings in Chicago on summer afternoons.\n- One building had a green roof, and the other had a black tar roof.\n- The black roof's surface averaged 66 degrees Celsius.\n- The green roof's surface averaged 31 degrees Celsius.",
+      "prompt": "The student wants to emphasize the difference between the temperatures of the two roofs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Yilmaz measured roof temperatures on two neighboring Chicago buildings on summer afternoons.",
+        "A green roof, like the one on one of the buildings Yilmaz studied, is covered with plants.",
+        "The black tar roof that Yilmaz studied averaged 66 degrees Celsius on summer afternoons.",
+        "The green roof averaged 31 degrees Celsius, less than half the black roof's 66 degrees."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D gives both temperatures and points out that one is less than half the other, which highlights the difference. Choice C gives only the black roof's temperature, so the reader has nothing to compare it with.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-027",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- The Romans built a network of roads in Britain.\n- Many of these roads are now buried beneath fields.\n- Archaeologist Nadia Ferrante used lidar, a technology that maps the ground's surface with laser pulses sent from an aircraft.\n- Her lidar maps revealed slight ridges where buried roads lay.\n- Ferrante identified 23 kilometers of previously unknown Roman road in one county.",
+      "prompt": "The student wants to describe both the method Ferrante used and what it revealed. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Ferrante used lidar, which maps the ground with laser pulses, to find 23 kilometers of unknown Roman road.",
+        "Ferrante found 23 kilometers of previously unknown Roman road that lay buried beneath fields in one county.",
+        "Lidar is a technology that maps the surface of the ground with laser pulses sent from an aircraft.",
+        "Because many Roman roads in Britain lie beneath fields, Ferrante has searched for them with lidar."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A names the method (lidar, briefly explained) and the result (23 kilometers of unknown road). Choice B gives the result but leaves out the method, and Choice D names the method but leaves out what it revealed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-028",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Biologist Yusuf Adeyemi studied how pigeons find their way home over long distances.\n- Many researchers had expected pigeons to rely mainly on the position of the sun.\n- Adeyemi released pigeons on cloudy days, when the sun was hidden.\n- These pigeons returned home just as quickly as pigeons released on sunny days.\n- Adeyemi suggested that the birds may also use landmarks such as roads and rivers.",
+      "prompt": "The student wants to emphasize that Adeyemi's results were unexpected. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Pigeons released on cloudy days returned home as quickly as those released on sunny days, Adeyemi found.",
+        "Pigeons were expected to rely on the sun, yet Adeyemi's birds returned just as fast when it was hidden.",
+        "Adeyemi, who studies how pigeons find their way home, suggested that they may also use roads and rivers.",
+        "To study how pigeons navigate, Adeyemi released some of the birds on cloudy days, when the sun was hidden."
+      ],
+      "correct_index": 1,
+      "explanation": "A result can only be unexpected compared with an expectation, and Choice B states both: researchers expected pigeons to depend on the sun, yet the birds did just as well without it. Choice A reports the same result but leaves out the expectation, so nothing in it shows the result was surprising.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-029",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Many old paintings are covered with varnish, a clear coating that protects the paint.\n- Over time, varnish can turn yellow, changing how a painting's colors look.\n- Conservators traditionally remove old varnish with liquid solvents, which can damage paint if they spread too far.\n- Conservator Ines Moreau tested a gel that releases solvent slowly and only where it is applied.\n- In Moreau's tests, the gel removed yellowed varnish without harming the paint beneath it.",
+      "prompt": "The student wants to explain an advantage of the gel Moreau tested over traditional solvents. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Since varnish can turn yellow over time, conservators often remove it from old paintings using solvents.",
+        "Moreau tested a gel that removes yellowed varnish from old paintings, a job that liquid solvents also do.",
+        "Unlike liquid solvents, which can damage paint, Moreau's gel removed varnish without harming paint.",
+        "Varnish, a clear coating that protects paint, covers many old paintings and can turn yellow over time."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C compares the gel with traditional solvents and names what the gel does better: it removes varnish without damaging the paint. Choice B mentions both the gel and solvents, but it points out something they have in common, not an advantage of the gel.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-030",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- A haiku is a short poem form that began in Japan.\n- Traditional Japanese haiku often refer to a season of the year.\n- Poet Teodor Brandvold wrote a collection of haiku about life in Oslo, Norway.\n- Each of Brandvold's haiku mentions a sound, such as tram bells or rain on a roof.\n- Critics have praised the collection for its attention to everyday noises.",
+      "prompt": "The student wants to describe Brandvold's collection to an audience unfamiliar with haiku. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Each of Brandvold's haiku about Oslo mentions a sound, such as tram bells or rain on a roof.",
+        "Traditional Japanese haiku, a short poem form, often refer to a particular season of the year.",
+        "Critics have praised Brandvold's haiku about Oslo for their close attention to everyday noises.",
+        "Brandvold wrote haiku, a short poem form that began in Japan, about the sounds of life in Oslo."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D describes Brandvold's collection and also explains what a haiku is, which an unfamiliar reader needs. Choice A describes the collection accurately, but it uses the word haiku without explaining it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-031",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "Glass frogs, which live in the rainforests of Central and South America, have skin on their undersides that is partly see-through. ______ a person looking at a glass frog from below can see some of its internal organs, including its heart.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "As a result,",
+        "In contrast,",
+        "Similarly,",
+        "For example,"
+      ],
+      "correct_index": 0,
+      "explanation": "Being able to see the frog's organs is a direct effect of its see-through skin, so As a result (Choice A) fits. In contrast (Choice B) would signal that the second sentence goes against the first, but it follows from it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-032",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "Many people picture deserts as hot, sandy places. ______ Antarctica, which is covered in ice, is also classified as a desert because it receives very little precipitation.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Moreover,",
+        "Therefore,",
+        "However,",
+        "In other words,"
+      ],
+      "correct_index": 2,
+      "explanation": "An icy continent is the opposite of the hot, sandy desert most people picture, so the second sentence contrasts with the first: However (Choice C). Therefore (Choice B) is wrong because what people picture is not the reason Antarctica counts as a desert.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-033",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "Ecologist Rina Takahashi has found that some city birds have changed their songs so that they can be heard over traffic. ______ the great tits in the cities she studied sang at higher pitches than great tits in nearby forests, above the low rumble of cars.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Nonetheless,",
+        "Specifically,",
+        "Previously,",
+        "In turn,"
+      ],
+      "correct_index": 1,
+      "explanation": "The second sentence gives the precise details of the general finding in the first (which birds, and how their songs changed), so Specifically (Choice B) fits. Nonetheless (Choice A) signals a contrast, but the great tits' higher songs support the first sentence rather than going against it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-034",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "In the 1800s, many towns in the United States set their clocks by the position of the sun, so noon in one town could differ by several minutes from noon in a town to the east or west. This made it hard for railroads to publish reliable timetables. ______ in 1883, the major railroads adopted a system of standard time zones.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Nevertheless,",
+        "Similarly,",
+        "For this reason,",
+        "By comparison,"
+      ],
+      "correct_index": 2,
+      "explanation": "The trouble with timetables explains why the railroads adopted standard time zones, so the last sentence is a consequence of the problem described: For this reason (Choice C). Nevertheless (Choice A) would suggest the railroads acted in spite of the problem, when they acted because of it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-035",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "Around 2,300 years ago, the Greek astronomer Aristarchus of Samos proposed that Earth moves around the Sun. Most thinkers of his time rejected the idea, and the view that the Sun circles Earth remained dominant for centuries. ______ Aristarchus's proposal was not forgotten: the mathematician Archimedes described it in one of his own works.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Still,",
+        "Therefore,",
+        "Likewise,",
+        "In addition,"
+      ],
+      "correct_index": 0,
+      "explanation": "Although the idea was rejected, it survived in Archimedes's writing, so the last sentence presents a contrast with the one before it: Still (Choice A). Therefore (Choice B) is wrong because the idea's rejection is not a reason it was remembered.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-036",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "The Hollis Museum of Craft first opened in 1952 in a single room above a hardware store. ______ it moved into a former train station, where it now displays more than 4,000 objects.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "For example,",
+        "Similarly,",
+        "Conversely,",
+        "Later,"
+      ],
+      "correct_index": 3,
+      "explanation": "The text describes the museum's history in order, from its first home to its later one, so the time word Later (Choice D) fits. Conversely (Choice C) signals an opposite idea, but moving to a bigger building is the next step in the story, not the opposite of the first sentence.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-037",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Many early critics dismissed the novels of Paulina Strand as light entertainment. Recent scholars, however, have argued that her books offer a careful record of daily life in 1920s Lisbon. ______ historian Tomas Avila has used details from Strand's novels, such as the price of bread and the routes of the city's trams, to reconstruct Lisbon's economy in that decade.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Nevertheless,",
+        "Alternatively,",
+        "Indeed,",
+        "Granted,"
+      ],
+      "correct_index": 2,
+      "explanation": "Avila's use of the novels as historical evidence strengthens the scholars' claim that the books are a careful record of daily life, so Indeed (Choice C), which adds support to the previous point, fits. Nevertheless (Choice A) is tempting because the second sentence contains a contrast, but Avila's work agrees with the recent scholars rather than going against them.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-038",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Sociologist Imani Brooks argues that a neighborhood's public spaces matter as much as its housing. Parks, libraries and plazas, she notes, are where neighbors who might otherwise never meet come to recognize one another and talk. ______ these shared spaces help turn a set of separate households into a community.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "In this way,",
+        "By contrast,",
+        "Even so,",
+        "Before that,"
+      ],
+      "correct_index": 0,
+      "explanation": "The last sentence states the overall effect of the process just described (neighbors meeting and talking in shared spaces), so In this way (Choice A) fits. Even so (Choice C) signals that something happens despite the previous point, but turning households into a community is what that point leads to.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-039",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "In many songbirds of Europe and North America, males sing elaborate songs while females sing little or not at all. For a long time, researchers assumed that this pattern was typical of songbirds everywhere. ______ a team led by ornithologist Clara Visser found that females regularly sing in many tropical songbird species.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Accordingly,",
+        "However,",
+        "Likewise,",
+        "Moreover,"
+      ],
+      "correct_index": 1,
+      "explanation": "Visser's finding goes against the old assumption that females rarely sing, so However (Choice B) fits. Accordingly (Choice A) would present the finding as a result of the assumption, but it contradicts the assumption instead.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-040",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Roman concrete harbor walls have survived in seawater for nearly 2,000 years, while modern concrete exposed to seawater often cracks within decades. Geologist Maren Holt studied samples of the ancient walls and found that seawater seeping into them caused new minerals to grow inside the concrete, filling cracks as they formed. ______ the very seawater that damages modern concrete may have strengthened the Roman walls over time.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Previously,",
+        "Even so,",
+        "For example,",
+        "Thus,"
+      ],
+      "correct_index": 3,
+      "explanation": "The last sentence is the conclusion that follows from Holt's finding that seawater made minerals grow and fill cracks, so Thus (Choice D) fits. Even so (Choice B) is tempting because the conclusion sounds surprising, but it follows directly from the finding rather than going against it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-041",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- A food desert is an area where people have little access to affordable, nutritious food.\n- Urban planner Leo Mbatha studied a neighborhood where the nearest grocery store was 3 kilometers away.\n- In 2019, a farmers market opened in the neighborhood.\n- Mbatha found that residents bought 20 percent more fruit and vegetables in the year after the market opened.",
+      "prompt": "The student wants to explain what a food desert is. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Food deserts are areas where people have little access to affordable, nutritious food.",
+        "Mbatha studied a neighborhood where the nearest grocery store was 3 kilometers away from residents.",
+        "After a farmers market opened in 2019, residents bought 20 percent more fruit and vegetables.",
+        "Urban planner Leo Mbatha studied a food desert neighborhood before and after a market opened."
+      ],
+      "correct_index": 0,
+      "explanation": "Choice A gives the meaning of the term, which is what the student wants to explain. Choice B describes a neighborhood that may be a food desert, but it does not tell the reader what the term means.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-042",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 1,
+      "passage": "While researching a topic, a student has taken the following notes:\n- The Rosetta Stone is a stone slab carved with the same text in three scripts.\n- The scripts are Egyptian hieroglyphs, Demotic and ancient Greek.\n- The stone was found in 1799 near the town of Rashid, in Egypt.\n- Because scholars could read the Greek, the stone helped them decode the hieroglyphs.\n- Historian Amara Quist studies how the stone has been displayed in museums.",
+      "prompt": "The student wants to explain why the Rosetta Stone was useful to scholars. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "The Rosetta Stone, which was found near Rashid, Egypt, in 1799, is a stone slab carved with text.",
+        "Historian Amara Quist studies the ways in which the Rosetta Stone has been displayed in museums.",
+        "Because scholars could read its Greek text, the stone helped them decode the hieroglyphs.",
+        "The Rosetta Stone carries one text in three scripts: hieroglyphs, Demotic and ancient Greek."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C explains the stone's usefulness: scholars could read the Greek version and use it to decode the hieroglyphs. Choice D is tempting because it names the three scripts, but it does not say how that helped anyone.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-043",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Dolphins are mammals; they breathe air and nurse their young.\n- Sharks are fish that breathe through gills.\n- Many dolphins and sharks have streamlined bodies and dorsal fins, which are fins on the back.\n- Biologist Ama Serwaa compared how much energy a dolphin species and a shark species used while swimming.\n- She found that the two animals used about the same energy to swim at the same speed.",
+      "prompt": "The student wants to emphasize that dolphins and sharks look alike even though they are different kinds of animals. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Dolphins are mammals that breathe air, while sharks are fish that breathe through their gills.",
+        "Many dolphins and sharks have similar streamlined bodies with dorsal fins on their backs.",
+        "Serwaa found that a dolphin and a shark used about the same energy to swim at the same speed.",
+        "Though dolphins are mammals and sharks are fish, many of them have the same streamlined shape."
+      ],
+      "correct_index": 3,
+      "explanation": "Choice D does both parts of the goal: it notes that the animals are different kinds (mammal and fish) and that they look alike. Choice B shows only the resemblance, and Choice A shows only the difference.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-044",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Stop-motion animation is made by photographing objects one small movement at a time.\n- When the photos are played in sequence, the objects appear to move on their own.\n- Animator Priya Solberg makes stop-motion films using clay figures.\n- In her film Low Tide (2018), Solberg left her fingerprints visible on the clay.\n- She said she wanted viewers to remember that a human hand had shaped every frame.",
+      "prompt": "The student wants to explain why Solberg left her fingerprints visible on the clay figures. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "In Solberg's stop-motion film Low Tide, her fingerprints can be seen on the clay figures.",
+        "Solberg left her fingerprints visible to remind viewers that a human hand shaped every frame.",
+        "Stop-motion animation is made by photographing objects one small movement at a time.",
+        "Solberg makes her stop-motion films, such as Low Tide, using figures that are made out of clay."
+      ],
+      "correct_index": 1,
+      "explanation": "Choice B gives Solberg's stated reason: she wanted viewers to remember that a person shaped each frame. Choice A says that the fingerprints are visible in Low Tide, but it does not say why she left them there.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-045",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 3,
+      "passage": "While researching a topic, a student has taken the following notes:\n- Psychologist Theo Marchetti studied whether background music affects how well students remember vocabulary words.\n- Sixty high school students studied 30 words for 15 minutes; half studied in silence and half with instrumental music.\n- Students who studied in silence recalled an average of 18 words; those who studied with music recalled 15.\n- Marchetti noted that his study tested only instrumental music, not music with lyrics.",
+      "prompt": "The student wants to present Marchetti's finding while also noting a limit on what the study shows. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "Marchetti's 60 students studied 30 vocabulary words for 15 minutes, half of them in silence.",
+        "Students who studied in silence recalled 18 words on average, compared with 15 for those with music.",
+        "Silence led to better recall than instrumental music, though music with lyrics was not tested.",
+        "Marchetti's study tested only instrumental music, not music with lyrics, as he himself noted."
+      ],
+      "correct_index": 2,
+      "explanation": "Choice C states the finding (silence led to better recall than instrumental music) and the limit (music with lyrics was never tested). Choice B gives the finding with its numbers but no limit, and Choice D gives the limit without the finding.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-046",
+      "skill": "transitions",
+      "difficulty": 2,
+      "passage": "The Japanese art of kintsugi repairs broken pottery by filling the cracks with lacquer mixed with powdered gold. Rather than hiding the damage, the repair makes each crack stand out as a bright line. ______ kintsugi treats a bowl's breakage as part of its history instead of something to disguise.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "In other words,",
+        "For instance,",
+        "Even so,",
+        "Meanwhile,"
+      ],
+      "correct_index": 0,
+      "explanation": "The last sentence restates the idea of the sentence before it (the repair shows the damage rather than hiding it) in more general terms, so In other words (Choice A) fits. Even so (Choice C) signals a contrast, but treating breakage as history agrees with making the cracks stand out.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-047",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "To make paper by hand, a papermaker first soaks plant fibers in water and beats them into a pulp. Next, she dips a screen into the pulp and lifts it out, leaving a thin layer of fibers on the screen. ______ the layer is pressed and left to dry into a sheet.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "For example,",
+        "In contrast,",
+        "Likewise,",
+        "Finally,"
+      ],
+      "correct_index": 3,
+      "explanation": "The text lists the steps of papermaking in order (first, next), and pressing and drying the sheet is the last step, so Finally (Choice D) fits. Likewise (Choice C) would mean the last step is similar to the one before it, but the text is describing a sequence.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-048",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Astronomer Ruth Okeke's telescope surveys suggest that many small, rocky planets orbit within their stars' habitable zones, where liquid water could exist on a planet's surface. A planet in that zone is not necessarily habitable, Okeke cautions; it might lack an atmosphere, for instance. ______ she argues, the sheer number of such planets makes it likely that at least some have conditions suitable for life.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Hence,",
+        "Similarly,",
+        "Nonetheless,",
+        "For instance,"
+      ],
+      "correct_index": 2,
+      "explanation": "Okeke first warns that a planet in the habitable zone may not support life, then argues that some probably do anyway, so Nonetheless (Choice C), which signals a point made despite the one before it, fits. Hence (Choice A) is tempting because the last sentence is a conclusion, but it does not follow from her warning; it pushes against it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-049",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Economist Dalia Fernsby studies how prices affect what people buy. For most goods, she notes, a rise in price leads people to buy less. ______ for a few goods, such as some luxury items, a higher price can make people want them more, because the price itself signals status.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "By contrast,",
+        "For example,",
+        "As such,",
+        "Likewise,"
+      ],
+      "correct_index": 0,
+      "explanation": "Luxury items behave in the opposite way from most goods, so the last sentence contrasts with the one before it: By contrast (Choice A). For example (Choice B) is tempting because the sentence names an example, but luxury items are an exception to the rule about most goods, not an example of it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-050",
+      "skill": "transitions",
+      "difficulty": 3,
+      "passage": "Historian Owen Kask argues that the spread of public libraries in the late 1800s did more to make working people lifelong readers than the growth of public schools did. ______ schools taught many of those people to read in the first place, Kask acknowledges; his claim is that libraries gave them something to keep reading.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Therefore,",
+        "To be sure,",
+        "Similarly,",
+        "For example,"
+      ],
+      "correct_index": 1,
+      "explanation": "The sentence admits a point in favor of schools before Kask restates his own claim, and To be sure (Choice B) introduces that kind of concession. Therefore (Choice A) is wrong because schools teaching people to read does not follow from the argument that libraries mattered more.",
+      "data_table": null
+    }
+  ]
+}

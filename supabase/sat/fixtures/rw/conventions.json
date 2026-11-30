@@ -1,0 +1,53 @@
+{
+  "domain": "conventions",
+  "questions": [
+    {
+      "id": "rw-conv-901",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The potter Hana Mori glazes each bowl by hand, a process that can take an entire ______ she says that the slow pace is what she loves most about her craft.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "afternoon,",
+        "afternoon",
+        "afternoon;",
+        "afternoon, which"
+      ],
+      "correct_index": 2,
+      "explanation": "The text joins two complete sentences, and the semicolon (C) correctly separates them; nothing else is needed. The comma alone (A) is tempting, but it creates a comma splice.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-902",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "The first transcontinental railroad in the United States was completed in 1869. Historian Gwen Talley, whose new book draws on letters written by railroad workers in the 1860s ______ argues that many of those workers saw themselves as builders of a nation rather than as hired hands.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "1860s,",
+        "1860s",
+        "1860s;",
+        "1860s—"
+      ],
+      "correct_index": 0,
+      "explanation": "The clause beginning with whose opens with a comma after Talley, so it must close with a comma too, as in A. The dash (D) is tempting because dashes can set off extra information, but a clause cannot open with a comma and close with a dash.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-903",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "The collection of hand-drawn maps that the fictional explorer Ida Brennan made during her travels ______ now kept in a climate-controlled room at the city museum, where visitors can view a few of the maps each month.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "correct_index": 3,
+      "explanation": "The subject of the verb is collection, which is singular, so the singular verb in D is correct. Are (A) is tempting because the plural noun maps sits right before the verb, but maps is part of a phrase describing the collection.",
+      "data_table": null
+    }
+  ]
+}

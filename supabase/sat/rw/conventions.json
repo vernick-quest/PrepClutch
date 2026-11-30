@@ -1,0 +1,1205 @@
+{
+  "domain": "conventions",
+  "questions": [
+    {
+      "id": "rw-conv-001",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Emperor penguins survive the Antarctic winter by huddling together in tight groups. Birds on the cold outer edge of a huddle gradually shuffle ______ birds in the warm center slowly drift outward to take their place.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "inward,",
+        "inward;",
+        "inward",
+        "inward, then"
+      ],
+      "correct_index": 1,
+      "explanation": "Both \"Birds on the cold outer edge of a huddle gradually shuffle inward\" and \"birds in the warm center slowly drift outward\" are independent clauses, and a semicolon can join two independent clauses. Choice A joins them with only a comma, creating a comma splice; D is also a comma splice, because \"then\" is an adverb, not a coordinating conjunction like \"and\" or \"so.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-002",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The architect Lena Varga designed a library in Ohio whose reading rooms all face north. According to Varga, the steady, indirect light from that ______ readers from the glare that would otherwise fall across their pages.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "direction protects",
+        "direction, protects",
+        "direction; protects",
+        "direction: protects"
+      ],
+      "correct_index": 0,
+      "explanation": "The subject \"the steady, indirect light from that direction\" must lead straight into its verb \"protects\" with no punctuation in between. Choice B is tempting because the subject is long, but a single comma should never separate a subject from its verb; C and D wrongly split the sentence the same way.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-003",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Early photographs of city streets often show crisp, detailed buildings but almost no people. The long exposures used at the time clearly recorded anything that stayed ______ moving pedestrians and carriages left little or no trace on the plate.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "still, however;",
+        "still however,",
+        "still; however,",
+        "still, however,"
+      ],
+      "correct_index": 2,
+      "explanation": "The sentence contains two independent clauses, and the contrast is between them: whatever stayed still was recorded, but moving people were not. A conjunctive adverb like \"however\" that begins the second clause takes a semicolon before it and a comma after it. Choice D creates a comma splice, and A attaches \"however\" to the first clause, where there is nothing for it to contrast with.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-004",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "In her essay on museum design, the curator Amara Solberg asks whether a gallery should guide visitors along a single path or let them ______",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "wander freely?",
+        "wander, freely.",
+        "wander, freely?",
+        "wander freely."
+      ],
+      "correct_index": 3,
+      "explanation": "The sentence reports Solberg's question indirectly (\"asks whether...\"), so it is a statement and ends with a period. Choice A is tempting because the sentence describes a question, but an indirect question does not take a question mark; B and C also add an unneeded comma between the verb and \"freely.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-005",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Some places on Earth almost never see rain. The Atacama ______ is one of the driest places on Earth. Some weather stations there have gone years without recording any measurable rainfall.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Desert which lies in northern Chile,",
+        "Desert, which lies in northern Chile",
+        "Desert which lies in northern Chile",
+        "Desert, which lies in northern Chile,"
+      ],
+      "correct_index": 3,
+      "explanation": "The clause \"which lies in northern Chile\" adds extra information about the Atacama Desert, so it is nonessential and must be set off by a pair of commas, one before and one after. Choice B opens the pair but never closes it, which leaves a comma missing before the verb \"is\"; A and C are missing the opening comma.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-006",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Few plants can survive where seawater soaks the ground. Botanist Rafael Quintero's survey of a coastal marsh recorded three plants that tolerate unusually salty ______ cordgrass, glasswort, and sea lavender.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "soil;",
+        "soil:",
+        "soil, such as:",
+        "soil"
+      ],
+      "correct_index": 1,
+      "explanation": "The words before the blank form a complete independent clause, and the words after it are a list that names the \"three plants,\" so a colon is correct. Choice A is wrong because a semicolon must be followed by an independent clause, not a list; C is wrong because a colon should not come right after a phrase like \"such as\" that is not a complete clause.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-007",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The Voyager 1 spacecraft—launched in 1977 on a mission to photograph Jupiter, Saturn, and their ______ crossed into interstellar space in 2012, becoming the first human-made object to do so.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "moons,",
+        "moons—",
+        "moons;",
+        "moons"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase beginning \"launched in 1977\" is a nonessential interruption that opens with a dash, so it must close with a matching dash before the verb \"crossed.\" Choice A is tempting because a comma follows the other items in the list, but a nonessential element must begin and end with the same punctuation mark; D leaves the interruption unclosed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-008",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "Working from ship logs kept between 1850 and 1900, climate ______ reconstructed decades of wind patterns over the North Atlantic, filling gaps that land-based records could not cover.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "historian Ines Matos",
+        "historian, Ines Matos,",
+        "historian, Ines Matos",
+        "historian Ines Matos,"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Climate historian\" works as a title that identifies which person is meant, so it is essential to the name \"Ines Matos\" and takes no commas; the subject \"climate historian Ines Matos\" then leads directly to the verb \"reconstructed.\" Choice B is tempting because it looks like a paired appositive, but there is no noun before \"Ines Matos\" for it to rename; D puts a comma between the subject and its verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-009",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "The touring exhibition of ancient textiles will visit three cities over the next year: Accra, Ghana, in March; Lisbon, ______ in June; and Montreal, Canada, in October.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Portugal;",
+        "Portugal",
+        "Portugal:",
+        "Portugal,"
+      ],
+      "correct_index": 3,
+      "explanation": "When a country follows a city's name, it is set off by commas on both sides, as in \"Accra, Ghana, in March,\" so a comma must follow \"Portugal.\" Choice A is tempting because semicolons separate the items in this list, but the item \"Lisbon, Portugal, in June\" does not end until after \"June\"; B leaves out the closing comma.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-010",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "While mapping a cave in southern France, a team led by archaeologist Odile Perrin found something none of them had ______ set of carved bone needles left near the remains of an ancient fire.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "expected; a",
+        "expected a",
+        "expected—a",
+        "expected. A"
+      ],
+      "correct_index": 2,
+      "explanation": "The words before the blank form a complete clause, and the phrase after it explains what the \"something\" was; a single dash can introduce such an explanation. Choice A is wrong because a semicolon must be followed by an independent clause, and \"a set of carved bone needles left near...\" has no main verb; D turns that same phrase into a sentence fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-011",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Octopuses differ from humans in many surprising ways. An octopus has three hearts. Two of them pump blood through the ______ third pumps it through the rest of the body.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "gills, meanwhile the",
+        "gills the",
+        "gills, the",
+        "gills; the"
+      ],
+      "correct_index": 3,
+      "explanation": "\"Two of them pump blood through the gills\" and \"the third pumps it through the rest of the body\" are both independent clauses, so a semicolon is needed between them. Choice C joins the clauses with only a comma, creating a comma splice; A is also a comma splice, because \"meanwhile\" is an adverb and cannot join clauses the way \"and\" or \"but\" can.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-012",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The judges read more than three hundred entries. Kofi Mensah's first ______ a collection of short stories set in the fishing towns of coastal Ghana, won a national prize for young writers.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "book",
+        "book;",
+        "book,",
+        "book—"
+      ],
+      "correct_index": 2,
+      "explanation": "The phrase \"a collection of short stories set in the fishing towns of coastal Ghana\" renames \"Kofi Mensah's first book\" and is set off by a comma after \"Ghana,\" so it needs a matching comma before it. Choice D is tempting, but a nonessential phrase that opens with a dash must also close with a dash, not a comma; B separates the subject from its verb \"won.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-013",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Many desert plants store water in their thick stems and ______ large saguaro cactus, for example, can hold hundreds of liters of water after a heavy rain.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "leaves, a",
+        "leaves; a",
+        "leaves, therefore, a",
+        "leaves a"
+      ],
+      "correct_index": 1,
+      "explanation": "The text contains two independent clauses: \"Many desert plants store water in their thick stems and leaves\" and \"a large saguaro cactus, for example, can hold hundreds of liters.\" A semicolon correctly joins them. Choice A creates a comma splice, C is still a comma splice because \"therefore\" is an adverb rather than a conjunction, and D runs the clauses together with no punctuation.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-014",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Bakers who make traditional sourdough bread need very little. Three ingredients—flour, water, and ______ are all that a basic loaf requires, since the starter that makes the dough rise is itself made from flour and water.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "salt,",
+        "salt;",
+        "salt",
+        "salt—"
+      ],
+      "correct_index": 3,
+      "explanation": "The list \"flour, water, and salt\" interrupts the subject \"Three ingredients\" and opens with a dash, so it must close with a dash before the verb \"are.\" Choice A is tempting because commas separate the items inside the list, but a comma cannot close an interruption that a dash opened; C leaves the interruption unclosed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-015",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The historian Priya Natarajan opens her lecture on medieval architecture with a question her students have rarely considered: why did so many European cathedrals take more than a century to ______",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "finish.",
+        "finish!",
+        "finish?",
+        "finish;"
+      ],
+      "correct_index": 2,
+      "explanation": "The words after the colon are a direct question: they begin with \"why did\" and ask something outright, so the sentence must end with a question mark. Choice A is tempting because the sentence begins as a statement, but the part that ends the sentence is the question itself; D cannot end a sentence.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-016",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The painter Hiroshi Tanabe mixed crushed oyster shell into his ______ applied the mixture in thin layers to give his canvases a soft, pearly glow.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "pigments and",
+        "pigments,",
+        "pigments;",
+        "pigments, he"
+      ],
+      "correct_index": 0,
+      "explanation": "The sentence has one subject, \"Hiroshi Tanabe,\" with two verbs, \"mixed\" and \"applied\"; two verbs that share a subject are joined by \"and\" with no comma needed. Choice D creates a comma splice by adding a second subject, \"he,\" after a comma, and B and C wrongly separate \"applied\" from the subject it belongs to.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-017",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "The bristlecone pines of California's White Mountains—some of which had already sprouted when the Great Pyramid of Giza was built, according to tree-ring ______ survive in thin, rocky soil where few other plants can grow.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "counts,",
+        "counts",
+        "counts—",
+        "counts;"
+      ],
+      "correct_index": 2,
+      "explanation": "The long interruption beginning \"some of which\" opens with a dash, so it must close with a dash before the main verb \"survive.\" Choice A is tempting because the phrase \"according to tree-ring counts\" is set off by a comma before it, but that comma belongs inside the interruption; only a dash can close what a dash opened.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-018",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "The geologist Marta Ilunga argues that the canyon's unusual shape was carved by two separate floods rather than ______ conclusion she supports with layers of sediment that record two distinct events, separated by thousands of years.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "one, a",
+        "one. A",
+        "one; a",
+        "one a"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase beginning \"a conclusion she supports\" has no main verb of its own; it is an appositive that renames the idea in the preceding clause, so it should be attached with a comma. Choice B turns that phrase into a sentence fragment, and C is wrong because a semicolon must be followed by an independent clause.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-019",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "Linguist Abel Ferreira's first dictionary of the Creole spoken on the Cape Verdean island of Fogo was printed in only a few hundred copies and drew little notice. His expanded second ______ became a standard reference for teachers across the islands.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "edition; however,",
+        "edition, however,",
+        "edition however,",
+        "edition, however"
+      ],
+      "correct_index": 1,
+      "explanation": "Here \"however\" interrupts a single clause, falling between the subject \"His expanded second edition\" and its verb \"became,\" so it is set off by a pair of commas. Choice A is tempting because \"however\" often follows a semicolon, but a semicolon would cut the subject off from its verb and leave two fragments; C and D each leave out one of the paired commas.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-020",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "After the town of Brightwater banned the dumping of factory waste into the Ostrander ______ the number of fish species recorded in the river doubled within a decade.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "River;",
+        "River,",
+        "River:",
+        "River, and"
+      ],
+      "correct_index": 1,
+      "explanation": "The sentence begins with a dependent clause (\"After the town of Brightwater banned...\"), and a comma correctly separates that introductory clause from the main clause. Choice A is wrong because a semicolon must join two independent clauses, and the first part cannot stand alone; D adds \"and,\" which leaves the main clause without a proper connection to the introductory clause.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-021",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Gray wolves were absent from Yellowstone National Park for about seventy years. They were brought back to the park in ______ scientists have been studying how their return affected the park's elk ever since.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "1995, and",
+        "1995 and,",
+        "1995, and,",
+        "1995; and,"
+      ],
+      "correct_index": 0,
+      "explanation": "The sentence joins two independent clauses with the coordinating conjunction \"and,\" so a comma belongs before \"and\" and no punctuation belongs after it. Choice C is tempting because it includes the needed comma, but the extra comma after \"and\" wrongly separates the conjunction from the clause it introduces; B and D place the punctuation in the wrong spots.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-022",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "Some towns are known for a single product. In the 1800s, factories in the English town of ______ made so many straw hats that its football club is still nicknamed \"the Hatters.\"",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Luton,",
+        "Luton;",
+        "Luton—",
+        "Luton"
+      ],
+      "correct_index": 3,
+      "explanation": "The subject of the sentence is \"factories in the English town of Luton,\" and its verb is \"made\"; no punctuation should come between a subject and its verb. Choice A is tempting because the subject is long, but a single comma between \"Luton\" and \"made\" splits the subject from the verb, and B and C do the same with other marks.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-023",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The Svalbard Global Seed Vault, built inside a mountain on a remote Norwegian ______ holds backup samples of seeds from gene banks around the world in case the originals are ever lost.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "island",
+        "island;",
+        "island—",
+        "island,"
+      ],
+      "correct_index": 3,
+      "explanation": "The phrase \"built inside a mountain on a remote Norwegian island\" is nonessential and opens with a comma after \"Vault,\" so it must close with a comma before the verb \"holds.\" Choice C is tempting because a dash can set off an interruption, but paired punctuation must match, and this interruption began with a comma; A leaves it unclosed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-024",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Agronomist Hana Sato expected the tomato plants that received the most water to grow the most fruit. The results surprised the research ______ the plants that received the least water produced the most fruit.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "team:",
+        "team, in fact,",
+        "team,",
+        "team"
+      ],
+      "correct_index": 0,
+      "explanation": "\"The results surprised the research team\" is an independent clause, and the clause after the blank explains exactly what was surprising, so a colon is correct. Choice B is tempting because \"in fact\" seems to connect the ideas, but it is an adverb phrase, not a conjunction, so it still leaves a comma splice; C is a plain comma splice.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-025",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Some birds, such as crows and ______ can solve puzzles that require several steps, like pulling a string to raise a stick and then using the stick to reach food.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "ravens",
+        "ravens,",
+        "ravens;",
+        "ravens—"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase \"such as crows and ravens\" gives examples and is nonessential, and it opens with a comma after \"birds,\" so it must close with a comma before the verb \"can solve.\" Choice A is tempting because no comma appears inside the phrase itself, but leaving out the closing comma leaves the interruption unfinished; D mixes a comma with a dash.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-026",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The first public library in the river town of Port Ellery opened in ______ only residents who paid a yearly fee could borrow books, but within two decades the fee had been dropped.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "1854, at first,",
+        "1854 at first,",
+        "1854, at first;",
+        "1854; at first,"
+      ],
+      "correct_index": 3,
+      "explanation": "\"The first public library... opened in 1854\" is an independent clause, and so is \"at first, only residents who paid a yearly fee could borrow books,\" so a semicolon must separate them; \"at first\" begins the second clause and is followed by a comma. Choice A is tempting, but joining two independent clauses with commas creates a comma splice, and C puts the semicolon after \"at first,\" leaving a fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-027",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "After reviewing more than forty proposals, the city's arts committee chose a ______ slender bronze statue of a dancer, sculpted by Nadia Osei—for the new plaza beside the train station.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "design, a",
+        "design: a",
+        "design—a",
+        "design; a"
+      ],
+      "correct_index": 2,
+      "explanation": "The phrase \"a slender bronze statue of a dancer, sculpted by Nadia Osei\" interrupts the sentence to describe the design, and it closes with a dash, so it must open with a dash too. Choice B is tempting because a colon can introduce a description, but a colon cannot pair with a closing dash, and the sentence continues after the interruption; A is tempting because of the comma inside the phrase, but a comma cannot pair with a dash either.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-028",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "Formed when a glacier carves out a valley that later floods with seawater, a fjord can be remarkably ______ Sognefjord reaches depths of more than 1,300 meters.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "deep; Norway's",
+        "deep, Norway's",
+        "deep Norway's",
+        "deep, for example, Norway's"
+      ],
+      "correct_index": 0,
+      "explanation": "Despite the long introductory phrase, the first part of the sentence (\"a fjord can be remarkably deep\") is an independent clause, and \"Norway's Sognefjord reaches depths of more than 1,300 meters\" is another, so a semicolon is needed between them. Choice D is tempting because \"for example\" seems to link the ideas, but it is not a conjunction, so it still creates a comma splice, as B does.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-029",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "Leah Brandt published six novels before she turned to writing poetry. Of those books, critics most admire the ______ The Glass Orchard, which follows three generations of a family of apple growers.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "novel,",
+        "novel;",
+        "novel.",
+        "novel"
+      ],
+      "correct_index": 3,
+      "explanation": "Because Brandt wrote six novels, the title \"The Glass Orchard\" is needed to identify which novel critics admire; an essential appositive like this takes no commas. Choice A is tempting because a comma already follows the title, but setting off the title with commas would treat it as extra information, as if \"the novel\" alone already identified the book; B and C cut the title off from the noun it identifies and leave a fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-030",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Drivers in the city had to take a long detour last spring. The old suspension bridge was closed to traffic for three ______ engineers replaced the steel cables that hold up its deck.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "days; while",
+        "days. While",
+        "days while",
+        "days, while,"
+      ],
+      "correct_index": 2,
+      "explanation": "The clause \"while engineers replaced the steel cables\" is a dependent clause that tells when the bridge was closed, and it can follow the main clause with no punctuation. Choice B is wrong because it makes the dependent clause a sentence fragment, and A is wrong because a semicolon must be followed by an independent clause, not a dependent one.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-031",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The Great Wall of China is not one continuous wall. It is a series of walls built and rebuilt by different dynasties over many ______ of the oldest sections are more than two thousand years old.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "centuries, some",
+        "centuries. Some",
+        "centuries some",
+        "centuries, indeed, some"
+      ],
+      "correct_index": 1,
+      "explanation": "\"It is a series of walls built and rebuilt by different dynasties over many centuries\" and \"Some of the oldest sections are more than two thousand years old\" are both complete sentences, so a period should separate them. Choice A creates a comma splice, D is also a comma splice because \"indeed\" is an adverb rather than a conjunction, and C runs the two sentences together.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-032",
+      "skill": "boundaries",
+      "difficulty": 1,
+      "passage": "The kakapo—a large, flightless parrot found only in New ______ is active mainly at night, when it climbs trees and feeds on leaves, seeds, and fruit.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Zealand—",
+        "Zealand,",
+        "Zealand",
+        "Zealand;"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase describing the kakapo opens with a dash after \"kakapo,\" so it must close with a matching dash before the verb \"is.\" Choice B is tempting because a comma could close a phrase that opened with a comma, but paired punctuation must match; C leaves the interruption unclosed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-033",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The Rosetta Stone was found in Egypt in 1799. Carved in 196 BCE, the Rosetta Stone records the same decree in three ______ allowed scholars in the 1820s to finally decipher Egyptian hieroglyphs.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "scripts, a feature that",
+        "scripts; a feature that",
+        "scripts. A feature that",
+        "scripts a feature that"
+      ],
+      "correct_index": 0,
+      "explanation": "The phrase \"a feature that allowed scholars... to finally decipher Egyptian hieroglyphs\" has no main verb of its own; it is an appositive describing the stone's three scripts, so a comma should attach it to the sentence. Choice B is wrong because a semicolon must be followed by an independent clause, and C turns the phrase into a sentence fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-034",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Almost no sunlight reaches ocean waters deeper than about 1,000 ______ many animals that live at those depths make their own light through a chemical reaction called bioluminescence.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "meters, therefore;",
+        "meters, therefore,",
+        "meters; therefore,",
+        "meters therefore,"
+      ],
+      "correct_index": 2,
+      "explanation": "The text contains two independent clauses, and \"therefore\" begins the second one, showing that the animals make light because the water is dark. A conjunctive adverb that begins a second clause takes a semicolon before it and a comma after it. Choice B creates a comma splice, and A attaches \"therefore\" to the first clause, which would make the darkness a result of some earlier idea when nothing comes before it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-035",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "Unlike the primary colors that painters traditionally mix, the three primary colors of light ______ red, green, and blue, which a screen combines in different amounts to produce every other color it shows.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "are:",
+        "are",
+        "are;",
+        "are—"
+      ],
+      "correct_index": 1,
+      "explanation": "The list \"red, green, and blue\" completes the verb \"are,\" so no punctuation should come between the verb and the list. Choice A is tempting because a colon often introduces a list, but a colon must follow a complete independent clause, and \"the three primary colors of light are\" is not complete without what follows it; C and D separate the verb from its complement in the same way.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-036",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "What allows certain fireflies to flash in near-perfect ______ remained unclear for decades. Video recordings made by biologist Rosa Delgado's team now suggest that each insect adjusts its timing to match the flashes it sees nearby.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "unison,",
+        "unison;",
+        "unison",
+        "unison:"
+      ],
+      "correct_index": 2,
+      "explanation": "The whole clause \"What allows certain fireflies to flash in near-perfect unison\" is the subject of the sentence, and \"remained\" is its verb, so no punctuation should separate them. Choice A is tempting because the subject is long and contains its own verb, \"allows,\" but a comma between a subject and its main verb is not standard; B and D also split the subject from the verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-037",
+      "skill": "boundaries",
+      "difficulty": 2,
+      "passage": "The duties of a nineteenth-century lighthouse keeper ______ trimming the lamp's wick, polishing the lens, and keeping a careful log of the weather and of passing ships.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "included",
+        "included:",
+        "included—",
+        "included;"
+      ],
+      "correct_index": 0,
+      "explanation": "The list \"trimming the lamp's wick, polishing the lens, and keeping a careful log\" is the object of the verb \"included,\" so no punctuation should come between them. Choice B is tempting because a colon often introduces a list, but a colon must follow a complete independent clause, and \"The duties... included\" is incomplete without its object.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-038",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "Planners estimate that the light-rail line, once its final segment opens next spring, will link the airport with the downtown business ______ the average trip between the two from ninety minutes to about forty.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "district; cutting",
+        "district, cutting",
+        "district. Cutting",
+        "district cutting"
+      ],
+      "correct_index": 1,
+      "explanation": "The phrase \"cutting the average trip... to about forty\" is a participial phrase with no subject of its own, so it cannot stand as a clause; it describes the result of the main clause and is attached with a comma. Choice A is wrong because a semicolon must be followed by an independent clause, C turns the phrase into a fragment, and D runs \"district\" into \"cutting\" so that it seems to describe the district.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-039",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "The archive's oldest maps, which were drawn by hand on sheepskin, and its earliest printed ______ stored in a vault where the temperature and humidity never change.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "atlases, are",
+        "atlases; are",
+        "atlases are",
+        "atlases—are"
+      ],
+      "correct_index": 2,
+      "explanation": "The sentence has a compound subject, \"The archive's oldest maps... and its earliest printed atlases,\" and its verb is \"are\"; no punctuation should separate the subject from the verb. Choice A is tempting because commas appear earlier in the subject, but those commas set off the nonessential clause \"which were drawn by hand on sheepskin\" and are already a complete pair.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-040",
+      "skill": "boundaries",
+      "difficulty": 3,
+      "passage": "People have made music for a very long time. Among the oldest known musical ______ flutes carved from the wing bones of vultures and swans, some of them more than 35,000 years old.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "instruments, are",
+        "instruments are:",
+        "instruments; are",
+        "instruments are"
+      ],
+      "correct_index": 3,
+      "explanation": "This sentence is inverted: its subject, \"flutes carved from the wing bones of vultures and swans,\" comes after its verb, \"are,\" and no punctuation should separate a verb from its subject. Choice B is tempting because the sentence seems to introduce examples, but a colon must follow a complete independent clause, and \"Among the oldest known musical instruments are\" is not one; A and C also split the verb from its subject.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-041",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The poet Eamon Rourke wrote to his three sisters almost every week for forty years. The collection of letters he sent to his ______ now housed at a university library in Dublin.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "sisters is",
+        "sisters are",
+        "sisters were",
+        "sisters have been"
+      ],
+      "correct_index": 0,
+      "explanation": "The subject of the verb is the singular noun \"collection,\" not \"letters\" or \"sisters,\" which are parts of phrases that come between the subject and the verb, so the singular verb \"is\" is needed. Choice B is tempting because the plural noun \"sisters\" sits right before the verb, but the verb must agree with its subject; C and D are plural as well.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-042",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The ruby-throated hummingbird can beat ______ wings more than fifty times per second, which lets it hover in place while it drinks nectar from a flower.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it's",
+        "its'",
+        "its",
+        "their"
+      ],
+      "correct_index": 2,
+      "explanation": "The blank needs a singular possessive pronoun that refers to \"the ruby-throated hummingbird,\" and \"its\" is that pronoun. Choice A is tempting, but \"it's\" is a contraction of \"it is\"; B is not a word in Standard English, and D is plural, so it does not agree with the singular noun \"hummingbird.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-043",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "The Harbor City Orchestra, which performs in a converted train station near the waterfront, ______ announced that its next season will feature only music by living composers.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "are having"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Orchestra\" is a collective noun treated here as a single group, as the singular pronoun \"its\" later in the sentence confirms, so it takes the singular verb \"has.\" Choice A is tempting because an orchestra is made up of many musicians, but the sentence treats the group as one unit; C would leave the sentence without a main verb, making it a fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-044",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "In 1891, the inventor Clara Holm received a patent for a lightweight folding ladder. Before that, she ______ in her father's workshop for nearly a decade, repairing plows and other farm equipment.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has worked",
+        "works",
+        "will have worked",
+        "had worked"
+      ],
+      "correct_index": 3,
+      "explanation": "The work in the workshop happened before another past event, the 1891 patent, so the past perfect \"had worked\" is needed. Choice A is tempting because it also describes earlier work, but the present perfect \"has worked\" connects an action to the present, not to a moment in the past; B and C are in the wrong time frame entirely.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-045",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "Having analyzed more than two thousand hours of recordings from microphones placed in the rainforest canopy, ______ that several frog species avoid calling at the same moment as their nearest neighbors.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "the conclusion of biologist Ana Ferro's team was",
+        "the recordings led biologist Ana Ferro's team to conclude",
+        "biologist Ana Ferro's team concluded",
+        "it was concluded by biologist Ana Ferro's team"
+      ],
+      "correct_index": 2,
+      "explanation": "An introductory phrase like \"Having analyzed more than two thousand hours of recordings\" must be followed by the person or group that did the analyzing, and that is \"biologist Ana Ferro's team.\" Choice B is tempting because it mentions the team, but it makes \"the recordings\" the subject, saying the recordings analyzed themselves; A and D also place something other than the team right after the phrase.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-046",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "Beneath the town's main square, which was first paved with stone in the 1600s, ______ a network of narrow tunnels that merchants once used to store barrels of wine.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "lies",
+        "lie",
+        "lying",
+        "have lain"
+      ],
+      "correct_index": 0,
+      "explanation": "This sentence is inverted, so its subject, \"a network of narrow tunnels,\" comes after the verb; the core of that subject is the singular noun \"network,\" so the singular verb \"lies\" is needed. Choice B is tempting because the plural nouns \"tunnels\" and \"barrels\" appear nearby, but they are not the subject; C would leave the sentence with no main verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-047",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "Every year, the science fair at Lincoln Middle School ends with a public exhibit. This year, more than eighty students entered, and all of the ______ projects will be displayed in the gym, where families can vote for a favorite.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "student's",
+        "students",
+        "students'",
+        "students's"
+      ],
+      "correct_index": 2,
+      "explanation": "The projects belong to many students, so the plural possessive \"students'\" is needed; a plural noun ending in s shows possession with an apostrophe after the s. Choice A is tempting, but \"student's\" refers to the projects of only one student, and B is a plain plural with no apostrophe to show possession.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-048",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "The first cameras sold to the public in the 1840s were heavy wooden boxes mounted on tripods. Because ______ needed exposures that lasted many seconds, portrait studios often used hidden metal braces to hold sitters' heads still.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "it",
+        "they",
+        "its",
+        "their"
+      ],
+      "correct_index": 1,
+      "explanation": "The pronoun refers to \"the first cameras,\" a plural noun, so the plural subject pronoun \"they\" is needed. Choice A is tempting because each camera is a single box, but \"it\" does not agree with the plural antecedent; C and D are possessive forms, which cannot act as the subject of the verb \"needed.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-049",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Born in a small fishing village on the coast of Portugal, ______ the sea into nearly every painting, even his formal portraits of city officials.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Rui Abreu's style brought",
+        "the work of Rui Abreu brought",
+        "Rui Abreu's brush brought",
+        "the painter Rui Abreu brought"
+      ],
+      "correct_index": 3,
+      "explanation": "The introductory phrase \"Born in a small fishing village\" describes a person, so the noun right after it must name that person: \"the painter Rui Abreu.\" Choice A is tempting because it includes Abreu's name, but grammatically it says his style was born in the village; B and C make the same error with his work and his brush.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-050",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Before 1866, news traveled between Europe and North America only by ship, a trip that took more than a week. After the first lasting transatlantic telegraph cable began operating that year, a message ______ the ocean in a matter of minutes.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "could cross",
+        "can cross",
+        "will cross",
+        "has crossed"
+      ],
+      "correct_index": 0,
+      "explanation": "The passage describes events in the past (\"Before 1866,\" \"began operating that year\"), so the verb should also be in a past form: \"could cross.\" Choice B is tempting because messages still cross the ocean quickly today, but the sentence describes what became possible in 1866, so the present tense breaks the time frame; C and D also do not fit a past event.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-051",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "Sea otters spend most of their lives in the water, even when they rest. Some wrap strands of kelp around their bodies while ______ sleeping so that the current does not carry them away.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "their",
+        "there",
+        "theyre",
+        "they're"
+      ],
+      "correct_index": 3,
+      "explanation": "The blank needs a subject and a verb meaning \"they are\" (\"while they are sleeping\"), and \"they're\" is the contraction of \"they are.\" Choice A is tempting because \"their\" appears earlier in the text, but it is a possessive pronoun and cannot serve as a subject; B refers to a place, and C is missing the apostrophe the contraction requires.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-052",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The red panda and the giant panda both ______ mostly bamboo, but despite their shared name and diet, the two animals are not closely related.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "eats",
+        "eat",
+        "has eaten",
+        "is eating"
+      ],
+      "correct_index": 1,
+      "explanation": "The subject \"The red panda and the giant panda\" is two nouns joined by \"and,\" so it is plural and takes the plural verb \"eat.\" Choice A is tempting because the noun closest to the verb, \"giant panda,\" is singular, but the verb must agree with the whole compound subject; C and D are singular too.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-053",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The Maple Street Community Garden had its best harvest ever last summer. In August alone, the garden's volunteers ______ more than 400 kilograms of vegetables to a local food bank.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "donate",
+        "will donate",
+        "have been donating",
+        "donated"
+      ],
+      "correct_index": 3,
+      "explanation": "The text describes a completed event in the past (\"last summer,\" \"In August\"), so the simple past tense \"donated\" is needed. Choice C is tempting because it describes giving over a period of time, but \"have been donating\" suggests the giving continues into the present, which conflicts with the past time frame; A and B are in the present and future.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-054",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "At the end of the robotics season, our mentor, Mr. Adeyemi, surprised my teammate Jordan and ______ with an award for the most creative design of the year.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "I",
+        "myself",
+        "me",
+        "mine"
+      ],
+      "correct_index": 2,
+      "explanation": "The blank is part of the object of the verb \"surprised\" (he surprised Jordan and ___), so the object pronoun \"me\" is needed; removing \"Jordan and\" shows that \"surprised me\" is correct. Choice A is tempting because \"Jordan and I\" can sound more formal, but \"I\" is a subject pronoun; B is reflexive and should be used only when the subject and object are the same person.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-055",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Each of the twelve footbridges that cross the canal in the old part of the city ______ painted a different color, so residents often give directions by naming the bridges.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "has been",
+        "have been",
+        "were",
+        "are"
+      ],
+      "correct_index": 0,
+      "explanation": "The subject of the sentence is \"Each,\" which is singular, so it takes the singular verb \"has been.\" Choice B is tempting because the sentence names twelve footbridges, but the plural \"footbridges\" belongs to the phrase \"of the twelve footbridges,\" not to the subject; C and D are also plural.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-056",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "Norse sailors reached North America about five hundred years before Columbus. Written in Old Norse during the thirteenth century, ______ describe voyages from Greenland to a coastal land that the sailors called Vinland.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "two sagas that historians have long studied",
+        "historians have long studied two sagas that",
+        "historians agree that two sagas",
+        "according to historians, two sagas that"
+      ],
+      "correct_index": 0,
+      "explanation": "The introductory phrase \"Written in Old Norse during the thirteenth century\" must be followed by the thing that was written, the sagas; choice A places \"two sagas\" right after the phrase and gives the sentence a complete main clause (\"two sagas... describe\"). Choice B is tempting because it uses the same words, but it says that historians were written in Old Norse; C makes the same error, and D leaves the sentence without a main verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-057",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "The plan to sell the museum's oldest painting was dropped within a week. Neither the director who proposed it nor the trustees who had first supported it ______ willing to defend the idea once longtime visitors began to protest.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "was",
+        "were",
+        "has been",
+        "being"
+      ],
+      "correct_index": 1,
+      "explanation": "When two subjects are joined by \"neither... nor,\" the verb agrees with the subject closer to it; here that subject is the plural noun \"trustees,\" so the plural verb \"were\" is needed. Choice A is tempting because \"director\" and the singular \"it\" appear in the sentence, but neither controls the verb; C is singular, and D would leave the sentence without a main verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-058",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Since the town of Harlow added protected bike lanes along its main avenue in 2015, the number of people who ride bicycles to work ______ every year.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "rose",
+        "rises",
+        "had risen",
+        "has risen"
+      ],
+      "correct_index": 3,
+      "explanation": "A sentence that describes a change from a past starting point (\"Since... 2015\") up to the present calls for the present perfect tense, \"has risen.\" Choice A is tempting because 2015 is in the past, but the simple past \"rose\" does not fit with \"since,\" which connects the past to now; C, the past perfect, would need a later past event to come before.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-059",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "The Pompeii worm, which builds its papery tubes on the sides of hydrothermal vents deep on the floor of the Pacific Ocean, ______ water temperatures that would kill most other animals.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "tolerating",
+        "to tolerate",
+        "tolerates",
+        "having tolerated"
+      ],
+      "correct_index": 2,
+      "explanation": "The subject \"The Pompeii worm\" needs a main verb, and the clause beginning \"which builds\" is only a description of the subject, so the finite verb \"tolerates\" is required. Choice A is tempting because the long description makes the sentence seem complete, but \"tolerating,\" like B and D, is not a finite verb, so it would leave the sentence a fragment.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-060",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The architect Amira Haddad, ______ buildings use rainwater collected on their roofs to help cool the rooms below, spoke about her work at a conference in Toronto.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "whose",
+        "who's",
+        "who",
+        "whom"
+      ],
+      "correct_index": 0,
+      "explanation": "The blank introduces a clause describing buildings that belong to Haddad, so the possessive relative pronoun \"whose\" is needed. Choice B is tempting because it sounds the same, but \"who's\" is a contraction of \"who is\"; C and D cannot show possession.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-061",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "The fishing village of Port Alder sits at the top of a steep cliff above the sea. The sound of the waves breaking against the rocks ______ audible from almost every house in the village.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_index": 0,
+      "explanation": "The subject of the sentence is the singular noun \"sound,\" so it takes the singular verb \"is.\" Choice B is tempting because the plural nouns \"waves\" and \"rocks\" come between the subject and the verb, but they are part of the phrase \"of the waves breaking against the rocks\"; C and D are also plural.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-062",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "Leo Marsh, a wildlife photographer, spent last summer in the West. While hiking along a high ridge in Colorado's Rocky Mountains, ______ a herd of bighorn sheep grazing on the slope below.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Leo Marsh's camera captured",
+        "Leo Marsh spotted",
+        "the trail gave Leo Marsh a view of",
+        "Leo Marsh's attention was drawn to"
+      ],
+      "correct_index": 1,
+      "explanation": "The introductory phrase \"While hiking along a high ridge\" describes a person, so the subject right after it must be the person who was hiking, Leo Marsh. Choice A is tempting because it names Marsh, but its subject is \"camera,\" so it says the camera was hiking; C and D make the same error with \"the trail\" and \"attention.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-063",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "In the dry regions of the American Southwest, the mesquite survives by tapping water deep underground. A single mesquite ______ can reach water more than 40 meters below the surface.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "trees roots",
+        "trees' roots",
+        "tree's roots",
+        "tree's root's"
+      ],
+      "correct_index": 2,
+      "explanation": "The roots belong to one tree (\"A single mesquite\"), so the singular possessive \"tree's\" is needed, and \"roots\" is a plain plural that does not own anything. Choice B is tempting, but \"trees'\" is a plural possessive and does not fit \"A single\"; D wrongly adds a possessive apostrophe to \"roots.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-064",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "By the time the hikers reached the mountain lake in late October, its surface had already ______ solid, so they walked straight across it instead of following the long trail around the shore.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "froze",
+        "frozen",
+        "freezed",
+        "freeze"
+      ],
+      "correct_index": 1,
+      "explanation": "After the helping verb \"had,\" the past participle is required, and the past participle of \"freeze\" is \"frozen.\" Choice A is tempting because \"froze\" is a past-tense form, but it is the simple past, which cannot follow \"had\"; C is not a standard form of the verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-065",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "This year the Hollis Prize, which honors work that makes clean energy more affordable, went to the chemist Ruth Adair, ______ the judges agreed had done the most to lower the cost of solar panels.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "correct_index": 0,
+      "explanation": "The pronoun is the subject of the verb \"had done\" (the judges agreed that she had done the most), so the subject form \"who\" is needed; the words \"the judges agreed\" only interrupt the clause. Choice B is tempting because \"whom\" comes right before another subject, \"the judges,\" but \"whom\" is an object form; C shows possession, and D is not used for people.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-066",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Ten years ago, volunteers began restoring a drained wetland at the edge of Fenwick State Park. Since then, the number of bird species recorded in the park ______ doubled.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have",
+        "were",
+        "are",
+        "has"
+      ],
+      "correct_index": 3,
+      "explanation": "The subject \"the number\" is singular (it refers to one total), so it takes the singular verb \"has\"; the present perfect also fits \"Since then.\" Choice A is tempting because the plural \"species\" sits next to the verb, but \"species\" belongs to the phrase \"of bird species\" and is not the subject.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-067",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "Mara stepped out onto the porch and looked across the field toward the hills. The evening wind ______ the tall grass into long silver waves, and somewhere beyond the fence a dog was barking.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "pushes",
+        "pushed",
+        "will push",
+        "has pushed"
+      ],
+      "correct_index": 1,
+      "explanation": "The story is told in the past tense (\"stepped,\" \"looked,\" \"was barking\"), so the verb in the blank should also be past: \"pushed.\" Choice A is tempting because the scene feels vivid and immediate, but switching to the present tense breaks the passage's time frame; C and D do not fit it either.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-068",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "As a teenager in Nairobi, ______ by watching her grandmother tend a small garden of medicinal herbs, a pastime that later led to a career in plant chemistry.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "Njeri Kamau's curiosity about plants first began",
+        "the botanist Njeri Kamau first became curious about plants",
+        "plants first fascinated the botanist Njeri Kamau",
+        "the botanist Njeri Kamau's interest in plants began"
+      ],
+      "correct_index": 1,
+      "explanation": "The introductory phrase \"As a teenager in Nairobi\" describes a person, so the subject that follows must be that person, \"the botanist Njeri Kamau.\" Choice D is tempting because Kamau's name comes first, but the possessive makes \"interest\" the subject, which says her interest was a teenager; A makes the same error, and C makes \"plants\" the subject.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-069",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "Studying the tiny bubbles of air trapped in Antarctic ice cores, some of which formed hundreds of thousands of years ago, ______ scientists to measure how carbon dioxide levels in the atmosphere have changed over time.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "have allowed",
+        "allowing",
+        "has allowed",
+        "were allowing"
+      ],
+      "correct_index": 2,
+      "explanation": "The subject of the sentence is the gerund phrase \"Studying the tiny bubbles of air,\" and a gerund phrase is singular, so it takes the singular verb \"has allowed.\" Choice A is tempting because plural nouns such as \"bubbles,\" \"cores,\" and \"years\" come before the blank, but none of them is the subject; B would leave the sentence without a main verb.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-070",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "In 1959, twelve countries signed the Antarctic Treaty, agreeing to use the continent only for peaceful purposes and to share the results of ______ scientific research there.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "its",
+        "it's",
+        "their",
+        "they're"
+      ],
+      "correct_index": 2,
+      "explanation": "The research belongs to the countries that signed the treaty, so the plural possessive pronoun \"their\" is needed to agree with \"twelve countries.\" Choice A is tempting because the singular nouns \"treaty\" and \"continent\" appear nearby, but neither one carries out research; B and D are contractions, not possessives.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-071",
+      "skill": "form_structure_sense",
+      "difficulty": 1,
+      "passage": "Before refrigerators, people found other ways to keep food cool. In the limestone hills above Elodie Brun's childhood village, there ______ several cool, damp caves where farmers once left wheels of cheese to age.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "is",
+        "are",
+        "has been",
+        "was"
+      ],
+      "correct_index": 1,
+      "explanation": "In a sentence that begins with \"there,\" the subject comes after the verb; here the subject is the plural \"several cool, damp caves,\" so the plural verb \"are\" is needed. Choice A is tempting because \"there is\" is a common phrase, but it is singular and does not agree with \"caves\"; C and D are singular as well.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-072",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "One sculpture has greeted art students in Castelmare for generations. Carved from a single block of white marble, ______ near the entrance of the old Castelmare art academy for more than two centuries.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "visitors have admired a statue of a seated lion",
+        "the sculptor placed a statue of a seated lion",
+        "the city has kept a statue of a seated lion",
+        "a statue of a seated lion has stood"
+      ],
+      "correct_index": 3,
+      "explanation": "The introductory phrase \"Carved from a single block of white marble\" describes the statue, so \"a statue of a seated lion\" must come right after it as the subject of the sentence. Choice A is tempting because it mentions the statue, but its subject is \"visitors,\" so it says the visitors were carved from marble; B and C make the same error with \"the sculptor\" and \"the city.\"",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-073",
+      "skill": "form_structure_sense",
+      "difficulty": 2,
+      "passage": "The Westbrook Public Library is moving to a larger building across the street. By the time the new building opens next fall, volunteers ______ more than 50,000 books from the old shelves to the new ones.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "will have moved",
+        "had moved",
+        "have moved",
+        "moved"
+      ],
+      "correct_index": 0,
+      "explanation": "The moving will be finished before a future event (\"By the time the new building opens next fall\"), so the future perfect tense \"will have moved\" is needed. Choice B is tempting because \"By the time\" often appears with the past perfect, but \"had moved\" describes the past, not the future; C and D also place the action in the wrong time.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-074",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "The violinist Sofia Lindgren, as well as the two cellists who joined her for the final piece of the evening, ______ trained at the same small music conservatory outside Vienna.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "were",
+        "have been",
+        "was",
+        "are"
+      ],
+      "correct_index": 2,
+      "explanation": "A phrase that begins with \"as well as\" adds information but does not make the subject plural; the subject is still the singular \"The violinist Sofia Lindgren,\" so the singular verb \"was\" is needed. Choice A is tempting because the sentence mentions three musicians, but \"the two cellists\" is part of the \"as well as\" phrase, not part of the subject; B and D are plural too.",
+      "data_table": null
+    },
+    {
+      "id": "rw-conv-075",
+      "skill": "form_structure_sense",
+      "difficulty": 3,
+      "passage": "Every autumn, monarch butterflies from eastern North America fly as far as 4,000 kilometers to mountain forests in central Mexico, where, as researchers first documented in the 1970s, they ______ the winter clustered by the thousands on the branches of fir trees.",
+      "prompt": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+      "options": [
+        "spent",
+        "had spent",
+        "will have spent",
+        "spend"
+      ],
+      "correct_index": 3,
+      "explanation": "The passage describes something that happens every year (\"Every autumn... fly\"), so the verb should be in the present tense: \"spend.\" Choice A is tempting because the nearby phrase \"first documented in the 1970s\" is in the past, but that phrase only says when researchers first recorded the behavior, which still happens today; B and C do not fit the passage's present time frame.",
+      "data_table": null
+    }
+  ]
+}

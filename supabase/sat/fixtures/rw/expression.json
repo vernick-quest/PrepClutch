@@ -1,0 +1,37 @@
+{
+  "domain": "expression",
+  "questions": [
+    {
+      "id": "rw-expr-901",
+      "skill": "rhetorical_synthesis",
+      "difficulty": 2,
+      "passage": "While researching a topic, a student has taken the following notes:\n- The fictional Alder Bridge was built in 1912 across the Wren River.\n- It was the first bridge in the region made of reinforced concrete.\n- Engineers at the time doubted that concrete could survive the river's spring floods.\n- The bridge is still in use today and has never closed because of flooding.",
+      "prompt": "The student wants to emphasize that the engineers' doubts proved wrong. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+      "options": [
+        "The Alder Bridge, built across the Wren River in 1912, was the region's first concrete bridge.",
+        "Engineers in 1912 were unsure whether concrete could hold up during the Wren River's floods.",
+        "Engineers doubted that concrete could survive the floods, yet the bridge has never closed.",
+        "The Wren River floods every spring, and the Alder Bridge has crossed it since the year 1912."
+      ],
+      "correct_index": 2,
+      "explanation": "Only C sets the engineers' doubt against the result, a bridge that has never closed because of flooding, so it shows the doubts were wrong. B is tempting because it mentions the doubts, but it never says how the bridge actually held up.",
+      "data_table": null
+    },
+    {
+      "id": "rw-expr-902",
+      "skill": "transitions",
+      "difficulty": 1,
+      "passage": "The fictional painter Tomas Erlund rarely left his small island studio. ______ his landscapes show places he never visited, from desert canyons to frozen northern coasts, all painted from photographs that his friends mailed to him over the years.",
+      "prompt": "Which choice completes the text with the most logical transition?",
+      "options": [
+        "Similarly,",
+        "Nevertheless,",
+        "For example,",
+        "As a result,"
+      ],
+      "correct_index": 1,
+      "explanation": "Erlund rarely left his studio, yet his paintings show faraway places, so the second sentence contrasts with the first and Nevertheless (B) fits. As a result (D) is tempting, but staying home did not cause him to paint distant places; the photographs did.",
+      "data_table": null
+    }
+  ]
+}

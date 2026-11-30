@@ -1,0 +1,1205 @@
+{
+  "domain": "craft_structure",
+  "questions": [
+    {
+      "id": "rw-craft-001",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Arctic terns make one of the longest migrations of any animal, flying each year from the Arctic to the Antarctic and back. Biologist Mara Lindqvist attached tiny trackers to a group of terns and was amazed by the results: the distance each tern covered in a single year ______ that of any other bird she had ever tracked.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "copied",
+        "exceeded",
+        "shortened",
+        "concealed"
+      ],
+      "correct_index": 1,
+      "explanation": "Lindqvist was amazed because the terns flew farther than any other bird she had tracked, so their distance exceeded, or was greater than, the others. Choice A (copied) would mean the distances were the same, which would not be amazing, and a distance cannot shorten (C) or conceal (D) another distance.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-002",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Before electric refrigerators became common, many households kept food cold with blocks of ice cut from frozen lakes in winter. The ice was stored in thick-walled buildings packed with sawdust, which ______ the blocks from melting for months.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "kept",
+        "released",
+        "invited",
+        "measured"
+      ],
+      "correct_index": 0,
+      "explanation": "Sawdust insulated the ice, so it kept the blocks from melting; \"kept ... from\" means stopped. Choice B (released) and choice C (invited) suggest the opposite of protection, and choice D (measured) does not describe what insulation does.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-003",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "In Ilse Varga's novel The Lantern Road, the young narrator rarely speaks in class. Yet when her teacher asks the students to describe the river, she raises her hand at once, eager to share what she has noticed on her daily walks. Her usual silence, the novel suggests, comes from shyness rather than from a lack of ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "interest",
+        "volume",
+        "patience",
+        "fear"
+      ],
+      "correct_index": 0,
+      "explanation": "The narrator is eager to talk about the river, which shows that she cares about the subject; her silence is not caused by a lack of interest. Choice D (fear) is tempting because shyness involves nervousness, but \"a lack of fear\" would mean she is bold, which the text does not say.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-004",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Economist Theo Barrera studied how small towns respond when a large factory closes. He found that towns with many small businesses recovered more quickly than towns that had depended on a single employer. In his view, a variety of businesses made a town's economy more ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "fragile",
+        "predictable",
+        "resilient",
+        "isolated"
+      ],
+      "correct_index": 2,
+      "explanation": "Towns with many businesses bounced back faster, so their economies were more resilient, or able to recover from setbacks. Choice B (predictable) is tempting, but the study was about recovering quickly, not about being easy to forecast; choice A (fragile) is the reverse of the finding.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-005",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Painter Odile Ferrant was known for working quickly, often finishing a canvas in a single afternoon. Her late landscapes, however, show a very different approach: she applied thin layers of paint over many months, letting each one dry completely before adding the next. Critics have described these works as the product of ______ effort.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "hasty",
+        "accidental",
+        "painstaking",
+        "half-hearted"
+      ],
+      "correct_index": 2,
+      "explanation": "Months of careful layering show extremely careful, patient work, which is what painstaking means. Choice A (hasty) describes her early habit, which the word \"however\" sets in contrast with the late landscapes, and nothing in the text suggests the effort was accidental (B) or half-hearted (D).",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-006",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Many plants respond to drought by closing the tiny pores on their leaves, called stomata, which reduces water loss. Botanist Kwame Asante observed that one desert shrub closed its stomata within minutes of the soil drying out, a response so rapid that he described it as nearly ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "gradual",
+        "indiscriminate",
+        "deliberate",
+        "instantaneous"
+      ],
+      "correct_index": 3,
+      "explanation": "A response that happens within minutes and is called \"so rapid\" is nearly instantaneous, or immediate. Choice A (gradual) is the opposite of rapid, and choice C (deliberate) describes intention, not speed.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-007",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Historians once assumed that medieval world maps were drawn mainly to help travelers find their way. Historian Leena Haddad argues that this assumption ______ the maps' purpose: many were designed to present religious and historical ideas, and their makers cared little about accurate distances.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "clarifies",
+        "exaggerates",
+        "substantiates",
+        "misconstrues"
+      ],
+      "correct_index": 3,
+      "explanation": "Haddad says the maps had a different purpose than historians assumed, so the old view misunderstands, or misconstrues, that purpose. Choice B (exaggerates) is tempting because it is also critical, but Haddad does not say the old view overstated a real purpose; she says it got the purpose wrong.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-008",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "The old fisherman in Tomas Reyna's short story says little about his years at sea. When his grandson asks about the storm that wrecked his first boat, the old man only shrugs and turns back to mending his nets. His ______ about the past leaves the boy to imagine the rest of the story himself.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "enthusiasm",
+        "confusion",
+        "honesty",
+        "reticence"
+      ],
+      "correct_index": 3,
+      "explanation": "The fisherman says little and avoids the question, which is reticence, an unwillingness to talk. Choice B (confusion) is tempting, but nothing suggests he cannot remember the storm; he simply chooses not to describe it, and choice A (enthusiasm) is the reverse.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-009",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Astronomer Priya Desai's measurements of a distant star were at first dismissed as instrument error, because the dimming she recorded followed no regular pattern. Later observations by two other teams, however, ______ her data: they recorded the same irregular dips in brightness, strengthening the case that clouds of dust orbit the star.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "supplanted",
+        "qualified",
+        "corroborated",
+        "misrepresented"
+      ],
+      "correct_index": 2,
+      "explanation": "The other teams recorded the same dips, which confirms, or corroborates, Desai's data. Choice B (qualified) would mean they limited or added conditions to her findings, and choice A (supplanted) would mean they replaced her data, but the text says they matched it.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-010",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Linguist Ana Folau notes that people often assume the slang of their teenage years will remain part of the language. In fact, she argues, most slang is ______: her survey of dictionaries from the past century found that the majority of slang terms dropped out of use within two decades of first being recorded.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "ubiquitous",
+        "ephemeral",
+        "archaic",
+        "ambiguous"
+      ],
+      "correct_index": 1,
+      "explanation": "Slang that disappears within twenty years is short-lived, which is what ephemeral means. Choice C (archaic) is tempting because the terms end up old-fashioned, but archaic describes words that are old, not words that last only a short time; choice A (ubiquitous) means found everywhere.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-011",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "For most of history, people who needed to see after dark relied on candles and oil lamps, which gave off weak, flickering light. Electric light bulbs, which became common in many cities in the early 1900s, ______ homes and streets far more brightly and steadily than flames could.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "darkened",
+        "lit",
+        "concealed",
+        "cooled"
+      ],
+      "correct_index": 1,
+      "explanation": "The text contrasts the weak light of flames with light bulbs that worked \"far more brightly and steadily,\" so the bulbs lit homes and streets. Choice A (darkened) is the reverse of what light bulbs do, and choice C (concealed) and choice D (cooled) do not describe giving light.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-012",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Octopuses can change the color and texture of their skin in less than a second. Marine biologist Jun Takeda filmed octopuses resting on rocks and coral and found that their skin often matched the background so closely that the animals were difficult to ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "spot",
+        "feed",
+        "hear",
+        "trust"
+      ],
+      "correct_index": 0,
+      "explanation": "Skin that matches the background makes an animal hard to see, or spot. Choice B (feed) and choice C (hear) have nothing to do with camouflage, which works by fooling the eye, and choice D (trust) does not fit the scientific description.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-013",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Psychologist Helena Moreau asked volunteers to estimate how long they had waited in a line. Volunteers who had been given a puzzle to work on reported much shorter waits than those who had nothing to do, even though both groups waited exactly ten minutes. Moreau concluded that being occupied ______ people's sense of how much time has passed.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "confirms",
+        "lengthens",
+        "distorts",
+        "records"
+      ],
+      "correct_index": 2,
+      "explanation": "Both groups waited the same ten minutes, but the busy group misjudged the wait as shorter, so being occupied distorts, or bends, their sense of time. Choice B (lengthens) is the reverse, since the puzzle made the wait seem shorter, and choice A (confirms) would mean their estimates were accurate.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-014",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Composer Rafael Lindqvist-Ochoa wrote his early symphonies for huge orchestras of more than a hundred players. In his final years, he turned to pieces for just three or four instruments, saying he wanted listeners to hear every line clearly. Reviewers praised the ______ of these late works, in which no note seems unnecessary.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "grandeur",
+        "obscurity",
+        "volume",
+        "economy"
+      ],
+      "correct_index": 3,
+      "explanation": "Here economy means the careful, efficient use of materials, which matches small pieces in which no note seems unnecessary. Choice A (grandeur) is tempting because it is a word of praise, but it describes the huge early symphonies, not the spare late pieces.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-015",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "In Mirela Dunlevy's novel, Grandmother Ruth insists on walking to the market every morning, even after a fall leaves her needing a cane. When her son offers to drive her, she waves him away, declaring that she has managed on her own for eighty years and intends to keep doing so. Ruth is portrayed as fiercely ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "independent",
+        "forgetful",
+        "cautious",
+        "sentimental"
+      ],
+      "correct_index": 0,
+      "explanation": "Ruth refuses help and insists on doing things on her own, so she is fiercely independent. Choice C (cautious) is tempting because she has had a fall, but she ignores the safer option her son offers, which is the opposite of caution.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-016",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Volcanic eruptions can affect weather far from where they occur. When a large eruption sends fine particles high into the atmosphere, those particles reflect some incoming sunlight back into space. As a result, average temperatures across large regions may ______ slightly for a year or two after the eruption.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "rise",
+        "persist",
+        "decline",
+        "accelerate"
+      ],
+      "correct_index": 2,
+      "explanation": "If less sunlight reaches the ground, temperatures go down, so they decline. Choice A (rise) is the reverse of the effect described, and temperatures cannot \"persist slightly\" (B) or \"accelerate\" (D).",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-017",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Sociologist Wren Adeyemi-Park studied neighborhood associations in three cities. She expected that associations with larger memberships would be more effective at solving local problems, but her data told a more ______ story: larger groups did win more city grants, yet smaller groups settled disputes between neighbors far more often.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "nuanced",
+        "favorable",
+        "predictable",
+        "contentious"
+      ],
+      "correct_index": 0,
+      "explanation": "The results were mixed, with each kind of group doing better at something, so the story was more nuanced, or full of fine distinctions, than her simple expectation. Choice D (contentious) is tempting because the passage mentions disputes, but the story told by the data is not itself quarrelsome; choice C (predictable) is the reverse, since the data surprised her.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-018",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Paleontologist Idris Calloway argues that a newly described fossil should not yet be classified as an early bird. Although the specimen has feathers, he notes, so did many dinosaurs that were only distantly related to birds; feathers alone are therefore not ______ evidence of the animal's place in the bird lineage.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "relevant",
+        "superficial",
+        "available",
+        "conclusive"
+      ],
+      "correct_index": 3,
+      "explanation": "Calloway's point is that feathers are not enough, by themselves, to settle the question, so they are not conclusive evidence. Choice A (relevant) is tempting, but he does not say feathers have nothing to do with the question, only that other feathered animals keep them from being decisive.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-019",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Historian Corinne Lahiri argues that the letters of eighteenth-century merchants are a richer source than their account books. The account books record prices and quantities, she grants, but the letters reveal the rumors, worries, and personal ties that shaped those deals. For Lahiri, the account books are useful but ______ without the letters.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "inaccurate",
+        "indispensable",
+        "incomplete",
+        "incomprehensible"
+      ],
+      "correct_index": 2,
+      "explanation": "Lahiri says the account books leave out the human side of trade that the letters supply, so on their own they are incomplete. Choice A (inaccurate) is tempting, but she never says the books' numbers are wrong, and choice D (incomprehensible) is too extreme, since she calls the books useful.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-020",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Poet Selma Ingvarsson rarely explains the images in her poems. A heron, a cracked bowl, or a lit window may appear without comment, and readers are left to decide what each one means. Some critics find this approach frustrating, but her admirers argue that the poems' ______ is precisely what invites readers to return to them again and again.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "transparency",
+        "ambiguity",
+        "concision",
+        "didacticism"
+      ],
+      "correct_index": 1,
+      "explanation": "Images that appear without explanation, leaving readers to decide their meaning, give the poems ambiguity, or openness to more than one reading. Choice C (concision) is tempting, but the passage says nothing about the poems being short, and choice A (transparency) and choice D (didacticism, a habit of teaching lessons) are the reverse of leaving meaning unexplained.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-021",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Sociologist Dalia Rosenfeld studied what happened when the town of Westbrook began opening its public library on Sunday afternoons. Attendance on Sundays grew steadily all year. By the end of the first year, the number of weekly Sunday visitors had more than ______, rising from about 300 to nearly 700.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "doubled",
+        "vanished",
+        "slowed",
+        "shrank"
+      ],
+      "correct_index": 0,
+      "explanation": "A rise from about 300 to nearly 700 is more than twice as many, so the number more than doubled. Choice D (shrank) and choice B (vanished) are the reverse of a rise, and \"more than slowed\" (C) does not make sense.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-022",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "Most of photographer Ines Calderon's early work shows crowded city streets. Her later photographs, by contrast, are nearly empty: a single chair in a field, a lone boat on a gray lake. These quiet images reflect her growing interest in ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "noise",
+        "solitude",
+        "fashion",
+        "celebrity"
+      ],
+      "correct_index": 1,
+      "explanation": "Images of a single chair and a lone boat show being alone, which is solitude. Choice A (noise) is the reverse, since the text calls the images quiet and contrasts them with crowded streets.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-023",
+      "skill": "words_in_context",
+      "difficulty": 1,
+      "passage": "The wood frog, found across much of North America, survives the winter in a remarkable way: much of the water in its body freezes, and its heart stops beating. When temperatures rise in spring, the frog thaws, its heart starts again, and within hours it ______ and hops away.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "hibernates",
+        "freezes",
+        "multiplies",
+        "revives"
+      ],
+      "correct_index": 3,
+      "explanation": "A frog whose heart starts again and that hops away has come back to life, or revived. Choice A (hibernates) is tempting because it is linked to winter, but the frog is waking up in spring, not settling in for the winter, and choice B (freezes) is the reverse of thawing.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-024",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "In the 1850s, much of Chicago sat on low, swampy ground, and its streets often turned to mud. To improve drainage, the city decided to raise many of its streets by several feet. Because existing buildings would otherwise sit below the new street level, workers used hundreds of jackscrews to ______ entire brick buildings.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "dismantle",
+        "elevate",
+        "reinforce",
+        "relocate"
+      ],
+      "correct_index": 1,
+      "explanation": "The streets were being raised, so the buildings had to be lifted to match them; the workers used jackscrews to elevate the buildings. Choice D (relocate) is tempting because it also describes moving a building, but the problem was the buildings' height, not their location.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-025",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Anthropologist Nadia Osei spent two years recording the stories told by elders in a fishing village. She found that the same tale could change a great deal from one telling to the next: speakers added details for younger listeners and shortened scenes for impatient ones. Osei argues that the tales are not fixed texts but ______ performances shaped by each audience.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "ancient",
+        "rehearsed",
+        "adaptable",
+        "solitary"
+      ],
+      "correct_index": 2,
+      "explanation": "Tales that change to suit each audience are adaptable. Choice B (rehearsed) is tempting because the tales are performances, but rehearsed suggests a set, practiced version, which is closer to the \"fixed texts\" Osei rejects; choice A (ancient) may be true of the tales but is not what the contrast is about.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-026",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Chemist Lucia Ferraro has developed a coating that keeps ice from forming on airplane wings. Earlier coatings worked well in the laboratory but wore away after only a few flights. Ferraro's coating, by contrast, remained effective after hundreds of test flights, making it far more ______ than the coatings that came before it.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "durable",
+        "visible",
+        "expensive",
+        "flexible"
+      ],
+      "correct_index": 0,
+      "explanation": "A coating that lasts for hundreds of flights instead of wearing away is durable. Choice D (flexible) is a positive quality a coating might have, but the contrast in the text is about how long the coatings last, not how they bend.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-027",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "In Hollis Grant's novel The Orchard Year, the narrator returns to his family's farm after a decade in the city. He expects to feel at home, but the farmhouse seems smaller than he remembers, and his younger sisters have grown into confident adults he barely recognizes. Instead of comfort, he feels a sense of ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "triumph",
+        "estrangement",
+        "contentment",
+        "exhilaration"
+      ],
+      "correct_index": 1,
+      "explanation": "The narrator finds his home and family unfamiliar, so he feels estrangement, a sense of being distant from people and places once close to him. Choice C (contentment) is close to the comfort he expected, which the phrase \"Instead of comfort\" rules out.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-028",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Architect Sven Takahashi designs libraries with many small reading rooms instead of one large hall. He argues that a single vast room, however impressive, can make readers feel exposed, while smaller rooms ______ the sense of privacy that many people need in order to concentrate.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "undermine",
+        "imitate",
+        "display",
+        "foster"
+      ],
+      "correct_index": 3,
+      "explanation": "Takahashi contrasts exposed readers in a vast room with readers in small rooms, which encourage, or foster, privacy. Choice A (undermine) is the reverse of his argument; it describes what he thinks the large hall does.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-029",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "For centuries, sailors could tell how far north or south they were by observing the sun and stars, but they had no reliable way to measure longitude, their east-west position, at sea. Accurate marine clocks, developed in the 1700s, helped solve the problem, and as a result ships' positions became far less ______.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "uncertain",
+        "accurate",
+        "familiar",
+        "predictable"
+      ],
+      "correct_index": 0,
+      "explanation": "Before the clocks, sailors could not reliably measure longitude; once the problem was solved, their positions were known better, so they became less uncertain. Choice B (accurate) is the reverse, since solving the problem made positions more accurate, not less.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-030",
+      "skill": "words_in_context",
+      "difficulty": 2,
+      "passage": "Economist Priscilla Wainwright studied why some farmers adopt new seed varieties quickly while others wait for years. She found that farmers who had seen a neighbor's successful harvest were far more willing to switch, suggesting that firsthand evidence can ______ doubts that advertisements alone cannot.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "express",
+        "create",
+        "dispel",
+        "reveal"
+      ],
+      "correct_index": 2,
+      "explanation": "Seeing a neighbor succeed made farmers willing to switch, so firsthand evidence removes, or dispels, their doubts. Choice B (create) is the reverse, and choice D (reveal) is tempting but would mean the evidence uncovers doubts rather than overcomes them.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-031",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Ecologist Marisol Quintero studies a beetle that lives on only a single species of pine. Because the beetle cannot feed on any other tree, Quintero warns, its fate is ______ that of the pine: if a disease were to wipe out the trees, the beetle would almost certainly disappear as well.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "indistinguishable from",
+        "contingent on",
+        "superior to",
+        "independent of"
+      ],
+      "correct_index": 1,
+      "explanation": "The beetle's survival depends on the pine's survival, so its fate is contingent on that of the pine. Choice A (indistinguishable from) is tempting because the two fates are linked, but the link runs one way: the beetle depends on the pine, while nothing suggests the pine would vanish if the beetle did.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-032",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Historian Ramona Velez argues that the ancient city she studies was not abandoned suddenly, as earlier scholars claimed. Instead, the archaeological record points to a slow ______: over roughly two centuries, fewer new houses were built, trade goods from distant regions grew rarer, and the population steadily shrank.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "upheaval",
+        "resurgence",
+        "attrition",
+        "consolidation"
+      ],
+      "correct_index": 2,
+      "explanation": "Attrition is a gradual wearing down or reduction, which matches two centuries of fewer houses, rarer goods, and a shrinking population. Choice A (upheaval) describes a sudden disruption, the very view Velez rejects, and choice B (resurgence) and choice D (consolidation) suggest growth or strengthening.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-033",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "In Oona Castellan's story, the elderly clockmaker Mr. Vance greets every customer with elaborate politeness, bowing and praising even the plainest watch. His apprentice, however, has learned to read the slight tightening around his eyes, and she knows that behind the courtesy lies a ______ impatience with anyone who wastes his time.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "barely concealed",
+        "openly expressed",
+        "entirely imagined",
+        "recently acquired"
+      ],
+      "correct_index": 0,
+      "explanation": "Vance's impatience is hidden behind courtesy yet shows in a small sign that the apprentice can read, so it is barely concealed. Choice B (openly expressed) is the reverse, since customers see only politeness, and choice C (entirely imagined) conflicts with the statement that she knows the impatience is there.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-034",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Education researcher Gideon Hartwell found that students who explained a concept aloud to a classmate later remembered it better than students who simply reread their notes. Hartwell cautions, however, that his findings are ______: he studied only one school, and he plans to test whether the effect holds elsewhere.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "unfounded",
+        "definitive",
+        "inconsequential",
+        "preliminary"
+      ],
+      "correct_index": 3,
+      "explanation": "Results from a single school that still need testing elsewhere are early and not yet settled, or preliminary. Choice A (unfounded) is too extreme, since Hartwell has real data, and choice B (definitive) is the reverse of his caution.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-035",
+      "skill": "words_in_context",
+      "difficulty": 3,
+      "passage": "Art historian Beatrix Oyelaran notes that the textile designs of a nineteenth-century weaving workshop have often been ______ its founder alone. Workshop records, however, show that at least six weavers created original patterns there, and several of the most admired designs were made by apprentices.",
+      "prompt": "Which choice completes the text with the most logical and precise word or phrase?",
+      "options": [
+        "entrusted to",
+        "attributed to",
+        "revealed to",
+        "restricted to"
+      ],
+      "correct_index": 1,
+      "explanation": "The records show that others made the designs, which corrects the habit of crediting the founder alone, so the designs have been attributed to the founder. Choice A (entrusted to) is tempting, but it means given to someone for safekeeping, while the passage is about who created the designs.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-036",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Leafcutter ants do not actually eat the leaves they carry. Workers cut pieces of leaves and haul them back to the nest. There, other ants chew the pieces into a pulp and use it to grow a fungus, which the colony eats. This habit makes leafcutter ants one of the few animals besides humans known to farm their own food.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It describes a series of actions an animal performs and then notes what makes the behavior unusual.",
+        "It presents a scientific debate about how an animal finds food and then explains how that debate was settled.",
+        "It compares the feeding habits of two animals and then explains why one is more successful.",
+        "It describes an animal's habitat and then explains how that habitat is changing."
+      ],
+      "correct_index": 0,
+      "explanation": "The text walks through the steps leafcutter ants take, from cutting leaves to growing fungus, and then, in the last sentence, explains that farming is rare among animals. Choice B is wrong because no debate is presented, and choice C is wrong because only one animal's feeding is described.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-037",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Every summer, Leo's family drove to the lake, and every summer Leo complained about the long, hot ride. This year, though, his older cousin Nina came along. She taught him a game of spotting license plates from different states, and before Leo knew it, the car was pulling up beside the water. For the first time, he was almost sorry the trip was over.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To explain why a family vacations at the same place each year",
+        "To describe the rules of a road-trip game that two characters invent together",
+        "To show how a character's attitude toward a familiar experience changes",
+        "To contrast a character's personality with that of his cousin"
+      ],
+      "correct_index": 2,
+      "explanation": "Leo always complained about the ride, but this year he is almost sorry it ends, so the text shows his attitude changing. Choice B is tempting because the game matters, but the text never gives its rules, and Nina teaches the game rather than inventing it with Leo.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-038",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Many people think of tomatoes as vegetables, since they are usually eaten in salads and sauces rather than in desserts. Botanically, however, a tomato is a fruit, because it develops from a flower and contains seeds. Cucumbers, peppers, and pumpkins are fruits for the same reason, even though cooks usually treat them as vegetables.",
+      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+      "options": [
+        "It provides an example of the foods that are listed in the last sentence.",
+        "It corrects a common view described in the first sentence.",
+        "It summarizes a debate among cooks about how foods should be grouped.",
+        "It explains why cooks usually treat tomatoes as vegetables."
+      ],
+      "correct_index": 1,
+      "explanation": "The first sentence gives the common view that tomatoes are vegetables, and the second sentence, using \"however,\" explains that botanically they are fruits. Choice D is wrong because the reason cooks treat tomatoes as vegetables is given in the first sentence, not the second.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-039",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Researchers have long known that people tend to eat more when they are served larger portions. Nutrition scientist Elena Brandt wanted to know whether the size of the plate alone matters too. She served identical portions of pasta on either small or large plates to two groups of diners. Diners who ate from small plates rated the meal as more filling, even though both groups ate the same amount.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It describes a common belief, presents a study that disproves it, and proposes a new theory.",
+        "It reports a study's result, explains how the study was designed, and notes a flaw in it.",
+        "It presents two competing studies and explains why one is more convincing than the other.",
+        "It states a known finding, describes a study that builds on it, and reports the result."
+      ],
+      "correct_index": 3,
+      "explanation": "The text begins with an established finding about portion size, describes Brandt's related study of plate size, and ends with her result. Choice A is wrong because the study does not disprove the first finding; it asks a new, related question.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-040",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "Most early photographs were portraits or landscapes, subjects borrowed from painting. Photographer Amara Lindgren took a different path: she photographed ordinary objects, such as spoons, keys, and a coil of rope, from so close that they became nearly unrecognizable. Viewers, she hoped, would stop asking what the objects were and begin noticing their shapes and textures. Her work helped persuade critics that photography could be an art of its own rather than an imitation of painting.",
+      "prompt": "Which choice best describes the function of the first sentence in the overall structure of the text?",
+      "options": [
+        "It presents a criticism of photography that the text later shows to be false.",
+        "It describes the subjects that the photographer preferred early in her career.",
+        "It establishes a tradition that the photographer in the text broke away from.",
+        "It explains why critics initially rejected the photographer's close-up images."
+      ],
+      "correct_index": 2,
+      "explanation": "The first sentence describes what most early photographers did, and the second says Lindgren \"took a different path,\" so the first sentence sets up the tradition she broke from. Choice B is wrong because the first sentence is about early photographs in general, not about Lindgren's own early work.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-041",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "Bird migration has puzzled observers for centuries. In ancient Greece, some writers suggested that birds that vanished in winter had turned into other kinds of birds. Today, researchers track migrating birds with lightweight GPS tags, and ornithologist Felix Amundsen has used such tags to show that some small songbirds fly thousands of kilometers without stopping. Even so, Amundsen notes, scientists still do not fully understand how young birds find their way on their first journey.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It presents an ancient explanation of a phenomenon and then argues that it was partly correct.",
+        "It traces how understanding of a phenomenon has grown and then notes a question still unanswered.",
+        "It describes a modern research tool and then explains the limitations that make it unreliable.",
+        "It compares the migration routes of several bird species and then explains why those routes differ."
+      ],
+      "correct_index": 1,
+      "explanation": "The text moves from an ancient guess to modern tracking results and ends, with \"Even so,\" on something scientists still do not understand. Choice A is wrong because the text never says the ancient explanation was partly correct, and choice C is wrong because the text does not call GPS tags unreliable.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-042",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "In 1869, the first transcontinental railroad in the United States was completed when two lines, one built from the east and one from the west, met in Utah. Historians often celebrate the speed of the project. Historian Delphine Asuka, however, focuses on the thousands of workers, many of them immigrants from China, whose labor made that speed possible. Her research draws on payroll records and letters to reconstruct the conditions these workers faced.",
+      "prompt": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+      "options": [
+        "It questions the accuracy of the date given in the first sentence.",
+        "It explains why the railroad was finished more quickly than had been planned.",
+        "It summarizes the sources the historian draws on in her research.",
+        "It shifts from a common emphasis to the different focus of one historian."
+      ],
+      "correct_index": 3,
+      "explanation": "The second sentence gives the usual emphasis on speed, and the third sentence, with \"however,\" turns to Asuka's focus on the workers. Choice C is wrong because the sources (payroll records and letters) are named in the fourth sentence, not the third.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-043",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "Mrs. Albescu's garden was the pride of Linden Street. Neighbors slowed their cars to admire the roses, and children were warned never to step on her flower beds. So when a stray dog dug a deep hole beside her prize rosebush one spring morning, the whole street waited for her to explode. Instead, she knelt beside the hole, laughed, and said it was the perfect spot for a new tulip bulb.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It establishes expectations about a character and then shows her acting against them.",
+        "It describes a conflict between neighbors and then explains how it was resolved.",
+        "It portrays a character's pride in her work and then describes her growing frustration.",
+        "It recounts a character's daily routine and then reveals the reason behind it."
+      ],
+      "correct_index": 0,
+      "explanation": "The text builds up the idea that Mrs. Albescu will be furious about damage to her garden, and then, with \"Instead,\" shows her laughing. Choice C is wrong because she does not grow frustrated, and choice B is wrong because the hole is dug by a stray dog, not by a neighbor.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-044",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "Many people assume that bilingual children fall behind their peers because they must divide their attention between two languages. Studies by psychologist Haruto Brennan suggest otherwise. In his experiments, bilingual children performed as well as monolingual children on vocabulary tests when both of their languages were counted, and they outperformed monolingual children on tasks that required switching between sets of rules.",
+      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+      "options": [
+        "It provides an example that supports the assumption described in the first sentence.",
+        "It summarizes the specific results that are then explained in the third sentence.",
+        "It signals that the text will challenge the assumption described in the first sentence.",
+        "It introduces a criticism of the experiments that are described in detail in the third sentence."
+      ],
+      "correct_index": 2,
+      "explanation": "The phrase \"suggest otherwise\" tells the reader that Brennan's studies go against the assumption in the first sentence, and the third sentence then gives the details. Choice B is tempting, but the second sentence does not give any specific results; it only announces that the studies disagree with the assumption.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-045",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "The giant sequoias of California are among the largest trees on Earth, and their thick bark helps them survive the low-intensity fires that once swept through their forests every few years. In fact, fire is important to the trees' reproduction: heat helps sequoia cones dry out and release their seeds, and fire clears away competing plants so that seedlings can reach sunlight. Forester Imani Castellanos argues that decades of putting out every fire may therefore have harmed the very groves that managers hoped to protect.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To describe the size of a tree species and compare it with that of other large trees",
+        "To explain how fire benefits a tree species and why preventing all fires may cause harm",
+        "To argue that forest managers should stop protecting sequoia groves from every kind of threat",
+        "To show that sequoia seeds can sprout only in forests that have recently burned"
+      ],
+      "correct_index": 1,
+      "explanation": "Most of the text explains how fire helps sequoias, and the last sentence draws the conclusion that stopping every fire may hurt the groves. Choice C is too extreme, since Castellanos questions putting out every fire, not protecting the groves from all threats, and choice D overstates the text, which never says seeds sprout only after fires.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-046",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Jazz musicians often improvise, inventing melodies on the spot during a performance. This does not mean that they play without preparation. Most spend years practicing scales, studying recordings, and learning hundreds of songs, so that when they improvise on stage, they can draw on a deep store of musical ideas.",
+      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+      "options": [
+        "It gives an example of a melody that musicians commonly invent while performing.",
+        "It describes a common criticism of jazz that the rest of the text goes on to support.",
+        "It explains how musicians first learned to improvise in public performances.",
+        "It prevents a possible misreading of the practice described in the first sentence."
+      ],
+      "correct_index": 3,
+      "explanation": "After the first sentence says jazz musicians invent melodies on the spot, the second sentence warns readers not to conclude that they are unprepared. Choice B is wrong because no criticism of jazz appears, and the rest of the text supports the musicians rather than any complaint about them.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-047",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Earthworms rarely get much attention, but they play an important role in healthy soil. As they tunnel, they create spaces that let air and water reach plant roots. They also eat dead leaves and other plant material, and their waste adds nutrients to the soil. Gardeners who find many earthworms in their soil can take it as a good sign.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To explain the ways in which earthworms benefit soil",
+        "To describe how earthworms find food underground",
+        "To argue that gardeners should add earthworms to their soil",
+        "To compare earthworms with other animals that live in soil"
+      ],
+      "correct_index": 0,
+      "explanation": "The text names two ways earthworms help soil, tunneling and adding nutrients, and ends by calling many earthworms a good sign. Choice C goes too far: the text says earthworms are a good sign but never tells gardeners to add them.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-048",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Today, the Statue of Liberty is one of the best-known symbols of the United States. The statue, however, was designed by a French sculptor and was a gift from the people of France. It was shipped across the Atlantic Ocean in hundreds of pieces and put back together in New York Harbor, where it was dedicated in 1886.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It describes how a landmark was built and then explains why it was moved.",
+        "It compares two countries' landmarks and then explains which is more famous.",
+        "It identifies a famous landmark and then describes where the landmark came from.",
+        "It explains the meaning of a landmark and then describes how that meaning changed."
+      ],
+      "correct_index": 2,
+      "explanation": "The first sentence identifies the statue as a famous American symbol, and the rest of the text explains that it came from France and how it reached New York. Choice A is tempting because the statue was shipped, but the text never explains why it was moved; the shipping is part of the story of where it came from.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-049",
+      "skill": "text_structure",
+      "difficulty": 1,
+      "passage": "Mara had practiced her piano piece every day for a month. But when she sat down at the recital and looked out at the rows of faces, her mind went blank. She stared at the keys. Then she closed her eyes, took a slow breath, and let her fingers find the first notes on their own. By the final chord, she was smiling.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "A character describes a skill and then explains how she learned it.",
+        "A character faces a sudden difficulty and then overcomes it.",
+        "A character recalls a past failure and then vows to avoid repeating it.",
+        "A character argues with a teacher and then admits she was mistaken."
+      ],
+      "correct_index": 1,
+      "explanation": "Mara's mind goes blank at the recital, a sudden problem, and she then calms herself and plays, ending with a smile. Choice C is wrong because the text describes a present moment, not a memory, and Mara does not fail.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-050",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "When a city builds a new park, nearby property values often rise. Economist Lionel Achterberg points out that this success can create a problem: as homes become more expensive, some longtime residents may no longer be able to afford to live near the park that was meant to serve them. Achterberg recommends that cities plan for affordable housing at the same time that they plan new parks.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It presents a project, lists several reasons for opposing it, and urges cities to abandon it.",
+        "It explains a theory about property values and then describes the evidence that contradicts it.",
+        "It compares two cities' approaches to building parks and then recommends one of them.",
+        "It describes a common effect of a project, notes a drawback of it, and makes a recommendation."
+      ],
+      "correct_index": 3,
+      "explanation": "The text states that parks raise property values, explains that this can price out longtime residents, and ends with Achterberg's recommendation. Choice A is too extreme: Achterberg does not oppose new parks; he suggests planning housing alongside them.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-051",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "For decades, many scientists believed that the deep ocean floor was nearly lifeless, since sunlight cannot reach it and plants cannot grow there. In 1977, researchers exploring hydrothermal vents near the Galápagos Islands found crowded communities of tube worms, clams, and other animals. These creatures depend not on sunlight but on bacteria that draw energy from chemicals released by the vents.",
+      "prompt": "Which choice best describes the function of the first sentence in the overall structure of the text?",
+      "options": [
+        "It states a belief that the discovery described afterward called into question.",
+        "It explains the methods that researchers later used to explore the deep ocean floor.",
+        "It describes the kinds of animals that are found living near hydrothermal vents.",
+        "It introduces a hypothesis that the 1977 expedition was specifically designed to test."
+      ],
+      "correct_index": 0,
+      "explanation": "The first sentence gives the old belief that the deep sea was nearly lifeless, and the 1977 discovery of crowded animal communities challenged it. Choice D is tempting, but the text never says the researchers set out to test that belief; it says only that they were exploring the vents.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-052",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "Many people think of a museum's work as displaying objects. Yet at most large museums, only a small fraction of the collection is on view at any one time. The rest is kept in storage, where conservators clean, repair, and study it. Curator Josefina Hallström argues that this hidden work is as central to a museum's mission as its exhibitions are, since without it many objects would not survive for future visitors to see.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To criticize museums for keeping most of their collections out of view",
+        "To explain how conservators decide which objects to place on display",
+        "To highlight an important part of museum work that visitors rarely see",
+        "To argue that museums should hold fewer exhibitions and do more research"
+      ],
+      "correct_index": 2,
+      "explanation": "The text points out the work done in storage and ends with Hallström's claim that it is central to a museum's mission. Choice A is tempting because the text notes that most objects are not on view, but it presents this as a fact, not as something to criticize.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-053",
+      "skill": "text_structure",
+      "difficulty": 2,
+      "passage": "The letter arrived on a Tuesday, as all bad news seemed to in the Halvorsen household. Peter turned it over twice before opening it, studying the stamp and the neat, unfamiliar handwriting. His mother watched from the doorway, drying the same plate she had been drying for several minutes. Neither of them spoke. At last Peter slid his thumb under the flap, and his mother set the plate down.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To build a sense of tense anticipation as a character opens a letter",
+        "To reveal the contents of a letter and describe the characters' reactions",
+        "To explain why a family has come to dread receiving mail on Tuesdays",
+        "To show a disagreement between a mother and son about a private matter"
+      ],
+      "correct_index": 0,
+      "explanation": "Peter's delay, his mother's repeated drying of one plate, and the silence all build suspense, and the text ends just as the letter is opened. Choice B is wrong because the letter's contents are never revealed, and choice C turns a passing remark about Tuesdays into the purpose of the whole text.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-054",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "Behavioral economists have documented the \"endowment effect\": people tend to value an object more highly once they own it. In a well-known version of the experiment, participants who are given a mug ask far more to sell it than other participants are willing to pay for an identical mug. Economist Talia Restrepo has found, however, that the effect shrinks sharply among experienced traders, suggesting that it may reflect inexperience with buying and selling rather than a fixed feature of human judgment.",
+      "prompt": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+      "options": [
+        "It offers further evidence that the effect described earlier is a universal feature of judgment.",
+        "It presents a finding that complicates the interpretation of the effect described earlier.",
+        "It explains the design of the experiment summarized in the second sentence.",
+        "It questions whether the experiment in the second sentence was carried out correctly."
+      ],
+      "correct_index": 1,
+      "explanation": "Restrepo's finding that experienced traders show a much weaker effect suggests a different explanation for it, which complicates how the effect is understood. Choice D is tempting because the sentence begins with \"however,\" but Restrepo does not say the mug experiment was done incorrectly; she says the effect depends on the participants' experience.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-055",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "Historians have often described the medieval guilds of European cities as organizations that blocked innovation, using their power to keep out competitors and preserve old methods. Historian Mathilde Brizuela grants that some guilds did resist change. But in her study of textile guilds in two cities, she found that guild rules often required members to share new techniques, which spread improvements more quickly than if each workshop had guarded its own methods.",
+      "prompt": "Which choice best describes the overall structure of the text?",
+      "options": [
+        "It describes an institution's history, explains its decline, and identifies the causes of that decline.",
+        "It outlines a historian's argument, raises a possible objection to it, and then rejects that objection.",
+        "It compares two cities' institutions and then explains why one city's approach was more successful.",
+        "It gives a common view of an institution, concedes part of it, and then offers evidence against it."
+      ],
+      "correct_index": 3,
+      "explanation": "The text presents the usual view of guilds as blocking innovation, has Brizuela grant that some guilds resisted change, and then gives her evidence that guild rules spread new techniques. Choice B reverses the order: the text begins with the common view, not with Brizuela's argument, and her study is the objection, not something she rejects.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-056",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "Some biologists have proposed that zebras' stripes help them stay cool by creating small air currents above the skin. Biologist Ansel Berg tested this idea by placing water-filled barrels covered in striped or solid-colored hides in the sun. The striped barrels stayed no cooler than the others. Berg concludes that if stripes do help zebras stay cool, his experiment could not detect it, and he notes that a leading alternative explanation, that stripes discourage biting flies from landing, remains a strong candidate.",
+      "prompt": "Which choice best describes the function of the last sentence in the overall structure of the text?",
+      "options": [
+        "It rejects the cooling idea entirely and declares the alternative explanation proven.",
+        "It explains why the experiment's design was flawed and proposes a better one.",
+        "It qualifies what the result shows and mentions another possible explanation.",
+        "It summarizes earlier studies that support the cooling idea described at the start."
+      ],
+      "correct_index": 2,
+      "explanation": "Berg is careful to say only that his experiment did not detect a cooling effect, which limits his conclusion, and he then points to the biting-fly explanation. Choice A is too extreme, since Berg calls the fly explanation \"a strong candidate,\" not proven, and he does not rule out cooling entirely.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-057",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "For years Aunt Delphine had kept the piano closed, its lid covered with framed photographs and a lace runner. Visitors assumed it was furniture, nothing more. So when Corinne, staying for the summer, lifted the lid one rainy afternoon and pressed a single key, she was startled to hear her aunt, from the next room, name the note before it had finished sounding.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To explain why a character stopped playing the piano many years before the story begins",
+        "To hint, through a small surprise, that a character has a hidden connection to music",
+        "To describe the contents of a room in a house where a character spends the summer",
+        "To show that a character resents having her belongings disturbed by a visiting relative"
+      ],
+      "correct_index": 1,
+      "explanation": "Aunt Delphine's ability to name a note from another room suggests a musical past that the closed piano had hidden. Choice A is tempting, but the text only hints that she once knew music; it never explains why she stopped playing.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-058",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "Critics have long described architect Lucien Ferraz's buildings as cold, pointing to their bare concrete walls and lack of ornament. Architectural historian Yara Sandoval does not dispute that the buildings are plain. She argues, however, that critics have judged them mainly from photographs, which cannot capture the way light moves across the concrete over the course of a day. Visitors who spend time inside, she contends, often describe the spaces as calm and even warm.",
+      "prompt": "Which choice best describes the function of the second sentence in the overall structure of the text?",
+      "options": [
+        "It acknowledges part of a view that the text goes on to challenge.",
+        "It strengthens the critics' claim that the buildings feel cold.",
+        "It states the main claim that the rest of the text supports with examples.",
+        "It describes the materials that the architect preferred to use."
+      ],
+      "correct_index": 0,
+      "explanation": "Sandoval grants the critics' point that the buildings are plain, and the next sentences, starting with \"however,\" challenge the conclusion that they are cold. Choice B is wrong because Sandoval agrees only that the buildings are plain; she disputes that they feel cold.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-059",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "Linguist Corwin Adair studies how new words enter a language. Earlier researchers tracked new words mainly through dictionaries, which usually add a term only after it has been in use for years. Adair instead analyzes millions of public online posts, which allows him to detect new words within months of their first appearance. He acknowledges that online writing does not represent all speech, but he argues that the speed of his method makes it valuable for studying how words spread in their earliest stages.",
+      "prompt": "Which choice best states the main purpose of the text?",
+      "options": [
+        "To argue that dictionaries are no longer useful for studying new words",
+        "To explain why some new words spread faster than others online",
+        "To describe a research method and weigh its main advantage against a limitation",
+        "To show that online writing represents everyday speech better than dictionaries do"
+      ],
+      "correct_index": 2,
+      "explanation": "The text describes Adair's method, names its advantage (speed), and notes its limitation (online writing does not represent all speech). Choice A is too extreme, since Adair compares his method with dictionaries but does not say dictionaries are useless, and choice D reverses his own admission about online writing.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-060",
+      "skill": "text_structure",
+      "difficulty": 3,
+      "passage": "In many species of fireflies, males flash a pattern of light to attract females, and females of the same species flash back in reply. Entomologist Rosalind Okeke reports that females of one predatory firefly species exploit this system. They imitate the reply flashes of other species, and when a male of one of those species approaches, the female captures and eats him. Okeke notes that the predators can switch among the reply patterns of several different species.",
+      "prompt": "Which choice best describes the function of the last sentence in the overall structure of the text?",
+      "options": [
+        "It explains why males of the targeted species fail to recognize the deception.",
+        "It introduces a second predatory species that uses a different strategy.",
+        "It describes the method that the researcher used to observe the predators.",
+        "It adds a detail that shows how flexible the deception described earlier is."
+      ],
+      "correct_index": 3,
+      "explanation": "The last sentence adds that the same predators can copy the signals of several species, showing how adaptable their trick is. Choice A is tempting because the trick works on males, but the sentence does not explain why the males are fooled; it tells what the predators are able to do.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-061",
+      "skill": "cross_text",
+      "difficulty": 1,
+      "passage": "Text 1\nMany gardeners believe that talking to plants helps them grow. Some say that the carbon dioxide in a person's breath gives the plants extra food, since plants use carbon dioxide to make sugars through photosynthesis.\nText 2\nBotanist Henrietta Vos measured the carbon dioxide around plants while volunteers spoke to them for several minutes each day. The increase was tiny and lasted only seconds, far too little to affect growth. Vos concludes that any benefit gardeners notice probably comes from something else, such as the extra attention they give to watering and pruning.",
+      "prompt": "Based on the texts, how would Vos (Text 2) most likely respond to the explanation offered by some gardeners in Text 1?",
+      "options": [
+        "She would say the explanation is unlikely, since the added carbon dioxide is too small to matter.",
+        "She would agree with the explanation and suggest that gardeners speak to plants for longer periods.",
+        "She would argue that plants do not use carbon dioxide to make sugars.",
+        "She would claim that talking to plants actually slows their growth."
+      ],
+      "correct_index": 0,
+      "explanation": "Vos found that speaking raised carbon dioxide only slightly and briefly, \"far too little to affect growth,\" so she would doubt the breath explanation. Choice C is wrong because Vos never questions that plants use carbon dioxide; she questions only whether talking adds enough of it to matter.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-062",
+      "skill": "cross_text",
+      "difficulty": 1,
+      "passage": "Text 1\nSome teachers worry that graphic novels, which tell stories through drawings and short bits of text, are too easy to count as serious reading. Students who read them, these teachers argue, miss the practice of picturing scenes for themselves.\nText 2\nReading specialist Omar Lindahl finds that graphic novels make their own demands on readers. To follow the story, readers must connect what happens between panels, notice details in the drawings, and work out what characters are feeling from their expressions. In Lindahl's view, these are real reading skills, not shortcuts.",
+      "prompt": "Based on the texts, how would Lindahl (Text 2) most likely respond to the teachers' concern described in Text 1?",
+      "options": [
+        "He would agree that graphic novels are easy but argue that easy books still have value.",
+        "He would argue that graphic novels require skills the teachers overlook.",
+        "He would suggest that students read graphic novels only after finishing traditional books.",
+        "He would claim that graphic novels are harder to read than any other kind of book."
+      ],
+      "correct_index": 1,
+      "explanation": "The teachers call graphic novels too easy, and Lindahl answers that they demand real skills, such as connecting panels and reading expressions. Choice A is wrong because Lindahl does not agree that graphic novels are easy, and choice D is too extreme, since he never compares them with every other kind of book.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-063",
+      "skill": "cross_text",
+      "difficulty": 1,
+      "passage": "Text 1\nPopular accounts often credit a single inventor with each major invention, as though one person's flash of genius produced it. The story of a lone genius is simple and memorable, which helps explain why it is so often repeated.\nText 2\nHistorian Beatriz Halloran studied the records of several nineteenth-century inventions and found that most were the work of many people over many years. Early versions were built, tested, and improved by different workers, and the person later remembered as the inventor was often simply the one who completed the final step or filed the first patent.",
+      "prompt": "Based on the texts, how would Halloran (Text 2) most likely respond to the popular accounts described in Text 1?",
+      "options": [
+        "She would say that they are accurate for most inventions but not for a few.",
+        "She would say that they give too much credit to the workers who tested early versions.",
+        "She would say that they overlook the contributions of the many people involved.",
+        "She would say that they are memorable because inventors promoted them."
+      ],
+      "correct_index": 2,
+      "explanation": "Halloran found that most inventions were the work of many people, so she would say the lone-genius accounts leave those people out. Choice A reverses her finding, since she found that most inventions, not just a few, involved many contributors, and choice B is wrong because the popular accounts credit a single inventor, not the testers.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-064",
+      "skill": "cross_text",
+      "difficulty": 1,
+      "passage": "Text 1\nMany schools have started classes later in the morning so that teenagers can get more sleep. Supporters point to research showing that teenagers' internal clocks shift during adolescence, making it hard for them to fall asleep early.\nText 2\nWhen Ridgeview High School moved its start time from 7:30 to 8:30, researcher Camille Osterberg tracked students' sleep for a year. On average, students slept about forty minutes more each school night, and fewer students reported falling asleep in class.",
+      "prompt": "Which choice best describes how the findings in Text 2 relate to the position of the supporters described in Text 1?",
+      "options": [
+        "They challenge it by showing that most students did not sleep any longer.",
+        "They complicate it by showing that students slept more but learned less.",
+        "They are unrelated to it because they concern a much younger age group.",
+        "They support it by showing that a later start led to more sleep."
+      ],
+      "correct_index": 3,
+      "explanation": "The supporters say later start times help teenagers sleep more, and Osterberg found that students slept about forty minutes more after the change. Choice A is the reverse of her results, and choice B is wrong because Text 2 says nothing about learning.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-065",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nBiologist Leandro Fischetti argues that crows can plan for the future. In his experiments, crows that were given a tool in the morning kept it for hours and used it that afternoon to reach food in a box they had seen earlier. Fischetti says the birds must have anticipated needing the tool.\nText 2\nPsychologist Amira Delgado-Strand agrees that the crows' behavior is impressive, but she is not convinced it shows planning. The crows, she notes, may simply have learned to hold on to objects that had been useful to them in the past. To rule out this explanation, she suggests, researchers should test crows with a tool they have never used before.",
+      "prompt": "Based on the texts, how would Delgado-Strand (Text 2) most likely respond to Fischetti's conclusion in Text 1?",
+      "options": [
+        "She would argue that his experiment shows that crows are unable to use tools properly.",
+        "She would agree that his results prove that crows are able to plan for the future.",
+        "She would say his results might have a simpler cause that his study did not rule out.",
+        "She would claim that his experiment included too few crows to support any conclusion."
+      ],
+      "correct_index": 2,
+      "explanation": "Delgado-Strand offers another explanation, that crows learned to keep useful objects, and suggests a test to rule it out, so she thinks Fischetti's study leaves that explanation open. Choice D is tempting because it is also a criticism of the study, but she never mentions the number of crows.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-066",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nCritic Odessa Marlowe praises novelist Arturo Penhallow's books for their plots, which move quickly from one dramatic event to the next. In her view, his refusal to linger on description keeps readers turning pages and is the main reason for his popularity.\nText 2\nCritic Bernard Kowalczyk admits that Penhallow's novels are hard to put down. But he argues that their speed comes at a cost: because the characters rarely stop to reflect, readers learn what happens to them without ever learning who they are. Kowalczyk finds Penhallow's books exciting but forgettable.",
+      "prompt": "Based on the texts, which statement about Penhallow's novels would both Marlowe (Text 1) and Kowalczyk (Text 2) most likely agree with?",
+      "options": [
+        "They are fast-paced enough to keep readers engaged.",
+        "They develop their characters in unusual depth.",
+        "They would be improved by more description of settings.",
+        "They are popular mainly because of their memorable characters."
+      ],
+      "correct_index": 0,
+      "explanation": "Marlowe says the quick plots keep readers turning pages, and Kowalczyk admits the novels are hard to put down, so both agree the books hold readers' attention. Choice B is wrong because Kowalczyk says readers never learn who the characters are, and choice C reflects neither critic, since Marlowe praises the lack of description.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-067",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nFor many years, economists assumed that people make financial choices by carefully weighing costs and benefits. If a retirement savings plan offers clear advantages, the reasoning went, most workers will sign up for it.\nText 2\nEconomist Farida Haugen compared two companies with identical retirement plans. At the first company, workers had to fill out a form to join; at the second, workers were enrolled automatically unless they chose to leave. Nearly 90 percent of workers at the second company were in the plan, compared with fewer than half at the first.",
+      "prompt": "Based on the texts, how would Haugen (Text 2) most likely respond to the assumption described in Text 1?",
+      "options": [
+        "She would argue that her findings show the plan's benefits were unclear to workers.",
+        "She would argue that how a choice is set up can strongly affect what people decide.",
+        "She would agree with it, since most workers at both companies chose to join the plan.",
+        "She would argue that workers prefer to avoid retirement plans whenever they can."
+      ],
+      "correct_index": 1,
+      "explanation": "The plans had identical benefits, yet joining rates differed greatly depending on whether workers had to sign up or were enrolled automatically, which challenges the idea that people simply weigh costs and benefits. Choice C misreads the data, since fewer than half the workers at the first company joined, and choice A is wrong because the benefits were the same at both companies, so unclear benefits cannot explain the difference.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-068",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nHistorian Leopold Varga argues that the bicycle craze of the 1890s quickly transformed everyday travel in the United States. Because a bicycle cost far less to keep than a horse, he writes, it gave ordinary people a new way to get around almost overnight.\nText 2\nHistorian Noor Castellano agrees that bicycles became hugely popular in the 1890s. But sales records she examined show that most early bicycles were bought by fairly well-off city residents, and in rural areas, where roads were often rough dirt, bicycles remained uncommon for years. Castellano argues that price and road conditions, not just the invention itself, determined how quickly bicycles changed the way people traveled.",
+      "prompt": "Based on the texts, how would Castellano (Text 2) most likely respond to Varga's claim in Text 1?",
+      "options": [
+        "She would argue that bicycles did not actually become popular in the 1890s.",
+        "She would agree with him and add that rough roads made bicycles more popular.",
+        "She would argue that sales records are an unreliable source for studying travel.",
+        "She would argue that he overstates how quickly bicycles changed ordinary travel."
+      ],
+      "correct_index": 3,
+      "explanation": "Castellano's evidence shows that bicycles stayed uncommon for years among many people, especially in rural areas, so she would say Varga overstates how fast bicycles transformed everyday travel. Choice A is wrong because she agrees that bicycles became hugely popular, and choice C is wrong because she relies on sales records as evidence.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-069",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nSome astronomers propose that the best places to search for life beyond Earth are moons with oceans hidden beneath their icy surfaces, such as Jupiter's moon Europa. Liquid water, they note, is essential to all known life.\nText 2\nPlanetary scientist Kenji Albrecht agrees that liquid water is necessary for life as we know it, but he cautions that water alone is not enough. Life also needs a source of energy and certain chemical ingredients. Albrecht argues that before sending costly missions, scientists should look for evidence that a moon's ocean contains these as well.",
+      "prompt": "Based on the texts, how would Albrecht (Text 2) most likely respond to the proposal in Text 1?",
+      "options": [
+        "He would reject it entirely because life could not survive beneath a moon's thick ice.",
+        "He would accept its point about water but say more is needed to justify a mission.",
+        "He would argue that liquid water is not actually essential to life as we know it.",
+        "He would argue that missions should focus instead on planets that are closer to Earth."
+      ],
+      "correct_index": 1,
+      "explanation": "Albrecht agrees that water is necessary but says energy and chemical ingredients are also needed, and he wants evidence of them before costly missions. Choice C contradicts his agreement that water is necessary, and choice A is too extreme, since he never says life is impossible beneath ice.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-070",
+      "skill": "cross_text",
+      "difficulty": 2,
+      "passage": "Text 1\nMuseum director Hollis Penrose argues that museums should let visitors take photographs in their galleries. Photos shared online, she points out, bring a museum's collection to people who might never visit, and they often draw new visitors through the doors.\nText 2\nArt educator Tobias Renner worries that visitors who photograph every painting spend little time actually looking at any of them. In a study he conducted, visitors who were asked to photograph artworks later remembered fewer details about them than visitors who were asked only to look. Renner suggests that museums encourage visitors to put their phones away for at least part of a visit.",
+      "prompt": "Which choice best describes a difference in how Penrose (Text 1) and Renner (Text 2) view photography in museums?",
+      "options": [
+        "Penrose thinks photos can damage the artworks, while Renner thinks that photos are completely harmless.",
+        "Penrose thinks museums should ban all photography, while Renner thinks museums should encourage it.",
+        "Penrose relies on a study of visitors' memories, while Renner relies on data about online sharing.",
+        "Penrose stresses how photos spread a museum's reach, while Renner stresses their effect on looking."
+      ],
+      "correct_index": 3,
+      "explanation": "Penrose values photos for bringing the collection to more people, while Renner is concerned that taking photos reduces how closely visitors look at art. Choice C swaps the two authors, since the memory study belongs to Renner, and choice B reverses their positions.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-071",
+      "skill": "cross_text",
+      "difficulty": 1,
+      "passage": "Text 1\nFor a long time, many people believed that goldfish have a memory span of only a few seconds. The idea is often repeated as a joke about fish swimming in circles in small bowls.\nText 2\nAnimal behaviorist Petra Szabo trained goldfish to swim to one side of their tank when a light flashed, in order to receive food. Months later, the fish still swam to the correct side when the light appeared, even though they had not been trained in the meantime.",
+      "prompt": "Based on the texts, how would Szabo (Text 2) most likely respond to the belief described in Text 1?",
+      "options": [
+        "She would say her results show goldfish can remember far longer than a few seconds.",
+        "She would agree with it, since the fish needed to be rewarded with food to learn.",
+        "She would argue that goldfish remember flashing lights better than they remember food.",
+        "She would say that the belief is accurate for goldfish that are kept in small bowls."
+      ],
+      "correct_index": 0,
+      "explanation": "Szabo's goldfish remembered what the light meant months after training, which is far longer than a few seconds. Choice B is wrong because needing food to learn says nothing about how long the fish remember, and choice C makes a comparison that Text 2 never makes.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-072",
+      "skill": "cross_text",
+      "difficulty": 3,
+      "passage": "Text 1\nLinguist Mireille Dufresne argues that the spread of texting has damaged young people's writing. Abbreviations and missing punctuation, she contends, are habits that students carry from their phones into their school essays, where such informality is out of place.\nText 2\nLinguist Rhys Talbot compared essays written by students before and after texting became widespread and found no increase in abbreviations or missing punctuation. Students, he suggests, are generally skilled at switching between styles: much as they speak differently to friends than to teachers, they write differently in a text message than in an essay. Talbot does not dispute that texting has its own informal conventions; he disputes that those conventions leak into formal writing.",
+      "prompt": "Based on the texts, how would Talbot (Text 2) most likely respond to Dufresne's argument in Text 1?",
+      "options": [
+        "He would argue that texting has actually improved students' essays by giving them extra writing practice.",
+        "He would agree that students bring texting habits into essays but argue that those habits do no harm.",
+        "He would grant that texting is informal but reject her claim that it has harmed students' essays.",
+        "He would argue that students tend to write in the same style in text messages as they do in essays."
+      ],
+      "correct_index": 2,
+      "explanation": "Talbot accepts that texting has informal conventions, but his study found no rise in abbreviations or missing punctuation in essays, so he rejects Dufresne's claim that texting has damaged them. Choice B is tempting because Talbot is not alarmed, but he denies that students bring texting habits into essays at all, and choice D reverses his point about switching styles.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-073",
+      "skill": "cross_text",
+      "difficulty": 3,
+      "passage": "Text 1\nHistorians have often blamed the decline of the medieval port town of Calvessa on a series of severe floods in the 1300s, which filled its harbor with silt and drove merchants to rival ports. The floods, they argue, were a catastrophe from which the town never recovered.\nText 2\nHistorian Ivo Marchetti agrees that the floods damaged Calvessa's harbor. But tax records show that the town's trade had been shrinking for at least forty years before the first flood, as new overland routes let merchants bypass the coast. In Marchetti's view, the floods hastened a decline that was already under way; they did not cause it.",
+      "prompt": "Based on the texts, how would Marchetti (Text 2) most likely respond to the historians' explanation in Text 1?",
+      "options": [
+        "He would say it treats a factor that sped up the decline as if it were the cause.",
+        "He would argue that it exaggerates how much damage the floods did to the town's harbor.",
+        "He would argue that it is correct but should also mention the town's eventual recovery.",
+        "He would argue that it ignores evidence that the floods never actually reached the town."
+      ],
+      "correct_index": 0,
+      "explanation": "Marchetti says the floods \"hastened a decline that was already under way,\" so he would say the historians mistake something that sped up the decline for its cause. Choice B is tempting because Marchetti disagrees with the historians, but he agrees that the floods damaged the harbor; his objection is about timing and cause, not the amount of damage.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-074",
+      "skill": "cross_text",
+      "difficulty": 3,
+      "passage": "Text 1\nMany scholars read the poems of the nineteenth-century poet Eleanor Ashgrove as deeply personal, treating each one as a record of her private grief after her brother's death. Her frequent images of empty rooms and unanswered letters, they argue, point directly to that loss.\nText 2\nScholar Desmond Ferrell notes that Ashgrove began using images of empty rooms and unanswered letters years before her brother died, in poems written as exercises in a style that was popular at the time. Ferrell does not deny that her brother's death affected her later work. He argues, however, that critics who read every such image as autobiography risk mistaking a literary convention for a confession.",
+      "prompt": "Based on the texts, how would Ferrell (Text 2) most likely respond to the scholars' reading in Text 1?",
+      "options": [
+        "He would reject the idea that her brother's death had any influence on her poetry.",
+        "He would argue that the images the scholars cite were invented by Ashgrove herself.",
+        "He would agree with it, since the images became more frequent after her brother's death.",
+        "He would warn that the images they cite are not reliable evidence of her personal grief."
+      ],
+      "correct_index": 3,
+      "explanation": "Because Ashgrove used the same images before her brother died, as part of a popular style, Ferrell would warn that they do not reliably point to her grief. Choice A is too extreme, since Ferrell says outright that he does not deny the death affected her later work, and choice B reverses his point that the images came from a popular style.",
+      "data_table": null
+    },
+    {
+      "id": "rw-craft-075",
+      "skill": "cross_text",
+      "difficulty": 3,
+      "passage": "Text 1\nEcologist Simone Okoro studied a lake where a nonnative fish species had been introduced decades earlier. She found that the number of native fish species in the lake had dropped by half since the introduction. Okoro concludes that the nonnative fish, which eat the eggs of many native species, caused the decline.\nText 2\nEcologist Paul Brandvold agrees that the native species declined, but he points out that during the same decades, farms near the lake greatly increased their use of fertilizer. Fertilizer runoff can cause algae blooms that lower the oxygen in lake water, which can also kill fish. Without data that separate the two effects, Brandvold argues, the cause of the decline cannot be determined.",
+      "prompt": "Based on the texts, how would Brandvold (Text 2) most likely respond to Okoro's conclusion in Text 1?",
+      "options": [
+        "He would argue that the decline in native species that she reports never actually occurred.",
+        "He would say her data fit another possible cause that she has not ruled out.",
+        "He would argue that fertilizer runoff, rather than the nonnative fish, caused the decline.",
+        "He would argue that the nonnative fish do not actually eat the eggs of native fish."
+      ],
+      "correct_index": 1,
+      "explanation": "Brandvold points to fertilizer runoff as a second explanation that fits the same decades and says the cause cannot yet be determined. Choice C is tempting, but it goes too far: Brandvold does not claim runoff caused the decline, only that Okoro's data cannot rule it out.",
+      "data_table": null
+    }
+  ]
+}
