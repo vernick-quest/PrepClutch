@@ -50,7 +50,7 @@ function Stat({ value, label, accent = false }: { value: number; label: string; 
   )
 }
 
-const TRACK_NAME: Record<Track, string> = { hspt: 'HSPT', math: 'Math Facts', geo: 'Geography' }
+const TRACK_NAME: Record<Track, string> = { hspt: 'HSPT', math: 'Math Facts', geo: 'Geography', sat: 'SAT' }
 const HSPT_CATEGORIES = ['First Completion', 'Perfect Score', 'Speed', 'Combo', 'Milestone', SECTION_MASTERY_CATEGORY, PRACTICE_TESTS_CATEGORY]
 
 // One track at a time, like your own profile: the one the link came from

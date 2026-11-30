@@ -8,9 +8,9 @@
 // used to be bounced through Google and dropped on the HSPT dashboard with no
 // visible way back.
 
-export type Track = 'hspt' | 'math' | 'geo'
+export type Track = 'hspt' | 'math' | 'geo' | 'sat'
 
-export const TRACK_HOME: Record<Track, string> = { hspt: '/hspt', math: '/math', geo: '/geo' }
+export const TRACK_HOME: Record<Track, string> = { hspt: '/hspt', math: '/math', geo: '/geo', sat: '/sat' }
 
 const NEXT_KEY = 'prepclutch:next'
 

@@ -32,7 +32,7 @@ function getAccentHex(accent: string): string {
   return map[accent] ?? '#ffffff'
 }
 
-const TRACK_NAME: Record<Track, string> = { hspt: 'HSPT', math: 'Math Facts', geo: 'Geography' }
+const TRACK_NAME: Record<Track, string> = { hspt: 'HSPT', math: 'Math Facts', geo: 'Geography', sat: 'SAT' }
 
 type BadgeDef = { key: string; label: string; icon_emoji: string; description: string; rarity: string; category: string }
 
