@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import TopBar from '@/components/ui/TopBar'
+import { satVisible } from '@/lib/sat'
 import Footer from '@/components/ui/Footer'
 
 export const dynamic = 'force-dynamic'
@@ -29,14 +30,16 @@ export default async function HubPage() {
 
   // Points for each card. Any read can fail softly: a card without its
   // number still works (geo_leaderboard_view does not exist until the
-  // Geography migration is applied).
-  const [{ data: hspt }, { data: math }, { data: geo }] = await Promise.all([
+  // Geography migration is applied, sat_leaderboard_view until 088, and a
+  // student has no SAT row until they first open /sat).
+  const [{ data: hspt }, { data: math }, { data: geo }, { data: sat }] = await Promise.all([
     supabase.from('leaderboard_view').select('aggregate_score').eq('user_id', user.id).maybeSingle(),
     supabase.from('math_leaderboard_view').select('points, fluent').eq('user_id', user.id).maybeSingle(),
     supabase.from('geo_leaderboard_view').select('points, fluent').eq('user_id', user.id).maybeSingle(),
+    supabase.from('sat_leaderboard_view').select('points, mastered').eq('user_id', user.id).maybeSingle(),
   ])
 
-  const subjects: Subject[] = [
+  const allSubjects: Subject[] = [
     {
       href: '/hspt', emoji: '🎓', title: 'HSPT Prep',
       blurb: 'The High School Placement Test: quizzes, training and full practice tests across all 5 sections.',
@@ -55,7 +58,15 @@ export default async function HubPage() {
       stat: geo ? `${geo.points.toLocaleString()} Explorer Points · ${geo.fluent} cards mastered` : undefined,
       accent: 'from-sky-500/15 border-sky-500/30 hover:border-sky-500/60',
     },
+    {
+      href: '/sat', emoji: '📝', title: 'SAT Prep',
+      blurb: 'Reading and Writing practice for the digital SAT. Missed questions come back until they stick, and it finds your weak spots for you.',
+      stat: sat ? `${sat.points.toLocaleString()} SAT Points · ${sat.mastered} questions mastered` : undefined,
+      accent: 'from-violet-500/15 border-violet-500/30 hover:border-violet-500/60',
+    },
   ]
+  // SAT stays admins-only until it launches (lib/sat.ts SAT_OPEN_TO_ALL).
+  const subjects = allSubjects.filter(sub => sub.href !== '/sat' || satVisible(profile.is_admin))
 
   return (
     <div className="min-h-screen bg-[#0a0a0f] flex flex-col">

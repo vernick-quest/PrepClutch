@@ -6,7 +6,7 @@ import HistoryMore, { historyShown } from '@/components/profile/HistoryMore'
 import Image from 'next/image'
 import Footer from '@/components/ui/Footer'
 import AttemptReview from '@/components/quiz/AttemptReview'
-import { SECTION_MASTERY_CATEGORY, PRACTICE_TESTS_CATEGORY, MATH_FACTS_CATEGORY, GEOGRAPHY_CATEGORY, badgeEmojiStyle, sectionMasteryTier, compareBadges, isSectionComplete } from '@/lib/badges'
+import { SECTION_MASTERY_CATEGORY, PRACTICE_TESTS_CATEGORY, MATH_FACTS_CATEGORY, GEOGRAPHY_CATEGORY, SAT_CATEGORY, badgeEmojiStyle, sectionMasteryTier, compareBadges, isSectionComplete } from '@/lib/badges'
 import type { Section, QuizAnswer } from '@/types/database'
 import { loginUrl, TRACK_HOME } from '@/lib/tracks'
 import type { Track } from '@/lib/tracks'
@@ -65,7 +65,7 @@ export default async function PublicProfilePage({ params, searchParams }: {
   const asked = sp.t
   // How many quizzes the history lists (Show older adds more).
   const shown = historyShown(sp.h)
-  const askedTrack: Track | null = asked === 'hspt' || asked === 'math' || asked === 'geo' ? asked : null
+  const askedTrack: Track | null = asked === 'hspt' || asked === 'math' || asked === 'geo' || asked === 'sat' ? asked : null
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect(loginUrl(`/profile/${id}`))
@@ -75,7 +75,8 @@ export default async function PublicProfilePage({ params, searchParams }: {
 
   const { data: profile } = await supabase.from('profiles').select('*').eq('id', id).single()
   if (!profile) notFound()
-  const track: Track = askedTrack ?? ((profile as Record<string, unknown>).home_track === 'math' ? 'math' : 'hspt')
+  const home = (profile as Record<string, unknown>).home_track
+  const track: Track = askedTrack ?? (home === 'math' || home === 'sat' ? home : 'hspt')
 
   // Admins get the full picture: this student's email (display names are not
   // unique) and their expandable answer review. Everyone else keeps seeing
@@ -148,15 +149,23 @@ export default async function PublicProfilePage({ params, searchParams }: {
   const totalAttempts = attemptCount ?? attempts?.length ?? 0
   const earnedKeys = new Set(userAchievements?.map(a => a.achievement_key) ?? [])
   const displayAvatarUrl = (profile as Record<string, unknown>).avatar_url as string | null
-  const badgeCategories = track === 'math' ? [MATH_FACTS_CATEGORY] : track === 'geo' ? [GEOGRAPHY_CATEGORY] : HSPT_CATEGORIES
+  const badgeCategories = track === 'math' ? [MATH_FACTS_CATEGORY]
+    : track === 'geo' ? [GEOGRAPHY_CATEGORY]
+    : track === 'sat' ? [SAT_CATEGORY]
+    : HSPT_CATEGORIES
   const trackBadges = (allAchievements ?? []).filter(b => badgeCategories.includes(b.category))
   const trackEarned = trackBadges.filter(b => earnedKeys.has(b.key)).length
 
-  // Points for Math Facts and Geography come from the public leaderboards,
-  // so classmates see them too; the maps and rounds below stay admin-only.
-  const { data: board } = track === 'hspt' ? { data: null } : await supabase
-    .from(track === 'math' ? 'math_leaderboard_view' : 'geo_leaderboard_view')
-    .select('points, fluent').eq('user_id', id).maybeSingle()
+  // Points for Math Facts, Geography and SAT come from the public
+  // leaderboards, so classmates see them too; the maps and rounds below stay
+  // admin-only. SAT counts questions mastered rather than cards (088); before
+  // that migration the view is missing and this reads as 0.
+  const { data: board } = track === 'hspt' ? { data: null } : track === 'sat'
+    ? await supabase.from('sat_leaderboard_view')
+        .select('points, fluent:mastered').eq('user_id', id).maybeSingle()
+    : await supabase
+        .from(track === 'math' ? 'math_leaderboard_view' : 'geo_leaderboard_view')
+        .select('points, fluent').eq('user_id', id).maybeSingle()
   // Out of what the catalogue has (availableGeoKinds), not every kind lib/
   // knows: before a Geography migration is applied its cards are not there.
   const maxPoints = track === 'math'
@@ -202,9 +211,10 @@ export default async function PublicProfilePage({ params, searchParams }: {
               {track === 'hspt' && <Stat value={totalAttempts} label="Quizzes Taken" />}
               {track !== 'hspt' && (
                 <Stat accent value={board?.points ?? 0}
-                  label={`${track === 'math' ? 'Fact' : 'Explorer'} Points${maxPoints ? ` / ${maxPoints}` : ''}`} />
+                  label={`${track === 'math' ? 'Fact' : track === 'sat' ? 'SAT' : 'Explorer'} Points${maxPoints ? ` / ${maxPoints}` : ''}`} />
               )}
-              {track !== 'hspt' && <Stat value={board?.fluent ?? 0} label={track === 'math' ? 'Facts Mastered' : 'Cards Mastered'} />}
+              {track !== 'hspt' && <Stat value={board?.fluent ?? 0}
+                label={track === 'math' ? 'Facts Mastered' : track === 'sat' ? 'Questions Mastered' : 'Cards Mastered'} />}
               <Stat value={trackEarned} label={`${TRACK_NAME[track]} Badges`} />
             </div>
           </div>

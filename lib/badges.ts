@@ -70,6 +70,8 @@ export const SECTION_MASTERY_CATEGORY = 'Section Mastery'
 export const MATH_FACTS_CATEGORY = 'Math Facts'
 export const GEOGRAPHY_CATEGORY = 'Geography'
 export const PRACTICE_TESTS_CATEGORY = 'Practice Tests'
+/** SAT section badges (migration 088). Their own shelf: never HSPT badges. */
+export const SAT_CATEGORY = 'SAT'
 
 /**
  * True when every question in a section has been answered correctly at least
@@ -218,6 +220,38 @@ export function geographyGroup(key: string): (typeof GEOGRAPHY_GROUPS)[number] {
   return GEOGRAPHY_GROUPS[Math.min(Math.floor(o / 1000), GEOGRAPHY_GROUPS.length - 1)]
 }
 
+// SAT badges (088) read as a short path, under three headings:
+//   Getting started  SAT Kickoff
+//   Domains          the four Reading and Writing domains, in test order
+//   Habits           review streaks 3 then 7 days, then Beat the Clock
+// Math domains (a later migration) slot in after Reading and Writing.
+export const SAT_GROUPS = ['Getting started', 'Domains', 'Habits'] as const
+
+const SAT_DOMAIN_BADGE_ORDER = [
+  'info_ideas', 'craft_structure', 'expression', 'conventions',
+  'algebra', 'advanced_math', 'data_analysis', 'geometry',
+]
+
+function satOrder(key: string): [number, number] | null {
+  if (!key.startsWith('sat_')) return null
+  if (key === 'sat_first_session') return [0, 0]
+  const dom = /^sat_dom_(\w+)$/.exec(key)
+  if (dom) {
+    const i = SAT_DOMAIN_BADGE_ORDER.indexOf(dom[1])
+    return [1000, i >= 0 ? i : 99]
+  }
+  const review = /^sat_review_(\d+)$/.exec(key)
+  if (review) return [2000, Number(review[1])]
+  if (key.startsWith('sat_test_pace_')) return [2100, Number(key.slice('sat_test_pace_'.length)) || 0]
+  return [2900, 0]
+}
+
+/** Which profile heading an SAT badge sits under. */
+export function satGroup(key: string): (typeof SAT_GROUPS)[number] {
+  const o = satOrder(key)?.[0] ?? 0
+  return SAT_GROUPS[Math.min(Math.floor(o / 1000), SAT_GROUPS.length - 1)]
+}
+
 function sectionMasteryOrder(key: string): number {
   const match = /^mastery_([a-z]+)_\d+$/.exec(key)
   if (!match) return -1
@@ -284,6 +318,10 @@ export function compareBadges(
   const geoA = geoOrder(a.key)
   const geoB = geoOrder(b.key)
   if (geoA && geoB) return geoA[0] - geoB[0] || geoA[1] - geoB[1] || a.label.localeCompare(b.label)
+
+  const satA = satOrder(a.key)
+  const satB = satOrder(b.key)
+  if (satA && satB) return satA[0] - satB[0] || satA[1] - satB[1] || a.label.localeCompare(b.label)
 
   const secA = sectionMasteryOrder(a.key)
   const secB = sectionMasteryOrder(b.key)

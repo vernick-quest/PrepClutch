@@ -75,4 +75,11 @@ export const SAT_BLANK = '______'
 
 export const SAT_SOURCES: SatSessionKind[] = ['domain', 'mixed', 'review', 'weak', 'skill']
 
+/** Launch switch. While false, only admins see SAT: the hub card, the top-bar
+ *  button and the /sat pages. Flip to true to open SAT to every student
+ *  (decided by Robert; the privacy page must cover SAT accounts first). */
+export const SAT_OPEN_TO_ALL = false
+
+export const satVisible = (isAdmin: boolean | null | undefined): boolean => SAT_OPEN_TO_ALL || isAdmin === true
+
 export const satDomainOf = (skill: string): SatDomain | undefined => SAT_SKILLS[skill]?.domain

@@ -1,4 +1,4 @@
-// ── Tracks: HSPT prep, Math Facts and Geography ──────────────────────────────
+// ── Tracks: HSPT prep, Math Facts, Geography and SAT prep ────────────────────
 //
 // PrepClutch is several things behind one login. A student picks one at sign-up
 // (profiles.home_track, migration 065) and lands there on every later sign-in;
@@ -28,10 +28,12 @@ const under = (path: string, root: string) =>
 /** The track a path belongs to, if it clearly belongs to one. Profiles, the
  *  Bestiary and admin belong to every track, so they return null.
  *
- *  /geo also returns null, on purpose: sign-up offers HSPT or Math Facts as
- *  a home track (profiles.home_track allows only those two), so a /geo link
- *  is treated like a hub link. Onboarding pre-picks nothing and still
- *  follows the link to /geo afterwards. */
+ *  /geo and /sat also return null, on purpose: sign-up offers HSPT or Math
+ *  Facts as a home track (profiles.home_track allows only those two), so a
+ *  /geo or /sat link is treated like a hub link. Onboarding pre-picks
+ *  nothing and still follows the link afterwards. Opening /sat is what puts
+ *  a student on the SAT board (start_sat, migration 088), not home_track.
+ *  If 'sat' is ever added to home_track's CHECK, map /sat here. */
 export function trackOf(path: string | null): Track | null {
   if (!path) return null
   if (under(path, '/math')) return 'math'

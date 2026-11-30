@@ -20,6 +20,8 @@
 --                         when, and from which kind of session. Feeds timing
 --                         and the weak-skills report.
 --   sat_sessions          one row per finished session, display only
+--   Both record functions take an optional client id (p_attempt,
+--   p_session): a retry after a lost reply is recognised, not logged twice.
 --   record_sat_answer     the ONLY way to write sat_history and sat_answers.
 --                         It grades on the server and returns the answer.
 --   record_sat_session    records a finished session and awards badges
@@ -132,10 +134,16 @@ CREATE TABLE IF NOT EXISTS sat_answers (
   correct     BOOLEAN     NOT NULL,
   ms          INT         NOT NULL CHECK (ms BETWEEN 0 AND 3600000),
   source      TEXT        NOT NULL CHECK (source IN ('domain', 'mixed', 'review', 'weak', 'skill')),
-  answered_at TIMESTAMPTZ NOT NULL DEFAULT now()
+  answered_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  -- The id the app gives this answer, so a retry after a lost reply is
+  -- recognised instead of logged twice, plus what the first call returned.
+  attempt_id      UUID,
+  points_earned   INT NOT NULL DEFAULT 0,
+  stage_after     INT NOT NULL DEFAULT 0
 );
 
 CREATE INDEX IF NOT EXISTS sat_answers_user_time ON sat_answers (user_id, answered_at DESC);
+CREATE UNIQUE INDEX IF NOT EXISTS sat_answers_attempt ON sat_answers (user_id, attempt_id) WHERE attempt_id IS NOT NULL;
 
 CREATE TABLE IF NOT EXISTS sat_sessions (
   id          BIGINT      GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -146,10 +154,12 @@ CREATE TABLE IF NOT EXISTS sat_sessions (
   correct     INT         NOT NULL CHECK (correct BETWEEN 0 AND 50),
   seconds     INT         NOT NULL CHECK (seconds BETWEEN 0 AND 86400),
   test_pace   BOOLEAN     NOT NULL DEFAULT FALSE,
-  finished_at TIMESTAMPTZ NOT NULL DEFAULT now()
+  finished_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  session_id  UUID
 );
 
 CREATE INDEX IF NOT EXISTS sat_sessions_user_time ON sat_sessions (user_id, finished_at DESC);
+CREATE UNIQUE INDEX IF NOT EXISTS sat_sessions_once ON sat_sessions (user_id, session_id) WHERE session_id IS NOT NULL;
 
 -- Read policies only: every write goes through the functions below.
 ALTER TABLE sat_players  ENABLE ROW LEVEL SECURITY;
@@ -190,7 +200,8 @@ CREATE OR REPLACE FUNCTION record_sat_answer(
   p_question UUID,
   p_choice   INT,
   p_ms       INT,
-  p_source   TEXT
+  p_source   TEXT,
+  p_attempt  UUID DEFAULT NULL
 )
 RETURNS TABLE (correct BOOLEAN, correct_index INT, explanation TEXT, points_earned INT, review_stage INT)
 LANGUAGE plpgsql
@@ -205,6 +216,7 @@ DECLARE
   ms       INT;
   stage    INT;
   due      TIMESTAMPTZ;
+  prev     RECORD;
 BEGIN
   IF uid IS NULL THEN
     RAISE EXCEPTION 'record_sat_answer requires a signed-in user';
@@ -225,6 +237,26 @@ BEGIN
   IF NOT EXISTS (SELECT 1 FROM profiles p WHERE p.id = uid) THEN
     RAISE EXCEPTION 'finish setting up your profile first';
   END IF;
+
+  -- A retry of an answer already recorded: return what the first call
+  -- returned and change nothing.
+  IF p_attempt IS NOT NULL THEN
+    SELECT a.question_id, a.correct, a.points_earned, a.stage_after INTO prev
+      FROM sat_answers a WHERE a.user_id = uid AND a.attempt_id = p_attempt;
+    IF FOUND THEN
+      IF prev.question_id <> p_question THEN
+        RAISE EXCEPTION 'attempt id already used for another question';
+      END IF;
+      correct       := prev.correct;
+      correct_index := q.correct_index;
+      explanation   := q.explanation;
+      points_earned := prev.points_earned;
+      review_stage  := prev.stage_after;
+      RETURN NEXT;
+      RETURN;
+    END IF;
+  END IF;
+
   INSERT INTO sat_players (user_id) VALUES (uid) ON CONFLICT (user_id) DO NOTHING;
 
   ok := (p_choice = q.correct_index);
@@ -265,20 +297,21 @@ BEGIN
     review_stage     = stage,
     review_due_at    = due;
 
-  INSERT INTO sat_answers (user_id, question_id, choice, correct, ms, source)
-  VALUES (uid, p_question, p_choice, ok, ms, p_source);
-
   correct       := ok;
   correct_index := q.correct_index;
   explanation   := q.explanation;
   points_earned := CASE WHEN ok AND (h.first_correct_at IS NULL) THEN sat_points(q.difficulty) ELSE 0 END;
   review_stage  := stage;
+
+  INSERT INTO sat_answers (user_id, question_id, choice, correct, ms, source, attempt_id, points_earned, stage_after)
+  VALUES (uid, p_question, p_choice, ok, ms, p_source, p_attempt, points_earned, stage);
+
   RETURN NEXT;
 END;
 $$;
 
-REVOKE ALL ON FUNCTION record_sat_answer(UUID, INT, INT, TEXT) FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION record_sat_answer(UUID, INT, INT, TEXT) TO authenticated;
+REVOKE ALL ON FUNCTION record_sat_answer(UUID, INT, INT, TEXT, UUID) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION record_sat_answer(UUID, INT, INT, TEXT, UUID) TO authenticated;
 
 -- Opening the SAT page counts as starting SAT prep, so a new student is on
 -- the board (at 0) before their first answer.
@@ -407,7 +440,8 @@ CREATE OR REPLACE FUNCTION record_sat_session(
   p_total     INT,
   p_correct   INT,
   p_seconds   INT,
-  p_test_pace BOOLEAN
+  p_test_pace BOOLEAN,
+  p_session   UUID DEFAULT NULL
 )
 RETURNS TEXT[]
 LANGUAGE plpgsql
@@ -420,15 +454,17 @@ BEGIN
   IF uid IS NULL THEN
     RAISE EXCEPTION 'record_sat_session requires a signed-in user';
   END IF;
-  INSERT INTO sat_sessions (user_id, kind, domain, total, correct, seconds, test_pace)
+  -- A retry with the same p_session is not logged twice.
+  INSERT INTO sat_sessions (user_id, kind, domain, total, correct, seconds, test_pace, session_id)
   VALUES (uid, p_kind, p_domain, p_total, LEAST(p_correct, p_total),
-          LEAST(GREATEST(COALESCE(p_seconds, 0), 0), 86400), COALESCE(p_test_pace, FALSE));
+          LEAST(GREATEST(COALESCE(p_seconds, 0), 0), 86400), COALESCE(p_test_pace, FALSE), p_session)
+  ON CONFLICT (user_id, session_id) WHERE session_id IS NOT NULL DO NOTHING;
   RETURN award_sat_badges_for(uid);
 END;
 $$;
 
-REVOKE ALL ON FUNCTION record_sat_session(TEXT, TEXT, INT, INT, INT, BOOLEAN) FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION record_sat_session(TEXT, TEXT, INT, INT, INT, BOOLEAN) TO authenticated;
+REVOKE ALL ON FUNCTION record_sat_session(TEXT, TEXT, INT, INT, INT, BOOLEAN, UUID) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION record_sat_session(TEXT, TEXT, INT, INT, INT, BOOLEAN, UUID) TO authenticated;
 
 
 -- 7. Verify -----------------------------------------------------------------
@@ -448,8 +484,8 @@ SELECT
     AND has_column_privilege('authenticated', 'sat_questions', 'prompt', 'SELECT') AS answer_hidden_from_students,
   has_table_privilege('authenticated', 'sat_leaderboard_view', 'SELECT')    AS board_readable_by_students,
   has_table_privilege('anon', 'sat_leaderboard_view', 'SELECT')             AS board_readable_by_anon,
-  has_function_privilege('authenticated', 'record_sat_answer(uuid, integer, integer, text)', 'EXECUTE')
-    AND NOT has_function_privilege('anon', 'record_sat_answer(uuid, integer, integer, text)', 'EXECUTE') AS record_fn_for_students,
+  has_function_privilege('authenticated', 'record_sat_answer(uuid, integer, integer, text, uuid)', 'EXECUTE')
+    AND NOT has_function_privilege('anon', 'record_sat_answer(uuid, integer, integer, text, uuid)', 'EXECUTE') AS record_fn_for_students,
   NOT has_function_privilege('authenticated', 'award_sat_badges_for(uuid)', 'EXECUTE')
     AND NOT has_function_privilege('anon', 'award_sat_badges_for(uuid)', 'EXECUTE') AS award_fn_private,
   NOT EXISTS (SELECT 1 FROM information_schema.view_table_usage

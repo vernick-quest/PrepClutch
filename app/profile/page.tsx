@@ -8,7 +8,7 @@ import SignOutButton from '@/components/ui/SignOutButton'
 import ProfileActions from '@/components/profile/ProfileActions'
 import HistoryMore, { historyShown } from '@/components/profile/HistoryMore'
 import AttemptReview from '@/components/quiz/AttemptReview'
-import { isSectionComplete, compareBadges, MATH_FACTS_CATEGORY, MATH_FACTS_GROUPS, mathFactsGroup, GEOGRAPHY_CATEGORY, GEOGRAPHY_GROUPS, geographyGroup } from '@/lib/badges'
+import { isSectionComplete, compareBadges, MATH_FACTS_CATEGORY, MATH_FACTS_GROUPS, mathFactsGroup, GEOGRAPHY_CATEGORY, GEOGRAPHY_GROUPS, geographyGroup, SAT_CATEGORY, SAT_GROUPS, satGroup } from '@/lib/badges'
 import type { Section, QuizAnswer } from '@/types/database'
 import { loginUrl, TRACK_HOME } from '@/lib/tracks'
 import type { Track } from '@/lib/tracks'
@@ -116,9 +116,10 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
   const asked = sp.t
   // How many quizzes the history lists (Show older adds more).
   const shown = historyShown(sp.h)
-  const track: Track = asked === 'hspt' || asked === 'math' || asked === 'geo'
+  const home = (profile as Record<string, unknown>).home_track
+  const track: Track = asked === 'hspt' || asked === 'math' || asked === 'geo' || asked === 'sat'
     ? asked
-    : (profile as Record<string, unknown>).home_track === 'math' ? 'math' : 'hspt'
+    : home === 'math' || home === 'sat' ? home : 'hspt'
   const isAdmin = (profile as Record<string, unknown>).is_admin === true
 
   const { data: attempts } = track !== 'hspt' ? { data: null } : await supabase
@@ -155,15 +156,18 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
   const totalAttempts = attemptCount ?? attempts?.length ?? 0
   const earnedKeys = new Set(userAchievements?.map(a => a.achievement_key) ?? [])
   const hsptBadges = ((allAchievements ?? []) as BadgeDef[])
-    .filter(b => b.category !== MATH_FACTS_CATEGORY && b.category !== GEOGRAPHY_CATEGORY)
+    .filter(b => b.category !== MATH_FACTS_CATEGORY && b.category !== GEOGRAPHY_CATEGORY && b.category !== SAT_CATEGORY)
   const mathBadges = ((allAchievements ?? []) as BadgeDef[])
     .filter(b => b.category === MATH_FACTS_CATEGORY)
     .sort(compareBadges)
   const geoBadges = ((allAchievements ?? []) as BadgeDef[])
     .filter(b => b.category === GEOGRAPHY_CATEGORY)
     .sort(compareBadges)
+  const satBadges = ((allAchievements ?? []) as BadgeDef[])
+    .filter(b => b.category === SAT_CATEGORY)
+    .sort(compareBadges)
 
-  const trackBadges = track === 'math' ? mathBadges : track === 'geo' ? geoBadges : hsptBadges
+  const trackBadges = track === 'math' ? mathBadges : track === 'geo' ? geoBadges : track === 'sat' ? satBadges : hsptBadges
   const trackEarned = trackBadges.filter(b => earnedKeys.has(b.key)).length
 
   // Math Facts and Geography: points and mastered cards, worked out the same
@@ -190,6 +194,14 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
       rounds,
     }
   }
+
+  // SAT (088): its own points from its own board. null before that migration
+  // is applied (or before the student opens /sat), which reads as 0.
+  const { data: satEntry } = track !== 'sat' ? { data: null } : await supabase
+    .from('sat_leaderboard_view')
+    .select('points, mastered')
+    .eq('user_id', user.id)
+    .maybeSingle()
 
   const { data: masteryRaw } = track !== 'hspt' ? { data: null } : await supabase
     .rpc('get_section_mastery', { p_user_id: user.id })
@@ -258,6 +270,8 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
               {track === 'math' && <Stat value={mathStats.fluent} label="Facts Mastered" />}
               {track === 'geo' && <Stat accent value={geoStats.points} label={`Explorer Points / ${geoStats.max}`} />}
               {track === 'geo' && <Stat value={geoStats.fluent} label="Cards Mastered" />}
+              {track === 'sat' && <Stat accent value={satEntry?.points ?? 0} label="SAT Points" />}
+              {track === 'sat' && <Stat value={satEntry?.mastered ?? 0} label="Questions Mastered" />}
               <Stat value={trackEarned} label={`${TRACK_NAME[track]} Badges`} />
             </div>
           </div>
@@ -400,6 +414,15 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
             <BadgeGroups title="🌍 Geography badges" badges={geoBadges} groups={GEOGRAPHY_GROUPS}
               groupOf={geographyGroup} earned={earnedKeys} tone="border-sky-500/30 bg-sky-500/5" />
             <GeoRounds rounds={geoStats.rounds} empty="No Geography rounds yet. Your results show up here after each one." />
+          </>
+        )}
+
+        {/* Empty (and hidden) until the SAT migration is applied. */}
+        {track === 'sat' && (
+          <>
+            <BadgeGroups title="📝 SAT badges" badges={satBadges} groups={SAT_GROUPS}
+              groupOf={satGroup} earned={earnedKeys} tone="border-violet-500/30 bg-violet-500/5" />
+            <p className="text-xs text-zinc-500 text-center">SAT Points are separate from your HSPT Clutch Points.</p>
           </>
         )}
       </div>
